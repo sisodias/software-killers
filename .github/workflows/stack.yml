@@ -20,7 +20,7 @@ jobs:
           cat stack.sh
           sh stack.sh
           bad=0
-          for u in $(grep -o 'http://localhost:[0-9]*' stack.sh); do
+          for u in $(grep -o "http://localhost:[0-9]*[^ ']*" stack.sh); do
             n=0; code=000
             while [ $n -lt 36 ]; do
               code="$(curl -sL -o /dev/null -m 5 -w '%{http_code}' "$u" || true)"

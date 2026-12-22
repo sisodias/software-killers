@@ -7,7 +7,7 @@ services:
     - penpot-assets:/opt/data/assets
     depends_on:
       penpot-backend:
-        condition: service_healthy
+        condition: service_started
       penpot-exporter:
         condition: service_healthy
     environment:
@@ -55,15 +55,6 @@ services:
       PENPOT_SMTP_PASSWORD: ${PENPOT_SMTP_PASSWORD:-penpot}
       PENPOT_SMTP_TLS: ${PENPOT_SMTP_TLS:-false}
       PENPOT_SMTP_SSL: ${PENPOT_SMTP_SSL:-false}
-    healthcheck:
-      test:
-      - CMD
-      - node
-      - -e
-      - 'require(''http'').get({host:''127.0.0.1'', port:6060, path:''/readyz''}, res => process.exit(res.statusCode===200 ? 0 : 1)).on(''error'', () => process.exit(1));'
-      interval: 10s
-      timeout: 30s
-      retries: 15
     restart: unless-stopped
   penpot-exporter:
     image: penpotapp/exporter:2.19.1
