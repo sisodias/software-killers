@@ -19,7 +19,7 @@ jobs:
       WHO: ${{ github.event.issue.user.login }}
       WHO_ID: ${{ github.event.issue.user.id }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # The issue is read from the event file, never put into a command.
       - name: Change the line
         run: |

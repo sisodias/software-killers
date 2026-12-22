@@ -91,7 +91,7 @@ function readme() {
   });
   const body = parts.filter(Boolean).sort((a, b) => a[0].localeCompare(b[0], 'en')).map(([, t]) => t).join('\n\n');
   const [top] = readFileSync('README.md', 'utf8').split('<!-- list -->');
-  writeFileSync('README.md', `${top}<!-- list -->\n\n${n.toLocaleString('en')} of the ${all.toLocaleString('en')} paid products compared so far can go today. The rest, with what they would cost you, are in [answers](answers).\n\n${body}\n`);
+  writeFileSync('README.md', `${top}<!-- list -->\n\n${n.toLocaleString('en')} of the ${all.toLocaleString('en')} paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).\n\n${body}\n`);
   console.log(n, 'of', all);
 }
 

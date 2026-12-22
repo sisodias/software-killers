@@ -33,7 +33,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 <!-- list -->
 
-874 of the 5,784 paid products compared so far can go today. The rest, with what they would cost you, are in [answers](answers).
+874 of the 5,784 paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).
 
 ### [3D, VFX and animation](https://software.sisolabs.space/jobs/3d-animation)
 
