@@ -28,7 +28,7 @@ services:
     restart: unless-stopped
   init:
     image: busybox:1.38.0
-    restart: false
+    restart: 'no'
     volumes:
     - vikunja-files:/app/vikunja/files
     - vikunja-sqlite-data:/db

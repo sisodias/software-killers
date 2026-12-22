@@ -1,7 +1,7 @@
 // Does it really start? Runs each recipe in recipes/ the way its page tells you to, on a clean GitHub machine: make the
 // passwords, `docker compose up -d`, wait for the first page. Writes down how long that took and what it uses. No server of ours.
 //   node boot.mjs plan SHARDS [ids]   the recipes, dealt over that many machines, as a GitHub matrix
-//   node boot.mjs run OUT ids…        start these; one line each in OUT/id.tsv, first screen in OUT/id.png
+//   node boot.mjs run OUT ids…        start these; one line each in OUT/id.tsv, first screen in OUT/id.png, a failure's own words in OUT/id.log
 //   node boot.mjs merge DIR           adds the lines to boot.tsv; a failure never replaces an earlier success of the same recipe
 import { execFileSync } from 'node:child_process';
 import { createHash, randomBytes } from 'node:crypto';
@@ -33,6 +33,11 @@ async function answer(url) {
 }
 // Jenkins answers 403 with a sign-in page: that is a start.
 export const alive = (a) => (a.code >= 200 && a.code < 400) || a.code === 401 || (a.code === 403 && !!a.door);
+// What a reader types when a recipe asks for something: the right shape, so that the app is tested and not the answer.
+export const given = (k) =>
+  /EMAIL|MAIL_FROM/.test(k) ? 'you@example.com' : /MAIL_DRIVER/.test(k) ? 'log' : /_IP$/.test(k) ? '127.0.0.1' : /(URL|ENDPOINT)$/.test(k) ? 'https://example.com' : 'to-be-filled-in';
+// Some have nothing at "/": their sign-in page or their manual is where people start.
+const DOORS = ['admin/', '_/', 'login', 'docs', 'ui/', 'health', 'rest/health'];
 const trouble = (e) => {
   const l = String(e.stderr || e.message).split('\n').filter(Boolean);
   return flat(l.filter((x) => /error|invalid|denied|not found|no such|failed|unhealthy/i.test(x)).pop() || l.pop(), 140);
@@ -43,7 +48,7 @@ async function one([id, , port, , keys = '', asks = ''], out) {
   const dir = `/tmp/boot/${id}`; // its own folder: some apps leave files here that only root may touch, and that must not stop the next one
   mkdirSync(dir, { recursive: true });
   writeFileSync(`${dir}/compose.yaml`, text);
-  const env = { ...secrets(keys), ...Object.fromEntries(asks.split(' ').filter(Boolean).map((k) => [k, 'to-be-filled-in'])) };
+  const env = { ...secrets(keys), ...Object.fromEntries(asks.split(' ').filter(Boolean).map((k) => [k, given(k)])) };
   writeFileSync(`${dir}/.env`, Object.entries(env).map(([k, v]) => `${k}=${v}\n`).join(''));
   const dc = (args, t = 60e3) => sh('docker', ['compose', ...args], { cwd: dir, timeout: t });
   const said = (v) => writeFileSync(`${out}/${id}.tsv`, `${HEAD.map((h) => flat({ id, date, recipe: mark(text), ...v }[h], 160)).join('\t')}\n`);
@@ -56,9 +61,15 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     const t0 = Date.now();
     dc(['up', '-d', '--quiet-pull'], 300e3);
     step = 'waiting for its page';
-    const url = `http://localhost:${port}/`;
+    const root = `http://localhost:${port}/`;
+    let url = root;
     let got = {};
-    while (Date.now() - t0 < 300e3 && !alive((got = await answer(url)))) await sleep(1000);
+    while (Date.now() - t0 < 300e3 && !alive((got = await answer(url)))) {
+      if (got.code === 404 && Date.now() - t0 > 30e3)
+        for (const door of DOORS) if (!alive(got) && alive((got = await answer(root + door)))) url = root + door;
+      if (alive(got)) break;
+      await sleep(1000);
+    }
     const seconds = Math.round((Date.now() - t0) / 1000);
     if (alive(got)) {
       await sleep(20e3); // something that falls over after its first page has not started
@@ -72,13 +83,15 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     const front = Object.values(plan.services).find((s) => s.ports?.some((p) => String(p.published) === port))?.image || images[0];
     const label = sh('docker', ['image', 'inspect', '-f', '{{index .Config.Labels "org.opencontainers.image.version"}}', front]).trim();
     const tag = front.split('@')[0].split('/').pop().split(':')[1] || '';
-    said({ started: 'yes', seconds, memory_mb: Math.round(memory), disk_mb: Math.round(disk), containers: ids.length, version: /\d/.test(tag) ? tag : /\d/.test(label) ? label : '', title: got.title });
+    said({ started: 'yes', seconds, memory_mb: Math.round(memory), disk_mb: Math.round(disk), containers: ids.length, version: /\d/.test(tag) ? tag : /\d/.test(label) ? label : '', title: got.title, note: url === root ? '' : `first page ${url.slice(root.length - 1)}` });
     try {
       sh('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--window-size=1280,800', '--timeout=15000', `--screenshot=${process.cwd()}/${out}/${id}.png`, url], { timeout: 45e3 });
     } catch { /* the numbers stand without a picture */ }
   } catch (e) {
     said({ started: 'no', note: `${step}: ${trouble(e)}` });
   } finally {
+    if (/\tno\t/.test(readFileSync(`${out}/${id}.tsv`, 'utf8')))
+      try { writeFileSync(`${out}/${id}.log`, `${dc(['ps', '-a'])}\n${dc(['logs', '--no-color', '--tail', '60'])}`); } catch { /* nothing ran */ }
     try { dc(['down', '-v', '--rmi', 'all', '--timeout', '3'], 120e3); } catch { /* the machine is thrown away */ }
     try { rmSync(dir, { recursive: true, force: true }); } catch { /* so is what root left behind */ }
   }

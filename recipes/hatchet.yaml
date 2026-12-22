@@ -79,7 +79,7 @@ services:
   migration:
     image: ghcr.io/hatchet-dev/hatchet/hatchet-migrate:v0.120.6
     command: /hatchet/hatchet-migrate
-    restart: false
+    restart: 'no'
     environment:
       DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
     depends_on:
@@ -88,7 +88,7 @@ services:
   setup-config:
     image: ghcr.io/hatchet-dev/hatchet/hatchet-admin:v0.120.6
     command: /hatchet/hatchet-admin quickstart --skip certs --generated-config-dir /hatchet/config --overwrite=false
-    restart: false
+    restart: 'no'
     environment:
       DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
       SERVER_TASKQUEUE_RABBITMQ_URL: amqp://${USER_RABBITMQ:-hubuser}:${PASSWORD_RABBITMQ:?}@rabbitmq:5672/
