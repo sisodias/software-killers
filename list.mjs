@@ -21,11 +21,11 @@ const ask = async (id) => {
 async function known([id, , , best]) {
   const p = await ask(id);
   if (!p) return `${id} is not on ${SITE}`;
-  if (p.k === 'open') return `${id} is open source itself`;
+  if (p.kind === 'open') return `${id} is open source itself`;
   if (best === '-') return '';
   const o = await ask(best);
   if (!o) return `${best} is not on ${SITE}. Search there for its name; the id is the last part of its address`;
-  return ['open', 'source'].includes(o.k) ? '' : `${best} is not open source`;
+  return ['open', 'source'].includes(o.kind) ? '' : `${best} is not open source`;
 }
 
 async function check(base) {
@@ -62,14 +62,14 @@ export function rowOf(body) {
   const answer = { Yes: 'yes', Partly: 'part', No: 'no' }[(f['Can people leave it for something open?'] || '').split(',')[0].trim()] || '';
   return [idOf(f['Paid product']), '', answer, answer === 'no' ? '-' : idOf(f['What replaces it']), clean(f['What would they lose?']), clean(f['What carries over?'])];
 }
-async function apply(event) {
+export async function apply(event) {
   const { issue } = JSON.parse(readFileSync(event, 'utf8'));
   const row = rowOf(issue.body);
   const why = wrong(row) || (await known(row));
   if (why) throw new Error(why);
   const p = await ask(row[0]);
-  row[1] = clean(p.n, 80);
-  const f = files().find((x) => open(x).some((r) => r[0] === row[0])) || `${p.j?.[0]?.id || 'other'}.tsv`;
+  row[1] = clean(p.name, 80);
+  const f = files().find((x) => open(x).some((r) => r[0] === row[0])) || `${p.jobs?.[0] || 'other'}.tsv`;
   save(f, [...(existsSync(`answers/${f}`) ? open(f).filter((r) => r[0] !== row[0]) : []), row]);
   console.log(`${f}: ${row[0]}`);
 }
