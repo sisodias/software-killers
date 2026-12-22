@@ -14,7 +14,7 @@ lark	Lark	part	huly	Cloud Sheets and Bitable, auto-translated video calls, email
 mibbit	Mibbit	yes	the-lounge	Zero-hosting public Mibbit web gateway and legacy embeddable widget hosting	Browser-based IRC channel chatting, nick management and scrollback history
 microsoft-teams	Microsoft Teams	part	mattermost	Office 365 file co-authoring, Outlook meeting rooms, Teams Phone and federation	Self-hosted internal team chat, channels and basic calls
 pumble	Pumble	yes	mattermost	Managed cloud hosting, free guest accounts and turnkey group video calls	Team messaging channels, threaded replies and file sharing
-slack	Slack	part	mattermost	Slack Connect external channels, Huddles, 2,600+ turnkey apps and free SSO	Internal team channels, threads, search and webhook integrations
+slack	Slack	part	zulip	Shared channels with other companies, huddles	Channels, threads and search
 twist	Twist	yes	zulip	Managed cloud hosting, ultra-minimal interface and Todoist native integration	Async topic-threaded team conversations without channel noise
 webex	Webex	part	jitsi-meet	Cisco conference room hardware, PSTN dial-in, webinars and persistent team chat	Browser-based team video meetings and screen sharing
 workplace	Workplace	yes	humhub	Native Meta live video streaming, managed cloud and polished mobile notifications	Private company social feed, groups, posts and polls
