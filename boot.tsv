@@ -1,10 +1,265 @@
 id	started	date	seconds	memory_mb	disk_mb	containers	version	title	recipe	note
-activepieces	yes	2026-12-22	19	2373	665	3	0.93.0	Activepieces	b094728e75	
-actual-budget	yes	2026-12-22	8	241	121	1	26.11.0	Actual	d3f079c183	
-affine	yes	2026-12-22	18	213	446	3	0.27.4	AFFiNE	9c571bbfef	
-chatwoot	yes	2026-12-22	31	877	952	4	v4.19.1	SuperAdmin | Chatwoot	06b11b1e0c	
-ghost	yes	2026-12-22	16	620	453	2	6	Ghost	0580eb067b	
-mattermost	yes	2026-12-22	14	248	626	2	10.11.26	Mattermost	b6964388f9	
-penpot	no	2026-12-22							adcbbad190	starting: dependency failed to start: container boot-penpot-exporter-1 is unhealthy
-uptime-kuma	yes	2026-12-22	14	201	723	2	2	Uptime Kuma	489822af82	
-vaultwarden	yes	2026-12-22	6	8	93	1	1.37.5	Vaultwarden Web	630f9b444c	
+9router	yes	2026-12-22	5	83	303	1	0.5.116	9Router - AI Infrastructure Management	11728113a0	
+activepieces	yes	2026-12-22	28	2253	665	3	0.93.0	Activepieces	b094728e75	
+actual-budget	yes	2026-12-22	9	241	121	1	26.11.0	Actual	d3f079c183	
+affine	yes	2026-12-22	23	220	446	3	0.27.4	AFFiNE	9c571bbfef	
+airbyte	no	2026-12-22							1b5334fe20	starting: Container airbyte-db-1 Healthy
+alexandrie	yes	2026-12-22	22	502	463	4	v8.14.4	Alexandrie	c138df68d7	
+altcha	yes	2026-12-22	11	714	409	1	1.43.0	Sentinel | ALTCHA	00f2dc4493	
+anythingllm	yes	2026-12-22	11	362	1128	1	1.19.0	AnythingLLM | Your personal LLM trained on anything	c081ffb45f	
+apache-superset	no	2026-12-22							7e9bfb8964	no page within 5 minutes (500)
+appflowy	no	2026-12-22							b57f132230	no page within 5 minutes (ECONNREFUSED)
+appsmith	yes	2026-12-22	5	93	1082	1	v2.7.0	Appsmith	eb553df31b	
+appwrite	no	2026-12-22							04e1a81a8c	starting: dependency failed to start: container appwrite-appwrite-clickhouse-1 is unhealthy
+argilla	no	2026-12-22							322b7a2f00	starting: dependency failed to start: container argilla-elasticsearch-1 is unhealthy
+audiobookshelf	yes	2026-12-22	5	82	131	1	2.37.2	Audiobookshelf	b51e4f6b77	
+authentik	yes	2026-12-22	88	843	497	3	2026.8.5	authentik	2af1c85380	
+autobase	yes	2026-12-22	27	149	673	4	2.12.0	Autobase Platform	4c76b32b58	
+baby-buddy	yes	2026-12-22	9	133	129	1	2.11.0	Login | Baby Buddy	61e32451db	
+backrest	yes	2026-12-22	2	10	84	1	v1.14.1-alpine	Backrest	8313850870	
+bentopdf	yes	2026-12-22	5	4	176	1	v2.8.11	BentoPDF - Free Online PDF Tools | Privacy-First PDF Toolkit	57dc0b70c5	
+beszel	yes	2026-12-22	1	12	18	2	0.21.2	Beszel	0bcca16956	
+bookstack	yes	2026-12-22	22	155	229	2	26.09.3	BookStack	0975fd78c1	
+browserless	no	2026-12-22							c30b4d47aa	no page within 5 minutes (404)
+budibase	yes	2026-12-22	14	2319	1212	6	v4.0.1	Budibase	ee3dabed78	
+bugsink	no	2026-12-22							2772ae2e34	no page within 5 minutes (ECONNREFUSED)
+buzz-block	yes	2026-12-22	19	180	297	4	0.3.0		d4f8d5a6ac	
+calibre-web	yes	2026-12-22	45	234	271	1	0.6.27	Calibre-Web | Login	d7862d5fea	
+campfire	yes	2026-12-22	9	371	366	1	v1.5.10	Set up Campfire	ec1f7d9902	
+cap	yes	2026-12-22	22	586	452	2		Cap — Beautiful screen recordings, owned by you.	2f3841bcdf	
+castopod	yes	2026-12-22	15	169	752	3	1.15.6	Castopod	9229679aad	
+change-detection	yes	2026-12-22	7	128	931	2	0.70.3	Change Detection	6deb222725	
+chatwoot	yes	2026-12-22	28	872	952	4	v4.19.1	SuperAdmin | Chatwoot	06b11b1e0c	
+checkmate	yes	2026-12-22	16	258	703	2	v3.9.2	Checkmate	1ac711bd2c	
+chibisafe	yes	2026-12-22	5	320	413	3	2-alpine	change-me	06fbf9035d	
+chroma	no	2026-12-22							7d8eccd0e0	no page within 5 minutes (404)
+classroomio	no	2026-12-22							4250146058	no page within 5 minutes (403)
+cloudbeaver	no	2026-12-22							34b6c70283	downloading: Error response from daemon: failed to resolve reference "docker.io/dbeaver/cloudbeaver:26": docker.io/dbeaver/cloudbeaver:26: not found
+cloudreve	yes	2026-12-22	16	165	712	3	4.19.1	Cloudreve	0cc060d678	
+cockpit-cockpit-hq	yes	2026-12-22	8	38	436	1	core-2.14.1	Cockpit	13ad79904f	
+code-server	yes	2026-12-22	6	99	314	1	4.145.2	code-server login	a944b45991	
+convertx	yes	2026-12-22	7	20	1533	1	v0.20.0	ConvertX | Setup	432369743f	
+convex	yes	2026-12-22	13	83	543	2	a9a760ca10399ed42e1b4bb87c78539a235488c7		44c57d46ac	
+cyberchef	yes	2026-12-22	2	5	121	1	11.5.0	CyberChef	2844db6e90	
+dashy	yes	2026-12-22	2	44	123	1	4.9.18	Dashy	6bcfc5f40f	
+databasus	yes	2026-12-22	7	97	268	1	v3.70.1	Databasus - databases backups (PostgreSQL, MySQL, MongoDB)	7efb843edd	
+dbx	yes	2026-12-22	4	10	157	1	0.6.75	DBX	5452918584	
+denokv	no	2026-12-22							21c899fcb7	reading the recipe: invalid spec: :/data: empty section between colons
+dify	no	2026-12-22							c4447a38a1	no page within 5 minutes (ECONNREFUSED)
+directus	yes	2026-12-22	15	277	218	1	12	Loading&hellip;	8416434070	
+docling	yes	2026-12-22	20	776	2218	1	v1.38.2	Docling Serve	b9036e2849	
+docmost	no	2026-12-22							03d3a57fe8	no page within 5 minutes (ECONNREFUSED)
+documenso	yes	2026-12-22	19	518	631	2	v2.22.0	Sign In - Documenso	894802b5f1	
+docuseal	yes	2026-12-22	6	167	246	1	3.3.6	DocuSeal | Open Source Document Signing	72a2468ea0	
+dograh	no	2026-12-22							103c904739	no page within 5 minutes (403)
+dokuwiki	yes	2026-12-22	4	41	57	1	version-2026-07-14c	start [DokuWiki]	8983b300d1	
+dolibarr	yes	2026-12-22	50	286	457	2	24.0.2	Login @ 24.0.2	50942d6eb7	
+dozzle	yes	2026-12-22	2	13	28	1	v11.4.3	Dozzle	30282d8382	
+drupal	yes	2026-12-22	7	87	384	2	11-apache	Choose language | Drupal	8598d97ff0	
+duplicati	yes	2026-12-22	4	94	187	1	v2.4.1.0_stable_2026-10-29-ls318	Backup	89cef10fc4	
+easy-appointments	no	2026-12-22							2e96f40cc9	answered once, then stopped
+engram	yes	2026-12-22	9	38	143	2	3.7.2	Login — Engram Cloud	7ed9853143	
+ente-photos	no	2026-12-22							4f47ac03e0	no page within 5 minutes (404)
+esphome	yes	2026-12-22	5	100	260	1	2026.10.2	ESPHome Device Builder	943ec136bf	
+espocrm	yes	2026-12-22	16	206	363	4	10	EspoCRM	3caeca6341	
+evolution-api	yes	2026-12-22	21	291	552	3	v2.3.7		758d0caa51	
+excalidraw	yes	2026-12-22	1	5	43	1		Excalidraw Whiteboard	9907611d13	
+executor	yes	2026-12-22	4	148	108	1	1.6.10	Executor (self-hosted)	591a9f22ad	
+faraday	no	2026-12-22							773bac8c67	starting: dependency failed to start: container faraday-postgresql-1 is unhealthy
+fider	yes	2026-12-22	10	44	369	2	v0.40.0	Sign up · Fider	76c8d5349a	
+filebrowser	yes	2026-12-22	1	12	17	1	v2.63.23	File Browser	8b811f6310	
+fizzy	no	2026-12-22							4a44f8db06	no page within 5 minutes (ERR_SSL_WRONG_VERSION_NUMBER)
+flipt	yes	2026-12-22	2	17	43	1	v1.62.0	Flipt	43dae94740	
+flowise	yes	2026-12-22	13	555	994	1	3.1.3	Flowise - Build AI Agents, Visually	5b405e6030	
+forgejo	yes	2026-12-22	2	103	83	1	17	Installation - Forgejo: Beyond coding. We forge.	30be7520f5	
+formbricks	no	2026-12-22							bea2f63e58	reading the recipe: throw error;
+freescout	yes	2026-12-22	42	222	302	2	2.2.25	FreeScout	15313600df	
+freshrss	yes	2026-12-22	2	28	88	1	1.30.4	Installation · FreshRSS: step 1	9c86e314ed	
+garage	no	2026-12-22							87d60f84a1	no page within 5 minutes (ECONNREFUSED)
+ghost	yes	2026-12-22	15	614	453	2	6	Ghost	0580eb067b	
+gitea	no	2026-12-22							f6dbda7675	reading the recipe: invalid containerPort: 1333342
+gitlab	yes	2026-12-22	179	4562	1657	1	19.5.5-ce.0	Sign in · GitLab	7a953d8b30	
+glance	yes	2026-12-22	1	7	10	1	v0.8.8	Home	75c1803ca4	
+glances	yes	2026-12-22	3	91	45	1	4.5.9	Glances	9357aa65d5	
+glitchtip	yes	2026-12-22	24	217	426	3	7.0	GlitchTip	400e52e1f5	
+glpi	yes	2026-12-22	32	641	601	2	12	Authentication - GLPI	10be671562	
+goatcounter	yes	2026-12-22	1	35	18	1	2.7	GoatCounter – open source web analytics	87b03b603d	
+gotenberg	yes	2026-12-22	8	10	640	1	9.5.1		49e2d1d424	
+gotify	yes	2026-12-22	2	8	54	1	3.1.1	Gotify	ae81d574ce	
+grafana	yes	2026-12-22	9	303	506	1	13.3.1	Grafana	1988c4c107	
+gramps-web	yes	2026-12-22	12	499	780	3	26.11.2	Gramps Web	4eedfc5e61	
+grimmory	yes	2026-12-22	34	932	338	2	v3.5.0	Grimmory	33dc7a227d	
+grist	yes	2026-12-22	17	286	513	3	1.7.22	Loading... - Suffix	6992044ae8	
+grocy	yes	2026-12-22	4	32	87	1	4.7.1	Login | Grocy	197bad40b3	
+hatchet	no	2026-12-22							674b4a4dac	reading the recipe: validating /tmp/boot/hatchet/compose.yaml: services.migration.restart must be a string
+healthchecks	yes	2026-12-22	4	366	107	1	v5.0.3	Log In - Mychecks	87dcb61c48	
+heimdall	yes	2026-12-22	3	145	53	1	2.8.4	Heimdall	95aee69529	
+hermes-agent	yes	2026-12-22	18	389	968	1	v2026.9.24	Sign in — Hermes Agent	472e833766	
+heyform	no	2026-12-22							654e51ae0e	starting: dependency failed to start: container heyform-mongo-1 is unhealthy
+hi-events	yes	2026-12-22	41	437	498	3	v2.2.0	Hi.Events	285f705a02	
+homarr	yes	2026-12-22	6	339	202	1	v2.13.1	Homarr	37afd27558	
+home-assistant	yes	2026-12-22	12	388	674	1	2026.11.1	Home Assistant	aff23738fd	
+homebox	no	2026-12-22							8290fec312	no page within 5 minutes (ECONNREFUSED)
+homepage-by-gethomepage	yes	2026-12-22	3	175	84	1	v2.8.0	Homepage	4e77cdb512	
+hoppscotch	no	2026-12-22							7c8b1e48c4	starting: Container hoppscotch-db-migration-1 Waiting
+imgcompress	yes	2026-12-22	7	341	520	1	1.0.0	imgcompress	d063ef1f97	
+immich	yes	2026-12-22	16	2326	1124	4	v3.4.1		1d596e4114	
+infisical	yes	2026-12-22	37	1157	774	3	v0.167.10	Infisical	5d11e1df09	
+influxdb	yes	2026-12-22	2	48	87	1	2.9-alpine	InfluxDB	2f48bed0d7	
+inngest	yes	2026-12-22	10	66	267	3	v1.53.0	Inngest Server	64a705508e	
+invoice-ninja	yes	2026-12-22	24	524	926	3	5	Invoice Ninja	cf5080f9c2	
+jellyfin	yes	2026-12-22	6	199	319	1	10.11.8	Jellyfin	5789f52995	
+jenkins	no	2026-12-22							c78b9633d9	no page within 5 minutes (403)
+jitsi-meet	yes	2026-12-22	10	423	860	4	stable-11509	Jitsi Meet	442445fd61	
+joomla	yes	2026-12-22	15	175	367	2	6.2.0	Joomla Installer	0803a149e0	
+joplin	yes	2026-12-22	22	342	347	2	3.7.5	Joplin Server - Login	8f4aa24505	
+karakeep	yes	2026-12-22	9	807	1084	3	0.35.0	Karakeep	ff916437d5	
+keycloak	yes	2026-12-22	22	884	265	1	26.8	Keycloak Administration Console	0e9f2e48c1	
+kimai	yes	2026-12-22	31	531	562	2	2.72.0	Kimai	bfbc4a226b	
+kuzzle	yes	2026-12-22	25	956	769	3	2.61.2		94ba8fe9c4	
+label-studio	yes	2026-12-22	40	295	499	2	1.23.2	Label Studio	172c4a6945	
+langflow	no	2026-12-22							bb37c1996a	no page within 5 minutes (ECONNREFUSED)
+langfuse	yes	2026-12-22	30	1199	907	5	4	Langfuse	fc96403cfd	
+leantime	yes	2026-12-22	37	574	563	3	3.15.0	Leantime	827af941b8	
+libreoffice	yes	2026-12-22	6	89	879	1	25.8.7	Selkies	1038c444b1	
+librespeed	yes	2026-12-22	4	22	210	1	6.3.1	LibreSpeed	0c634d9632	
+libretranslate	yes	2026-12-22	30	268	201	1	v1.9.6		c6622d2292	
+lidarr	yes	2026-12-22	3	153	125	1	3.1.0.4875-ls40	Lidarr	d3c7ca2d48	
+limesurvey	yes	2026-12-22	12	149	427	3	7.10.0	LimeSurvey	b6d2d89d5d	
+linkding	yes	2026-12-22	8	179	142	1	1.47.0	Login - Linkding	3924d4ac1f	
+linkwarden	yes	2026-12-22	14	397	785	3	v2.17.0	Linkwarden	00ae045b1b	
+listmonk	yes	2026-12-22	9	72	138	2	v6.2.0	listmonk - Mailing list	b376e280aa	
+litellm	yes	2026-12-22	32	913	543	3	1.109.1	LiteLLM API - Swagger UI	57cd9dfd5c	
+livekit	yes	2026-12-22	20	22	84	2	v1.13.11		6184450d16	
+lobehub	yes	2026-12-22	19	759	896	4	2.3.3	Sign In	66ee8c960c	
+logto	yes	2026-12-22	19	386	460	2	1.46.0		dee30421bf	
+lowcoder	yes	2026-12-22	10	1481	1012	1	3.0.0	Lowcoder | rapid App & VideoMeeting builder for everyone.	16e22d4bfe	
+mage	yes	2026-12-22	21	603	1289	1	0.9.80	Mage	71e0b5bbb3	
+mailpit	no	2026-12-22							61da178afe	no page within 5 minutes (ECONNREFUSED)
+marimo	yes	2026-12-22	5	101	405	1	0.25.2-sql	marimo	81c81e6c66	
+martin	yes	2026-12-22	10	74	389	2	1.16.1		ebe61b561c	
+mattermost	yes	2026-12-22	17	245	626	2	10.11.26	Mattermost	b6964388f9	
+mcphub	yes	2026-12-22	15	139	617	2	1.3.1	MCPHub Dashboard	cb0673815a	
+mealie	yes	2026-12-22	9	262	382	1	v3.31.0	Mealie	a37ba05c0f	
+mediawiki	yes	2026-12-22	6	37	347	1	1.46.2	MediaWiki 1.46.2	2890a24501	
+meilisearch	yes	2026-12-22	3	13	106	1	v1.57.0		8e94f7ad46	
+memos	no	2026-12-22							ff2a9b4710	reading the recipe: validating /tmp/boot/memos/compose.yaml: volumes additional properties 'memos/' not allowed
+metabase	yes	2026-12-22	30	1701	947	2	v0.65.4.4	Metabase	dd37bc9b2d	
+metamcp	yes	2026-12-22	24	262	1129	2	2.4	MetaMCP	ba3951af22	
+metube	yes	2026-12-22	5	63	294	1	2026.11.14	MeTube	9b73e17008	
+mindsdb	yes	2026-12-22	21	859	930	2	v26.1.0	MindsDB Studio	7a38408198	
+miniflux	yes	2026-12-22	9	54	137	2	2.3.5	Sign In - Miniflux	254f1877b4	
+mixpost	no	2026-12-22							d1ad699ca8	starting: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed:
+monica	no	2026-12-22							e106840ef5	no page within 5 minutes (ERR_SSL_WRONG_VERSION_NUMBER)
+mosquitto	no	2026-12-22							0397d193b4	no page within 5 minutes (UND_ERR_SOCKET)
+mozilla-firefox	yes	2026-12-22	5	451	329	1	v26.09.1	Firefox	1f72fc8b5f	
+n8n	yes	2026-12-22	7	726	511	2	2.47.7	n8n.io - Workflow Automation	620577d2ed	
+navidrome	yes	2026-12-22	2	18	94	1	0.64.2	Navidrome	97f37a664f	
+netbird	no	2026-12-22							a2cdf626cd	no page within 5 minutes (ECONNRESET)
+new-api	yes	2026-12-22	8	54	240	3	v0.9.3.0	New API	16d9fbe06e	
+nextcloud	yes	2026-12-22	7	157	408	1	35.0.3	Nextcloud	460ed5fad5	
+nocobase	yes	2026-12-22	25	494	396	2	2.2.46	Loading...	0569f8c186	
+nocodb	yes	2026-12-22	17	850	255	1	2026.10.1		213748436c	
+nodebb	yes	2026-12-22	25	347	389	2	4.16.8	NodeBB Web Installer	5528f1fa8b	
+notifuse	yes	2026-12-22	9	51	191	2	v44.0	Console | Notifuse	76a9b1b589	
+ntfy	yes	2026-12-22	2	14	37	1	v2.38.0	ntfy web	4475df03d8	
+odoo	yes	2026-12-22	7	106	934	2	20	Odoo	3ef2872369	
+one-time-secret	yes	2026-12-22	37	378	224	2	v0.26.19	localhost	1073a62a7f	
+onedev	yes	2026-12-22	24	798	545	2	17.2.0		a5eb91e5c9	
+open-archiver	yes	2026-12-22	21	880	408	4	v0.6.2	Setup - Open Archiver	4baf1f4502	
+open-webui	yes	2026-12-22	30	892	1646	1	v0.13.3	Open WebUI	65a80b1c94	
+openclaw	no	2026-12-22							e7657cc027	no page within 5 minutes (ECONNREFUSED)
+openobserve	no	2026-12-22							ca52cdef8d	no page within 5 minutes (ECONNREFUSED)
+openpanel	yes	2026-12-22	50	842	1834	6	2		7518e4525e	
+opensearch	no	2026-12-22							cac5e2fdfd	no page within 5 minutes (ECONNREFUSED)
+openwa	yes	2026-12-22	7	126	574	1	0.30.3	OpenWA	242658c08b	
+opnform	no	2026-12-22							c28cde632d	no page within 5 minutes (ECONNREFUSED)
+outline	no	2026-12-22							2c19b44e6b	no page within 5 minutes (ECONNREFUSED)
+pairdrop	yes	2026-12-22	1	39	53	1	1.11.2	PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.	5af570a127	
+passbolt	yes	2026-12-22	25	187	262	2	5.18.0-1-ce	Passbolt | Open source password manager for teams	c30f9d27fa	
+paymenter	yes	2026-12-22	19	251	334	3	v1.5.9	Paymenter	841bde4bf8	
+peertube	no	2026-12-22							07582a023d	no page within 5 minutes (ECONNREFUSED)
+penpot	no	2026-12-22							adcbbad190	starting: dependency failed to start: container penpot-penpot-exporter-1 is unhealthy
+pg-back-web	yes	2026-12-22	14	54	1059	2	0.5.2	Create first user - PG Back Web	4fce34812e	
+pgadmin	no	2026-12-22							faf3df39f3	no page within 5 minutes (ECONNREFUSED)
+phpmyadmin	yes	2026-12-22	2	39	55	1	5.2.3	phpMyAdmin	974e071e1c	
+pi-hole	no	2026-12-22							9717ad1eb5	no page within 5 minutes (404)
+plane	yes	2026-12-22	7	1150	1082	13	v1.4.3	Plane | Simple, extensible, open-source project management tool.	a6ed5b913d	
+plunk	yes	2026-12-22	16	768	899	4	0.18.0	Plunk | Email Platform Dashboard	a17b7b1d95	
+pocket-id	yes	2026-12-22	2	17	35	1	v2.19		95899094e5	
+pocketbase	no	2026-12-22							642b32f399	no page within 5 minutes (404)
+portabase	no	2026-12-22							abfc5dd5dd	starting: dependency failed to start: container portabase-postgres-1 is unhealthy
+portainer	yes	2026-12-22	1	20	49	1	2.45.3-alpine	Portainer	796b9f1539	
+postiz	yes	2026-12-22	39	2247	2382	5	v2.26.0	Postiz Register	4df77e5eb4	
+prefect	yes	2026-12-22	20	337	698	3	3-latest	Prefect Server	436eeee49f	
+privatebin	yes	2026-12-22	4	30	43	1	2.1.1	PrivateBin	e7d098f831	
+prowlarr	yes	2026-12-22	4	140	81	1	2.7.0.5723-ls168	Prowlarr	2e1b642724	
+pydio-cells	yes	2026-12-22	5	153	250	2	5.1		4474c782a8	
+qbittorrent	yes	2026-12-22	3	49	172	2	2.7.4	VueTorrent	f85a8fcd7b	
+qdrant	yes	2026-12-22	2	26	74	1	v1.20.1		afbf2b6a2c	
+rabbitmq	yes	2026-12-22	5	135	139	1	4-management	RabbitMQ Management	825a870b15	
+radarr	yes	2026-12-22	4	102	97	1	7.0.3	Radarr	baf95c7cc6	
+rallly	no	2026-12-22							de860c3d30	no page within 5 minutes (500)
+reactive-resume	yes	2026-12-22	11	322	590	2	v6	Free resume builder with PDF &amp; Word downloads | Reactive Resume	a0b8c98d4b	
+readeck	yes	2026-12-22	1	19	31	1	0.23.5	Welcome to Readeck! - Readeck	889a58a0e9	
+redis-insight	yes	2026-12-22	6	160	91	1	2.70	Redis Insight	1ef59ca358	
+redlib	no	2026-12-22							6e4f119683	no page within 5 minutes (404)
+redmine	yes	2026-12-22	16	213	350	2	7-alpine	Redmine	1ac792c9e5	
+rocket-chat	yes	2026-12-22	24	794	641	2	9.0.0	Rocket.Chat	a5ccd85da6	
+rybbit	no	2026-12-22							b026c358dc	no page within 5 minutes (404)
+ryot	yes	2026-12-22	12	296	309	2	v10.5.8	Authentication | Ryot	45a341f611	
+seafile	no	2026-12-22							4e89d72813	no page within 5 minutes (502)
+searxng	yes	2026-12-22	9	110	125	2	2026.11.15-2d500cb6b	SearXNG	94b9bddaae	
+seaweedfs	no	2026-12-22							b66b7b46f4	no page within 5 minutes (403)
+sequin	yes	2026-12-22	15	427	435	3	v0.14.6	Sequin	1b114fd91e	
+sftpgo	yes	2026-12-22	9	57	148	2	v2.7-alpine		639005ef41	
+shlink	no	2026-12-22							e3e3f68090	no page within 5 minutes (404)
+shoutrrr-coollabsio	yes	2026-12-22	9	342	644	1	1.6.0	Shoutrrr	5caeb5a10b	
+signoz	yes	2026-12-22	144	1166	631	4	v0.150.0	Open source Observability platform | SigNoz	8f4ab9c14f	
+silverbullet	yes	2026-12-22	3	4	347	1	v2	SilverBullet Setup	b3a528d464	
+sim	yes	2026-12-22	27	962	1590	6	2.11.9-alpine	Log In | Sim	757ea72340	
+siyuan	yes	2026-12-22	6	48	132	1	v3.8.10		44eea1fd5b	
+slash	yes	2026-12-22	1	9	20	1	0.5.3	Slash	b0b9d8f7a3	
+snipe-it	yes	2026-12-22	15	230	423	2	v8.8.3	Create a User :: Snipe-IT Setup	d8b77064a5	
+soketi	yes	2026-12-22	2	44	106	1	1.6-16-debian		6fb3b75b51	
+sonarr	yes	2026-12-22	6	94	88	1	4.0.20.3014-ls5	Sonarr	84db34958f	
+sparkyfitness	yes	2026-12-22	5	533	424	3	v1.12.1	SparkyFitness	6c61177859	
+stalwart	no	2026-12-22							80ae1c456c	no page within 5 minutes (404)
+statusnook	yes	2026-12-22	1	5	13	1		Domain - Statusnook Setup	954bbaf937	
+stirling-pdf	yes	2026-12-22	22	814	1130	1	3.3.0	Stirling PDF - 30M+ Downloads	0f81559650	
+strapi	yes	2026-12-22	16	1604	2081	2	v5.62.0	Strapi Admin	6d57d60a57	
+superplane	yes	2026-12-22	18	169	483	5	v1.0.0	SuperPlane	f740caae66	
+supertokens	yes	2026-12-22	13	222	383	2	12.5.0		2a316b7380	
+sure	yes	2026-12-22	21	783	478	4	0.7.6-hotfix.1	Sure	8882aef4bc	
+surrealdb	yes	2026-12-22	7	24	98	1	v4.1.0	SurrealDB Studio | Your database and memory layer, visualised	e3696f2324	
+swetrix	no	2026-12-22							decefd054f	no page within 5 minutes (ECONNREFUSED)
+syncthing	yes	2026-12-22	1	24	28	1	2.1.7		0417d620cc	
+teable	yes	2026-12-22	37	1851	829	3	release.2026-11-13T02-21-01Z.3890	Sign up	c024a3d22c	
+termix	yes	2026-12-22	7	319	195	1	26.11.1	Termix	d1ca7247a3	
+tolgee	yes	2026-12-22	35	2595	558	2	v3.243.1	Tolgee	fe4f0336cf	
+traccar	yes	2026-12-22	12	333	344	2	6.17.0	Traccar	f7caba7717	
+trailbase	yes	2026-12-22	2	225	48	1	0.35.12		425684ffb7	
+transmission	yes	2026-12-22	1	6	34	1	4.1.4		9e46b7c191	
+triliumnext	yes	2026-12-22	3	65	134	1	v0.107.0	Trilium Notes	b99b0c0584	
+twenty	yes	2026-12-22	89	1965	382	4	v2.58	Twenty	5ccf9b35d7	
+typesense	no	2026-12-22							6b40b974d0	no page within 5 minutes (404)
+umami	yes	2026-12-22	22	161	431	2	3.5.0	Umami	cdb14a1b91	
+unleash	yes	2026-12-22	14	134	261	2	8.3.1	Unleash	b21e4a1203	
+unstructured	no	2026-12-22							715ecd9fd9	no page within 5 minutes (404)
+uptime-kuma	yes	2026-12-22	6	107	619	1	2	Uptime Kuma	c2c61ddd6f	
+usesend	yes	2026-12-22	18	167	336	3	v1.10.3	useSend	8a699de231	
+vault	yes	2026-12-22	2	29	203	1	2.2.2	Vault	fd74db1109	
+vaultwarden	yes	2026-12-22	2	8	93	1	1.37.5	Vaultwarden Web	630f9b444c	
+vert	yes	2026-12-22	2	11	93	1		VERT.sh	547b7b13ab	
+vikunja	no	2026-12-22							6c20c3ccaf	reading the recipe: validating /tmp/boot/vikunja/compose.yaml: services.init.restart must be a string
+wakapi	yes	2026-12-22	7	66	139	2	2.18.2	Wakapi – Coding Statistics	2b087c7076	
+weaviate	yes	2026-12-22	1	42	89	1	1.40.5		b19bf1eeef	
+weblate	yes	2026-12-22	65	2436	599	3	2026.11.2.0	Weblate	3808700416	
+whoogle	yes	2026-12-22	3	121	58	1	1.2.4	Whoogle Search	809a904132	
+wiki-js	yes	2026-12-22	21	333	946	2	3	Default Site	c9398ea52c	
+windmill	yes	2026-12-22	25	570	2921	7	1.875.0		5d9a96ff5c	
+wings	no	2026-12-22							3bb95ce803	no page within 5 minutes (ECONNRESET)
+wordpress	yes	2026-12-22	14	176	380	2	7.1.4	WordPress &rsaquo; Installation	6db9440cda	
+yamtrack	yes	2026-12-22	29	359	121	2	0.26.3	Login - Yamtrack	81ffac66fd	
+zammad	yes	2026-12-22	89	2818	1381	10	7.1.3-0006	Zammad Helpdesk	57e65df98f	
+zipline	yes	2026-12-22	13	388	323	2	4.8.3	Zipline	63439a4741	
