@@ -4,6 +4,6 @@ crossover	CrossOver	part	wine	One-click app installers, macOS Apple Silicon grap
 functionize	Functionize	no	-	AI test generation, self-healing UI locators, and cloud cross-browser execution	
 momentic	Momentic	no	-	AI-driven browser test authoring, self-healing assertions, and cloud QA runs	
 noxplayer	NoxPlayer	no	-	Windows and macOS desktop emulator, multi-instance gaming manager, and macro scripts	
-vmware-esxi	VMware ESXi	part	qemu	Bare-metal web appliance UI, vCenter/vMotion cluster orchestration and enterprise vendor SLA	KVM hardware virtualization, snapshots, networking and virtual disks
+vmware-esxi	VMware ESXi	yes	proxmox-ve	vCenter and vMotion orchestration, certified vendor support and some backup tools	Bare-metal virtual machines, clustering, live migration, snapshots and a web console
 vmware-workstation-player	VMware Workstation Player	yes	virtualbox	VMware's faster 3D DirectX graphics acceleration and native .vmx file compatibility	Cross-platform desktop VM GUI, snapshots and shared folders
 windows-virtual-pc	Windows Virtual PC	yes	virtualbox	Pre-licensed Windows XP Mode image and seamless legacy XP desktop windowing	Windows desktop VM GUI, snapshots, shares and USB
