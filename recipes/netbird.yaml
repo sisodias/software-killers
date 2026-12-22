@@ -119,7 +119,7 @@ configs:
   netbird-dashboard-default-conf:
     content: |
       # The default.conf of netbirdio/dashboard, plus the proxy locations for netbird-server.
-      map $http_upgrade $netbird_connection_upgrade {
+      map $$http_upgrade $$netbird_connection_upgrade {
         default upgrade;
         '' '';
       }
@@ -133,12 +133,12 @@ configs:
         location ~ ^/(relay|ws-proxy/|api|oauth2) {
           proxy_pass http://netbird-server:80;
           proxy_http_version 1.1;
-          proxy_set_header Upgrade $http_upgrade;
-          proxy_set_header Connection $netbird_connection_upgrade;
-          proxy_set_header Host $host;
-          proxy_set_header X-Real-IP $remote_addr;
-          proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-          proxy_set_header X-Forwarded-Proto $http_x_forwarded_proto;
+          proxy_set_header Upgrade $$http_upgrade;
+          proxy_set_header Connection $$netbird_connection_upgrade;
+          proxy_set_header Host $$host;
+          proxy_set_header X-Real-IP $$remote_addr;
+          proxy_set_header X-Forwarded-For $$proxy_add_x_forwarded_for;
+          proxy_set_header X-Forwarded-Proto $$http_x_forwarded_proto;
           proxy_read_timeout 1d;
           proxy_send_timeout 1d;
           proxy_buffering off;
@@ -155,7 +155,7 @@ configs:
         }
 
         location / {
-          try_files $uri $uri.html $uri/ =404;
+          try_files $$uri $$uri.html $$uri/ =404;
           add_header Cache-Control "no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0" always;
           add_header X-Frame-Options "SAMEORIGIN" always;
           add_header X-Content-Type-Options "nosniff" always;

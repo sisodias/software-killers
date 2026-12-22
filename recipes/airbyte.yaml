@@ -542,12 +542,12 @@ configs:
 
       set -eu
 
-      until rc alias set airbyte "$RUSTFS_ENDPOINT" "$RUSTFS_ACCESS_KEY" "$RUSTFS_SECRET_KEY" >/dev/null 2>&1; do
+      until rc alias set airbyte "$$RUSTFS_ENDPOINT" "$$RUSTFS_ACCESS_KEY" "$$RUSTFS_SECRET_KEY" >/dev/null 2>&1; do
         sleep 2
       done
 
       for bucket in airbyte-bucket state-storage airbyte-dev-logs; do
-        rc bucket create --ignore-existing "airbyte/$bucket"
+        rc bucket create --ignore-existing "airbyte/$$bucket"
       done
   temporal-development-yaml:
     content: |
@@ -775,8 +775,8 @@ configs:
           .:1053 {
               bind 127.0.0.1
               errors
-              rewrite stop name regex ^(.+?)(\.[^.]+\.svc\.cluster\.local|\.svc\.cluster\.local|\.cluster\.local)\.$ {1} answer auto
-              forward . {$AIRBYTE_K3S_IP}
+              rewrite stop name regex ^(.+?)(\.[^.]+\.svc\.cluster\.local|\.svc\.cluster\.local|\.cluster\.local)\.$$ {1} answer auto
+              forward . {$$AIRBYTE_K3S_IP}
           }
       ---
       apiVersion: apps/v1
@@ -887,52 +887,52 @@ configs:
       source_config=/kube/kubeconfig.yaml
       client_config=/kube/config.yaml
 
-      until [ -s "$source_config" ]; do
+      until [ -s "$$source_config" ]; do
         sleep 1
       done
 
       sed 's|server: https://127.0.0.1:6443|server: https://k3s:6443|' \
-        "$source_config" > "$client_config"
-      chmod 0644 "$client_config"
+        "$$source_config" > "$$client_config"
+      chmod 0644 "$$client_config"
 
-      /bin/kubectl --kubeconfig "$client_config" \
+      /bin/kubectl --kubeconfig "$$client_config" \
         config set-context --current --namespace=default >/dev/null
 
-      until /bin/kubectl --kubeconfig "$client_config" get --raw=/readyz >/dev/null 2>&1; do
+      until /bin/kubectl --kubeconfig "$$client_config" get --raw=/readyz >/dev/null 2>&1; do
         sleep 2
       done
 
-      /bin/kubectl --kubeconfig "$client_config" apply -f /config/k3s-resources.yaml
+      /bin/kubectl --kubeconfig "$$client_config" apply -f /config/k3s-resources.yaml
 
-      /bin/kubectl --kubeconfig "$client_config" \
+      /bin/kubectl --kubeconfig "$$client_config" \
         --namespace kube-system rollout status deployment/coredns --timeout=180s
 
-      /bin/kubectl --kubeconfig "$client_config" create secret generic airbyte-auth-secrets \
+      /bin/kubectl --kubeconfig "$$client_config" create secret generic airbyte-auth-secrets \
         --namespace default \
-        --from-literal=instance-admin-password="$AIRBYTE_ADMIN_PASSWORD" \
-        --from-literal=instance-admin-client-id="$AIRBYTE_ADMIN_CLIENT_ID" \
-        --from-literal=instance-admin-client-secret="$AIRBYTE_ADMIN_CLIENT_SECRET" \
-        --from-literal=jwt-signature-secret="$AIRBYTE_JWT_SIGNATURE_SECRET" \
+        --from-literal=instance-admin-password="$$AIRBYTE_ADMIN_PASSWORD" \
+        --from-literal=instance-admin-client-id="$$AIRBYTE_ADMIN_CLIENT_ID" \
+        --from-literal=instance-admin-client-secret="$$AIRBYTE_ADMIN_CLIENT_SECRET" \
+        --from-literal=jwt-signature-secret="$$AIRBYTE_JWT_SIGNATURE_SECRET" \
         --dry-run=client -o yaml | \
-        /bin/kubectl --kubeconfig "$client_config" apply -f -
+        /bin/kubectl --kubeconfig "$$client_config" apply -f -
 
-      /bin/kubectl --kubeconfig "$client_config" create secret generic airbyte-airbyte-secrets \
+      /bin/kubectl --kubeconfig "$$client_config" create secret generic airbyte-airbyte-secrets \
         --namespace default \
         --from-literal=AIRBYTE_DUMMY_SECRET=dummy \
-        --from-literal=AB_INSTANCE_ADMIN_PASSWORD="$AIRBYTE_ADMIN_PASSWORD" \
-        --from-literal=AB_INSTANCE_ADMIN_CLIENT_ID="$AIRBYTE_ADMIN_CLIENT_ID" \
-        --from-literal=AB_INSTANCE_ADMIN_CLIENT_SECRET="$AIRBYTE_ADMIN_CLIENT_SECRET" \
-        --from-literal=AB_JWT_SIGNATURE_SECRET="$AIRBYTE_JWT_SIGNATURE_SECRET" \
-        --from-literal=DATABASE_USER="${DATABASE_USER:-airbyte}" \
-        --from-literal=DATABASE_PASSWORD="$DATABASE_PASSWORD" \
-        --from-literal=CONFIG_DATABASE_REPLICA_USER="${DATABASE_USER:-airbyte}" \
-        --from-literal=CONFIG_DATABASE_REPLICA_PASSWORD="$DATABASE_PASSWORD" \
-        --from-literal=AWS_ACCESS_KEY_ID="${MINIO_ROOT_USER:-minio}" \
-        --from-literal=AWS_SECRET_ACCESS_KEY="$MINIO_ROOT_PASSWORD" \
+        --from-literal=AB_INSTANCE_ADMIN_PASSWORD="$$AIRBYTE_ADMIN_PASSWORD" \
+        --from-literal=AB_INSTANCE_ADMIN_CLIENT_ID="$$AIRBYTE_ADMIN_CLIENT_ID" \
+        --from-literal=AB_INSTANCE_ADMIN_CLIENT_SECRET="$$AIRBYTE_ADMIN_CLIENT_SECRET" \
+        --from-literal=AB_JWT_SIGNATURE_SECRET="$$AIRBYTE_JWT_SIGNATURE_SECRET" \
+        --from-literal=DATABASE_USER="$$DATABASE_USER" \
+        --from-literal=DATABASE_PASSWORD="$$DATABASE_PASSWORD" \
+        --from-literal=CONFIG_DATABASE_REPLICA_USER="$$DATABASE_USER" \
+        --from-literal=CONFIG_DATABASE_REPLICA_PASSWORD="$$DATABASE_PASSWORD" \
+        --from-literal=AWS_ACCESS_KEY_ID="$$MINIO_ROOT_USER" \
+        --from-literal=AWS_SECRET_ACCESS_KEY="$$MINIO_ROOT_PASSWORD" \
         --from-literal=DATAPLANE_CLIENT_ID= \
         --from-literal=DATAPLANE_CLIENT_SECRET= \
         --dry-run=client -o yaml | \
-        /bin/kubectl --kubeconfig "$client_config" apply -f -
+        /bin/kubectl --kubeconfig "$$client_config" apply -f -
   dataplane-credentials-export-dataplane-credentials-sh:
     content: |
       #!/bin/sh
@@ -943,49 +943,49 @@ configs:
       namespace=default
       secret_name=airbyte-auth-secrets
       credentials_dir=/credentials
-      client_id_file="$credentials_dir/dataplane-client-id"
-      client_secret_file="$credentials_dir/dataplane-client-secret"
-      client_id_tmp="$credentials_dir/.dataplane-client-id.$$"
-      client_secret_tmp="$credentials_dir/.dataplane-client-secret.$$"
+      client_id_file="$$credentials_dir/dataplane-client-id"
+      client_secret_file="$$credentials_dir/dataplane-client-secret"
+      client_id_tmp="$$credentials_dir/.dataplane-client-id.$$"
+      client_secret_tmp="$$credentials_dir/.dataplane-client-secret.$$"
 
       umask 022
-      mkdir -p "$credentials_dir"
-      trap 'rm -f "$client_id_tmp" "$client_secret_tmp"' 0 1 2 15
+      mkdir -p "$$credentials_dir"
+      trap 'rm -f "$$client_id_tmp" "$$client_secret_tmp"' 0 1 2 15
 
-      client_id_b64=$(
-        /bin/kubectl --kubeconfig "$kubeconfig" \
-          --namespace "$namespace" \
-          get secret "$secret_name" \
+      client_id_b64=$$(
+        /bin/kubectl --kubeconfig "$$kubeconfig" \
+          --namespace "$$namespace" \
+          get secret "$$secret_name" \
           -o 'jsonpath={.data.dataplane-client-id}'
       )
-      client_secret_b64=$(
-        /bin/kubectl --kubeconfig "$kubeconfig" \
-          --namespace "$namespace" \
-          get secret "$secret_name" \
+      client_secret_b64=$$(
+        /bin/kubectl --kubeconfig "$$kubeconfig" \
+          --namespace "$$namespace" \
+          get secret "$$secret_name" \
           -o 'jsonpath={.data.dataplane-client-secret}'
       )
 
-      [ -n "$client_id_b64" ] || {
+      [ -n "$$client_id_b64" ] || {
         echo "The bootloader did not create a data-plane client ID." >&2
         exit 1
       }
-      [ -n "$client_secret_b64" ] || {
+      [ -n "$$client_secret_b64" ] || {
         echo "The bootloader did not create a data-plane client secret." >&2
         exit 1
       }
 
-      printf '%s' "$client_id_b64" | base64 -d > "$client_id_tmp"
-      printf '%s' "$client_secret_b64" | base64 -d > "$client_secret_tmp"
+      printf '%s' "$$client_id_b64" | base64 -d > "$$client_id_tmp"
+      printf '%s' "$$client_secret_b64" | base64 -d > "$$client_secret_tmp"
 
-      client_id=$(cat "$client_id_tmp")
-      if ! printf '%s' "$client_id" | grep -Eq \
-        '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$'; then
+      client_id=$$(cat "$$client_id_tmp")
+      if ! printf '%s' "$$client_id" | grep -Eq \
+        '^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$$'; then
         echo "The bootloader returned an invalid data-plane client ID." >&2
         exit 1
       fi
 
-      mv -f "$client_id_tmp" "$client_id_file"
-      mv -f "$client_secret_tmp" "$client_secret_file"
+      mv -f "$$client_id_tmp" "$$client_id_file"
+      mv -f "$$client_secret_tmp" "$$client_secret_file"
       trap - 0 1 2 15
   workload-launcher-start-workload-launcher-sh:
     content: |
@@ -996,18 +996,18 @@ configs:
       client_id_file=/credentials/dataplane-client-id
       client_secret_file=/credentials/dataplane-client-secret
 
-      [ -s "$client_id_file" ] || {
+      [ -s "$$client_id_file" ] || {
         echo "Missing generated data-plane client ID." >&2
         exit 1
       }
 
-      [ -s "$client_secret_file" ] || {
+      [ -s "$$client_secret_file" ] || {
         echo "Missing generated data-plane client secret." >&2
         exit 1
       }
 
-      DATAPLANE_CLIENT_ID=$(cat "$client_id_file")
-      DATAPLANE_CLIENT_SECRET=$(cat "$client_secret_file")
+      DATAPLANE_CLIENT_ID=$$(cat "$$client_id_file")
+      DATAPLANE_CLIENT_SECRET=$$(cat "$$client_secret_file")
       export DATAPLANE_CLIENT_ID DATAPLANE_CLIENT_SECRET
 
-      exec /entrypoint.sh "$@"
+      exec /entrypoint.sh "$$@"

@@ -13,6 +13,7 @@ services:
       HBOX_MAILER_USERNAME: ${HBOX_MAILER_USERNAME}
       HBOX_MAILER_PASSWORD: ${HBOX_MAILER_PASSWORD}
       HBOX_MAILER_FROM: ${HBOX_MAILER_FROM}
+      HBOX_AUTH_API_KEY_PEPPER: ${HEX_64_PEPPER:?}
     volumes:
     - homebox-data:/data
     healthcheck:

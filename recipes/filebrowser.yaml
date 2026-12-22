@@ -12,13 +12,9 @@ services:
     - 8080:80
     restart: unless-stopped
     configs:
-    - source: filebrowser-database-db
-      target: /database.db
     - source: filebrowser-filebrowser-json
       target: /.filebrowser.json
 configs:
-  filebrowser-database-db:
-    content: ''
   filebrowser-filebrowser-json:
     content: |
       {

@@ -14,10 +14,6 @@ services:
     configs:
     - source: homepage-bookmarks-yaml
       target: /app/config/bookmarks.yaml
-    - source: homepage-custom-css
-      target: /app/config/custom.css
-    - source: homepage-custom-js
-      target: /app/config/custom.js
     - source: homepage-docker-yaml
       target: /app/config/docker.yaml
     - source: homepage-kubernetes-yaml
@@ -49,10 +45,6 @@ configs:
           - YouTube:
               - abbr: YT
                 href: https://youtube.com/
-  homepage-custom-css:
-    content: ''
-  homepage-custom-js:
-    content: ''
   homepage-docker-yaml:
     content: |
       ---

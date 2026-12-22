@@ -870,7 +870,7 @@ configs:
         set -euo pipefail
 
         client() {
-          clickhouse-client --host 127.0.0.1 --user "$CLICKHOUSE_USER" --password "$CLICKHOUSE_PASSWORD" "$@"
+          clickhouse-client --host 127.0.0.1 --user "$$CLICKHOUSE_USER" --password "$$CLICKHOUSE_PASSWORD" "$$@"
         }
 
         # Flushing replaces log tables whose definition changed, keeping each old table as <log>_<N>.

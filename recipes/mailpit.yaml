@@ -13,7 +13,6 @@ services:
       MP_DATABASE: /data/mailpit.db
       MP_SMTP_AUTH_ACCEPT_ANY: '1'
       MP_SMTP_AUTH_ALLOW_INSECURE: '1'
-      MP_UI_AUTH_FILE: /data/htpasswd
     healthcheck:
       test:
       - CMD
@@ -23,11 +22,5 @@ services:
       timeout: 20s
       retries: 10
     restart: unless-stopped
-    configs:
-    - source: mailpit-htpasswd
-      target: /data/htpasswd
 volumes:
   mailpit-data:
-configs:
-  mailpit-htpasswd:
-    content: ''

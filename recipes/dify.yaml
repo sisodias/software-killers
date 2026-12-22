@@ -573,8 +573,8 @@ configs:
     content: |
       #!/bin/sh
       # DIFY_AGENT_SERVER_SECRET_KEY must be unpadded base64url of 32 bytes. Derive it from the generated secret.
-      if [ -z "$DIFY_AGENT_SERVER_SECRET_KEY" ]; then
-        DIFY_AGENT_SERVER_SECRET_KEY=$(python -c 'import base64, hashlib, os; print(base64.urlsafe_b64encode(hashlib.sha256(os.environ["DIFY_AGENT_SERVER_SECRET"].encode()).digest()).rstrip(b"=").decode())')
+      if [ -z "$$DIFY_AGENT_SERVER_SECRET_KEY" ]; then
+        DIFY_AGENT_SERVER_SECRET_KEY=$$(python -c 'import base64, hashlib, os; print(base64.urlsafe_b64encode(hashlib.sha256(os.environ["DIFY_AGENT_SERVER_SECRET"].encode()).digest()).rstrip(b"=").decode())')
         export DIFY_AGENT_SERVER_SECRET_KEY
       fi
       exec uvicorn dify_agent.server.app:app --host 0.0.0.0 --port 5050
@@ -780,9 +780,9 @@ configs:
         resolver 127.0.0.11 valid=30s ipv6=off;
         client_max_body_size 100M;
 
-        proxy_set_header Host $host;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $http_x_forwarded_proto;
+        proxy_set_header Host $$host;
+        proxy_set_header X-Forwarded-For $$proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $$http_x_forwarded_proto;
         proxy_http_version 1.1;
         proxy_set_header Connection "";
         proxy_buffering off;
@@ -790,58 +790,58 @@ configs:
         proxy_send_timeout 3600s;
 
         location /console/api {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /api {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /v1 {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /openapi {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /files {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /mcp {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /triggers {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /callbacks/human-input/v2/im/ {
-          set $api_upstream api:5001;
-          proxy_pass http://$api_upstream;
+          set $$api_upstream api:5001;
+          proxy_pass http://$$api_upstream;
         }
 
         location /e/ {
-          set $plugin_daemon_upstream plugin_daemon:5002;
-          proxy_pass http://$plugin_daemon_upstream;
-          proxy_set_header Dify-Hook-Url $http_x_forwarded_proto://$host$request_uri;
+          set $$plugin_daemon_upstream plugin_daemon:5002;
+          proxy_pass http://$$plugin_daemon_upstream;
+          proxy_set_header Dify-Hook-Url $$http_x_forwarded_proto://$$host$$request_uri;
         }
 
         location /explore {
-          set $web_upstream web:3000;
-          proxy_pass http://$web_upstream;
+          set $$web_upstream web:3000;
+          proxy_pass http://$$web_upstream;
         }
 
         location / {
-          set $web_upstream web:3000;
-          proxy_pass http://$web_upstream;
+          set $$web_upstream web:3000;
+          proxy_pass http://$$web_upstream;
         }
       }

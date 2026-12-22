@@ -13,7 +13,7 @@ services:
       APP_URL: ${ADDRESS:-http://localhost:3000}
       DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql/docmost?schema=public
       REDIS_URL: redis://redis:6379
-      MAIL_DRIVER: ${MAIL_DRIVER:?}
+      MAIL_DRIVER: ${MAIL_DRIVER:-smtp}
       SMTP_HOST: ${SMTP_HOST}
       SMTP_PORT: ${SMTP_PORT}
       SMTP_USERNAME: ${SMTP_USERNAME}

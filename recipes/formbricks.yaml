@@ -462,7 +462,7 @@ configs:
         const value = process.env[name];
 
         if (typeof value !== "string" || value.trim().length === 0) {
-          throw new Error(`${name} is required to run Cube`);
+          throw new Error(`$${name} is required to run Cube`);
         }
       }
 
@@ -482,7 +482,7 @@ configs:
         const value = getStringClaim(securityContext, claim);
 
         if (!value) {
-          throw new Error(`Cube query rejected: missing ${claim} security context`);
+          throw new Error(`Cube query rejected: missing $${claim} security context`);
         }
 
         return value;
@@ -746,14 +746,14 @@ configs:
        * rewrites in generated SQL.
        */
       const NUMERIC_TEXT_PATTERN =
-        "^\\s*[-+]{0,1}([0-9]+[.]{0,1}[0-9]*|[.][0-9]+)([eE][-+]{0,1}[0-9]{1,3}){0,1}\\s*$";
+        "^\\s*[-+]{0,1}([0-9]+[.]{0,1}[0-9]*|[.][0-9]+)([eE][-+]{0,1}[0-9]{1,3}){0,1}\\s*$$";
 
       /**
        * SQL reading `textSql` as a number, NULL when it is not one, so a value like "n/a" never fails the query
        * with a cast error.
        */
       function toSafeNumericSql(textSql) {
-        return `CASE WHEN ${textSql} ~ '${NUMERIC_TEXT_PATTERN}' THEN (${textSql})::numeric END`;
+        return `CASE WHEN $${textSql} ~ '$${NUMERIC_TEXT_PATTERN}' THEN ($${textSql})::numeric END`;
       }
       const LONE_SURROGATE = /[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/;
       // C0 and C1 control characters (NUL included): never a key anyone means, and a title or log line breaker.
@@ -801,33 +801,33 @@ configs:
           .replace(/[̀-ͯ]/g, "")
           .toLowerCase()
           .replace(/[^a-z0-9]+/g, "_")
-          .replace(/^_+|_+$/g, "")
+          .replace(/^_+|_+$$/g, "")
           .slice(0, 24)
-          .replace(/_+$/, "");
+          .replace(/_+$$/, "");
         const hash = sha256Hex(key).slice(0, 8);
-        return slug ? `${slug}_${hash}` : hash;
+        return slug ? `$${slug}_$${hash}` : hash;
       }
 
       /**
        * A Postgres string literal for `value` that holds nothing but letters, digits, spaces, `_` and `-`:
        * every other character is a `\uXXXX` / `\UXXXXXXXX` escape. A key is respondent-controlled text, and
-       * besides quotes Cube itself rewrites `$<n>$` and `?` sequences in generated SQL, so none of those may
+       * besides quotes Cube itself rewrites `$$<n>$$` and `?` sequences in generated SQL, so none of those may
        * reach it verbatim.
        */
       function toSafeSqlStringLiteral(value) {
         let literal = "";
         for (const character of value) {
-          if (/^[A-Za-z0-9 _-]$/.test(character)) {
+          if (/^[A-Za-z0-9 _-]$$/.test(character)) {
             literal += character;
             continue;
           }
           const codePoint = character.codePointAt(0);
           literal +=
             codePoint > 0xffff
-              ? `\\U${codePoint.toString(16).padStart(8, "0")}`
-              : `\\u${codePoint.toString(16).padStart(4, "0")}`;
+              ? `\\U$${codePoint.toString(16).padStart(8, "0")}`
+              : `\\u$${codePoint.toString(16).padStart(4, "0")}`;
         }
-        return `E'${literal}'`;
+        return `E'$${literal}'`;
       }
 
       /**
@@ -844,12 +844,12 @@ configs:
           if (names.has(suffix)) continue;
           names.add(suffix);
           const keyLiteral = toSafeSqlStringLiteral(key);
-          const valueSql = `metadata->'embedded_data'->>${keyLiteral}`;
+          const valueSql = `metadata->'embedded_data'->>$${keyLiteral}`;
           specs.push({
             key,
-            name: `${EMBEDDED_MEMBER_PREFIX}${suffix}`,
-            equalsName: `${EMBEDDED_EQUALS_MEMBER_PREFIX}${suffix}`,
-            numberName: `${EMBEDDED_NUMBER_MEMBER_PREFIX}${suffix}`,
+            name: `$${EMBEDDED_MEMBER_PREFIX}$${suffix}`,
+            equalsName: `$${EMBEDDED_EQUALS_MEMBER_PREFIX}$${suffix}`,
+            numberName: `$${EMBEDDED_NUMBER_MEMBER_PREFIX}$${suffix}`,
             valueSql,
             keyLiteral,
           });
@@ -864,20 +864,20 @@ configs:
        * dimension itself.
        */
       function getEmbeddedContainmentSql(keyLiteral, values) {
-        const object = (value) => `metadata->'embedded_data' @> jsonb_build_object(${keyLiteral}, ${value})`;
+        const object = (value) => `metadata->'embedded_data' @> jsonb_build_object($${keyLiteral}, $${value})`;
         const alternatives = values.map((value) =>
           [
-            object(`${value}::text`),
+            object(`$${value}::text`),
             object(
-              `CASE WHEN ${value}::text ~ '^\\s*[-+]?([0-9]+[.]?[0-9]*|[.][0-9]+)([eE][-+]?[0-9]{1,3})?\\s*$' THEN (${value}::text)::numeric END`
+              `CASE WHEN $${value}::text ~ '^\\s*[-+]?([0-9]+[.]?[0-9]*|[.][0-9]+)([eE][-+]?[0-9]{1,3})?\\s*$$' THEN ($${value}::text)::numeric END`
             ),
-            object(`CASE WHEN ${value}::text IN ('true', 'false') THEN (${value}::text)::boolean END`),
+            object(`CASE WHEN $${value}::text IN ('true', 'false') THEN ($${value}::text)::boolean END`),
           ].join(" OR ")
         );
-        return alternatives.length > 0 ? `(${alternatives.join(" OR ")})` : "1 = 1";
+        return alternatives.length > 0 ? `($${alternatives.join(" OR ")})` : "1 = 1";
       }
 
-      const EMBEDDED_MEMBER_PATTERN = /^FeedbackRecords\.ed_[a-z0-9_]+$/;
+      const EMBEDDED_MEMBER_PATTERN = /^FeedbackRecords\.ed_[a-z0-9_]+$$/;
 
       /**
        * `equals` on an embedded dimension moves to its hidden twin; everything else is left as written. Cube
@@ -899,8 +899,8 @@ configs:
           return {
             ...filter,
             [memberKey]: member.replace(
-              `FeedbackRecords.${EMBEDDED_MEMBER_PREFIX}`,
-              `FeedbackRecords.${EMBEDDED_EQUALS_MEMBER_PREFIX}`
+              `FeedbackRecords.$${EMBEDDED_MEMBER_PREFIX}`,
+              `FeedbackRecords.$${EMBEDDED_EQUALS_MEMBER_PREFIX}`
             ),
           };
         }
@@ -917,7 +917,7 @@ configs:
         if (keys.length === 0 || !tenantId) {
           return "FB_BASE";
         }
-        return `FB_ED_${sha256Hex(JSON.stringify([tenantId, keys])).slice(0, 32)}`;
+        return `FB_ED_$${sha256Hex(JSON.stringify([tenantId, keys])).slice(0, 32)}`;
       }
 
       // ── Answer filters ──────────────────────────────────────────────────────────────────────────────
@@ -930,8 +930,8 @@ configs:
 
       const ANSWER_MEMBER = "FeedbackRecords.answer";
       const ANSWER_FILTER_ALIAS_COUNT = 25;
-      const ANSWER_FILTER_CUBE = /^AnswerFilter\d+$/;
-      const NUMERIC_VALUE = /^[-+]?(\d+(\.\d*)?|\.\d+)([eE][-+]?\d+)?$/;
+      const ANSWER_FILTER_CUBE = /^AnswerFilter\d+$$/;
+      const NUMERIC_VALUE = /^[-+]?(\d+(\.\d*)?|\.\d+)([eE][-+]?\d+)?$$/;
 
       function getAnswerKind(securityContext, questionId) {
         const kinds = securityContext?.answerKinds;
@@ -968,7 +968,7 @@ configs:
       }
 
       function expandAnswerRule(rule, kind, alias) {
-        const condition = (member, operator, values) => ({ member: `${alias}.${member}`, operator, values });
+        const condition = (member, operator, values) => ({ member: `$${alias}.$${member}`, operator, values });
 
         switch (kind) {
           case "multi":
@@ -983,7 +983,7 @@ configs:
                 condition(
                   "fieldId",
                   "equals",
-                  rule.valueKeys.map((valueKey) => `${rule.questionId}__${valueKey}`)
+                  rule.valueKeys.map((valueKey) => `$${rule.questionId}__$${valueKey}`)
                 ),
               ],
             };
@@ -1030,13 +1030,13 @@ configs:
 
           aliasCount += 1;
           if (aliasCount > ANSWER_FILTER_ALIAS_COUNT) {
-            throw new Error(`Cube query rejected: at most ${ANSWER_FILTER_ALIAS_COUNT} answer rules`);
+            throw new Error(`Cube query rejected: at most $${ANSWER_FILTER_ALIAS_COUNT} answer rules`);
           }
           const rule = parseAnswerRule(filter);
           return expandAnswerRule(
             rule,
             getAnswerKind(securityContext, rule.questionId),
-            `AnswerFilter${aliasCount}`
+            `AnswerFilter$${aliasCount}`
           );
         };
 
@@ -1170,21 +1170,21 @@ configs:
         const embeddedDimensions = {};
         for (const spec of embeddedSpecs) {
           embeddedDimensions[spec.name] = {
-            sql: (CUBE) => `${CUBE}.${spec.valueSql}`,
+            sql: (CUBE) => `$${CUBE}.$${spec.valueSql}`,
             type: `string`,
             title: spec.key,
-            description: `Embedded data: ${spec.key}`,
+            description: `Embedded data: $${spec.key}`,
             meta: { embeddedDataKey: spec.key },
           };
           // `equals` filters are moved onto this twin by queryRewrite; its containment predicate is in `sql`.
           embeddedDimensions[spec.equalsName] = {
-            sql: (CUBE) => `${CUBE}.${spec.valueSql}`,
+            sql: (CUBE) => `$${CUBE}.$${spec.valueSql}`,
             type: `string`,
             shown: false,
           };
           // The key's value as a number, NULL where it is not one: what a dashboard's "> 10" on the key compares.
           embeddedDimensions[spec.numberName] = {
-            sql: (CUBE) => toSafeNumericSql(`${CUBE}.${spec.valueSql}`),
+            sql: (CUBE) => toSafeNumericSql(`$${CUBE}.$${spec.valueSql}`),
             type: `number`,
             shown: false,
           };
@@ -1201,7 +1201,7 @@ configs:
               )
             );
             return predicates.length > 0
-              ? `SELECT * FROM feedback_records WHERE ${predicates.join(" AND ")}`
+              ? `SELECT * FROM feedback_records WHERE $${predicates.join(" AND ")}`
               : `SELECT * FROM feedback_records`;
           },
 
@@ -1211,103 +1211,103 @@ configs:
           joins: {
             AnswerFilter1: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter1}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter1}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter1}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter1}.submission_id`,
             },
             AnswerFilter2: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter2}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter2}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter2}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter2}.submission_id`,
             },
             AnswerFilter3: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter3}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter3}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter3}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter3}.submission_id`,
             },
             AnswerFilter4: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter4}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter4}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter4}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter4}.submission_id`,
             },
             AnswerFilter5: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter5}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter5}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter5}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter5}.submission_id`,
             },
             AnswerFilter6: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter6}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter6}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter6}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter6}.submission_id`,
             },
             AnswerFilter7: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter7}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter7}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter7}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter7}.submission_id`,
             },
             AnswerFilter8: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter8}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter8}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter8}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter8}.submission_id`,
             },
             AnswerFilter9: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter9}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter9}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter9}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter9}.submission_id`,
             },
             AnswerFilter10: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter10}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter10}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter10}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter10}.submission_id`,
             },
             AnswerFilter11: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter11}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter11}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter11}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter11}.submission_id`,
             },
             AnswerFilter12: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter12}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter12}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter12}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter12}.submission_id`,
             },
             AnswerFilter13: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter13}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter13}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter13}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter13}.submission_id`,
             },
             AnswerFilter14: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter14}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter14}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter14}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter14}.submission_id`,
             },
             AnswerFilter15: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter15}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter15}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter15}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter15}.submission_id`,
             },
             AnswerFilter16: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter16}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter16}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter16}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter16}.submission_id`,
             },
             AnswerFilter17: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter17}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter17}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter17}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter17}.submission_id`,
             },
             AnswerFilter18: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter18}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter18}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter18}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter18}.submission_id`,
             },
             AnswerFilter19: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter19}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter19}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter19}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter19}.submission_id`,
             },
             AnswerFilter20: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter20}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter20}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter20}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter20}.submission_id`,
             },
             AnswerFilter21: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter21}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter21}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter21}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter21}.submission_id`,
             },
             AnswerFilter22: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter22}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter22}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter22}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter22}.submission_id`,
             },
             AnswerFilter23: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter23}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter23}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter23}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter23}.submission_id`,
             },
             AnswerFilter24: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter24}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter24}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter24}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter24}.submission_id`,
             },
             AnswerFilter25: {
               relationship: `one_to_many`,
-              sql: `${CUBE}.tenant_id = ${AnswerFilter25}.tenant_id AND ${CUBE}.submission_id = ${AnswerFilter25}.submission_id`,
+              sql: `$${CUBE}.tenant_id = $${AnswerFilter25}.tenant_id AND $${CUBE}.submission_id = $${AnswerFilter25}.submission_id`,
             },
           },
 
@@ -1319,13 +1319,13 @@ configs:
 
             uniqueRespondents: {
               type: `countDistinct`,
-              sql: `${CUBE}.user_id`,
+              sql: `$${CUBE}.user_id`,
               description: `Unique identified people who gave feedback, deduplicated by person — one respondent answering 3 questions counts once. Anonymous feedback (no identified respondent) isn't counted here, even though it counts as a Feedback Record.`,
             },
 
             uniqueResponses: {
               type: `countDistinct`,
-              sql: `${CUBE}.submission_id`,
+              sql: `$${CUBE}.submission_id`,
               description: `Unique survey submissions, deduplicated by submission — one respondent submitting twice counts twice`,
             },
 
@@ -1336,27 +1336,27 @@ configs:
             // while still counting in npsScore's denominator, silently dragging the score toward 0.
             promoterCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'nps' AND ${CUBE}.value_number >= 9` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'nps' AND $${CUBE}.value_number >= 9` }],
               description: `Number of NPS promoters (score >= 9; NPS scale is 0-10)`,
             },
 
             detractorCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'nps' AND ${CUBE}.value_number < 7` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'nps' AND $${CUBE}.value_number < 7` }],
               description: `Number of NPS detractors (score < 7; NPS scale is 0-10)`,
             },
 
             passiveCount: {
               type: `count`,
               filters: [
-                { sql: `${CUBE}.field_type = 'nps' AND ${CUBE}.value_number >= 7 AND ${CUBE}.value_number < 9` },
+                { sql: `$${CUBE}.field_type = 'nps' AND $${CUBE}.value_number >= 7 AND $${CUBE}.value_number < 9` },
               ],
               description: `Number of NPS passives (score >= 7 and < 9; NPS scale is 0-10)`,
             },
 
             npsCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'nps' AND ${CUBE}.value_number IS NOT NULL` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'nps' AND $${CUBE}.value_number IS NOT NULL` }],
               description: `Answered NPS responses (field_type = 'nps' with a numeric value). The denominator of npsScore.`,
             },
 
@@ -1364,12 +1364,12 @@ configs:
               type: `number`,
               sql: `
                 CASE
-                  WHEN COUNT(CASE WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number IS NOT NULL THEN 1 END) = 0 THEN NULL
+                  WHEN COUNT(CASE WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number IS NOT NULL THEN 1 END) = 0 THEN NULL
                   ELSE ROUND(
                     (
-                      (COUNT(CASE WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number >= 9 THEN 1 END)::numeric -
-                       COUNT(CASE WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number < 7 THEN 1 END)::numeric)
-                      / COUNT(CASE WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number IS NOT NULL THEN 1 END)::numeric
+                      (COUNT(CASE WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number >= 9 THEN 1 END)::numeric -
+                       COUNT(CASE WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number < 7 THEN 1 END)::numeric)
+                      / COUNT(CASE WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number IS NOT NULL THEN 1 END)::numeric
                     ) * 100,
                     2
                   )
@@ -1380,14 +1380,14 @@ configs:
 
             npsAverage: {
               type: `avg`,
-              sql: `${CUBE}.value_number`,
-              filters: [{ sql: `${CUBE}.field_type = 'nps'` }],
+              sql: `$${CUBE}.value_number`,
+              filters: [{ sql: `$${CUBE}.field_type = 'nps'` }],
               description: `Average NPS rating (0-10)`,
             },
 
             csatCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'csat' AND ${CUBE}.value_number IS NOT NULL` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'csat' AND $${CUBE}.value_number IS NOT NULL` }],
               description: `Number of answered CSAT responses (dismissed responses excluded).`,
             },
 
@@ -1395,20 +1395,20 @@ configs:
             // equals the number of answered CSAT records, for any non-null value_number.
             csatSatisfiedCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'csat' AND ${CUBE}.value_number >= 4` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'csat' AND $${CUBE}.value_number >= 4` }],
               description: `Number of satisfied CSAT responses (score >= 4; CSAT scale is 1-5)`,
             },
 
             csatDissatisfiedCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'csat' AND ${CUBE}.value_number < 3` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'csat' AND $${CUBE}.value_number < 3` }],
               description: `Number of dissatisfied CSAT responses (score < 3; CSAT scale is 1-5)`,
             },
 
             csatNeutralCount: {
               type: `count`,
               filters: [
-                { sql: `${CUBE}.field_type = 'csat' AND ${CUBE}.value_number >= 3 AND ${CUBE}.value_number < 4` },
+                { sql: `$${CUBE}.field_type = 'csat' AND $${CUBE}.value_number >= 3 AND $${CUBE}.value_number < 4` },
               ],
               description: `Number of neutral CSAT responses (score >= 3 and < 4; CSAT scale is 1-5)`,
             },
@@ -1417,11 +1417,11 @@ configs:
               type: `number`,
               sql: `
                 CASE
-                  WHEN COUNT(CASE WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number IS NOT NULL THEN 1 END) = 0 THEN NULL
+                  WHEN COUNT(CASE WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number IS NOT NULL THEN 1 END) = 0 THEN NULL
                   ELSE ROUND(
                     (
-                      COUNT(CASE WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number >= 4 THEN 1 END)::numeric
-                      / COUNT(CASE WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number IS NOT NULL THEN 1 END)::numeric
+                      COUNT(CASE WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number >= 4 THEN 1 END)::numeric
+                      / COUNT(CASE WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number IS NOT NULL THEN 1 END)::numeric
                     ) * 100,
                     2
                   )
@@ -1432,40 +1432,40 @@ configs:
 
             csatAverage: {
               type: `avg`,
-              sql: `${CUBE}.value_number`,
-              filters: [{ sql: `${CUBE}.field_type = 'csat'` }],
+              sql: `$${CUBE}.value_number`,
+              filters: [{ sql: `$${CUBE}.field_type = 'csat'` }],
               description: `Average CSAT rating (1-5)`,
             },
 
             cesCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'ces' AND ${CUBE}.value_number IS NOT NULL` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'ces' AND $${CUBE}.value_number IS NOT NULL` }],
               description: `Number of answered CES responses (dismissed responses excluded).`,
             },
 
             cesAverage: {
               type: `avg`,
-              sql: `${CUBE}.value_number`,
-              filters: [{ sql: `${CUBE}.field_type = 'ces'` }],
+              sql: `$${CUBE}.value_number`,
+              filters: [{ sql: `$${CUBE}.field_type = 'ces'` }],
               description: `Average CES rating (scale is 1-5 or 1-7 depending on the question)`,
             },
 
             ratingCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.field_type = 'rating' AND ${CUBE}.value_number IS NOT NULL` }],
+              filters: [{ sql: `$${CUBE}.field_type = 'rating' AND $${CUBE}.value_number IS NOT NULL` }],
               description: `Number of answered rating responses (dismissed responses excluded).`,
             },
 
             ratingAverage: {
               type: `avg`,
-              sql: `${CUBE}.value_number`,
-              filters: [{ sql: `${CUBE}.field_type = 'rating'` }],
+              sql: `$${CUBE}.value_number`,
+              filters: [{ sql: `$${CUBE}.field_type = 'rating'` }],
               description: `Average rating value (scale depends on the question, e.g. 1-5 or 1-10)`,
             },
 
             sentimentAverage: {
               type: `avg`,
-              sql: `${CUBE}.sentiment_score`,
+              sql: `$${CUBE}.sentiment_score`,
               description: `Average sentiment score (-1 to 1, negative to positive). Only enriched records count; "mixed" records score near 0 and are included.`,
             },
 
@@ -1473,37 +1473,37 @@ configs:
             // counts are not mutually exclusive and can sum to more than the record count.
             joyCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['joy']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['joy']::text[]` }],
               description: `Number of feedback records tagged with the "joy" emotion`,
             },
 
             angerCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['anger']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['anger']::text[]` }],
               description: `Number of feedback records tagged with the "anger" emotion`,
             },
 
             sadnessCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['sadness']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['sadness']::text[]` }],
               description: `Number of feedback records tagged with the "sadness" emotion`,
             },
 
             fearCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['fear']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['fear']::text[]` }],
               description: `Number of feedback records tagged with the "fear" emotion`,
             },
 
             surpriseCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['surprise']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['surprise']::text[]` }],
               description: `Number of feedback records tagged with the "surprise" emotion`,
             },
 
             disgustCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.emotions @> ARRAY['disgust']::text[]` }],
+              filters: [{ sql: `$${CUBE}.emotions @> ARRAY['disgust']::text[]` }],
               description: `Number of feedback records tagged with the "disgust" emotion`,
             },
 
@@ -1512,37 +1512,37 @@ configs:
             // the enriched record count. NULL (not-yet-enriched) records fall into none of them.
             veryNegativeCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'very_negative'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'very_negative'` }],
               description: `Number of feedback records with "very_negative" sentiment`,
             },
 
             negativeCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'negative'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'negative'` }],
               description: `Number of feedback records with "negative" sentiment`,
             },
 
             neutralCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'neutral'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'neutral'` }],
               description: `Number of feedback records with "neutral" sentiment`,
             },
 
             positiveCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'positive'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'positive'` }],
               description: `Number of feedback records with "positive" sentiment`,
             },
 
             veryPositiveCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'very_positive'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'very_positive'` }],
               description: `Number of feedback records with "very_positive" sentiment`,
             },
 
             mixedCount: {
               type: `count`,
-              filters: [{ sql: `${CUBE}.sentiment = 'mixed'` }],
+              filters: [{ sql: `$${CUBE}.sentiment = 'mixed'` }],
               description: `Number of feedback records with "mixed" sentiment`,
             },
           },
@@ -1610,43 +1610,43 @@ configs:
             // NULL for anything unparseable: a bare cast fails the whole query on a single malformed row.
             // Records ingested before those keys existed carry no metadata and read as NULL here.
             metadataSource: {
-              sql: `${CUBE}.metadata->>'source'`,
+              sql: `$${CUBE}.metadata->>'source'`,
               type: `string`,
               description: `Channel the response came in through (e.g. link, app, email). Distinct from sourceType, which names the system the record came from (formbricks_survey, csv).`,
             },
 
             metadataUrl: {
-              sql: `${CUBE}.metadata->>'url'`,
+              sql: `$${CUBE}.metadata->>'url'`,
               type: `string`,
               description: `Page the survey was answered on, reduced to origin + path — the query string and any personal-link token are stripped at ingestion. High cardinality: one bucket per path.`,
             },
 
             metadataBrowser: {
-              sql: `${CUBE}.metadata->>'browser'`,
+              sql: `$${CUBE}.metadata->>'browser'`,
               type: `string`,
               description: `Browser reported by the respondent's user agent (e.g. Chrome, Safari)`,
             },
 
             metadataOs: {
-              sql: `${CUBE}.metadata->>'os'`,
+              sql: `$${CUBE}.metadata->>'os'`,
               type: `string`,
               description: `Operating system reported by the respondent's user agent (e.g. macOS, Android)`,
             },
 
             metadataDevice: {
-              sql: `${CUBE}.metadata->>'device'`,
+              sql: `$${CUBE}.metadata->>'device'`,
               type: `string`,
               description: `Device class reported by the respondent's user agent (e.g. desktop, mobile)`,
             },
 
             metadataCountry: {
-              sql: `${CUBE}.metadata->>'country'`,
+              sql: `$${CUBE}.metadata->>'country'`,
               type: `string`,
               description: `Country the response was collected from, as resolved at collection time`,
             },
 
             metadataAction: {
-              sql: `${CUBE}.metadata->>'action'`,
+              sql: `$${CUBE}.metadata->>'action'`,
               type: `string`,
               description: `Name of the action that triggered the survey. App surveys only; NULL for link surveys.`,
             },
@@ -1657,8 +1657,8 @@ configs:
               // writer can put in the same key. Anything else is NULL rather than a failed cast.
               sql: `
                 CASE
-                  WHEN LOWER(${CUBE}.metadata->>'finished') IN ('true', 'false')
-                    THEN LOWER(${CUBE}.metadata->>'finished')::boolean
+                  WHEN LOWER($${CUBE}.metadata->>'finished') IN ('true', 'false')
+                    THEN LOWER($${CUBE}.metadata->>'finished')::boolean
                 END
               `,
               type: `boolean`,
@@ -1674,16 +1674,16 @@ configs:
               // integer digits sit far inside the type's range and a duration in seconds never approaches
               // them — ingestion clamps its own at a week.
               //
-              // \A and \Z, not ^ and $, and that is load-bearing. Cube splices a dimension's SQL into its
+              // \A and \Z, not ^ and $$, and that is load-bearing. Cube splices a dimension's SQL into its
               // filter templates with String.prototype.replace, where this string is the REPLACEMENT
-              // argument — so a trailing `$'` is not a literal, it is the "everything after the match"
-              // token. Ending the pattern in `)?$'` made `set` / `notSet` on this dimension expand into
+              // argument — so a trailing `$$'` is not a literal, it is the "everything after the match"
+              // token. Ending the pattern in `)?$$'` made `set` / `notSet` on this dimension expand into
               // the middle of the string literal and come back as HTTP 400. The Postgres string anchors
               // carry no meaning to `replace` and match identically here.
               sql: `
                 CASE
-                  WHEN ${CUBE}.metadata->>'duration_seconds' ~ '\\A-?[0-9]{1,15}(\\.[0-9]{1,6})?\\Z'
-                    THEN (${CUBE}.metadata->>'duration_seconds')::double precision
+                  WHEN $${CUBE}.metadata->>'duration_seconds' ~ '\\A-?[0-9]{1,15}(\\.[0-9]{1,6})?\\Z'
+                    THEN ($${CUBE}.metadata->>'duration_seconds')::double precision
                 END
               `,
               type: `number`,
@@ -1691,13 +1691,13 @@ configs:
             },
 
             metadataEndingId: {
-              sql: `${CUBE}.metadata->>'ending_id'`,
+              sql: `$${CUBE}.metadata->>'ending_id'`,
               type: `string`,
               description: `Id of the ending the respondent reached — the branch they came out of. Stored as the id, not the ending's text.`,
             },
 
             metadataSurveyType: {
-              sql: `${CUBE}.metadata->>'survey_type'`,
+              sql: `$${CUBE}.metadata->>'survey_type'`,
               type: `string`,
               description: `Type of the survey the response came from (link, app, website). Distinct from sourceType, which names the ingesting system.`,
             },
@@ -1718,7 +1718,7 @@ configs:
             },
 
             emotions: {
-              sql: `ARRAY_TO_STRING(${CUBE}.emotions, ', ')`,
+              sql: `ARRAY_TO_STRING($${CUBE}.emotions, ', ')`,
               type: `string`,
               description: `Detected emotions as a comma-separated multi-label set from: joy, anger, sadness, fear, surprise, disgust. NULL when not enriched or no emotion was detected. Filter a single emotion with "contains".`,
             },
@@ -1751,12 +1751,12 @@ configs:
             // its bucket count can never disagree (schema-definition.test.ts compares them textually).
             valueBand: {
               sql: `CASE
-                WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number >= 9 THEN 'promoter'
-                WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number >= 7 AND ${CUBE}.value_number < 9 THEN 'passive'
-                WHEN ${CUBE}.field_type = 'nps' AND ${CUBE}.value_number < 7 THEN 'detractor'
-                WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number >= 4 THEN 'satisfied'
-                WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number >= 3 AND ${CUBE}.value_number < 4 THEN 'neutral'
-                WHEN ${CUBE}.field_type = 'csat' AND ${CUBE}.value_number < 3 THEN 'dissatisfied'
+                WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number >= 9 THEN 'promoter'
+                WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number >= 7 AND $${CUBE}.value_number < 9 THEN 'passive'
+                WHEN $${CUBE}.field_type = 'nps' AND $${CUBE}.value_number < 7 THEN 'detractor'
+                WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number >= 4 THEN 'satisfied'
+                WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number >= 3 AND $${CUBE}.value_number < 4 THEN 'neutral'
+                WHEN $${CUBE}.field_type = 'csat' AND $${CUBE}.value_number < 3 THEN 'dissatisfied'
                 ELSE NULL
               END`,
               type: `string`,
@@ -1802,7 +1802,7 @@ configs:
             // Every embedded-data key a record carries, one row per key (a set-returning function). Only the
             // app's key discovery reads it, grouped and counted, to rank a dataset's keys by frequency.
             embeddedDataKey: {
-              sql: `jsonb_object_keys(CASE WHEN jsonb_typeof(${CUBE}.metadata->'embedded_data') = 'object' THEN ${CUBE}.metadata->'embedded_data' END)`,
+              sql: `jsonb_object_keys(CASE WHEN jsonb_typeof($${CUBE}.metadata->'embedded_data') = 'object' THEN $${CUBE}.metadata->'embedded_data' END)`,
               type: `string`,
               public: true,
             },
@@ -1871,37 +1871,37 @@ configs:
             // host are case-insensitive but the path is not, so folding case there would make /Foo and /foo
             // the same bucket for an exact filter when they are two different pages.
             metadataSourceNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'source'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'source'))`,
               type: `string`,
               shown: false,
             },
 
             metadataBrowserNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'browser'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'browser'))`,
               type: `string`,
               shown: false,
             },
 
             metadataOsNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'os'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'os'))`,
               type: `string`,
               shown: false,
             },
 
             metadataDeviceNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'device'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'device'))`,
               type: `string`,
               shown: false,
             },
 
             metadataCountryNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'country'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'country'))`,
               type: `string`,
               shown: false,
             },
 
             metadataActionNormalized: {
-              sql: `LOWER(TRIM(${CUBE}.metadata->>'action'))`,
+              sql: `LOWER(TRIM($${CUBE}.metadata->>'action'))`,
               type: `string`,
               shown: false,
             },
@@ -1914,7 +1914,7 @@ configs:
       // The rows an answer rule tests: the same Feedback Records, joined on the submission. Only queryRewrite
       // writes these members (cube.js); a caller naming one is refused.
       for (let index = 1; index <= ANSWER_FILTER_ALIAS_COUNT; index += 1) {
-        cube(`AnswerFilter${index}`, {
+        cube(`AnswerFilter$${index}`, {
           sql: `SELECT id, tenant_id, submission_id, field_id, field_group_id, value_id, value_number FROM feedback_records`,
 
           dimensions: {
@@ -1932,17 +1932,17 @@ configs:
 
       set -eu
 
-      : "${POSTGRES_ADMIN_URL:?POSTGRES_ADMIN_URL is required}"
-      : "${AUTHZED_DATABASE_PASSWORD:?AUTHZED_DATABASE_PASSWORD is required}"
+      : "$${POSTGRES_ADMIN_URL:?POSTGRES_ADMIN_URL is required}"
+      : "$${AUTHZED_DATABASE_PASSWORD:?AUTHZED_DATABASE_PASSWORD is required}"
 
-      AUTHZED_DATABASE_NAME="${AUTHZED_DATABASE_NAME:-spicedb}"
-      AUTHZED_DATABASE_USERNAME="${AUTHZED_DATABASE_USERNAME:-spicedb}"
+      AUTHZED_DATABASE_NAME="$${AUTHZED_DATABASE_NAME:-spicedb}"
+      AUTHZED_DATABASE_USERNAME="$${AUTHZED_DATABASE_USERNAME:-spicedb}"
 
-      psql "${POSTGRES_ADMIN_URL}" \
+      psql "$${POSTGRES_ADMIN_URL}" \
         --set=ON_ERROR_STOP=1 \
-        --set=database_name="${AUTHZED_DATABASE_NAME:-spicedb}" \
-        --set=database_username="${AUTHZED_DATABASE_USERNAME:-spicedb}" \
-        --set=database_password="${AUTHZED_DATABASE_PASSWORD}" <<'SQL'
+        --set=database_name="$${AUTHZED_DATABASE_NAME}" \
+        --set=database_username="$${AUTHZED_DATABASE_USERNAME}" \
+        --set=database_password="$${AUTHZED_DATABASE_PASSWORD}" <<'SQL'
       SELECT format('CREATE ROLE %I LOGIN PASSWORD %L', :'database_username', :'database_password')
       WHERE NOT EXISTS (
         SELECT 1 FROM pg_roles WHERE rolname = :'database_username'
