@@ -179,7 +179,7 @@ pairdrop	yes	2026-12-22	1	39	53	1	1.11.2	PairDrop | Transfer Files Cross-Platfor
 passbolt	yes	2026-12-22	25	187	262	2	5.18.0-1-ce	Passbolt | Open source password manager for teams	c30f9d27fa	
 paymenter	yes	2026-12-22	19	251	334	3	v1.5.9	Paymenter	841bde4bf8	
 peertube	no	2026-12-22							07582a023d	no page within 5 minutes (ECONNREFUSED)
-penpot	no	2026-12-22							8b73eb3c71	starting: dependency failed to start: container penpot-penpot-backend-1 is unhealthy
+penpot	yes	2026-12-22	20	3721	1605	6	2.19.1	Penpot | Full-stack design	5f2854dd70	
 pg-back-web	yes	2026-12-22	14	54	1059	2	0.5.2	Create first user - PG Back Web	4fce34812e	
 pgadmin	yes	2026-12-22	21	240	160	1	9.19.0	pgAdmin 4	faf3df39f3	
 phpmyadmin	yes	2026-12-22	2	39	55	1	5.2.3	phpMyAdmin	974e071e1c	
