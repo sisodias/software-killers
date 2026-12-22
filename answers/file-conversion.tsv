@@ -6,7 +6,6 @@ convertio	Convertio	yes	convertx	Zero-setup public website, built-in cloud OCR a
 eac3to	Eac3to	yes	ffmpeg	Blu-ray seamless-branching audio gap fixes and legacy proprietary DTS decoder hooks	CLI multi-channel audio demuxing, downmixing and lossless/lossy format conversion
 formatfactory	FormatFactory	part	ffmpeg	Point-and-click Windows GUI, format presets, DVD ripping and document conversion	Fast local batch video, audio and image conversion
 freeconvert	FreeConvert	yes	convertx	Zero-host public website and one-click cloud drive file imports	Unlimited self-hosted video, image, audio and PDF conversion
-freemake-video-converter	Freemake Video Converter	yes	handbrake	DVD menu authoring, audio-only format output, and built-in clip joining	Visual video format conversion, batch queues, device presets
 mathpix	Mathpix	part	pix2text	Mathpix Snip desktop-mobile apps, chemistry SMILES OCR and frontier handwriting accuracy	Local PDF-image math OCR to LaTeX and Markdown
 mediahuman-audio-converter	MediaHuman Audio Converter	part	vert	Native desktop folder-structure batching, CUE-sheet splitting and automatic Apple Music import	Local drag-and-drop conversion between MP3, FLAC, WAV and AAC
 movavi-video-converter	Movavi Video Converter	part	handbrake	Audio and image format conversion, quick visual clip trimming and AI upscaling	Simple desktop GUI video conversion with device presets

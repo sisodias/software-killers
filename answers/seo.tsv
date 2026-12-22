@@ -1,6 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 ahrefs	Ahrefs	no	-	Web-scale live backlink index, keyword clickstream data and Site Explorer	
-aiclicks	AIclicks	part	crawlseo	Managed multi-LLM polling without your own API keys and citation recommendations	Self-hosted AI search visibility and Search Console tracking
 aiktp	AIKTP	no	-	Hosted AI long-form article generation and bulk WordPress publishing	
 alli-ai	Alli AI	no	-	Live on-page code/meta deployment via snippet and agency workflow automation	
 alli-alliai	Alli	no	-	Live JS-snippet bulk on-page optimization and automated AI schema deployment	
@@ -35,6 +34,7 @@ outrank	Outrank	part	dispatchseo	Hosted AI writing credits, backlink exchange ne
 peec-ai	Peec AI	part	marmalade	Managed LLM query credits, competitor share-of-voice trends and hosted scraping	Monitoring brand citations across AI search engines
 prepostseo	Prepostseo	no	-	Web plagiarism checker, AI paraphraser, domain-authority database and quick tools	
 pro-rank-tracker	Pro Rank Tracker	part	serpbear	Built-in SERP scraping, local/YouTube/Amazon tracking and white-label client reports	Daily Google keyword rank tracking and position history
+product-hunt	Product Hunt	no	-	Product Hunt audience, maker community and launch-day distribution	
 profound	Profound	part	marmalade	Real ChatGPT web scraping, prompt volume datasets and AI bot logs	Scheduled brand mention checks across LLM APIs
 promptwatch	Promptwatch	part	ansvisor	Managed AI crawler logs, citation gap analysis and hosted prompt runs	Tracking brand presence across LLM prompts
 rank-math	Rank Math	no	-	WordPress meta tags, schema builder, XML sitemaps and redirect rules	
@@ -66,5 +66,6 @@ vidiq	VidIQ	no	-	YouTube view-velocity telemetry, video keyword scores and AI th
 webzon-ai	Webzon AI	no	-	Hosted AI website content generation and automated SEO workflows	
 writerush	WriteRush	no	-	Hosted AI SEO article generation and automated content publishing	
 writerzen	WriterZen	no	-	Allintitle keyword clustering database, topic discovery and AI content editor	
+yext	Yext	no	-	Multi-directory listing sync (Google/Apple Maps, Yelp), review management and Knowledge Graph	
 yoast-seo-for-shopify	Yoast SEO for Shopify	no	-	Shopify admin SEO/readability editor, structured schema and automatic meta templates	
 zerorank	ZeroRank	no	-	Hosted AI search optimization and managed ranking telemetry	

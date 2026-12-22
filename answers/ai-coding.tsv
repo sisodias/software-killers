@@ -2,14 +2,12 @@ id	product	answer	replacement	you lose	you keep
 amazon-q-developer	Amazon Q Developer	part	continue	Deep AWS service context, automated Java transforms and hosted models	IDE code completion, chat and refactoring workflows
 amp-ampcode	Amp	part	opencode	Bundled managed frontier model routing, cloud thread sharing and Sourcegraph tooling	Terminal and IDE coding harness using own LLM
 augment-code	Augment Code	part	cline	Proprietary massive-codebase indexing engine and bundled enterprise model quota	Agentic multi-file code editing in your IDE
-autotest	Autotest	no	-	Managed automated test generation and hosted test execution service	
 bb-alternatives-bb	bb	no	-	Product identity unclear so replacement fit cannot be confirmed	
 bugbot	Bugbot	part	pr-agent	Cursor's hosted models, no setup	Automatic reviews on each pull request
 capy-capy-ai	Capy	part	openhands	Managed team agent swarm orchestration and bundled hosted models	Self-hosted autonomous coding agents on your repos
 claude-artifacts	Claude Artifacts	no	-	Hosted Claude models with instant shareable live app previews	
 claude-code	Claude Code	part	opencode	Bundled Claude subscription quota and first-party Anthropic model tuning	Terminal coding agent with file and shell tools
 claude-design	Claude Design	part	openchamber-design-studio	Bundled Claude frontier models and hosted Anthropic cloud workspace	Local AI-assisted design canvas and prototyping
-cluely	Cluely	no	-	Stealth screen/audio call overlay and real-time meeting answer prompts	
 codegpt	CodeGPT	part	cline	Bundled LLM token billing, CodeGPT custom codebase RAG graphs, and JetBrains polish	IDE AI coding chat, multi-file edits, model choice
 codeium-windsurf	Codeium	part	continue	Hosted fast cloud autocomplete models and 40-IDE turnkey plugin coverage	In-editor autocomplete and codebase chat using own LLM
 coderabbit	CodeRabbit	part	pr-agent	Bundled frontier LLM billing, persistent team-feedback memory and turnkey GitHub App polish	Automated PR summaries and line-by-line AI code reviews
@@ -25,7 +23,6 @@ gemini-code-assist-cloud-google	Gemini Code Assist	part	continue	Hosted Gemini m
 github-copilot	GitHub Copilot	part	continue	Bundled hosted models, GitHub PR integration and enterprise IP indemnity	IDE inline autocomplete and chat with BYO models
 github-copilot-github	GitHub Copilot	part	continue	Bundled frontier LLM subscription, fast cloud tab-autocomplete and GitHub.com integration	In-editor autocomplete, codebase chat and agent edits
 github-spark	GitHub Spark	part	dyad	Bundled Copilot frontier models, one-click hosted runtime and managed GitHub KV store	Local prompt-driven AI web app generation and previews
-google-antigravity	Google Antigravity	part	opencode	Bundled hosted frontier models, visual agentic IDE and built-in browser automation	Coding agent harness using your own model API
 greptile	Greptile	part	pr-agent	Bundled LLM costs, full-repository semantic graph indexing and zero-ops SaaS hosting	Automated AI pull-request reviews using your API key
 jetbrains-ai	JetBrains AI	part	continue	Deep JetBrains PSI refactoring hooks and bundled multi-model quota	Inline code completion and chat in JetBrains
 microsoft-365-copilot	Microsoft 365 Copilot	no	-	Inline AI inside Word, Excel, PowerPoint, Teams and Microsoft Graph	
@@ -34,7 +31,6 @@ obviously-ai-zams	Obviously AI	no	-	No-code tabular AutoML training, cloud model
 openai-s-skydive	OpenAI's Skydive	no	-	Hosted OpenAI service and bundled proprietary frontier models	
 phind	Phind	no	-	Live developer web search index, instant citations and hosted reasoning models	
 qoder	Qoder	part	openhands	Integrated IDE with inline tab autocomplete, Repo Wiki and bundled model credits	Autonomous coding agents using your own model API
-replit	Replit	part	dyad	Instant browser IDE, multiplayer editing, one-click cloud deploys, and hosted AI agent	AI full-stack app generation, live preview, local editing
 replit-ai	Replit AI	part	opencode	Zero-setup browser cloud IDE, one-click hosting, managed database and bundled models	Autonomous code generation, debugging and multi-file edits
 soloterm	SoloTerm	no	-	Dedicated multi-process terminal workspace and commercial developer tooling	
 sourcegraph-amp	Sourcegraph Amp	part	opencode	Bundled frontier model billing, team thread sharing and Sourcegraph search	Terminal and editor agentic coding workflow

@@ -1,17 +1,17 @@
 id	product	answer	replacement	you lose	you keep
+1min-ai	1min.AI	no	-	Bundled hosted LLM/image/video model credits and consumer web app without API keys	
 ai21-studio	AI21 Studio	no	-	Proprietary Jamba/Jurassic hosted LLM models, cloud GPU inference and enterprise API	
 alttext-ai	AltText.Ai	no	-	Automated WordPress/Shopify image alt-text plugins and hosted vision model API	
 amazon-sqs-daemon	Amazon SQS Daemon	yes	sqsd	Official AWS Elastic Beanstalk support and bundled AMI integration	Polling SQS queues and forwarding HTTP worker jobs
 anyword	Anyword	no	-	Predictive ad-conversion scoring models, performance data and hosted copywriting AI	
-awin	Awin	no	-	Global affiliate publisher network, conversion tracking and automated payouts	
 burstyai	BurstyAI	part	open-webui	Hosted frontier LLM credits, turnkey SEO templates and cloud automation	Prompt-driven text generation workflows with own LLM
 carbon-copy	Carbon Copy	part	open-webui	Hosted frontier AI model credits and turnkey marketing templates	Prompted copywriting drafts using own local/API LLM
 contently	Contently	no	-	Managed marketplace of vetted freelance writers, editorial workflows and talent payments	
 copy-ai	Copy.ai	no	-	Hosted LLM credits, go-to-market sales workflows, CRM enrichment and brand templates	
 copysmith	Copysmith	part	open-webui	Bulk Shopify/catalog CSV generation, team approval queues and hosted LLM credits	Brand-prompted ad, email and product copy with LLM
 coschedule-awin1	CoSchedule	no	-	Unified marketing calendar, social publishing queue and editorial project workflows	
+deepseek	DeepSeek	part	deepseek-v3	Ultra-cheap managed cloud GPU API and zero-hardware web/mobile chat	Open-weight DeepSeek-V3 and R1 on your own hardware
 growave	Growave	no	-	Shopify loyalty points, customer reviews, wishlists and referral rewards app	
-hoppy-copy	Hoppy Copy	part	open-webui	Competitor email swipe-file database, spam-word checker and hosted LLM models	Reusable email copywriting prompts using own LLM
 hyperwrite	HyperWrite	part	writing-tools	Hosted AI models, browser personal assistant agent and Chrome inline autocomplete	System-wide desktop rewriting and grammar via own LLM
 jasper	Jasper	no	-	Hosted LLM usage, marketing campaign workflows, brand guardrails and image tools	
 last	Last	part	maloja-rs	Last.fm social listening charts, music discovery recommendations and artist pages	Self-hosted personal music scrobble logging and listening history

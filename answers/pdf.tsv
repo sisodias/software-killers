@@ -11,10 +11,10 @@ nitro-pdf	Nitro PDF	part	stirling-pdf	Desktop inline PDF editing, Office ribbon 
 pdf-expert	PDF Expert	part	okular	Native macOS and iPadOS apps, Apple Pencil sync, and inline text editing	Desktop PDF reading, highlighting, annotations, and form filling
 pdf-xchange-editor	PDF-XChange Editor	part	okular	Direct inline PDF text editing, custom stamps, and advanced form design	Fast desktop PDF viewing, highlights, form filling
 pdfelement	PDFelement	part	stirling-pdf	Desktop WYSIWYG text editing, fillable form builder, and mobile app sync	PDF OCR, format conversion, merge, split, and compression
+pdffiller	pdfFiller	part	documenso	Full online PDF text editing, prebuilt legal/tax form library and cloud fax/mail	Fillable document templates, signature fields and online e-signing
 pdfgear	PDFgear	part	stirling-pdf	Native desktop/mobile PDF reading, direct inline text editing and AI document chat	PDF merging, splitting, compression, OCR, watermarking and format conversion
 printfriendly	PrintFriendly	part	stirling-pdf	One-click browser extension and interactive click-to-delete paragraph/image page cleanup	Converting web pages and HTML documents into clean PDF files
 sejda	Sejda	yes	stirling-pdf	Browser inline text editing and zero-setup hosted web access	PDF merge, split, compress, OCR, crop, conversion
 smallpdf	Smallpdf	yes	stirling-pdf	Zero-setup cloud hosting, mobile scanner app, and bundled AI summaries	PDF compression, conversion, merge, split, OCR, and signing
 soda-pdf	Soda PDF	part	stirling-pdf	Desktop reader app, inline PDF text editing, and interactive form design	PDF merge, split, compress, OCR, and format conversions
-tinywow	Tinywow	part	snapotter	Hosted AI writing generators and zero-setup browser utility website	Browser PDF, image, audio, and video conversion tools
 wordstar	Wordstar	part	wordstar-rs	Native legacy .ws binary file support and classic DOS printer drivers	WordStar 7 keybindings and distraction-free keyboard word processing

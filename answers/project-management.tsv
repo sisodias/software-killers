@@ -3,7 +3,6 @@ asana	Asana	part	plane	Automated workflow rules, executive portfolios, workload 
 basecamp	Basecamp	part	huly	Hill Charts, automatic team check-ins, simple message boards and client access	Unified project tasks, team chat and shared documents
 blue	Blue	yes	plane	Managed SaaS hosting, public intake forms and white-label client portals	Team boards, lists, custom properties and project tracking
 clickup	ClickUp	part	plane	Built-in whiteboards, native time tracking, team chat and no-code automations	Multi-view task management, docs and team workflows
-connectwise-manage	ConnectWise Manage	no	-	MSP ticketing SLAs, contract billing, RMM sync, procurement and accounting integration	
 dailybot	Dailybot	no	-	Automated Slack/Teams daily standup check-ins, team kudos and async surveys	
 dovetail	Dovetail	no	-	User-interview video transcription, highlight tagging, insight reels and research repository	
 favro	Favro	yes	plane	Live cross-board card mirroring across independent team collections and managed hosting	Kanban boards, backlogs, sprints, roadmaps and team planning
@@ -11,9 +10,9 @@ feishu	Feishu	no	-	Enterprise IM, HD video meetings, Bitable spreadsheets, mail 
 fogbugz	FogBugz	yes	plane	Evidence-Based Scheduling forecasts and integrated customer support email inbox	Bug tracking, milestones, priorities, search and developer workflows
 freedcamp	Freedcamp	part	openproject	Built-in client invoicing, lightweight CRM and managed SaaS hosting	Project tasks, Gantt charts, calendars, wiki and time
 gather-teamgather-co	Gather	no	-	HRIS/Slack onboarding triggers, employee lifecycle timelines and IT provisioning tasks	
+google-tasks	Google Tasks	part	super-productivity	Native Gmail email-to-task sidebar, Google Calendar sync, and zero-setup cloud	Simple task lists, subtasks, due dates, and reminders
 height	Height	yes	plane	Per-task live chat threads, spreadsheet keyboard polish and autonomous AI triage	Software task tracking, list views and sprint cycles
 hive	Hive	part	plane	Creative proofing approvals, built-in email inbox, timesheets and resource capacity planning	Project tasks, boards, timelines and team collaboration
-hover	Hover	no	-	Smartphone-to-3D house measurements, exterior material takeoffs and visual remodeling	
 jira	Jira	part	plane	JQL queries, complex enterprise permission schemes and Atlassian Marketplace apps	Agile sprints, issue tracking, backlogs and GitHub sync
 kanban-tool	Kanban Tool	yes	wekan	Built-in time tracking, cumulative flow analytics and managed cloud hosting	Kanban boards, swimlanes, WIP limits and team assignments
 linear	Linear	yes	plane	Sub-50ms local-first sync speed, Linear Asks and deep Slack triage polish	Issue tracking, sprint cycles, roadmaps and GitHub sync
@@ -39,4 +38,5 @@ upkeep-onupkeep	UpKeep	no	-	QR equipment asset tracking, preventive maintenance 
 workfront	Workfront	part	openproject	Adobe Creative Cloud integration, creative proofing, scenario planner and enterprise approvals	Enterprise Gantt planning, project portfolios and resource tracking
 wrike	Wrike	part	openproject	Creative asset proofing, dynamic intake forms, automations and Adobe integrations	Gantt schedules, task dependencies, portfolios and time tracking
 youtrack	YouTrack	yes	plane	Native JetBrains IDE/TeamCity integration, custom JS workflows and built-in helpdesk	Agile issue tracking, sprints, boards and wiki pages
+zenkit	Zenkit	no	-	Multi-view Kanban boards, relational tables, Gantt charts, mind maps and mobile apps	
 zoho-projects	Zoho Projects	part	openproject	Native Zoho CRM/Books billing sync, blueprints and client portal polish	Gantt charts, task dependencies, milestones and time tracking

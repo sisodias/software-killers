@@ -11,6 +11,7 @@ bolt-payments	Bolt Payments	no	-	Cross-merchant 1-click shopper login network an
 braintree	Braintree	no	-	Card acquiring, bank settlement, PayPal and Venmo processing, and PCI vault	
 checkout-com	Checkout.com	no	-	Direct card scheme acquiring, global bank settlement, and fraud underwriting	
 citruspay	CitrusPay	no	-	Indian card/netbanking acquiring, consumer wallet and regulated INR settlement	
+coinbase	Coinbase	no	-	Regulated fiat on-ramps, multi-asset trading, custody and mobile app	
 coinbase-commerce	Coinbase Commerce	yes	btcpay-server	Automatic USD fiat conversion, turnkey USDC support, and Coinbase custody	Self-hosted crypto checkout, invoices, and direct wallet settlement
 conekta	Conekta	no	-	Mexican card acquiring, OXXO cash vouchers and SPEI bank settlement	
 dividebuy	DivideBuy	no	-	UK consumer POS credit lending, affordability checks and guaranteed merchant settlement	
@@ -19,6 +20,7 @@ epos-now-eposnowhq	Epos Now	no	-	Retail/hospitality POS hardware, in-store card 
 fragment	Fragment	no	-	Managed ledger API hosting and workflow automation beyond raw ledgering	
 gocardless	GoCardless	no	-	Regulated bank Direct Debit rails across Bacs, SEPA, and ACH	
 heartland-payment-systems	Heartland Payment Systems	no	-	US merchant acquiring, physical card terminals, payroll and bank settlement	
+huobi	huobi	no	-	Deep centralized liquidity, altcoin spot/futures order books and instant trade matching	
 iamport	Iamport	no	-	Native South Korean PG connectors, KakaoPay/NaverPay support and local certification	
 instamojo	Instamojo	no	-	Regulated Indian UPI/card acquiring, instant settlement and SMB store pages	
 iyzico	iyzico	no	-	Turkish bank card acquiring, installment rails, escrow protection and TRY settlement	

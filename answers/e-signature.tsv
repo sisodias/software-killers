@@ -6,7 +6,6 @@ dropbox-sign	Dropbox Sign	yes	documenso	Native Dropbox/Google Drive sync, SMS ve
 dropbox-sign-hellosign	Dropbox Sign	yes	documenso	Native Dropbox/Salesforce integrations, SMS 2FA signing and zero-ops cloud hosting	Document e-signatures, reusable templates, signing links, audit trails and API
 eversign	Eversign	yes	documenso	Managed cloud hosting, SMS two-factor signer verification and turnkey cloud-drive sync	PDF signing, templates, routing, audit trails and API
 getaccept	GetAccept	part	documenso	Digital Sales Rooms, video intros, live viewer analytics, CPQ quotes and CRM sync	Sending final contracts and collecting legally binding customer e-signatures
-pdffiller	pdfFiller	part	documenso	Full online PDF text editing, prebuilt legal/tax form library and cloud fax/mail	Fillable document templates, signature fields and online e-signing
 signnow	SignNow	yes	documenso	Offline iOS/Android kiosk signing app, payment collection fields and managed cloud	PDF e-signatures, templates, bulk signing links and API
 signrequest	SignRequest	yes	documenso	Zero-ops cloud hosting, Google Docs add-on and built-in SMS signer codes	Fast PDF signing, multi-party routing, templates and API
 signwell	SignWell	yes	documenso	Managed cloud hosting, HubSpot/Salesforce connectors and turnkey email deliverability	PDF signing, templates, signing links, audits and API

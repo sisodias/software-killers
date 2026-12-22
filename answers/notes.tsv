@@ -16,8 +16,6 @@ obsidian	Obsidian	part	logseq	Long-form Markdown editing, 1500+ Obsidian plugins
 obsidian-sync	Obsidian Sync	part	syncthing	Official iPhone sync and version history	The same vault on your computers and Android phone
 reflect	Reflect	part	logseq	Google Calendar meeting sync, Whisper voice notes and turnkey E2E sync	Daily journals, outliner blocks, bidirectional backlinks and graph
 roam-research	Roam Research	yes	logseq	Instant hosted web sync, live multiplayer graphs and Roam Depot extensions	Daily notes, block backlinks, queries and networked outliner
-sticky-notes	Sticky Notes	part	joplin	Floating colored Windows desktop stickies and native OneNote account sync	Quick personal notes synced across desktop and mobile
 tana	Tana	part	logseq	Supertag typed fields, live database views, AI voice memos and cloud sync	Outliner blocks, daily notes, properties and bidirectional links
-typora	Typora	yes	zettlr	Typora seamless live WYSIWYG polish and theme gallery	Direct local Markdown editing, live preview and export
 ulysses	Ulysses	part	zettlr	Native iOS-iPadOS apps, iCloud sync, direct WordPress publishing and Apple typography polish	Distraction-free Markdown writing, projects and Pandoc PDF-ePub exports
 workflowy	Workflowy	part	logseq	Instant cloud sync, fast mobile app and shared collaborative bullets	Infinite nested bullet outlining, zooming, tags and backlinks

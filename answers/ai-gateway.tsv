@@ -1,14 +1,9 @@
 id	product	answer	replacement	you lose	you keep
-1min-ai	1min.AI	no	-	Bundled hosted LLM/image/video model credits and consumer web app without API keys	
-aikido-security	Aikido Security	no	-	Unified SAST, SCA, secrets scanning, container security, DAST and cloud posture checks	
 cloudflare-ai-gateway	Cloudflare AI Gateway	yes	litellm	Zero-ops global Cloudflare edge hosting and Workers AI integration	Multi-provider LLM proxying, caching, fallbacks and rate limits
-codeant-ai	CodeAnt AI	part	kodus	Built-in SAST/SCA/cloud security scanning, hosted AI models and code-health metrics	Automated AI pull-request code reviews and custom rules
 concentrate	Concentrate	no	-	Unidentified product gateway features and managed service	
 conifer-conifer-build	Conifer	no	-	Unidentified AI operations decisioning and managed hosting	
-coverd-arcade	Coverd Arcade	no	-	Mobile arcade games and consumer rewards platform	
 eden-ai	Eden AI	part	litellm	Single prepaid wallet and non-LLM OCR, vision and document-parsing APIs	Unified multi-provider LLM routing, keys and usage tracking
 kong-ai-gateway	Kong AI Gateway	part	litellm	Enterprise REST/gRPC API gateway, Konnect control plane and Kong SLA	Multi-LLM routing, virtual keys, rate limits and tracking
-marklogic	MarkLogic	no	-	Enterprise ACID XML/JSON/RDF database, bitemporal queries and government-grade security	
 martian	Martian	part	litellm	ML-trained per-prompt quality router and consolidated multi-provider billing	Unified OpenAI-compatible proxy, fallback routing and budget controls
 mintive	Mintive	no	-	Unidentified product gateway capabilities and managed service	
 msty-nexus	Msty Nexus	part	litellm	Msty desktop app integration and turnkey local-plus-cloud UI	Self-hosted LLM proxy, provider routing and usage limits

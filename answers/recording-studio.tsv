@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-audiorelay	AudioRelay	part	phone-input	iOS support, ultra-low-latency multi-room audio sync, and polished AudioRelay drivers	Android phone as wireless/USB PC mic, speaker
 droidcam	DroidCam	part	owlmic	iOS iPhone app, macOS support, and DroidCam's polished OBS virtual-camera plugin	Android phone as 1080p WiFi/USB PC webcam
 elgato-stream-deck	Elgato Stream Deck	part	bundeck	Physical tactile LCD key hardware and Elgato's official plugin marketplace	Software macro pad triggers via phone/tablet browser
 kumu	Kumu	no	-	Live social audience network, mobile discovery feed and virtual-gift monetization	

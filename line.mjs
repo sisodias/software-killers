@@ -25,3 +25,17 @@ export function wrong(r) {
   if ([lose, keep].some((x) => x.length > 160 || x !== clean(x, 999))) return 'has text that is too long or has markup in it';
   return '';
 }
+
+// The other file people fill: software the site does not have yet (missing.tsv).
+export const NEW = ['name', 'address', 'kind', 'what it does', 'stands in for'].join('\t');
+export function odd(r) {
+  if (r.length !== 5) return `has ${r.length} columns, not 5`;
+  const [name, address, kind, does, instead] = r;
+  if (!name || name.length > 80) return 'needs a name of at most 80 letters';
+  if (!/^https?:\/\/([\w-]+\.)+[a-z][\w-]+([/?#]\S*)?$/i.test(address) || address.length > 200) return 'needs its own web address, starting with https://';
+  if (!['open', 'paid'].includes(kind)) return `says "${kind}": use open or paid`;
+  if (does.length < 8 || does.length > 160) return 'needs a line about what it does';
+  if (kind === 'paid' && instead) return 'is paid, so it cannot stand in for something here';
+  if ([name, does, instead].some((x) => x !== clean(x, 999) || x.length > 160)) return 'has text that is too long or has markup in it';
+  return '';
+}

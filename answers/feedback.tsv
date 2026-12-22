@@ -11,10 +11,13 @@ frill	Frill	part	fider	Embeddable announcement widget, public roadmap board, and
 jules	Jules	no	-	Bundled Google Gemini models and managed cloud VM sandboxes	
 mopinion	Mopinion	part	formbricks	Enterprise text sentiment analytics, visual screenshot capture and managed compliance	In-app and web NPS, CSAT surveys and targeting
 nolt	Nolt	yes	fider	Managed hosting, built-in roadmap columns, and native Jira or Trello sync	Feature request board, user voting, comments, and SSO
+prodpad	ProdPad	no	-	Now-Next-Later product roadmaps, idea backlogs and Jira/DevOps syncing	
 productboard	Productboard	no	-	Insight triage inbox, prioritization matrices, executive roadmaps, and Jira sync	
 productlane	Productlane	no	-	Deep Linear issue sync, call transcript highlighting, and support inbox triage	
 sleekplan	Sleekplan	part	fider	Embeddable in-app feedback widget, built-in changelog, roadmap views and satisfaction surveys	Public feature voting boards, comments and status updates
+trmnl	TRMNL	part	tesserae	Turnkey TRMNL e-ink hardware device and hosted plugin marketplace	Self-hosted browser-composed dashboards rendered for e-ink screens
 unwrap	Unwrap	no	-	Interactive iPhone Swift lessons, quizzes, and coding challenges	
+upvoty	Upvoty	part	fider	Built-in changelog widget, visual roadmap board, and native Intercom or Jira sync	Public feature voting boards, user comments, status tracking
 userback	Userback	no	-	Annotated screenshot widget, session replay, video capture, and browser console logs	
 userjot	UserJot	part	fider	Built-in public roadmap view, changelog page, and managed hosting	Public feedback board, user voting, and status tags
 uservoice	UserVoice	part	fider	Salesforce account revenue weighting, internal CS capture, and enterprise analytics	Public customer idea forum, voting, and status updates

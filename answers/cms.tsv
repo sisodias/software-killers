@@ -13,11 +13,10 @@ contentful	Contentful	yes	strapi	Managed global CDN, SaaS environment branching,
 contentstack	Contentstack	part	strapi	Managed global edge CDN, Launch hosting, visual automations, and enterprise SLAs	Headless content modeling, APIs, localization, and editorial roles
 cosmic	Cosmic	yes	strapi	Managed CDN hosting, built-in AI copy tools and zero-ops scaling	Headless content models, media library and REST/GraphQL APIs
 crownpeak	CrownPeak	part	drupal	Automated DQM accessibility/privacy scanning, managed SaaS hosting and enterprise SLA	Enterprise multisite content management, workflows and headless APIs
-crystal-crystalknows	Crystal	no	-	LinkedIn DISC personality profiles and sales email coaching	
 datocms	DatoCMS	yes	strapi	Managed global GraphQL CDN and bundled Imgix or Mux media pipeline	Headless CMS schemas, editorial UI, GraphQL, and localization
+dotcms	DotCMS	part	drupal	Java/Spring headless runtime, enterprise visual edit mode and vendor SLA	Enterprise multi-site CMS, roles, APIs and content workflows
 dropinblog	DropInBlog	part	ghost	Zero-hosting script-tag embed inside Shopify/Webflow and built-in SEO grader	Blog authoring, categories, SEO metadata and article publishing
 elcom	Elcom	part	umbraco	Built-in intranet staff directory, LMS training modules and Australian vendor support	ASP.NET website pages, forms, permissions and editorial workflows
-gumlet	Gumlet	no	-	Video transcoding, DRM piracy protection, adaptive streaming player and global CDN	
 hubspot-cms-hub	HubSpot CMS Hub	part	wordpress	Native HubSpot CRM smart content, built-in attribution and managed hosting	Marketing pages, blog publishing, SEO and visual page building
 hygraph	Hygraph	yes	strapi	Remote API content federation and managed global GraphQL edge cache	Headless content models, GraphQL API, and editorial UI
 ibexa-dxp	Ibexa DXP	part	drupal	Built-in B2B commerce suite, customer data platform and commercial Symfony SLA	Enterprise PHP/Symfony content modeling, multisite and editorial workflows
@@ -30,7 +29,6 @@ microcms	microCMS	yes	strapi	Managed global CDN hosting, Japanese-first UI and z
 milestone-cms	Milestone CMS	part	wordpress	Automated multi-location schema engine, local-listing sync and managed hospitality hosting	Website content editing, landing pages and basic SEO controls
 moguta-cms	Moguta.CMS	part	wordpress	Built-in Russian shipping/1C sync and native e-commerce without extra plugins	Self-hosted PHP storefront management, product pages and templates
 mura-cms	Mura CMS	part	drupal	ColdFusion/Lucee module compatibility, built-in audience personalization and vendor support	Enterprise website management, structured content and API delivery
-nicepage	Nicepage	part	wordpress	Offline desktop drag-and-drop designer and multi-CMS HTML/Joomla theme export	Visual web page layouts, templates and website publishing
 omni-cms	Omni CMS	part	drupal	Built-in WCAG accessibility checker, campus calendar/catalog modules and higher-ed support	Multi-department university web pages, permissions and publishing workflows
 onpublix	onpublix	part	wordpress	Commercial vendor templates, managed hosting and specialized German business modules	Website pages, templates, navigation and editorial publishing
 optimizely-cms	Optimizely CMS	part	drupal	Native A/B experimentation engine, managed DXP cloud, and .NET editor	Enterprise multi-site CMS, workflows, and permissions
@@ -49,6 +47,7 @@ siteglide	Siteglide	part	drupal	Hosted PlatformOS infrastructure, agency billing
 sitevision-cms	Sitevision CMS	part	drupal	Turnkey Nordic municipal modules, BankID integrations, cloud intranet and vendor SLA	Multisite web publishing, role permissions and editorial governance
 storyblok	Storyblok	part	strapi	Live click-to-edit visual preview, managed CDN, and visual block composer	Headless component schemas, APIs, and multi-language content
 telegraph-telegra-ph	Telegraph	yes	nonograph	Free public telegra.ph hosting and native Telegram Instant View cards	Minimalist anonymous web article publishing without accounts
+tilda-tilda-cc	Tilda	no	-	Live website publishing, managed hosting, pre-built blocks, forms and online store	
 typepad	Typepad	yes	wordpress	Zero-setup managed hosting and legacy Typepad theme templates	Blogging, comments, categories, and Typepad post imports
 umi-cms	UMI.CMS	yes	wordpress	Russian 1C accounting sync, native local payment modules and UMI templates	Website pages, visual editing, forms and content management
 wordpress-vip	WordPress VIP	part	wordpress	Managed enterprise cloud, security code audits, Parse.ly analytics, and SLAs	WordPress core CMS, Gutenberg editor, themes, and plugins

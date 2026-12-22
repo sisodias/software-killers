@@ -1,16 +1,16 @@
 id	product	answer	replacement	you lose	you keep
 acquia-cloud-site-factory	Acquia Cloud Site Factory	no	-	Managed multi-site Drupal fleet governance, centralized codebase rollouts and enterprise SLA	
 aws-elastic-beanstalk	AWS Elastic Beanstalk	part	coolify	AWS EC2 Auto Scaling, managed ALB integration, and CloudWatch ops	Web app deployments, environment configs, and rollback management
+blesta	Blesta	part	fossbilling	Mature registrar and gateway module ecosystem, support desk, and commercial support	Hosting billing, client portal, cPanel and Plesk provisioning
 cloudflare-pages	Cloudflare Pages	part	coolify	300-city global edge CDN, unlimited bandwidth, and edge Functions	Git-triggered static builds, PR previews, and custom domains
 cloudflare-workers	Cloudflare Workers	no	-	300-city global edge network, V8 isolates, and Durable Objects	
+cloudron	Cloudron	part	casaos	Built-in mail server, managed app updates, and automated server backups	Web dashboard and one-click Docker app hosting
 cpanel	cPanel	part	hestiacp	WHM reseller billing ecosystem, CloudLinux isolation, Softaculous installer and familiar cPanel UI	Linux web server, DNS, SSL, database and mail
 developer-guide	Developer Guide	no	-	Not a hosting product, only generic developer documentation	
 digitalocean-app-platform	DigitalOcean App Platform	yes	coolify	Zero-ops Droplet maintenance, built-in CDN, and managed autoscaling	Git-push web apps, background workers, and static hosting
 fly-io	Fly.io	part	coolify	Global 35-region anycast routing, Firecracker microVMs, and instant auto-stop	Docker container deploys, custom domains, and managed databases
-github-pages	GitHub Pages	yes	coolify	Free GitHub-hosted bandwidth and global Fastly edge CDN	Git-triggered static site builds and custom HTTPS domains
 google-app-engine	Google App Engine	part	coolify	Serverless scale-to-zero autoscaling, GCP IAM integration, and zero server ops	Web app deployments, SSL routing, and version rollbacks
-heroku	Heroku	yes	coolify	Managed server maintenance, Heroku add-on marketplace, and instant dyno scaling	Git-push deploys, Nixpacks builds, databases, and review apps
-infomaniak	Infomaniak	no	-	Swiss physical datacenter servers, managed VPS/OpenStack hardware, domains and Swiss email	
+heroku	Heroku	part	coolify	Managed server maintenance, Heroku add-on marketplace, and instant dyno scaling	Git-push deploys, Nixpacks builds, databases, and review apps
 koyeb	Koyeb	part	coolify	Serverless scale-to-zero, on-demand GPUs, and global edge mesh	Git and Docker container deploys with automatic SSL
 laravel-forge	Laravel Forge	yes	coolify	Native bare-metal Nginx-PHP-FPM Laravel presets, zero-ops SaaS and one-click cloud droplet provisioning	Automated VPS Git deploys, SSL, databases and envs
 netlify	Netlify	part	coolify	Global edge CDN, Netlify Forms, edge functions, and zero-ops scaling	Git-triggered site builds, PR previews, and custom SSL

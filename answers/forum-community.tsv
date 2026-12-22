@@ -6,9 +6,11 @@ disqus	Disqus	yes	remark42	Managed SaaS hosting, global Disqus user accounts and
 facebook-groups	Facebook Groups	no	-	Facebook's existing social graph, built-in user accounts and feed reach	
 geneva	Geneva	no	-	Mobile-first club chat app, live audio/video rooms and RSVP events	
 hacker-news	Hacker News	no	-	The Hacker News tech audience, YC network and daily discussions	
+insided	inSided	no	-	Hosted customer community forum, product ideation voting and CRM-linked knowledge base	
 invision-community	Invision Community	part	discourse	Built-in Commerce store, Downloads manager, photo Gallery and Pages CMS	Scalable forums, member groups, clubs, moderation and SSO
 kajabi-communities	Kajabi Communities	part	discourse	Native Kajabi course, checkout and email-funnel integration plus live rooms	Member discussion spaces, group chat and private communities
 khoros	Khoros	part	discourse	Khoros social-media care suite, native enterprise CRM escalation and managed SLA	Brand support forums, trust levels, Q&A and SSO
+memberstack	Memberstack	no	-	Drop-in Webflow auth modals, no-code page gating and Webflow CMS sync	
 mighty-networks	Mighty Networks	part	discourse	Paid membership billing, online courses, live events and branded mobile apps	Private community forums, member groups, messaging and moderation
 peerboard	PeerBoard	part	discourse	Zero-hosting WordPress/Shopify inline embed and managed cloud SaaS setup	Community forum topics, member profiles, notifications and moderation
 reddit	Reddit	no	-	Reddit's massive existing audience, niche subreddits and network reach	

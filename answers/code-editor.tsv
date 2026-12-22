@@ -19,7 +19,6 @@ gosling-emacs	Gosling Emacs	yes	emacs	Legacy Mocklisp extension dialect from 198
 hiew	Hiew	no	-	Inline x86/x64/ARM binary disassembler, executable opcode patching and PE/ELF headers	
 intellij-idea-ultimate	IntelliJ IDEA Ultimate	part	intellij-community	Spring and Jakarta EE tools, database client, profiler and web support	Java and Kotlin editing, refactoring, Gradle and debugging
 jetbrains	JetBrains	part	vs-code	Deep language refactorings, profilers, database IDE and TeamCity CI	Multi-language code editing, extensions and debugging
-kiro	kiro	part	vs-code	Spec-driven agent workflows, hooks and bundled hosted AI models	VS Code editor, extensions and terminal workflows
 microsoft-dev-box	Microsoft Dev Box	part	coder	Managed Windows 365 cloud desktops, Intune compliance and Azure billing	Self-hosted cloud dev environments defined as code
 microsoft-expression-web	Microsoft Expression Web	part	vs-code	Visual WYSIWYG split-view HTML/CSS page designer and ASP.NET visual controls	HTML, CSS, JS and ASP.NET editing with preview
 microsoft-notepad	Microsoft Notepad	yes	notepad-plus-plus	Built-in Windows default pairing and Copilot rewrite button	Fast Windows plain-text editing, tabs and autosave
@@ -29,6 +28,7 @@ openshift-dev-spaces	OpenShift Dev Spaces	yes	eclipse-che	Native OpenShift conso
 phpstorm	PhpStorm	part	vs-code	Deep PHP refactoring, framework intelligence and built-in database tools	PHP editing, syntax checking, Git and Xdebug
 pycharm-professional	PyCharm Professional	part	intellij-community	Django and FastAPI tooling, Jupyter notebooks, remote interpreters and database tools	Python editing, refactoring, virtualenv support and debugging
 reindeer	Reindeer	part	dbeaver	Built-in database browser, schema-aware SQL generation and AI fixing	Browsing and querying any database
+replit	Replit	part	dyad	Instant browser IDE, multiplayer editing, one-click cloud deploys, and hosted AI agent	AI full-stack app generation, live preview, local editing
 rider	Rider	part	vs-code	ReSharper refactoring, built-in profilers, Unity tooling and DB client	C# editing, debugging, terminal and Git workflows
 rj-texted	RJ TextEd	yes	notepad-plus-plus	Built-in CSS/HTML preview, SFTP client and dual-pane file explorer	Fast native Windows code editing, highlighting and regex
 rubymine	RubyMine	part	vs-code	Deep Rails-aware refactorings, integrated database explorer and turnkey RSpec UI	Ruby/Rails editing, Ruby LSP navigation, Git and terminal
@@ -37,6 +37,7 @@ sublime-text	Sublime Text	yes	zed	Package Control Python plugins and decades of 
 ted-notepad	TED Notepad	yes	notepad-plus-plus	Tiny single-kilobyte footprint and quirky built-in text-sorting menu shortcuts	Fast portable Windows text editing, macros and regex
 trae	Trae	part	vs-code	Bundled hosted AI models, agent mode and tab autocomplete	VS Code editor, extensions, terminal and Git
 turbo-c-plus-plus	Turbo C++	part	vs-code	Bundled 16-bit MS-DOS Borland compiler and legacy graphics.h/conio.h headers	C++ code editing, modern compilers and interactive debugging
+typora	Typora	yes	zettlr	Typora seamless live WYSIWYG polish and theme gallery	Direct local Markdown editing, live preview and export
 ultraedit	UltraEdit	part	notepad-plus-plus	macOS and Linux support, multi-gigabyte files and built-in SFTP	Windows text editing, regex search and column mode
 visual-studio	Visual Studio	part	vs-code	MSVC toolchain, WinForms and WPF designers, profilers and .NET Framework	Modern .NET and web code editing and Git
 webstorm	WebStorm	yes	vs-code	Out-of-the-box refactoring, local history and built-in database tools	JavaScript, TypeScript, debugging, linting and Git workflows

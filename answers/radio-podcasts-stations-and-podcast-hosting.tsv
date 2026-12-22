@@ -1,9 +1,11 @@
 id	product	answer	replacement	you lose	you keep
+apple-podcasts	Apple Podcasts	part	audiobookshelf	Apple Podcasts paid creator channels, curated discovery and native iOS sync	Podcast subscriptions, episode downloads and playback progress
 buzzsprout	Buzzsprout	yes	castopod	Managed global CDN, Magic Mastering audio processing, AI notes and ad marketplace	Podcast RSS hosting, embedded players, chapters and analytics
 captivate	Captivate	yes	castopod	Dynamic AMIE audio-ad swapping, private member feeds, guest booking and CDN	Multi-show podcast hosting, Podcasting 2.0 tags and analytics
 libsyn	Libsyn	yes	castopod	IAB-certified third-party stats, AdvertiseCast ad marketplace and managed CDN bandwidth	Podcast RSS hosting, scheduling, embedded players and stats
 radio-co	Radio.co	yes	azuracast	Managed streaming bandwidth, white-label iOS/Android station apps and zero-ops hosting	Web radio AutoDJ, live DJ handover and stats
 rcs-zetta	RCS Zetta	part	rivendell	GSelector scheduling sync, commercial ad-traffic billing, enterprise AoIP and vendor SLA	Broadcast radio automation, cart walls, GPIO and playout
+rss-com	RSS.com	no	-	Podcast audio hosting, Apple/Spotify directory distribution, IAB analytics and dynamic ad insertion	
 sam-broadcaster	SAM Broadcaster	yes	azuracast	Windows desktop sound-card DSP processing and legacy SAM PAL scripting	Web radio AutoDJ playlists, clocks and live DJs
 shoutcast	SHOUTcast	yes	azuracast	Listing in the commercial SHOUTcast public station directory and Radionomy ad monetization	Self-hosted live internet radio, AutoDJ playlists and stats
 simplecast	Simplecast	part	castopod	IAB-certified audited analytics, programmatic dynamic ad insertion and enterprise global CDN	Self-hosted podcast RSS feeds, multi-show management and analytics

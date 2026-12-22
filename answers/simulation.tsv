@@ -4,12 +4,17 @@ ansys	Ansys	part	elmer-fem	Ansys Workbench CAD GUI, HFSS/Fluent suite, nonlinear
 anylogic	AnyLogic	part	jaamsim	Agent-based modeling, system dynamics, GIS maps and pedestrian/rail libraries	3D discrete-event process, queue and resource simulation modeling
 arena	Arena	yes	jaamsim	OptQuest automated parameter optimization, legacy SIMAN models and Rockwell support	GUI discrete-event simulation, queues, resources and 3D animation
 comsol	COMSOL	part	elmer-fem	Unified COMSOL GUI, CAD LiveLink, automatic equation coupling and App Builder	Multiphysics FEA across structural, thermal, EM and acoustics
+easyeda	EasyEDA	yes	kicad	Browser-native editing and built-in one-click LCSC parts and JLCPCB assembly	Schematic capture, multi-layer PCB routing and Gerber/BOM exports
 fluka	FLUKA	no	-	Particle transport Monte Carlo physics models and nuclear interaction cross-sections	
+igor-pro	IGOR Pro	part	labplot	Electrophysiology/spectroscopy waveform tools, IGOR scripting language and .pxp lab templates	Scientific plotting, curve fitting, FFT analysis and statistics
 labview	LabVIEW	no	-	Graphical G programming, NI DAQ/PXI/FPGA hardware drivers and real-time test benches	
 maple	Maple	yes	sagemath	Polished interactive Maple worksheet UI, MapleSim and niche symbolic solvers	Symbolic calculus, algebra, differential equations, plotting and notebooks
 maplesim	MapleSim	part	openmodelica	Maple symbolic equation simplification, proprietary component libraries and vendor support	Multi-domain Modelica physical modeling and system simulation
 mathcad	Mathcad	part	sagemath	WYSIWYG printable engineering calculation sheets and automatic physical-unit tracking	Symbolic algebra, equation solving, plotting and math notebooks
 mathematica	Mathematica	part	sagemath	Wolfram curated knowledgebase, Manipulate UI widgets and top symbolic integral coverage	Symbolic algebra, calculus, numerical computing and math notebooks
 matlab	MATLAB	part	gnu-octave	Simulink, specialized domain Toolboxes, Live Scripts, App Designer and JIT speed	MATLAB-compatible matrix scripting, linear algebra and scientific plotting
+ni-multisim	NI Multisim	part	kicad	Interactive virtual LabVIEW bench instruments, live breadboard view and NI hardware sync	Electronic schematics, ngspice circuit simulation and PCB layout
+pspice	PSpice	no	-	Analog SPICE simulation engine, vendor component libraries and OrCAD PCB integration	
 simulink	Simulink	part	scilab	Simscape/automotive blocksets, Stateflow, HIL hardware and certified C code generation	Block-diagram modeling and dynamic control simulation via Xcos
+smath-studio	SMath Studio	part	sagemath	Mathcad-style 2D WYSIWYG paper worksheets and native SM/Mathcad file compatibility	Symbolic and numeric math calculations, units, matrices and plotting
 star-ccm-plus	STAR-CCM+	part	openfoam	Integrated GUI, automated CAD-to-polyhedral meshing, coupled physics and vendor support	Finite-volume CFD solvers, turbulence models and parallel runs

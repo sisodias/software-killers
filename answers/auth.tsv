@@ -2,6 +2,7 @@ id	product	answer	replacement	you lose	you keep
 auth0	Auth0	yes	keycloak	Managed cloud uptime, JavaScript Actions marketplace, and bot Attack Protection	Login pages, OIDC/SAML SSO, MFA, organizations
 aws-cognito	AWS Cognito	part	keycloak	Native AWS IAM credential brokering, serverless scaling, and Amplify sync	User pools, OIDC/SAML login, MFA, social auth
 azure-ad	Azure AD	part	keycloak	Native Azure RBAC, Office 365 licensing, and Windows domain join	Enterprise SSO federation, directory sync, and multi-factor auth
+castle	Castle	part	tirreno	Cross-customer threat consortium, advanced JS device fingerprinting, and managed bot scoring	Self-hosted login velocity rules, IP checks, anomaly tracking
 descope	Descope	part	keycloak	Drag-and-drop visual auth flow builder, managed cloud, and fraud connectors	User authentication, passkeys, SSO federation, and MFA flows
 duo	Duo	part	privacyidea	Endpoint device health checks, Duo Mobile push app, and managed cloud	Enterprise MFA tokens, RADIUS/SAML auth, policies
 duo-mobile	Duo Mobile	part	ente-auth	Proprietary Cisco Duo Push approvals required by corporate IT	Standard TOTP six-digit 2FA codes and encrypted backup

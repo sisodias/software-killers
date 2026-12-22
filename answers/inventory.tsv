@@ -8,7 +8,6 @@ katana-katanamrp	Katana	part	erpnext	Visual drag-and-drop production scheduling 
 korber	Körber	no	-	Tier-1 automated warehouse execution, voice picking, robotics control and labor tools	
 linnworks	Linnworks	part	erpnext	Bulk Amazon, eBay and Walmart listing sync and automated courier labels	Central stock tracking, order management and warehousing
 manhattan-associates	Manhattan Associates	no	-	High-throughput distribution center WMS, robotics orchestration, slotting and labor management	
-shipsy	Shipsy	part	fleetbase	Pre-integrated global shipping carriers, freight rate procurement and turnkey SaaS	Self-hosted last-mile delivery dispatch and fleet tracking
 skubana	Skubana	part	erpnext	Automated FBA and 3PL order splitting, rate shopping and marketplace sync	Centralized inventory counts, purchase orders and fulfillment tracking
 sortly	Sortly	part	homebox	Native mobile barcode scanner app, team permissions, low-stock alerts and POs	Photo-based item inventory with QR labels and locations
 unleashed	Unleashed	part	erpnext	Plug-and-play Xero and QuickBooks sync and zero-ops SaaS onboarding	Batch-serial tracking, BOM assembly and margin reports

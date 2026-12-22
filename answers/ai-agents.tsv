@@ -10,11 +10,9 @@ blaxel	Blaxel	no	-	Managed global microVM sandboxes and serverless agent hosting
 claude-duet	Claude Duet	no	-	Hosted Claude models and Anthropic desktop app integration	
 claude-managed-agents	Claude Managed Agents	no	-	Hosted Claude models, managed sandboxes and Anthropic runtime	
 claude-tag	Claude Tag	no	-	Hosted Claude models and managed Anthropic features	
-clearbit	Clearbit	no	-	Proprietary B2B company and contact enrichment dataset	
 copilot-studio	Copilot Studio	no	-	Teams publishing, SharePoint permissions, Entra SSO and Power Platform connectors	
 crewai-enterprise	CrewAI Enterprise	part	crewai	Managed cloud hosting, visual builder, tracing and team RBAC	Multi-agent Python orchestration and crew workflows
 customgpt-ai	CustomGPT.ai	part	dify	Bundled hosted LLM tokens, managed cloud hosting and turnkey citation guardrails	Visual RAG ingestion, custom chatbots and web widget
-decodo	Decodo	no	-	Global residential/mobile proxy IP pool and managed anti-bot web scraping API	
 diligent-godiligent-ai	Diligent	no	-	Pre-built fintech KYB/AML compliance workflows, regulatory data feeds and audit logs	
 explee	Explee	no	-	B2B buyer database, outreach sequencing and reply tracking	
 fulcrum-fulcrumresearch-ai	Fulcrum	no	-	Automated failure-mode debugging, trace root-cause analysis and evaluation for AI systems	
@@ -22,7 +20,6 @@ gemini-spark	Gemini Spark	no	-	Hosted Gemini models and Google platform integrat
 google-cloud-agent-runtime	Google Cloud Agent Runtime	no	-	Managed GCP scaling, IAM security, VPC isolation and Vertex models	
 google-play	Google Play	no	-	Android app marketplace, global audience and billing rails	
 grok-bot	Grok Bot	no	-	Hosted AI models and turnkey third-party app connectors	
-higgsfield	Higgsfield	no	-	Hosted GPU video models and large-scale model training	
 hyperbrowser	Hyperbrowser	no	-	Scalable managed headless browser fleet, stealth proxies and cloud CAPTCHA infrastructure	
 instinct	Instinct	no	-	Brokerage execution, live market feeds and trading signals	
 langgraph-platform	LangGraph Platform	part	langgraph	Managed deployment, hosted API server, queues and Studio UI	Stateful agent graphs, checkpoints and tool flows

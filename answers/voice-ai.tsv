@@ -6,6 +6,7 @@ bland-ai	Bland AI	part	pipecat	Managed PSTN telephony, high-concurrency call inf
 cartesia	Cartesia	part	chatterbox	Ultra-low-latency streaming Sonic API, managed scaling and multilingual voices	Self-hosted expressive text-to-speech and voice cloning
 deepgram	Deepgram	part	whisperx	Sub-300ms real-time streaming WebSocket API, managed GPUs and custom Nova models	Self-hosted batch audio transcription and speaker diarization
 elevenlabs	ElevenLabs	part	chatterbox	Managed global API, 30+ languages, video dubbing, SFX and studio editor	Self-hosted expressive English TTS and voice cloning
+google-assistant	Google Assistant	no	-	Google Search knowledge Q&A, phone integration, music services and speakers	
 google-text-to-speech	Google Text-to-Speech	part	chatterbox	Managed serverless scaling, 50+ languages, SSML controls and zero GPU ops	Self-hosted neural English text-to-speech generation
 murf	Murf	no	-	Web voiceover studio, licensed voice actors, video timing sync and team review	
 murf-ai	Murf AI	part	voice-pro	120+ licensed studio voices, browser video-sync editor, team review and cloud rendering	AI text-to-speech voiceover generation and audio file export
@@ -14,7 +15,6 @@ readaloud	ReadAloud	part	voice-pro	Zero-install browser extension, cloud process
 resemble-ai	Resemble AI	part	chatterbox	Hosted low-latency API, deepfake watermarking, localization and enterprise compliance	Self-hosted neural voice cloning and expressive speech synthesis
 retell	Retell	part	pipecat	Hosted voice orchestration dashboard, telephony billing, call analytics and turn-taking tuning	Programmable real-time AI voice agent pipeline
 retell-ai	Retell AI	part	pipecat	Contact center analytics dashboard, SIP routing, compliance and hosted model billing	Self-hosted real-time voice agent orchestration in Python
-rosie	Rosie	no	-	Turnkey non-technical setup, bundled phone number and managed AI call minutes	
 seven-seven	seven	no	-	Global telecom SMS carrier delivery, PSTN voice-call routing and HLR number lookups	
 siri	Siri	no	-	Native iPhone, CarPlay, Watch and AirPods wake-word and OS control	
 speechify	Speechify	no	-	iOS, Android and Chrome reader apps, PDF OCR and word highlighting	

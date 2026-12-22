@@ -4,8 +4,8 @@ exitintel	ExitIntel	no	-	Done-for-you CRO agency optimization and managed exit-i
 inspectlet	Inspectlet	yes	posthog	Dedicated form-field hesitation metrics and zero-infrastructure hosted setup	Session replay, scroll heatmaps, funnels, A/B experiments
 justuno	Justuno	no	-	Drag-and-drop exit-intent popups, coupon overlays, email capture and Shopify/Klaviyo sync	
 kissmetrics	Kissmetrics	yes	posthog	Managed SaaS hosting, turnkey e-commerce revenue presets and dedicated support	User-level event tracking, funnels, cohorts and retention analytics
-livesession	LiveSession	yes	posthog	Zero-ops managed SaaS hosting and LiveSession's lightweight session-only workspace	Session replays, click/scroll heatmaps, rage-click filters and funnels
 lucky-orange	Lucky Orange	yes	posthog	Built-in live visitor chat, form field drop-off reports, and zero-ops setup	Session recordings, click heatmaps, conversion funnels, visitor surveys
 nextsale	Nextsale	no	-	Live purchase social-proof popups, urgency countdown timers and store promo bars	
+picreel	Picreel	no	-	Exit-intent popups, lead capture overlays and A/B trigger rules	
 salesfire	SalesFire	no	-	E-commerce conversion overlays, AI product recommendations, visual search and cart recovery	
 salesforce-interaction-studio	Salesforce Interaction Studio	no	-	Real-time 1-to-1 next-best-offer personalization and Salesforce Marketing Cloud orchestration	

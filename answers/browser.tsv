@@ -10,6 +10,7 @@ comet	Comet	part	browseros	Bundled Perplexity Pro search/AI models and polished 
 comet-browser	Comet Browser	part	browseros	Bundled Perplexity Pro models, real-time citation search and polished browser UX	Chromium browsing with built-in AI web automation agents
 dia-browser	Dia Browser	part	browseros	Bundled hosted AI models, polished tab-chat UX and personalized writing skills	Chromium browsing with AI assistant over open tabs
 dia-diabrowser	Dia	part	browseros	Bundled hosted AI models, personalized AI skills and Browser Company polish	Chromium browsing with AI agent and tab context
+dolphin-anty	Dolphin Anty	no	-	Spoofed browser fingerprint profiles, team cloud profile sync and proxy management	
 epic-epicbrowser	Epic	yes	brave	Built-in free encrypted proxy toggle without buying a separate VPN	Private Chromium browsing, ad blocking and tracker shields
 foxytunes	FoxyTunes	no	-	Browser toolbar controls linked to external desktop media players	
 google-chrome	Google Chrome	yes	brave	Seamless Google Account profile sync, Google Password Manager and Cast polish	Identical Chromium rendering, Chrome extensions and fast browsing
@@ -38,6 +39,4 @@ tuber	Tuber	no	-	Built-in compliant proxy access to overseas websites from mainl
 uc-browser	UC Browser	yes	mozilla-firefox	Server-side cloud page compression and built-in multi-threaded downloader	Mobile and desktop browsing, bookmarks and ad blocking
 vivaldi	Vivaldi	yes	mozilla-firefox	Built-in mail/calendar/RSS client, native split-tab tiling and Chrome extensions	Customizable cross-platform web browsing, sync and privacy controls
 voyager-amigazen	Voyager	no	-	Native AmigaOS / MorphOS compatibility on retro Amiga hardware	
-yahoo	Yahoo	no	-	Yahoo Mail email hosting, Yahoo Finance market data and Yahoo news portal	
-yandex	Yandex	yes	brave	Yandex Alice AI assistant, live video translation and Yandex account sync	Fast Chromium browsing, Chrome extensions and ad blocking
 yandex-browser	Yandex Browser	part	chromium	Yandex AI video dubbing, Alice assistant and Russian cloud sync	Fast Chromium browsing, Chrome extensions and tab tools

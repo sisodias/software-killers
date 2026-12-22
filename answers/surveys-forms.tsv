@@ -1,8 +1,10 @@
 id	product	answer	replacement	you lose	you keep
 123formbuilder	123FormBuilder	yes	heyform	Managed hosting, HIPAA tier and turnkey Salesforce/Wix connectors	Drag-and-drop web forms, conditional logic and submission exports
+ahaslides	AhaSlides	yes	claper	Managed cloud hosting, spinner wheels, and pre-built classroom quiz templates	Interactive slides with live polls, quizzes, Q&A
 aiva-aivalabs	Aiva	no	-	Visual website overlays, exit-intent banners and conversion A/B testing	
 alchemer	Alchemer	part	limesurvey	Salesforce and Zendesk workflow automations, conjoint questions and managed HIPAA	Complex survey logic, quotas, piping and statistical exports
 alchemer-surveygizmo	Alchemer	part	limesurvey	Turnkey Salesforce/enterprise workflow connectors and managed HIPAA/SOC2 hosting	Complex branching surveys, quotas, scripting and response exports
+amazon-wish-list	Amazon Wish List	part	wishlist-cmintey	One-click Amazon product adding, live price/stock sync and hidden-address gift shipping	Shareable family wishlists with links and surprise claiming
 asknicely	AskNicely	part	formbricks	Frontline staff leaderboards, coaching tools, SMS surveys and closed-loop routing	Automated NPS surveys, score tracking and webhook alerts
 asknicely-asknice-ly	AskNicely	part	formbricks	Frontline staff scorecards, daily coaching workflows and location leaderboards	Automated NPS/CSAT surveys, triggers and customer feedback tracking
 chameleon-trychameleon	Chameleon	part	formbricks	Interactive product tours, UI tooltips, onboarding checklists and launchers	In-app micro-surveys, user targeting and NPS/CSAT feedback
@@ -43,9 +45,7 @@ survicate	Survicate	yes	formbricks	Managed cloud hosting, AI response categoriza
 survio	Survio	yes	limesurvey	Managed cloud hosting, polished visual templates and one-click PDF reports	Online questionnaires, branching logic, charts and data exports
 tally	Tally	yes	opnform	Slash-command doc editor, built-in Stripe payments and score calculators	Clean multi-page forms, conditional logic and file uploads
 typeform	Typeform	yes	formbricks	Typeform polish, built-in payment fields, score calculators and SaaS hosting	Conversational forms, conditional logic, embeds and webhook integrations
-upvoty	Upvoty	part	fider	Built-in changelog widget, visual roadmap board, and native Intercom or Jira sync	Public feature voting boards, user comments, status tracking
 userreport	UserReport	part	formbricks	Publisher audience demographic benchmarking and public feedback voting forum	On-site website survey widgets, targeting and response reports
-wisepops	Wisepops	no	-	Visual ecommerce popups, onsite notification feed and Shopify revenue attribution	
 wpforms	WPForms	part	heyform	Native WordPress admin builder, WP user registration and local plugin hooks	Embedded contact forms, conditional fields and submission alerts
 wufoo	Wufoo	yes	heyform	Built-in PayPal payments, hosted SaaS convenience and legacy templates	Online web forms, file uploads, embeds and logic
 yay-forms	Yay! Forms	yes	heyform	Managed SaaS hosting, AI form generation and turnkey Zapier templates	Conversational web forms, conditional logic and webhook exports

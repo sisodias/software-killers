@@ -1,5 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 amazon-ses	Amazon SES	part	postal	AWS managed IP reputation, port-25 infrastructure, deliverability tools and IAM integration	Self-hosted SMTP/HTTP transactional delivery, DKIM and bounce tracking
+autosend	AutoSend	part	listmonk	Managed email sending infrastructure and visual automation workflows	Self-hosted subscriber lists and campaign broadcasts
 aws-ses	AWS SES	part	postal	Managed clean IP pools, inbox deliverability reputation and zero-ops cloud scaling	SMTP/HTTP email sending, DKIM signing, queues and webhooks
 loops-loops-so	Loops	part	usesend	Visual lifecycle drip builder, Notion-like email editor and managed sending	SaaS transactional emails, contact audiences, campaigns and analytics
 mailersend	MailerSend	part	postal	Non-tech drag-and-drop template builder, SMS API, verification and managed deliverability	SMTP/HTTP transactional mail API, inbound parsing and webhooks

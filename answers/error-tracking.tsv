@@ -7,3 +7,4 @@ instabug	Instabug	part	glitchtip	Mobile shake-to-report screenshot/video bug wid
 raygun	Raygun	yes	glitchtip	Full browser RUM page-load waterfalls, zero-ops hosting and turnkey .NET APM polish	Crash tracking, stack trace grouping, alerts and metrics
 rollbar	Rollbar	yes	glitchtip	Zero-ops cloud hosting, ML-tuned error grouping and Rollbar's turnkey deployment integrations	Real-time error tracking, stack traces, releases and alerts
 trackjs	TrackJS	yes	glitchtip	Zero-ops hosted SaaS, browser noise-filtering presets and TrackJS telemetry timeline UI	Frontend JavaScript error capture, source maps and breadcrumbs
+usersnap	Usersnap	part	bugpin	In-app NPS/CSAT surveys, enterprise Jira/Zendesk/Salesforce routing and hosted SaaS widget	Visual in-app screenshot bug reporting and annotation capture

@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-atlassian-statuspage	Atlassian Statuspage	yes	openstatus	Built-in SMS subscriber alerts, private SSO employee pages and Atlassian hosting	Public status pages, components, incidents and email/webhook alerts
 checkly	Checkly	part	oneuptime	Checkly Monitoring-as-Code CLI, 20+ managed AWS probe regions and Playwright trace cloud	Self-hosted Playwright browser checks, API monitoring and alerts
 cronitor	Cronitor	yes	healthchecks	Multi-region website/API probes, managed SaaS hosting and cron CLI discovery	Cron heartbeat dead-man switches, run-duration tracking and alerts
 freshping	Freshping	yes	uptime-kuma	Multi-region hosted probe locations and zero-maintenance SaaS hosting	Website uptime checks, SSL alerts and status pages

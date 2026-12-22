@@ -13,6 +13,7 @@ pinboard	Pinboard	yes	linkding	Zero-ops hosted uptime and Pinboard's legacy full
 pocket	Pocket	yes	wallabag	Managed cloud hosting, built-in article audio listen mode and recommendation feed	Offline article saving, tagging, highlights and Kobo sync
 raindrop-io	Raindrop.io	yes	karakeep	Managed cloud sync, nested folder hierarchy polish and cloud PDF highlighting	Visual bookmark manager, tagging, archives and extensions
 readwise-reader	Readwise Reader	part	wallabag	PDF, EPUB and YouTube transcripts, Ghostreader AI and spaced-repetition review	Saving, tagging and highlighting articles for offline reading
-rss-com	RSS.com	no	-	Podcast audio hosting, Apple/Spotify directory distribution, IAB analytics and dynamic ad insertion	
 swym-wishlist-plus	Swym Wishlist Plus	no	-	Shopify storefront customer wishlists, save-for-later carts and automated back-in-stock alerts	
+workona	Workona	part	zen-node-org	Team shared workspaces, Drive/Slack/Jira resource search and managed cloud sync	Browser tab workspaces, session grouping and quick switching
 xmarks	Xmarks	part	karakeep	Automatic two-way native browser bookmark-bar and open-tab synchronization	Cross-device bookmark saving, tagging, search and web access
+yahoo	Yahoo	no	-	Yahoo Mail email hosting, Yahoo Finance market data and Yahoo news portal	

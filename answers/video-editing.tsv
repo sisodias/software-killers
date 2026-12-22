@@ -12,6 +12,7 @@ davinci-resolve	DaVinci Resolve	part	kdenlive	Hollywood node-based color grading
 descript	Descript	part	kdenlive	Text-based transcript editing, Studio Sound cleanup, Overdub cloning and cloud collaboration	Multitrack video/audio timeline editing, captions and local rendering
 final-cut-pro	Final Cut Pro	part	kdenlive	Magnetic Timeline, Apple Silicon render speed, ProRes RAW and FCP plugins	Multi-track desktop video editing, color and audio mixing
 final-cut-pro-x	Final Cut Pro X	part	kdenlive	Magnetic Timeline, Apple Silicon ProRes acceleration, FxPlug plugins and Motion integration	Multi-track pro video editing, proxies, color grading and audio mixing
+freemake-video-converter	Freemake Video Converter	yes	handbrake	DVD menu authoring, audio-only format output, and built-in clip joining	Visual video format conversion, batch queues, device presets
 gling	Gling	part	badwords	Cloud AI bad-take selection, auto-framing zooms and polished web review UI	Automatic silence and filler-word removal exporting to editors
 imovie	iMovie	yes	shotcut	iOS/iPad app, Apple Photos library sync and one-click movie trailer themes	Easy desktop timeline editing, transitions, titles and exports
 inshot	InShot	part	opencut	Native iOS/Android touch editing, sticker packs and licensed music tracks	Quick social-ratio video cutting, filters and text overlays

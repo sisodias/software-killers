@@ -22,6 +22,8 @@ justgiving	JustGiving	no	-	Automatic UK Gift Aid tax claims, charity verificatio
 kickstarter	Kickstarter	no	-	Kickstarter's global backer audience, discovery traffic and all-or-nothing escrow	
 kindful	Kindful	part	civicrm	Turnkey QuickBooks/Mailchimp sync, modern cloud UI and zero-IT managed hosting	Donor database, gift history, recurring donations and tax receipts
 little-green-light	Little Green Light	part	civicrm	Easy non-technical SaaS onboarding and plug-and-play QuickBooks and payment sync	Donor tracking, pledges, mail merges and gift receipts
+membershipworks	MembershipWorks	no	-	Member directories, recurring dues billing, event ticketing and gated pages	
+nationbuilder	NationBuilder	no	-	Voter-file matching, compliant donation processing, petitions and campaign websites	
 neon-crm	Neon CRM	part	civicrm	Managed cloud hosting, turnkey peer-to-peer pages and built-in merchant onboarding	Constituent database, online donations, events and membership tracking
 network-for-good	Network for Good	part	civicrm	Built-in fundraising coaching, turnkey SaaS setup, peer-to-peer and DAF disbursement	Donor tracking, online donation pages, email campaigns and event lists
 onecause	OneCause	no	-	Charity gala mobile bidding, live auction scoreboards, event check-in and ticketing	

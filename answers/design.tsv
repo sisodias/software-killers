@@ -17,7 +17,6 @@ sitemanager	SiteManager	no	-	Hosted agency website publishing, client CMS editor
 sketch	Sketch	yes	penpot	Native offline macOS app speed and legacy Sketch plugin ecosystem	Vector UI design, component libraries, prototypes and handoff
 stitch-stitch-withgoogle	Stitch	no	-	Hosted Google AI prompt-to-UI generator with direct Figma and HTML export	
 subframe	Subframe	part	onlook	Subframe curated Tailwind component kit, hosted workspace and cloud sync	Visual React and Tailwind UI editing with code
-tilda-tilda-cc	Tilda	no	-	Live website publishing, managed hosting, pre-built blocks, forms and online store	
 uizard	Uizard	no	-	Text-to-UI generation, screenshot-to-mockup AI and non-designer templates	
 uxpin	UXPin	part	plasmic	UXPin state-driven prototyping, design-spec handoff and native Figma/Sketch import	Visual UI composition using real React code components
 zeplin	Zeplin	part	penpot	Figma/Sketch import sync, frozen handoff versions, Jira links and native mobile specs	Developer CSS/HTML inspect view, tokens and asset export

@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+activebatch	ActiveBatch	part	kestra	Legacy mainframe, SAP and AS400 adapters plus enterprise Windows batch agents	Declarative scheduled batch workflows and dependency orchestration
 albato	Albato	yes	activepieces	Managed cloud hosting, zero-setup OAuth apps and some niche regional connectors	Visual no-code workflow builder, webhooks and SaaS app automations
 apideck	Apideck	no	-	Unified accounting, CRM and HRIS APIs with OAuth Vault	
 azure-logic-apps	Azure Logic Apps	part	activepieces	Azure VNet, Managed Identity, EDI/AS2 connectors and serverless scaling	Visual cloud workflows, triggers and SaaS connectors

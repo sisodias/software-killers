@@ -13,16 +13,15 @@ madura-english-sinhala-dictionary	Madura English–Sinhala Dictionary	no	-	Curat
 memoq	memoQ	part	omegat	memoQ Server agency collaboration, LiveDocs corpora and client-mandated package formats	Desktop translation memory, glossary matching and segment editing
 microsoft-translator	Microsoft Translator	part	libretranslate	100+ language neural quality, live voice/camera mobile apps and managed Azure scale	Self-hosted text machine translation API and web UI
 naver-papago	Naver Papago	part	libretranslate	High-accuracy Korean/Japanese/Chinese neural models, honorific modes and mobile image/voice translation	Self-hosted text translation API and basic web translator
-onetab	OneTab	yes	nicetab	OneTab's hosted share-as-web-page link service	One-click tab collapsing, saved lists and session recovery
 phrase	Phrase	part	weblate	Enterprise LSP vendor automation, AI quality estimation and turnkey Memsource CAT workflows	Web-based team localization, translation memory and Git integration
 poeditor	POEditor	yes	tolgee	Turnkey hosted SaaS and on-demand human translation ordering	String file import/export, translator collaboration and Git integration
 scripting	Scripting	no	-	Unclear target product so open-source replacement fit cannot be verified	
 sdl-trados	SDL Trados	part	omegat	Native .sdlxliff agency packages, MultiTerm databases and client-mandated Trados compatibility	Desktop translation memory, glossaries and CAT segment editing
+smartcat	Smartcat	no	-	Enterprise CAT localization workspace, vetted human translator marketplace and vendor payouts	
 smartling	Smartling	part	weblate	Global Delivery Network website proxy, enterprise vendor billing and managed LanguageAI	Centralized translation workflows, glossaries, TM and Git sync
 taia	Taia	no	-	On-demand vetted human linguists, certified translations and managed agency turnaround	
 toby	Toby	yes	nicetab	Team cloud sync workspaces, shared org collections and hosted Toby account	Visual browser tab collections, sessions and quick search
 transcy	Transcy	no	-	Native Shopify AI product translation, geolocation currency switcher and image localization	
 transifex	Transifex	part	tolgee	Transifex Live no-code website proxy, LSP vendor hub and managed hosting	Continuous app localization, in-context editing and API sync
 weglot	Weglot	no	-	No-code Shopify/Webflow website proxy, instant multilingual SEO pages and hosted MT	
-workona	Workona	part	zen-node-org	Team shared workspaces, Drive/Slack/Jira resource search and managed cloud sync	Browser tab workspaces, session grouping and quick switching
 youdao-dictionary	Youdao Dictionary	no	-	Licensed Oxford/Collins dictionaries, Chinese-English AI academic models and mobile camera OCR	

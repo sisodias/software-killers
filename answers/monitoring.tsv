@@ -11,7 +11,6 @@ blue-triangle	Blue Triangle	no	-	Revenue-impact speed attribution, third-party m
 brandmentions	BrandMentions	no	-	Web, news and social media crawling for brand mentions and PR sentiment	
 chronosphere	Chronosphere	part	victoriametrics	Managed petabyte SaaS, cardinality control plane and enterprise SLAs	High-cardinality Prometheus metrics storage and querying
 cleric	Cleric	no	-	Hosted AI SRE agent, proprietary investigation models and managed production integrations	
-coralogix	Coralogix	part	signoz	Pre-index Streama analytics, bundled Cloud SIEM and managed S3 archive queries	Unified logs, metrics, traces and alert rules
 cribl-stream	Cribl Stream	yes	vector	Visual pipeline UI, fleet management console and point-and-click replay	High-speed log and metric collection, transformation and routing
 dash0	Dash0	yes	signoz	Zero-ops managed SaaS, PromQL-native UI polish and automatic OTel enrichment	OpenTelemetry logs, metrics, traces and alerting
 datadog	Datadog	part	signoz	700+ turnkey integrations, Cloud SIEM, RUM replay and managed SaaS scale	OpenTelemetry APM traces, logs, metrics and dashboards
@@ -23,12 +22,14 @@ grafana-cloud	Grafana Cloud	part	grafana	Managed Mimir/Loki/Tempo backends, glob
 honeycomb	Honeycomb	part	signoz	BubbleUp automatic dimension anomaly analysis and managed high-cardinality query speed	OpenTelemetry distributed tracing, logs and SLO dashboards
 hwinfo-hwinfo	Hwinfo	no	-	Windows kernel-driver access to motherboard VRM, CPU/GPU sensors and RAM timings	
 instana	Instana	part	coroot	Deep JVM/mainframe auto-instrumentation, 1-second enterprise retention and IBM support	Zero-code Kubernetes eBPF service maps, metrics and traces
+istat-menus	iStat Menus	yes	stats	Weather in the menu bar	Processor, memory, network, fan and sensor readings in the menu bar
 last9	Last9	part	signoz	Managed streaming cardinality rollups, hosted PromQL scale and zero-ops ingestion	OpenTelemetry metrics, logs, traces and alert rules
 lightstep	Lightstep	yes	signoz	ServiceNow ITSM integration, managed enterprise scale and automated change intelligence	OpenTelemetry distributed tracing, service maps and metrics
 loggly	Loggly	yes	openobserve	Zero-ops hosted log intake and prebuilt SolarWinds alert packs	Centralized log ingestion, full-text search and alerting
 logicmonitor	LogicMonitor	part	zabbix	Managed SaaS platform, turnkey auto-discovery templates, AIOps correlation and MSP billing	SNMP, agent, cloud monitoring, dashboards and custom alerts
 logz-io	Logz.io	part	openobserve	Managed OpenSearch/Kibana compatibility, Cloud SIEM rules and zero-ops SaaS	Centralized log analytics, metrics, traces and alerts
 new-relic	New Relic	part	signoz	Browser and mobile RUM, synthetic monitoring, NRQL and zero-ops SaaS	APM traces, metrics, log search and alerts
+oh-dear	Oh Dear	part	uptime-kuma	Broken-link site crawler, mixed-content scans, multi-region probes and managed hosting	Uptime, SSL expiry, DNS checks and status pages
 opsgenie-opsgenie	OpsGenie	no	-	On-call shift schedules, phone/SMS paging escalations and mobile critical alerts	
 paessler-prtg	Paessler PRTG	yes	zabbix	Point-and-click Windows setup, native NetFlow collectors and turnkey sensor presets	SNMP, Windows, server monitoring, maps and alerting
 papertrail	Papertrail	yes	openobserve	Zero-setup hosted syslog intake and instant Heroku add-on pairing	Centralized log ingestion, live search and saved alerts
@@ -37,6 +38,7 @@ pulsetic	Pulsetic	yes	uptime-kuma	Hosted multi-region global check nodes and bui
 rapidsec	RapidSec	no	-	Automated Content Security Policy management and Magecart browser-skimming defense	
 rapidspike	RapidSpike	no	-	Global synthetic user-journey checks, external uptime nodes and client-side Magecart alerts	
 rivatuner	RivaTuner	no	-	Windows GPU clock/fan tuning and real-time DirectX/Vulkan in-game FPS overlay	
+screenconnect	ScreenConnect	yes	rustdesk	Hidden Backstage admin shell, ConnectWise PSA sync and zero-ops cloud relay	Ad-hoc/unattended remote desktop, file transfer, UAC and relay
 sematext-experience	Sematext Experience	part	openobserve	Managed SaaS RUM ingestion, built-in Apdex scoring and zero-ops global beacons	Real-user browser performance telemetry, errors and Web Vitals
 solarwinds	SolarWinds	part	zabbix	Network config backup, NetFlow analysis, IPAM, switch-port mapping and vendor support	SNMP network monitoring, server metrics, maps and alerting
 speedcurve	SpeedCurve	no	-	Scheduled synthetic browser filmstrips, WebPageTest comparisons and performance budgets	
@@ -44,5 +46,4 @@ splunk	Splunk	part	openobserve	SPL query language, Splunk Enterprise Security SI
 sumo-logic	Sumo Logic	part	openobserve	Managed Cloud SIEM threat detection, FedRAMP compliance and turnkey integrations	High-volume log ingestion, full-text search and alerting
 testfully	Testfully	part	hoppscotch	Scheduled multi-region API uptime monitoring, alerting and no-code contract assertions	API collections, environments, team workspaces and CLI tests
 traversal	Traversal	no	-	Hosted AI SRE reasoning engine, Slack alert triage and enterprise connectors	
-treblle	Treblle	part	monoscope	API quality governance scores, auto-generated OpenAPI docs and SDK compliance checks	API request logging, error monitoring and anomaly detection
 uptrends	Uptrends	no	-	200+ global checkpoint nodes, real-browser synthetic transactions and external SLA reports	

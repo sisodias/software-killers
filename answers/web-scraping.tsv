@@ -5,8 +5,8 @@ browse-ai	Browse AI	part	maxun	Pre-built robot marketplace, managed cloud proxie
 browserbase	Browserbase	part	steel	Elastic serverless multi-region browser scaling, residential proxies and managed anti-bot stealth	Self-hosted headless Chrome API, profiles and agent sessions
 context-dev	Context.dev	part	firecrawl	Managed web data API hosting, bundled proxies, and hosted search indexes	Website crawling and LLM-ready markdown or JSON extraction
 crawlbase	Crawlbase	no	-	Managed rotating proxy pool, anti-bot unblocking and high-concurrency cloud rendering	
+decodo	Decodo	no	-	Global residential/mobile proxy IP pool and managed anti-bot web scraping API	
 diffbot	Diffbot	no	-	Pre-crawled global Knowledge Graph and hosted visual-AI structured extractors	
-dolphin-anty	Dolphin Anty	no	-	Spoofed browser fingerprint profiles, team cloud profile sync and proxy management	
 import-io	Import.io	part	maxun	Managed enterprise data QA, bundled proxy networks, and commercial SLAs	No-code visual point-and-click web data extraction and scheduling
 incogniton	Incogniton	no	-	Isolated antidetect browser fingerprint profiles, cloud sync and team access controls	
 iproyal	IPRoyal	no	-	Residential, mobile and ISP proxy IP network with country-level targeting	
@@ -20,6 +20,5 @@ sslprivateproxy	SSLPrivateProxy	no	-	Dedicated private datacenter proxy IP addre
 teleport-pro	Teleport Pro	yes	webscoop	Classic Windows GUI project wizard and legacy server-side map options	Full-site crawling, local HTML mirroring, and offline browsing
 thordata	Thordata	no	-	Global residential/ISP proxy IP network and managed SERP unblocking APIs	
 uprock	UpRock	no	-	Distributed consumer mobile proxy network and real-time unblocked web access	
-webcopy	WebCopy	yes	webscoop	Windows GUI crawl-rule editor and Cyotek form-login capture	Local full-website mirroring and offline HTML browsing
 webscrapingapi	WebScrapingAPI	no	-	Managed rotating residential/datacenter proxy network and automated anti-bot unblocking	
 zyte	Zyte	part	firecrawl	Managed residential proxy pool, automatic anti-ban handling, and Scrapy Cloud	Automated web crawling and structured page data extraction

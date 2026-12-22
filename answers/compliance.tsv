@@ -7,6 +7,7 @@ archer	Archer	part	ciso-assistant	Custom enterprise workflow builder, regulatory
 auditboard	AuditBoard	part	ciso-assistant	SOX 404 testing workpapers, internal audit workflows, and auditor portals	Risk registers, control frameworks, and compliance tracking
 axeptio	Axeptio	part	c15t	Third-party consent proof vault, IAB TCF certification and branded no-code widgets	GDPR cookie banner, consent categories and preference logging
 clarip	Clarip	part	fides	Automated web/database privacy discovery, enterprise legal UI and commercial support	DSR request workflows, data mapping and consent governance
+clickcease	ClickCease	no	-	Google Ads/Meta click-fraud detection and automated ad-platform IP exclusion sync	
 commanders-act-trustcommander	Commanders Act TrustCommander	no	-	IAB TCF certification, server-side tag governance, cookie scanning and enterprise SLA	
 complianz	Complianz	part	c15t	WordPress admin plugin, automated cookie scanning and generated legal policy pages	Cookie consent banner, opt-in preferences and script blocking
 conversant-consent-tool	Conversant Consent Tool	no	-	IAB TCF v2.2 certification required by programmatic ad exchanges and bidders	
@@ -16,12 +17,14 @@ cookiebot	Cookiebot	part	klaro	Automated cookie scanning, auto-blocking database
 cookiefirst	CookieFirst	part	c15t	Automated monthly cookie scanning, hosted audit logs and turnkey legal declarations	GDPR/CCPA cookie consent banner and script-blocking controls
 cookieyes	CookieYes	part	c15t	Automated monthly cookie scanner, Google Certified CMP status, and policy generator	Cookie consent banner, category controls, and consent records
 delve-delvetool	Delve	no	-	Qualitative interview transcript coding, memos, and thematic analysis	
+doubleverify	DoubleVerify	no	-	Accredited fraud detection, viewability metrics and brand safety	
 drata	Drata	part	comp-ai	Continuous cloud evidence connectors, laptop compliance agent, and Trust Center	Compliance frameworks, policy templates, and audit readiness checklists
 efilli	Efilli	part	c15t	KVKK/GDPR cookie scanning, Turkish legal compliance templates and hosted logs	Cookie consent banner and opt-in script management
 evidon	Evidon	no	-	AdChoices/IAB compliance certification, global tag-drift monitoring and enterprise support	
-fastspring	FastSpring	no	-	Merchant-of-Record tax remittance, global payment processing, fraud and chargeback liability	
 forter	Forter	no	-	Cross-merchant identity fraud graph, real-time ML scoring and chargeback guarantee	
+fraud-blocker	Fraud Blocker	no	-	Google Ads click-fraud scoring and automated PPC campaign IP exclusion	
 hulkapps-gdpr-ccpa-compliance-manager	HulkApps GDPR/CCPA Compliance Manager	no	-	Native Shopify Customer Privacy API sync, automated data-request forms and store app	
+integral-ad-science	Integral Ad Science	no	-	Accredited viewability scoring, brand safety and fraud verification	
 iubenda	iubenda	part	klaro	Lawyer-maintained legal documents, hosted consent database, and IAB TCF certification	Cookie consent banner and third-party script blocking
 konduto	Konduto	no	-	Real-time behavioral fraud scoring and Latin American e-commerce risk network	
 kount	Kount	no	-	Equifax identity-trust network, real-time payment fraud scoring and chargeback defense	

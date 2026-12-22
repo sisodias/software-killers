@@ -1,5 +1,8 @@
 id	product	answer	replacement	you lose	you keep
+atera	Atera	part	tactical-rmm	Built-in MSP PSA billing, contract invoicing, Action AI and managed cloud hosting	Endpoint RMM monitoring, OS patching, scripts and remote
 bolddesk	BoldDesk	yes	zammad	Managed SaaS hosting, built-in AI ticket copilot and turnkey marketplace integrations	Email ticketing, SLA rules, customer portal and KB
+connectwise-manage	ConnectWise Manage	no	-	MSP ticketing SLAs, contract billing, RMM sync, procurement and accounting integration	
+coralogix	Coralogix	part	signoz	Pre-index Streama analytics, bundled Cloud SIEM and managed S3 archive queries	Unified logs, metrics, traces and alert rules
 deskpro	Deskpro	yes	zammad	Built-in Twilio cloud voice console, visual multi-brand portal builder and commercial SLA	Self-hosted ticketing, live chat, KB, SLAs and CTI
 dixa	Dixa	part	chatwoot	Native cloud voice telephony, IVR phone queues and real-time voice routing	Web chat, email, WhatsApp, Messenger and team inbox
 freshdesk	Freshdesk	part	chatwoot	Built-in Freshcaller phone, SLA escalation rules and marketplace apps	Email, live chat, social inbox and knowledge base
@@ -16,6 +19,7 @@ plain	Plain	part	chatwoot	Slack Connect and Teams threads, live API customer car
 pylon	Pylon	part	chatwoot	Slack Connect and MS Teams customer channel ticketing and B2B account views	Email, in-app live chat, docs and ticket assignments
 salesforce-service-cloud	Salesforce Service Cloud	no	-	Native Salesforce CRM records, entitlements, Field Service and enterprise routing	
 solarwinds-service-desk-samanage	SolarWinds Service Desk	part	zammad	Automated IT asset discovery CMDB, software license tracking and ITIL change management	IT service desk ticketing, SLAs, KB and LDAP/SSO
+totango	Totango	no	-	Customer health scoring, CSM success playbooks, renewal tracking and executive alerts	
 weav	Weav	no	-	Unified commerce API across Shopify, Amazon and payment platforms	
 zendesk	Zendesk	part	chatwoot	Cloud telephony IVR, deep SLA workflows, Explore BI and 1500+ apps	Omnichannel email, live chat, social inbox and docs
 zoho-desk	Zoho Desk	part	zammad	Native Zoho CRM sync, Blueprints process rules and managed hosting	Multi-channel ticketing, SLAs, triggers, CTI and docs

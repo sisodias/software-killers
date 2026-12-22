@@ -7,6 +7,7 @@ aws-athena	AWS Athena	part	trino	Nothing to run, Glue Catalog, paying per query	
 azure-blob-storage	Azure Blob Storage	part	ceph	Azure Blob API, ADLS Gen2 analytics, Archive tiers, and Entra RBAC	Distributed self-hosted object storage and S3-compatible buckets
 backblaze-b2	Backblaze B2	part	seaweedfs	Managed cloud storage hardware, Bandwidth Alliance egress, and zero disk upkeep	S3-compatible object storage buckets and file backup APIs
 bunny	Bunny	no	-	100+ global edge PoP network, DDoS protection, and Bunny Stream delivery	
+cloudflare	Cloudflare	no	-	300-city Anycast DNS network, global CDN, WAF, DDoS protection, and registrar	
 cloudflare-r2	Cloudflare R2	part	ceph	Zero-egress global bandwidth, Cloudflare Workers bindings, and zero hardware ops	S3-compatible distributed object storage and replication
 cloudimage	Cloudimage	part	imgproxy	Bundled global multi-CDN edge network and managed cloud scaling	On-the-fly image resizing, smart cropping and WebP/AVIF conversion
 cloudinary	Cloudinary	part	imgproxy	Hosted media DAM library, video transcoding, AI tagging, and global CDN	Fast on-the-fly URL image resizing, cropping, format conversion
@@ -17,8 +18,6 @@ google-cloud-storage	Google Cloud Storage	part	seaweedfs	Managed multi-region du
 imageengine	ImageEngine	part	imgproxy	Global edge CDN and WURFL mobile device-model detection database	On-the-fly image resizing, compression and automatic WebP/AVIF delivery
 imgix	imgix	yes	imgproxy	Bundled global CDN, web asset manager dashboard, and AI image edits	URL image resizing, cropping, WebP/AVIF conversion
 mux	Mux	no	-	Managed VOD transcoding API, global multi-CDN delivery and Mux Data analytics	
-samsung-health	Samsung Health	part	gadgetbridge	Wear OS Galaxy Watch support, ECG readings, and Samsung Cloud health sync	Offline Android step, heart-rate, sleep band tracking
-snapshooter	SnapShooter	part	portabase	DigitalOcean volume snapshots, Linux file backups, and managed cloud alerts	Automated scheduled database backups and one-click restores
 stash-stash-ws	Stash	no	-	Native iOS/macOS Clash rule-based proxy client, MITM scripting and VPN routing	
 twicpics	TwicPics	part	imgproxy	Global edge CDN, automatic browser DPR script and real-time video optimization	On-the-fly responsive image resizing, cropping and WebP/AVIF
 uploadcare	Uploadcare	part	imgproxy	Embeddable upload widget, managed file storage, global CDN, and virus scanning	On-the-fly URL-based image resizing, cropping, and format conversion

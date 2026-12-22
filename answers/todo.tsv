@@ -1,15 +1,14 @@
 id	product	answer	replacement	you lose	you keep
 akiflow	Akiflow	part	super-productivity	Slack and Gmail unified inbox, two-way calendar time-blocking, and booking links	Daily task planning, time tracking, Jira/GitHub sync
 any-do	Any.do	part	vikunja	Native mobile apps, WhatsApp reminder bot, location alerts, and zero-ops sync	Shared personal/family task lists, due dates, reminders
-google-tasks	Google Tasks	part	super-productivity	Native Gmail email-to-task sidebar, Google Calendar sync, and zero-setup cloud	Simple task lists, subtasks, due dates, and reminders
 habitify	Habitify	part	loop-habit-tracker	iOS, macOS and web apps, cloud sync and Apple Health automation	Clean Android habit tracking, streaks, reminders and charts
 microsoft-to-do	Microsoft To Do	part	super-productivity	Outlook flagged email sync, Microsoft Planner tasks, and native mobile apps	Daily task planning, personal lists, subtasks, reminders
 motion	Motion	no	-	AI automatic calendar rescheduling, team project capacity planning, and booking links	
 omnifocus	OmniFocus	part	super-productivity	Custom GTD Perspectives, Review mode, Apple Watch and Siri apps	Personal projects, nested tasks, recurring reminders, focus
 reclaim-ai	Reclaim.ai	no	-	Automatic Google or Outlook calendar time-blocking, habit defense, and team scheduling	
 remember-the-milk	Remember The Milk	yes	super-productivity	Native mobile push apps, email or SMS reminders, and Smart List syntax	Personal task lists, recurring tasks, tags, sync
+sticky-notes	Sticky Notes	part	joplin	Floating colored Windows desktop stickies and native OneNote account sync	Quick personal notes synced across desktop and mobile
 sunsama	Sunsama	yes	super-productivity	Guided daily shutdown rituals, Slack/Gmail inbox pulls, native iOS app	Daily task planning, timeboxing, focus timer, Jira/GitHub
 things	Things	part	super-productivity	Native Apple design polish, iPhone/Watch apps, instant Things Cloud sync	Personal projects, today view, tags, recurring tasks
 ticktick	TickTick	part	super-productivity	Native iOS and Android apps, habit tracker, natural-language entry, and shared lists	Task lists, Pomodoro timer, daily planner, calendar
 todoist	Todoist	part	vikunja	Natural-language quick entry, polished mobile widgets, and 80+ SaaS integrations	Shared task lists, Kanban boards, filters, labels
-windows-task-manager	Windows Task Manager	part	rtm-dofastted	Windows Services control, startup impact tracking, GPU engine graphs, and OS integration	Live CPU and memory meters with process monitoring

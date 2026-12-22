@@ -3,11 +3,9 @@ id	product	answer	replacement	you lose	you keep
 autopilot	Autopilot	no	-	Automated copy-trading of politician/hedge-fund portfolios inside linked retail brokerage accounts	
 bamboo-investbamboo	Bamboo	no	-	Regulated brokerage custody, African local-currency funding and fractional US/Nigerian stock execution	
 binance-binance	Binance	no	-	Massive global liquidity, hundreds of altcoins, futures markets and fiat rails	
-bitfinex	bitfinex	no	-	Deep centralized liquidity, margin lending markets, altcoins and instant execution	
 bloomberg-terminal	Bloomberg Terminal	no	-	Licensed real-time global asset feeds, Bloomberg IB chat network and bond pricing	
 cryptohopper	Cryptohopper	part	freqtrade	No-code web bot builder, paid signal marketplace and 24/7 managed cloud hosting	Automated crypto strategies, backtesting and exchange API execution
 factset	FactSet	no	-	Licensed institutional fundamentals, Wall Street consensus estimates, fixed-income feeds and Excel add-ins	
-huobi	huobi	no	-	Deep centralized liquidity, altcoin spot/futures order books and instant trade matching	
 koyfin	Koyfin	part	openbb	Bundled Capital IQ financials, analyst estimates, earnings transcripts and zero-setup web dashboards	Custom equity, ETF and macro data research dashboards
 metatrader	MetaTrader	no	-	Native forex/CFD broker connectivity, MQL4/MQL5 Expert Advisors and mobile trading apps	
 metatrader-4	MetaTrader 4	no	-	Direct MT4 Forex/CFD broker execution, MQL4 Expert Advisors and liquidity feeds	

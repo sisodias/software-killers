@@ -9,4 +9,3 @@ proofpoint	Proofpoint	part	rspamd	Click-time URL sandboxing, attachment detonati
 spamsieve	SpamSieve	no	-	Local macOS Apple Mail/Outlook integration, personal Bayesian training and zero-server setup	
 spamtitan	SpamTitan	part	rspamd	Managed cloud MX gateway, commercial dual-engine AV sandboxing and turnkey UI	Fast self-hosted SMTP spam filtering and phishing rules
 valimail	Valimail	part	parsedmarc	Hosted dynamic SPF flattening, automated sender identification and BIMI management	Self-hosted DMARC report ingestion and authentication visibility
-wayback-machine	Wayback Machine	no	-	30 years of historical internet snapshots across hundreds of billions of URLs	

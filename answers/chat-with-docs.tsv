@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+aiclicks	AIclicks	part	crawlseo	Managed multi-LLM polling without your own API keys and citation recommendations	Self-hosted AI search visibility and Search Console tracking
 askyourpdf	AskYourPDF	part	anythingllm	Bundled hosted AI models, Zotero plugin, mobile app and zero-install web access	Private desktop Q&A and summarization across uploaded PDFs
 athenahq	AthenaHQ	part	ansvisor	Managed AI-search prompt datasets, competitor share-of-voice benchmarks, and hosted LLM polling	Self-hosted brand citation and AI search visibility tracking
 chatdoc	ChatDOC	part	anythingllm	Interactive click-to-select PDF table highlighting, bundled AI models and browser hosting	Uploading research PDFs and asking cited questions privately
@@ -8,7 +9,6 @@ gauge-withgauge	Gauge	part	ansvisor	Managed multi-engine prompt scraping, bundle
 google-notebooklm	Google NotebookLM	part	open-notebook	Bundled Gemini long-context models, lifelike two-host Audio Overviews and zero-setup cloud	Source-grounded research notebooks, Q&A and local podcast summaries
 hebbia	Hebbia	part	ragflow	Multi-document Matrix comparison tables, financial data feeds and hosted frontier models	Deep PDF/table parsing, cited RAG and document search
 humata	Humata	part	anythingllm	Bundled hosted frontier models, zero-install web sharing and click-to-highlight PDF citations	Private PDF uploads, document Q&A and BYO-key summaries
-llamaindex	LlamaIndex	part	ragflow	Managed LlamaCloud parsing API, hosted LLM inference and Python SDK ecosystem	Document layout parsing, chunking and RAG pipelines
 pdf-ai	PDF.ai	part	anythingllm	Bundled frontier AI models, Chrome PDF extension and zero-setup cloud workspace	Interactive chat, summarization and Q&A over PDF files
 premio-chaty	Premio Chaty	no	-	Floating website chat widget linking WhatsApp, Messenger, SMS and phone	
 rag	RAG	no	-	No specific paid product identified to evaluate replacement fit	

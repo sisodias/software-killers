@@ -10,9 +10,9 @@ hyperscience	Hyperscience	no	-	Enterprise handwriting accuracy, human-in-the-loo
 klippa	Klippa	part	unstract	Pretrained ID/KYC verification, document fraud detection and zero-ops cloud API	Structured JSON extraction from invoices, receipts and PDFs
 mindee	Mindee	part	unstract	Sub-second pretrained invoice/passport endpoints and zero-ops managed API hosting	API-driven structured JSON extraction from uploaded documents
 nanonets	Nanonets	part	unstract	Human-in-the-loop review queues, QuickBooks/NetSuite AP connectors and hosted models	Automated structured data extraction from PDFs and forms
-ordinal	Ordinal	no	-	Government-compliant unstructured document intelligence platform and managed agency workflows	
 parseur	Parseur	part	unstract	Hosted inbound email mailboxes, point-and-click template editor and turnkey Zapier connectors	Automated structured field extraction from PDFs into APIs
 rossum	Rossum	part	unstract	Human-in-the-loop validation UI, three-way PO matching and SAP/NetSuite AP workflows	Automated field extraction from invoices and supply-chain PDFs
 searchapi	SearchAPI	part	openserp	Managed anti-bot proxy infrastructure, high-volume reliability and 50+ niche search engines	Self-hosted JSON search API for Google and Bing
 tinybird	Tinybird	no	-	Managed ClickHouse ingestion, streaming SQL pipelines and low-latency API endpoints	
 veryfi	Veryfi	part	unstract	Mobile camera Lens SDK, sub-second receipt API and duplicate fraud detection	Automated JSON extraction from invoices, receipts and PDFs
+vuescan	VueScan	part	naps2	Reverse-engineered drivers for unsupported legacy or film scanners and infrared dust removal	Desktop flatbed/ADF scanning to searchable PDFs

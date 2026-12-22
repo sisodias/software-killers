@@ -11,7 +11,6 @@ numi	Numi	yes	numnum	Native macOS Alfred integration, live currency updates and 
 origin-originlab	Origin	part	labplot	Peak analyser, Origin project files, add-on apps	Plotting, curve fitting and data analysis in a window
 pcalc	PCalc	part	qalculate	Native iOS, Apple Watch and macOS widgets, themes and RPN polish	Scientific, programmer, unit-conversion and RPN desktop calculations
 photomath	Photomath	no	-	Smartphone handwritten equation camera OCR and animated step-by-step homework explanations	
-smath-studio	SMath Studio	part	sagemath	Mathcad-style 2D WYSIWYG paper worksheets and native SM/Mathcad file compatibility	Symbolic and numeric math calculations, units, matrices and plotting
 soulver	Soulver	part	numnum	Native iOS apps, iCloud sheet folders, live stock tickers and date math	Desktop notepad calculations with inline text and variables
 symbolab	Symbolab	part	qalculate	Detailed step-by-step intermediate derivation explanations and guided practice quizzes	Symbolic equation solving, derivatives, integrals and function graphing
 wolfenstein	Wolfenstein	no	-	Full PC and console Wolfenstein 3D game engine, levels and modern titles	

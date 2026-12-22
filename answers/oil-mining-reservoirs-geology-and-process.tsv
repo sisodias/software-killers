@@ -5,5 +5,6 @@ eclipse-software-slb	ECLIPSE	part	opm-flow	Full ECLIPSE 300 compositional/therma
 halliburton-landmark	Halliburton Landmark	no	-	Integrated seismic interpretation, petrophysics, directional well-drilling planning and enterprise OpenWorks DB	
 kingdom	Kingdom	part	opendtect	Integrated petrophysics well-ties, geosteering, commercial seismic plugins and .tks project files	Open-source 2D/3D seismic horizon interpretation and attributes
 leapfrog-geo	Leapfrog Geo	part	gempy	Interactive 3D GUI, drillhole QA/QC, orebody vein tools and Central team versioning	Python-based 3D implicit structural geological modeling and interpolation
+nerv	NERV	part	linkstack	Mobile card app, physical NFC tap cards and business-card OCR scanning	Self-hosted profile link page with custom domain
 petrel	Petrel	no	-	Unified 3D seismic interpretation, well-log correlation, facies gridding and commercial GUI	
 surpac	Surpac	no	-	Open-pit and underground mine design, block-model kriging, drill-and-blast and JORC workflows	

@@ -1,6 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 apple-health	Apple Health	no	-	iOS and Apple Watch hardware sync, HealthKit app ecosystem, and clinical records	
-brick-apps-apple	Brick	yes	foqos	Official machined magnetic Brick hardware tag and branded packaging	Physical NFC or QR tap-to-unlock iOS app blocking
 calm	Calm	yes	medito	Celebrity-narrated Sleep Stories, Masterclasses and large licensed ambient music catalog	Free mobile guided meditations, sleep stories and breathing
 clue	Clue	no	-	Law-enforcement intelligence case management, entity link analysis and investigation workflows	
 cronometer	Cronometer	part	sparkyfitness	Verified 80+ micronutrient database, polished native mobile apps and fasting charts	Self-hosted calorie, macro, exercise and body metric tracking
@@ -8,11 +7,11 @@ fitbit	Fitbit	no	-	Fitbit hardware support, encrypted Google sync, sleep scores,
 flo	Flo	yes	drip	Pregnancy week-by-week tracking, AI symptom chatbot, partner sync and health articles	Private local period, cycle, temperature and fertility tracking
 flourish-flourishtech	Flourish	no	-	Hosted AI mental-health coaching, guided CBT exercises and mood companion	
 garmin-connect	Garmin Connect	part	gadgetbridge	iOS app, Connect IQ store, Garmin Coach and proprietary training analytics	Private Android watch sync for workouts and sleep
-google-fit	Google Fit	part	gadgetbridge	Wear OS support, third-party Android app sync hub, and cloud health backup	Private Android step, heart-rate, sleep band tracking
 headspace	Headspace	yes	medito	Animated mindfulness lessons, clinical mental-health coaching and employer wellness perks	Structured meditation courses, daily mindfulness and sleep audio
 junction	Junction	no	-	Linux desktop application and browser chooser dialog for opened links	
 myfitnesspal	MyFitnessPal	part	sparkyfitness	Massive branded and restaurant food database plus polished native mobile apps	Calorie, macro, exercise and weight logging you self-host
 nike-run-club	Nike Run Club	part	opentracks	Audio-guided coach runs, Nike marathon plans, iOS app, and social challenges	Offline GPS run tracking, pace splits, GPX
+nike-training-club	Nike Training Club	no	-	Professionally filmed Nike Master Trainer video workouts, structured plans and coaching	
 noom	Noom	no	-	Daily behavioral psychology lessons, personal coaching, color system and telehealth	
 oura	Oura	no	-	Oura smart ring hardware, proprietary Bluetooth sync, and readiness scoring	
 peloton	Peloton	no	-	Live and on-demand instructor classes, licensed music, and community leaderboards	

@@ -9,7 +9,6 @@ cooladata	Cooladata	no	-	Managed behavioral warehouse, funnel/cohort query engin
 exponea	Exponea	no	-	Marketer campaign builder, email/SMS/push sending, web overlays and predictive AI models	
 hightouch	Hightouch	part	castled	No-code marketer audience studio, 200+ managed ad/CRM connectors and match-rate boosters	Open-source Reverse ETL syncing SQL warehouses to apps
 infuse-tradecore	Infuse	no	-	Fintech brokerage compliance workflows, customer profiling and automated retention campaigns	
-insided	inSided	no	-	Hosted customer community forum, product ideation voting and CRM-linked knowledge base	
 listrak	Listrak	no	-	Hosted retail email/SMS campaign delivery, triggers, product recommendations and templates	
 lytics	Lytics	part	jitsu	ML affinity scoring, real-time identity resolution and no-code marketer audience activation	First-party event ingestion and warehouse/tool syncing
 mparticle	mParticle	part	jitsu	Native mobile iOS/Android SDK breadth, IDSync identity resolution and 300+ managed connectors	First-party event streaming, transformations and warehouse destination routing
@@ -25,6 +24,5 @@ sitecore-engagement-cloud	Sitecore Engagement Cloud	no	-	Enterprise DXP personal
 squeezely	Squeezely	part	jitsu	Visual e-commerce segmentation, on-site personalization widgets and turnkey ESP connectors	Website event tracking and customer data routing
 sub2tech	Sub2Tech	no	-	UK cross-site identity matching, managed basket-abandonment triggers and retail remarketing	
 tealium	Tealium	part	jitsu	Client-side Tealium iQ tag manager, visual AudienceStream segmentation and consent governance	First-party event collection, schema routing and warehouse ingestion
-totango	Totango	no	-	Customer health scoring, CSM success playbooks, renewal tracking and executive alerts	
 treasure-data	Treasure Data	no	-	Enterprise identity resolution, marketer audience studio, journey orchestration and predictive AI	
 zeotap	Zeotap	part	jitsu	ID+ identity graph, third-party audience data enrichment and marketer segmentation UI	First-party event collection and destination pipeline routing

@@ -9,5 +9,6 @@ mews	Mews	no	-	Embedded Mews Payments, check-in kiosks, keycard locks, fiscaliza
 mews-mewssystems	Mews	part	qloapps	Integrated hotel card terminals, automated Booking.com/Expedia OTA sync and check-in kiosks	Hotel room inventory, direct booking engine and billing
 oracle-opera	Oracle OPERA	no	-	GDS/CRS chain distribution, keycard/PBX hardware interfaces, complex folios and fiscal compliance	
 roomraccoon	RoomRaccoon	part	qloapps	Native OTA channel sync, dynamic pricing, RaccoonPay card terminals and guest upsells	Commission-free direct hotel website bookings and reservation management
+sirvoy	Sirvoy	no	-	Hotel PMS room grids, Airbnb/Booking.com channel sync, housekeeping and guest folio billing	
 stayntouch	Stayntouch	no	-	Self-check-in kiosks, RFID keycard encoders, GDS/OTA sync and hotel POS links	
 the-hotels-network	The Hotels Network	no	-	Live Booking.com/Expedia price-comparison overlays, hotel rate-parity checks and direct-booking widgets	

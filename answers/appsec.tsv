@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 acunetix	Acunetix	part	owasp-zap	AcuSensor IAST verification, low-false-positive tuning and executive compliance reports	Automated web application crawling and DAST vulnerability scanning
 aikido	Aikido	part	trivy	Unified dashboard, SAST, DAST, reachability filtering and automated fix PRs	CI scanning for dependencies, containers, secrets and IaC
+aikido-security	Aikido Security	no	-	Unified SAST, SCA, secrets scanning, container security, DAST and cloud posture checks	
 aws-guardduty	AWS GuardDuty	no	-	Managed AWS CloudTrail, VPC Flow and DNS runtime threat detection	
 black-duck	Black Duck	part	trivy	Source-snippet matching, binary OSS detection and enterprise legal license governance	Manifest dependency CVE scanning and SBOM generation
 burp-suite	Burp Suite	part	owasp-zap	Burp Collaborator OAST, BApp Store extensions, fast Intruder and Pro scanner	Intercepting HTTP proxy, request replay, fuzzing and scanning

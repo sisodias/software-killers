@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 archbee	Archbee	part	docusaurus	Browser WYSIWYG block editor, hosted AI answers widget, and managed cloud hosting	Technical product docs, Markdown/MDX pages, versioned builds
 document360	Document360	yes	bookstack	Embeddable in-app help widget, hosted AI search, and support deflection analytics	WYSIWYG knowledge base, shelves/books, roles, versioning
+folge	Folge	part	stepforge	Polished screenshot redaction, Word/PowerPoint/Confluence exports and mature macOS/Windows stability	Local desktop capture turning clicks into visual guides
 gitbook	GitBook	part	docusaurus	Browser WYSIWYG editor with two-way Git sync, change requests, and hosted AI	Git-backed Markdown documentation sites, sidebars, versioning, and search
 guru	Guru	part	bookstack	Browser extension card overlays, automated SME verification alerts, and enterprise AI search	Centralized internal company knowledge articles, categories, permissions
 helpdocs	HelpDocs	part	bookstack	Embeddable Lighthouse in-app help widget, search-gap analytics and managed SaaS hosting	WYSIWYG customer help center, categories, permissions and search

@@ -7,10 +7,8 @@ bricscad	BricsCAD	part	librecad	Native DWG fidelity, 3D/BIM modeling, AutoLISP c
 cadwork	cadwork	no	-	Timber-frame joinery libraries, structural wood BIM and Hundegger CNC machine output	
 catia	CATIA	no	-	Class-A surfacing, massive automotive/aerospace assemblies, 3DEXPERIENCE PLM and OEM compliance	
 draftsight	DraftSight	part	librecad	Native proprietary DWG fidelity, paper-space sheet sets, AutoLISP and 3D tools	2D CAD drafting, layers, blocks and DXF drawings
-easyeda	EasyEDA	yes	kicad	Browser-native editing and built-in one-click LCSC parts and JLCPCB assembly	Schematic capture, multi-layer PCB routing and Gerber/BOM exports
 fusion-360	Fusion 360	part	freecad	Cloud team sync, polished 5-axis CNC CAM, generative design and integrated PCB	Parametric 3D CAD modeling, drawings and basic CAM
 medusa-cad-schroer-de	MEDUSA	part	freecad	Industrial P&ID piping schematics, factory layout catalogs and enterprise ERP integration	3D mechanical modeling, 2D drafting and STEP/DXF export
-ni-multisim	NI Multisim	part	kicad	Interactive virtual LabVIEW bench instruments, live breadboard view and NI hardware sync	Electronic schematics, ngspice circuit simulation and PCB layout
 nx	NX	part	freecad	Class-A surfacing, 5-axis industrial CAM, multiphysics CAE and Teamcenter PLM	Basic 3D mechanical modeling, STEP and 2D drafting
 onshape	Onshape	part	freecad	Browser-based CAD, real-time team multiplayer editing and built-in cloud PDM branching	Parametric 3D solid modeling, assemblies and technical drawings
 orcad	OrCAD	part	kicad	Commercial PSpice simulation libraries, Cadence Allegro interoperability and enterprise constraint managers	Schematic capture, multi-layer PCB layout, DRC and simulation

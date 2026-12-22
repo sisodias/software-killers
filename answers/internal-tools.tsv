@@ -7,6 +7,7 @@ fastgen-fastgen	Fastgen	part	windmill	Zero-code drag-and-drop API flow canvas an
 flutterflow	FlutterFlow	no	-	Visual drag-and-drop Flutter UI builder, no-code Firebase bindings and one-click store deploys	
 forest-admin	Forest Admin	part	appsmith	Instant auto-generated ORM admin panels, approval workflows and zero-UI scaffolding	Database CRUD admin screens, roles and custom actions
 interval	Interval	part	windmill	Inline backend code I/O prompts without defining separate UI layouts	Code-first internal scripts with auto-generated parameter forms
+jetadmin	Jetadmin	yes	budibase	Managed SaaS hosting and some turnkey SaaS connectors like HubSpot/Salesforce	No-code internal admin panels, SQL/REST views and workflows
 mendix	Mendix	no	-	Native mobile apps, deep SAP and Siemens integrations and enterprise governance	
 outsystems	OutSystems	no	-	Native iOS and Android app compilation, enterprise lifecycle governance and scale	
 power-apps	Power Apps	part	appsmith	Native Dataverse, SharePoint, Teams embedding, offline mobile and M365 licensing	Internal business web apps over databases and APIs

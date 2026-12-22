@@ -8,6 +8,7 @@ cornerstone-ondemand	Cornerstone OnDemand	part	moodle	HR performance reviews, su
 coursera	Coursera	no	-	8,000+ university-backed courses, accredited degrees and verified career certificates	
 d2l-brightspace	D2L Brightspace	yes	moodle	Managed cloud hosting, Brightspace Pulse mobile polish and turnkey analytics	Full academic LMS with gradebooks, rubrics and LTI
 docebo	Docebo	part	moodle	AI content tagging, Salesforce integrations, multi-portal branding and managed SaaS	Enterprise SCORM training, certifications and learner reporting
+drops	Drops	part	anki	Curated visual illustrations, professional native audio and gamified mobile swipe drills	Spaced-repetition vocabulary practice and daily word review
 ezycourse	EzyCourse	part	courselit	White-label mobile apps, built-in communities, checkout funnels and managed hosting	Online course creation, lessons and student enrollment
 genially	Genially	no	-	Visual slide/infographic design editor, interactive animation templates and brand kits	
 go1	Go1	no	-	100,000+ licensed off-the-shelf corporate compliance and skills training courses	
@@ -16,6 +17,8 @@ kajabi	Kajabi	part	frappe-lms	Email marketing, sales funnels, website builder, p
 learndash	LearnDash	part	sensei	Built-in course checkout, drip schedules, certificates and LearnDash add-on ecosystem	WordPress course lessons, quizzes and student progress tracking
 learnupon	LearnUpon	part	moodle	Multi-portal SaaS branding, Salesforce/HRIS sync, modern admin UX and vendor SLA	Course delivery, SCORM/xAPI modules, exams and training reports
 learnworlds	LearnWorlds	part	frappe-lms	Interactive video overlays, branded mobile apps, sales funnels and hosted streaming	Self-hosted online courses, assessments and learner certificates
+mondly	Mondly	no	-	Structured interactive language courses, voice conversation bots and curated grammar lessons	
+preply	Preply	no	-	Marketplace of live human native-speaker tutors, lesson scheduling and tutor payments	
 pronote	Pronote	no	-	School timetables, official report cards, daily attendance tracking and parent-teacher messaging	
 schoolmaker	SchoolMaker	part	learnhouse	Built-in coaching step approvals, hosted checkout, community feed and SaaS setup	Online course modules, video lessons and student progress
 sensei-cindori	Sensei	no	-	macOS hardware telemetry, fan control, SSD trim and system cleaner	
@@ -31,3 +34,4 @@ thrive-apprentice	Thrive Apprentice	part	sensei	Visual Thrive page-builder templ
 totara	Totara	part	moodle	Corporate org hierarchies, automated compliance recertification programs and HR performance reviews	Moodle-based courses, SCORM support, quizzes and learner reporting
 udemy	Udemy	no	-	290,000+ ready-made video courses and instructor marketplace catalog	
 udemy-business	Udemy Business	no	-	11,000+ curated corporate skill courses and ready-made instructor catalog	
+workramp	WorkRamp	no	-	Sales enablement coaching, interactive training guides, customer academies and Salesforce LMS sync	

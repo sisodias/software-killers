@@ -2,7 +2,6 @@ id	product	answer	replacement	you lose	you keep
 atlas-ti	ATLAS.ti	part	qualcoder	Cloud team collaboration, AI auto-coding, polished network maps, and project imports	Qualitative coding of text, PDFs, audio, video
 eviews	EViews	part	gretl	EViews .wf1 workfiles, live Bloomberg or Haver feeds, and EViews scripting	GUI econometrics, ARIMA, VAR, GARCH, regression models
 graphpad-prism	GraphPad Prism	part	labplot	Guided pharmacology dose-response templates, biostatistics checklists, and .pzfx sharing	Scientific graphs, error bars, nonlinear curve fitting
-igor-pro	IGOR Pro	part	labplot	Electrophysiology/spectroscopy waveform tools, IGOR scripting language and .pxp lab templates	Scientific plotting, curve fitting, FFT analysis and statistics
 jmp	JMP	part	jasp	Dynamically linked visual brushing, industrial Custom DOE builder, and JSL scripts	Point-and-click stats, regression, ANOVA, clean output tables
 medcalc	MedCalc	part	jasp	Turnkey clinical ROC comparison, Passing-Bablok/Deming regression and medical reference intervals	Point-and-click statistical tests, regression, survival and tables
 minitab	Minitab	part	jasp	Deep Six Sigma DOE wizards, Minitab Assistant, and industrial QA validation	Point-and-click ANOVA, regression, SPC charts, Gage R&R

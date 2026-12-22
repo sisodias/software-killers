@@ -9,7 +9,6 @@ live-transcribe	Live Transcribe	no	-	Turnkey Android accessibility app, ambient 
 maestra	Maestra	part	pyvideotrans	Browser collaborative caption editor, live streaming captions and zero-GPU cloud voices	Automated video transcription, subtitle translation and voiceover dubbing
 maestra-maestrasuite	Maestra	part	pyvideotrans	Browser team editor, live captioning streams, cloud voice library and hosted sharing	Video transcription, subtitle translation and automated voiceover dubbing
 rask-ai	Rask AI	part	pyvideotrans	Cloud GPU rendering, realistic multi-speaker lip-sync polish and hosted web workflow	Local video transcription, multi-language translation and AI dubbing
-smartcat	Smartcat	no	-	Enterprise CAT localization workspace, vetted human translator marketplace and vendor payouts	
 speak-ai	Speak Ai	part	vibe	Cross-interview NLP theme coding, sentiment dashboards and hosted research repository	Audio and video transcription with timestamps and speaker labels
 submagic	Submagic	part	tscaps	Auto-inserted B-roll, AI zooms, sound effects and viral creator caption templates	Browser-based animated word-level captions for short vertical videos
 turboscribe	TurboScribe	yes	buzz	Fast cloud GPU turnaround on weak laptops and browser-based file sharing	Unlimited local Whisper audio/video transcription and SRT/DOCX/TXT exports

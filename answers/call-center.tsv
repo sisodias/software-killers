@@ -5,6 +5,7 @@ id	product	answer	replacement	you lose	you keep
 aircall	Aircall	no	-	Instant global phone numbers, Salesforce and HubSpot sync and agent desktop app	
 amazon-connect	Amazon Connect	no	-	Serverless global PSTN numbers, AWS Lex AI bots and contact-center analytics	
 avanser	AVANSER	no	-	APAC dynamic tracking numbers, website keyword attribution and CRM call analytics	
+burner	Burner	no	-	Instant disposable US carrier phone numbers, SMS and zero-setup mobile app	
 callrail	CallRail	no	-	Rented dynamic tracking phone numbers, JS number swapping and Google Ads call attribution	
 calltrackingmetrics	CallTrackingMetrics	no	-	Rented dynamic tracking numbers, ad-campaign call attribution and Google/Meta conversion sync	
 cloudtalk	CloudTalk	no	-	Global virtual phone numbers, CRM power dialers, AI transcripts and agent UI	
@@ -17,6 +18,7 @@ justcall	JustCall	no	-	Bundled SMS campaigns, sales auto-dialer, CRM logging and
 nice-cxone	NICE CXone	no	-	Enterprise omnichannel routing, workforce management, AI QA and cloud PSTN	
 openphone	OpenPhone	no	-	Shared team SMS inbox, US/Canada numbers, AI summaries and mobile apps	
 ringcentral	RingCentral	no	-	Bundled phone numbers, E911, SMS, video meetings and zero-ops mobile apps	
+sideline	Sideline	no	-	Dedicated second carrier-grade business phone number, team SMS and mobile app	
 talkdesk	Talkdesk	no	-	AI contact center desktop, omnichannel routing, compliance and managed telephony	
 teamspeak	TeamSpeak	part	mumble	Mature TeamSpeak server permissions, plugin ecosystem and wide gamer adoption	Self-hosted encrypted low-latency voice chat channels
 vonage	Vonage	no	-	Global carrier SMS, RCS, WhatsApp Business routes, and PSTN phone numbers	

@@ -5,5 +5,6 @@ mapmyrun	MapMyRun	part	opentracks	iOS app, audio pace coaching, training plans, 
 onx	onX	no	-	Proprietary US county private-public parcel landowner boundaries and state hunting unit maps	
 ride-with-gps	Ride with GPS	part	osmand	Web cycling route builder, custom cue-sheet audio, club libraries and Garmin-Wahoo auto-sync	Offline cycling GPX navigation and ride recording
 runkeeper	Runkeeper	part	opentracks	iOS-Watch apps, guided audio workouts, race plans and friend challenges	Android GPS workout recording, pace splits and GPX
+samsung-health	Samsung Health	part	gadgetbridge	Wear OS Galaxy Watch support, ECG readings, and Samsung Cloud health sync	Offline Android step, heart-rate, sleep band tracking
 thrive-ultimatum	Thrive Ultimatum	no	-	WordPress evergreen countdown timers, scarcity banners and campaign conversion tracking	
 wikiloc	Wikiloc	no	-	50+ million user-uploaded global outdoor trail routes, photos and community ratings	

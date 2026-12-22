@@ -17,8 +17,6 @@ cafe24	Cafe24	part	woocommerce	Korean payment gateways, Naver/Coupang sync and m
 cart-com	Cart.com	no	-	Integrated 3PL warehousing, nationwide fulfillment network and unified OMS	
 ccv-shop	CCV Shop	yes	prestashop	Managed Dutch hosting and bundled iDEAL/PostNL presets	Dutch online storefront, catalog and order management
 city-hive	City Hive	no	-	Liquor POS inventory sync, age-verified alcohol delivery and mobile app	
-claid-ai	Claid AI	no	-	Automated AI product photo enhancement, upscaling and background generation	
-clickbank	ClickBank	no	-	Global affiliate network, merchant-of-record billing and digital marketplace	
 commerce7	Commerce7	no	-	Wine club allocations, tasting room POS and alcohol shipping compliance	
 commercetools	commercetools	part	medusa	Managed global multi-region scaling, enterprise SLAs, and MACH connectors	API-first composable commerce, cart, orders, and custom storefronts
 contlo	Contlo	no	-	D2C customer data platform, email/SMS campaigns and marketing automation	
@@ -43,6 +41,7 @@ epages	ePages	yes	prestashop	Bundled hosting through ISP partners and guided set
 estore-shopserve	Estore Shopserve	part	woocommerce	Bundled Japanese card/konbini payments, local carriers and managed hosting	Online catalog, shopping cart and order management
 etsy	Etsy	no	-	Etsy's built-in buyer traffic, marketplace search, and shopper trust	
 fastcommerce	Fastcommerce	part	woocommerce	Managed Brazilian hosting, local Pix/Boleto gateways and Correios rates	Online storefront, catalog and order checkout
+fastspring	FastSpring	no	-	Merchant-of-Record tax remittance, global payment processing, fraud and chargeback liability	
 fourthwall	Fourthwall	no	-	Managed print-on-demand merch fulfillment and YouTube/Twitch shop sync	
 foxy-io	Foxy.io	part	medusa	Drop-in hosted cart script for any existing site without backend ops	Custom checkout, digital goods and tax calculation
 fraudlabs-pro	FraudLabs Pro	no	-	Real-time transaction fraud scoring, velocity checks and global blacklists	
@@ -71,7 +70,6 @@ loja-mestre	Loja Mestre	part	woocommerce	Brazilian payment/Correios presets and 
 loja-virtual	Loja Virtual	part	woocommerce	Brazilian Pix/Boleto gateways, Correios rates and managed hosting	Online storefront, product catalog and checkout
 m-e-doc	M.E.Doc	no	-	Ukrainian tax authority e-reporting, VAT invoicing and digital signatures	
 magazord	Magazord	part	woocommerce	Integrated Brazilian ERP, fiscal invoicing, WMS and marketplace hub	Online storefront, catalog and order checkout
-magento	Magento	yes	magento-open-source	Adobe Commerce cloud hosting, B2B module, and enterprise support	Magento catalog, extensions, themes, and PHP storefront
 makeshop	MakeShop	part	woocommerce	Japanese payment gateways, Rakuten sync and local carrier formats	Storefront, product catalog and order processing
 matajer	Matajer	part	woocommerce	Saudi payment gateways, local shipping partners and managed Arabic hosting	Arabic storefront, catalog and order tracking
 microsoft-dynamics-365-commerce	Microsoft Dynamics 365 Commerce	no	-	Unified Dynamics 365 ERP, retail store POS hardware and call center	
@@ -84,14 +82,11 @@ ochanoko	Ochanoko	part	woocommerce	Managed Japanese cart hosting, local bank pay
 oracle-commerce	Oracle Commerce	part	magento-open-source	Oracle ERP/CX native integration, enterprise B2B approvals and vendor SLA	Multi-site B2B/B2C catalog, promotions and checkout
 oxatis	Oxatis	part	prestashop	Managed French SaaS hosting and native Sage/EBP accounting sync	Online storefront, product catalog and checkout
 packlink-pro	Packlink PRO	no	-	Multi-carrier shipping rate comparison, label printing and bulk discounts	
-personizely	Personizely	no	-	Website popups, visitor personalization widgets and A/B testing	
 photoshelter	PhotoShelter	no	-	Cloud photo DAM, print-lab fulfillment and image licensing workflow	
-picreel	Picreel	no	-	Exit-intent popups, lead capture overlays and A/B trigger rules	
 pinnaclecart	PinnacleCart	yes	woocommerce	Managed hosting and bundled phone merchant support	Online store, product catalog, cart and orders
 projesoft	Projesoft	part	magento-open-source	Turkish ERP/marketplace connectors, bank POS and custom agency SLA	Online storefront, catalog and checkout
 quickbutik	Quickbutik	part	woocommerce	Managed Swedish hosting, Swish/Fortnox sync and local shipping presets	Online storefront, catalog and checkout
 recharge	Recharge	no	-	Shopify recurring subscription billing, dunning and subscriber portal	
-refersion	Refersion	no	-	Affiliate partner network, link tracking and automated commission payouts	
 rep-ai	Rep AI	no	-	Hosted AI shopping concierge, product discovery chat and Shopify sync	
 revenuehunt	RevenueHunt	no	-	Interactive product recommendation quizzes embedded in existing stores	
 salesforce-commerce-cloud	Salesforce Commerce Cloud	part	medusa	Salesforce CRM sync, Einstein AI merchandising, and managed enterprise hosting	Headless commerce backend, catalog, promotions, and checkout

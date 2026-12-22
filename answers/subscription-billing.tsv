@@ -2,6 +2,7 @@ id	product	answer	replacement	you lose	you keep
 baremetrics	Baremetrics	no	-	One-click Stripe MRR dashboards, automated dunning recovery, and cancellation surveys	
 chargebee	Chargebee	part	lago	Hosted drop-in checkout, Retention cancel flows, RevRec, and managed SaaS ops	Subscription plans, usage metering, invoicing, credits, webhooks
 chartmogul	ChartMogul	no	-	Turnkey Stripe and CRM MRR sync, cohort retention charts, and LTV forecasting	
+dodo-payments	Dodo Payments	no	-	Regulated Merchant of Record tax remittance, global payouts and fraud liability	
 maxio	Maxio	part	lago	Automated GAAP revenue recognition, deferred revenue schedules, and ERP ledger sync	B2B subscription plans, usage billing, automated invoices
 metronome	Metronome	part	lago	Managed billion-event scale, complex enterprise commit true-ups, and NetSuite sync	Real-time usage metering, prepaid credits, pricing, invoicing
 orb	Orb	yes	lago	Managed cloud scaling, Orb SQL pricing editor, and native ASC 606 rev-rec	Real-time usage metering, hybrid subscriptions, prepaid credits

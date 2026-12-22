@@ -18,3 +18,4 @@ slack	Slack	part	mattermost	Slack Connect external channels, Huddles, 2,600+ tur
 twist	Twist	yes	zulip	Managed cloud hosting, ultra-minimal interface and Todoist native integration	Async topic-threaded team conversations without channel noise
 webex	Webex	part	jitsi-meet	Cisco conference room hardware, PSTN dial-in, webinars and persistent team chat	Browser-based team video meetings and screen sharing
 workplace	Workplace	yes	humhub	Native Meta live video streaming, managed cloud and polished mobile notifications	Private company social feed, groups, posts and polls
+zoho-cliq	Zoho Cliq	yes	mattermost	Native Zoho CRM-Desk-Mail sidebar integrations and zero-ops managed SaaS hosting	Team chat channels, DMs, threads and calls

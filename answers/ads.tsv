@@ -30,10 +30,10 @@ criteo	Criteo	no	-	Commerce data graph and automated product retargeting network
 dianomi	Dianomi	no	-	Financial publisher native network and vetted finance advertiser demand	
 doubleclick-ad-exchange-adx	DoubleClick Ad Exchange (AdX)	no	-	Real-time ad exchange liquidity and Google buyer bids	
 doubleclick-for-publishers-dfp	DoubleClick for Publishers (DFP)	part	revive-adserver	Google AdX demand, inventory forecasting and global CDN hosting	Direct campaign serving, targeting and impression reports
-doubleverify	DoubleVerify	no	-	Accredited fraud detection, viewability metrics and brand safety	
 dreamdata	Dreamdata	no	-	CRM-linked B2B account journeys and multi-touch revenue attribution	
 dtscout	DTScout	no	-	Third-party consumer audience segments and marketing data feeds	
 exoclick	ExoClick	no	-	Two-sided ad network demand and automated publisher payouts	
+ezoic	Ezoic	no	-	Programmatic ad network demand, automated ad split-testing and publisher ad payouts	
 freakout	FreakOut	no	-	APAC programmatic DSP/SSP marketplace and native ad demand	
 geniee	Geniee	no	-	APAC programmatic SSP demand and managed yield optimization	
 google-ad-manager	Google Ad Manager	part	revive-adserver	Google AdX programmatic demand marketplace, Open Bidding yield and global CDN	Self-hosted direct banner ad serving and impression tracking
@@ -44,7 +44,6 @@ hyros	Hyros	part	matomo	Automated Meta and Google CAPI conversion feedback loops
 i-mobile	i-mobile	no	-	Japanese advertiser demand network and mobile ad payouts	
 id5	ID5	no	-	Shared cross-publisher identity graph recognized by ad buyers	
 infolinks	Infolinks	no	-	Advertiser demand pool and automated in-text ad monetization	
-integral-ad-science	Integral Ad Science	no	-	Accredited viewability scoring, brand safety and fraud verification	
 kevel	Kevel	no	-	Low-latency server-side decision APIs and retail-media auctions	
 liveintent	LiveIntent	no	-	Email advertiser marketplace and hashed-email identity graph	
 mainad	MainAd	no	-	Programmatic RTB media buying and managed retargeting campaigns	
@@ -57,7 +56,6 @@ northbeam	Northbeam	part	meridian	Click-level multi-touch attribution pixel, aut
 omneky	Omneky	no	-	Hosted AI creative generation tied to cross-channel ad performance	
 openweb	OpenWeb	no	-	Hosted publisher comment sections, AI moderation and reader community	
 openx	OpenX	no	-	Programmatic ad exchange, DSP demand and real-time auctions	
-optmyzr	Optmyzr	part	ad-audit-pro	Automated Google-Amazon Ads bid execution, shopping feeds and agency client reports	Automated paid-advertising account health checks and optimization audits
 outbrain	Outbrain	no	-	Native advertiser demand pool and monetized recommendation widgets	
 pebblepost	PebblePost	no	-	Web-to-postal address matching, postcard printing and physical mailing	
 pencil-trypencil	Pencil	no	-	Hosted AI ad creative generation and spend-based performance scoring	

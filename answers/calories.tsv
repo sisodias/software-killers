@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 cal-ai	Cal AI	no	-	Bundled meal-photo vision AI calorie estimation and native mobile camera app	
 fastic	Fastic	part	myfastingapp	iOS app, AI meal-photo calorie scanner, guided fasting plans and buddy network	Offline Android fasting timer, history and home widget
+google-fit	Google Fit	part	gadgetbridge	Wear OS support, third-party Android app sync hub, and cloud health backup	Private Android step, heart-rate, sleep band tracking
 lifesum	Lifesum	part	sparkyfitness	Native mobile apps, guided diet plans, meal ratings, recipes, and wearable sync	Self-hosted food diary, calorie/macro counts, weight tracking
 lose-it	Lose It!	part	sparkyfitness	Native mobile apps, US restaurant barcode database, photo logging, wearable sync	Calorie budgeting, macro logging, exercise, weight charts
 macrofactor	MacroFactor	part	sparkyfitness	Adaptive expenditure algorithm, automatic weekly macro coaching, verified database, and mobile app	Daily calorie, macronutrient, body-weight logging, trend charts

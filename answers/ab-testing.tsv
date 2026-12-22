@@ -1,7 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 ab-tasty	AB Tasty	part	growthbook	No-code visual WYSIWYG web editor for marketers, AI personalization and managed widgets	Statistical A/B experimentation, feature flags and warehouse metrics
 adobe-target	Adobe Target	no	-	Visual Experience Composer, AI auto-personalization and Adobe Analytics/AEM integration	
-blesta	Blesta	part	fossbilling	Mature registrar and gateway module ecosystem, support desk, and commercial support	Hosting billing, client portal, cPanel and Plesk provisioning
 bucket	Bucket	part	unleash	Company-level B2B feature adoption metrics and built-in in-app feedback surveys	Feature flagging, B2B customer rollouts and SDK toggles
 configcat	ConfigCat	yes	unleash	Zero-ops global CDN flag delivery and ConfigCat's dead-simple 10-minute setup	Feature flags, user targeting, rollouts and multi-language SDKs
 devcycle	DevCycle	yes	unleash	Managed global edge-worker flag evaluation, zero-ops SaaS and commercial SLA	Feature flags, targeting rules, gradual rollouts and SDKs
@@ -11,13 +10,13 @@ etracker	Etracker	part	posthog	German ePrivacy cookie-free legal certification, 
 frosmo	Frosmo	no	-	Real-time AI product/game recommendations, behavioral overlays and managed onboarding	
 google-optimize	Google Optimize	part	growthbook	Turnkey Google Analytics native setup and zero-code visual marketing editor	Website A/B experiments, targeting rules and statistical analysis
 hackle	Hackle	part	posthog	Built-in mobile push/in-app messaging campaigns, managed SaaS and Korean support	Feature flags, A/B experiments, funnels and product analytics
+hypertune	Hypertune	no	-	Automated CPU and GPU overclocking and gaming system tuning	
 intelligems	Intelligems	no	-	Live Shopify checkout price/shipping split-testing and profit-per-visitor analytics	
 kameleoon	Kameleoon	part	growthbook	Visual web experiment editor, predictive AI conversion targeting and turnkey enterprise SaaS	Full-stack A/B testing, rollouts and statistical experiment analysis
 kibo-personalization	Kibo Personalization	no	-	ML product recommendation models, omnichannel merchandising rules and retail connectors	
 launchdarkly	LaunchDarkly	yes	unleash	Managed global streaming edge network, guarded rollouts and enterprise compliance SLAs	Feature flags, rollouts, targeting segments and multi-language SDKs
 leanplum	Leanplum	no	-	Mobile push notification delivery, in-app message campaigns and multi-channel journeys	
 monday	Monday	part	plane	Visual no-code automations, spreadsheet Work OS templates and ConfigCat/SaaS marketplace apps	Team project boards, statuses, timelines and collaboration views
-monetate	Monetate	no	-	AI product recommendations, visual no-code merchandising overlays and managed retail SLA	
 nosto	Nosto	no	-	AI e-commerce product recommendations, category merchandising and Shopify/Magento widgets	
 optimizely	Optimizely	part	growthbook	Visual web A/B editor, enterprise CMS, content suite and edge delivery	Full-stack feature flags, experimentation and statistical metric analysis
 oracle-maxymiser	Oracle Maxymiser	no	-	Visual campaign designer, behavioral recommendation models and Oracle Marketing Cloud sync	
@@ -26,7 +25,6 @@ split	Split	yes	growthbook	Managed global edge streaming, automatic kill-switch 
 statsig	Statsig	yes	growthbook	Managed event ingestion pipeline, bundled session replay and turnkey Statsig cloud UX	Warehouse-native A/B experiments, CUPED statistics and feature flagging
 tggl	Tggl	yes	unleash	Managed global edge evaluation and lightweight zero-ops cloud UI	Feature flags, targeting conditions, rollouts and SDK evaluation
 trbo	Trbo	no	-	Visual onsite overlays, real-time e-commerce product recommendations and German managed support	
-usersnap	Usersnap	part	bugpin	In-app NPS/CSAT surveys, enterprise Jira/Zendesk/Salesforce routing and hosted SaaS widget	Visual in-app screenshot bug reporting and annotation capture
 userzoom	UserZoom	no	-	Recruited human test-participant panel, moderated UX interviews and usability benchmarking	
 vwo	VWO	part	posthog	No-code WYSIWYG website DOM editor for marketers and turnkey CRO agency polish	A/B tests, heatmaps, session recordings, funnels and surveys
 zoho-pagesense	Zoho PageSense	part	posthog	No-code visual page editor, popups, Zoho CRM sync and managed hosting	A/B tests, heatmaps, session recordings, funnels and user surveys

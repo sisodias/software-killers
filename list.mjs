@@ -1,16 +1,17 @@
 // Everything this repository does by itself. No packages.
 //   node list.mjs check [BASE]     every line has the right shape; lines new since BASE name products the site knows
-//   node list.mjs apply EVENT      turns a "Fix an answer" issue into a changed line (EVENT is GitHub's event file)
+//   node list.mjs apply EVENT      turns a "Fix an answer" or "Add software" issue into a line (EVENT is GitHub's event file)
 //   node list.mjs readme           writes the "You can switch today" tables into README.md
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
-import { HEAD, clean, parse, wrong } from './line.mjs';
+import { HEAD, NEW, clean, odd, parse, wrong } from './line.mjs';
 
 export const SITE = 'https://software.sisolabs.space';
 const files = () => readdirSync('answers').filter((f) => f.endsWith('.tsv')).sort();
 const open = (f) => parse(readFileSync(`answers/${f}`, 'utf8'));
 const save = (f, rows) => writeFileSync(`answers/${f}`, [HEAD, ...rows.sort((a, b) => (a[0] < b[0] ? -1 : 1)).map((r) => r.join('\t'))].join('\n') + '\n');
+const added = () => (existsSync('missing.tsv') ? parse(readFileSync('missing.tsv', 'utf8')) : []);
 const ask = async (id) => {
   const r = await fetch(`${SITE}/api/software/${encodeURIComponent(id)}`, { signal: AbortSignal.timeout(15000) });
   if (r.status === 404) return null;
@@ -28,6 +29,13 @@ async function known([id, , , best]) {
   return ['open', 'source'].includes(o.kind) ? '' : `${best} is not open source`;
 }
 
+// The answers that are new or different since that commit.
+export const since = (base, cwd = '.') =>
+  execFileSync('git', ['diff', '--unified=0', base, '--', 'answers'], { cwd, encoding: 'utf8', maxBuffer: 5e7 })
+    .split('\n')
+    .filter((l) => /^\+(?!\+\+ )/.test(l) && l.slice(1) !== HEAD)
+    .map((l) => l.slice(1).split('\t'));
+
 async function check(base) {
   const bad = [];
   const seen = new Map();
@@ -39,13 +47,16 @@ async function check(base) {
       if (w) bad.push(`${f}: ${r[0]} ${w}`);
     }
   }
+  const twice = new Set();
+  for (const r of added()) {
+    const w = odd(r) || (twice.has(r[1].toLowerCase()) ? 'is there twice' : '');
+    twice.add(r[1]?.toLowerCase());
+    if (w) bad.push(`missing.tsv: ${r[0]} ${w}`);
+  }
   if (base && !bad.length) {
-    const added = execFileSync('git', ['diff', '--unified=0', base, '--', 'answers'], { encoding: 'utf8', maxBuffer: 5e7 })
-      .split('\n')
-      .filter((l) => /^\+(?!\+\+ )/.test(l) && l.slice(1) !== HEAD)
-      .map((l) => l.slice(1).split('\t'));
-    if (added.length > 200) console.log(`${added.length} lines changed; only the first 200 were looked up`);
-    for (const r of added.slice(0, 200)) {
+    const changed = since(base);
+    if (changed.length > 200) console.log(`${changed.length} lines changed; only the first 200 were looked up`);
+    for (const r of changed.slice(0, 200)) {
       const w = await known(r);
       if (w) bad.push(w);
     }
@@ -62,8 +73,27 @@ export function rowOf(body) {
   const answer = { Yes: 'yes', Partly: 'part', No: 'no' }[(f['Can people leave it for something open?'] || '').split(',')[0].trim()] || '';
   return [idOf(f['Paid product']), '', answer, answer === 'no' ? '-' : idOf(f['What replaces it']), clean(f['What would they lose?']), clean(f['What carries over?'])];
 }
+export function newOf(body) {
+  const f = form(body);
+  const kind = { 'Open source': 'open', 'Paid or closed': 'paid' }[f['What is it?']] || '';
+  const address = clean(f['Its own web address'], 300).replace(/^(?!https?:)/i, 'https://');
+  return [clean(f.Name, 80), address, kind, clean(f['What does it do?']), kind === 'paid' ? '' : clean(f['Which paid products can it stand in for?'])];
+}
+async function add(body) {
+  const row = newOf(body);
+  const why = odd(row);
+  if (why) throw new Error(`${row[0] || 'This'} ${why}`);
+  // The site sends an address it knows to that product's page.
+  const r = await fetch(`${SITE}/go/${row[1]}`, { redirect: 'manual', signal: AbortSignal.timeout(15000) });
+  const at = r.headers.get('location') || '';
+  if (/\/s\//.test(at)) throw new Error(`${row[1]} is on the site already: ${new URL(at, SITE).href}`);
+  const rest = added().filter((x) => x[1].toLowerCase() !== row[1].toLowerCase());
+  writeFileSync('missing.tsv', [NEW, ...[...rest, row].map((x) => x.join('\t'))].join('\n') + '\n');
+  console.log(`missing.tsv: ${row[0]}`);
+}
 export async function apply(event) {
   const { issue } = JSON.parse(readFileSync(event, 'utf8'));
+  if (form(issue.body)['Its own web address'] !== undefined) return add(issue.body);
   const row = rowOf(issue.body);
   const why = wrong(row) || (await known(row));
   if (why) throw new Error(why);

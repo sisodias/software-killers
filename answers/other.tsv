@@ -1,43 +1,52 @@
 id	product	answer	replacement	you lose	you keep
+adobe-flash	Adobe Flash	part	ruffle	Newer ActionScript 3 content and the authoring tool	Old Flash games and animations in a browser
+adobe-flash-player	Adobe Flash Player	part	ruffle	Newer ActionScript 3 content and copy-protected video	Old Flash games and animations in a browser
 android-auto	Android Auto	no	-	Factory car head-unit projection, Google Assistant and certified apps	
 android-devices	Android devices	no	-	Physical Android phone and tablet hardware	
 apple-s-atos-tool	Apple's atos tool	part	atosl-rs	Full Mach-O edge cases and native Xcode toolchain integration	Basic dSYM address symbolication on Linux
+autotest	Autotest	no	-	Managed automated test generation and hosted test execution service	
 c64	C64	no	-	Commodore 64 computer hardware and full system emulation	
 codepush	CodePush	part	rn-update	Managed global CDN delivery, staged rollouts and Microsoft hosting	Self-hosted over-the-air React Native bundle updates
-coinbase	Coinbase	no	-	Regulated fiat on-ramps, multi-asset trading, custody and mobile app	
+coverd-arcade	Coverd Arcade	no	-	Mobile arcade games and consumer rewards platform	
 cypress-dashboard	Cypress Dashboard	yes	sorry-cypress	Managed cloud hosting, smart orchestration and official Cypress v13 support	Parallel Cypress runs, test dashboard and failure artifacts
 dos	DOS-	no	-	Full DOS operating system kernel and command shell	
 dragon-age-keep	Dragon Age Keep	part	offline-keep	Official EA cloud sync to console versions of Inquisition	Custom Dragon Age world-state creation offline
 eas-update	EAS Update	part	rn-update	EAS Build integration, release channels, branches and global CDN	Basic over-the-air JavaScript bundle updates
 epic-games-launcher	Epic Games Launcher	yes	heroic	Epic store browsing, social overlay and Unreal Engine manager	Downloading, updating and launching owned Epic games
 google-health	Google Health	no	-	Google device ecosystem integration and clinical health partnerships	
+google-notebook	Google Notebook	yes	joplin	Clipping straight into a Google account	Notes, clippings and notebooks
 gpt-4o	GPT-4o	part	internvl	Native voice mode, managed API hosting and frontier reasoning	Self-hosted open-weights text and vision inference
 grok-companion	Grok Companion	no	-	Hosted Grok AI model, built-in voice and mobile app	
 guid	Guid	part	securitydriven-fastguid	Built-in .NET Guid value type and serialization	Faster cryptographically strong GUID generation in .NET
+higgsfield	Higgsfield	no	-	Hosted GPU video models and large-scale model training	
 hsl	HSL	part	hsluv-dart	Native CSS and non-Dart language color model support	Perceptually uniform hue-saturation-lightness colors in Dart
+inbox-by-gmail	Inbox by Gmail	part	mozilla-thunderbird	Bundles, snoozing and trip cards	All your mail in one place
 inshorts	InShorts	no	-	InShorts editorial team and curated 60-word newsroom feed	
 isoplot	Isoplot	part	topsoil	Excel spreadsheet integration and legacy Isoplot statistical routines	Geochronology concordia and isotope data plotting
 lenovo-vantage	Lenovo Vantage	no	-	Windows support, automatic BIOS updates and non-Legion laptops	
 listview	ListView	yes	super-sliver-list	Built-in Flutter SDK maintenance without third-party dependencies	Scrollable Flutter lists with large item counts
-mapchart-app	MapChart App	no	-	Point-and-click mobile map editor with preset historical and regional templates	
 maven	Maven	no	-	Payment processing infrastructure for conversational AI agents	
-maxqda	MAXQDA	part	obsidian-quadro	Audio-video coding, mixed-methods statistics, PDF markup and team collaboration	Basic qualitative text coding inside Markdown notes
 mediatr	MediatR	yes	dispatchr	Mature MediatR ecosystem extensions and third-party pipeline packages	In-process .NET request dispatching and DI handlers
+microsoft-office-2013	Microsoft Office 2013	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
+microsoft-office-2016	Microsoft Office 2016	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
+microsoft-office-2019	Microsoft Office 2019	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
+microsoft-office-2021	Microsoft Office 2021	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
 microsoft-trueskill	Microsoft TrueSkill	yes	openskill-js	Exact TrueSkill 2 model tuning and Xbox Live integration	Multiplayer team skill rating and match prediction
 nintendo-switch-app	Nintendo Switch-App	no	-	Official Nintendo Switch Online voice chat and game services	
 nscache	NSCache	yes	lrucache	Automatic OS memory-warning eviction policies	Thread-safe in-memory key-value caching in Swift
 omen-gaming-hub	OMEN Gaming Hub	part	openomen	Official HP driver updates, game launcher and cloud profiles	OMEN fan speed, performance mode and lighting control
-product-hunt	Product Hunt	no	-	Product Hunt audience, maker community and launch-day distribution	
-rambox	Rambox	part	ferdium	Preconfigured app directory, workspace cloud sync and extension support	Grouped desktop tabs for multiple web apps
+pixelmator-classic	Pixelmator Classic	part	gimp	A native Mac look and one-click effects	Layers, retouching and selections
+posterous	Posterous	part	wordpress	Posting by email with nothing to run	A blog with photos, video and followers
+rain-apps-apple	Rain	no	-	Regulated Middle East fiat-to-crypto exchange, banking rails and digital custody	
 random-random-co	Random	no	-	Consumer mobile app interface and features	
 refcell	RefCell	part	qcell	Standard library ergonomics without passing separate owner tokens	Zero-cost interior mutability for Rust data structures
-rewind-rewind-ai	Rewind	part	openrelife	Meeting audio transcription, tiny video storage and AI summaries	Local screen capture with searchable OCR timeline
 sinclair-ql	Sinclair QL	no	-	The Sinclair QL computer hardware and operating system	
 sql-server-profiler	SQL Server Profiler	yes	expressprofiler	Trace replay, server-side trace templates and deadlock graphs	Live SQL Server query and event tracing
 standardfirmata	StandardFirmata	part	telemetrix	Compatibility with Johnny-Five and existing Firmata client libraries	Host-controlled Arduino pin and sensor I/O
 swiftdata	SwiftData	yes	sqlite-data	First-party Apple @Model macros and native Xcode support	Swift SQLite persistence with CloudKit sync
 things-3	Things 3	no	-	Native iOS, iPadOS, Watch apps and Things Cloud sync	
 three	Three	no	-	Social chat network and live audio-video hangout app	
+tinytask	TinyTask	yes	ontytask	Classic TinyTask single-EXE compilation export and decades-old familiarity	Lightweight Windows mouse/keyboard macro recording and loop playback
 typesafe-s-jev	TypeSafe's jev	part	open-alternative-jev	Commercial TypeSafe support and proprietary Jev runtime tooling	System One style data model layer
 uialertview	UIAlertView	yes	lmalertview	Native iOS system styling and modern UIKit maintenance	Custom modal alert dialogs on legacy iOS
 uiimagepickercontroller	UIImagePickerController	yes	tzimagepickercontroller	System out-of-process privacy picker and Apple OS maintenance	In-app iOS photo and video selection

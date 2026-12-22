@@ -2,6 +2,9 @@ id	product	answer	replacement	you lose	you keep
 adobe-express	Adobe Express	part	penpot	Firefly generative AI, Adobe Stock/Fonts, quick video templates and Creative Cloud sync	Browser graphic layouts, vector editing and team sharing
 bannerbear	Bannerbear	part	satori	Visual template designer UI, automated video/PDF generation and no-code Zapier/Airtable hooks	Programmatic dynamic social card and banner template generation
 canva	Canva	part	penpot	Millions of templates, licensed stock media, Magic AI tools and non-designer ease	Browser visual design, brand components and PNG/SVG/PDF exports
+corel-paintshop-pro	Corel PaintShop Pro	yes	gimp	Built-in AI background/upscale tools and Corel proprietary .pspimage files	Layered raster editing, retouching, masks and color tools
+irfanview	irfanview	part	gaze-image-viewer	Massive IrfanView plugin ecosystem, advanced batch conversion and lossless JPEG cropping	Fast lightweight local Windows image and media viewing
+logoai	LogoAI	no	-	Editable vector SVG logos, font pairings and matched brand identity kits	
 lunacy	Lunacy	yes	penpot	Native offline desktop app, .sketch file support and bundled Icons8 stock assets	Vector UI/UX design, components, auto-layout and prototyping
 microsoft-designer	Microsoft Designer	no	-	Hosted generative AI image creation, prompt-to-poster layouts and Microsoft 365 integration	
 piktochart	Piktochart	part	penpot	Prebuilt infographic templates, built-in map/chart builders and AI text-to-infographic generator	Browser-based visual document layout and high-resolution PNG/PDF export
@@ -11,4 +14,5 @@ venngage	Venngage	part	penpot	Thousands of infographic and data-chart templates,
 visme	Visme	part	penpot	Interactive data-visualization widgets, animated business templates, stock library and SCORM export	Custom graphic layouts, brand components and PDF/PNG exports
 vistacreate	VistaCreate	part	penpot	150k+ marketing templates, Depositphotos stock library, animated social videos and VistaPrint sync	Browser vector graphic creation, styles and asset exports
 xara-photo-and-graphic-designer	Xara Photo & Graphic Designer	part	inkscape	Integrated photo retouching, content templates and single-app raster-vector workflow	Desktop vector illustration, typography and print-ready exports
+xnviewmp	XnViewMP	part	gaze-image-viewer	500-format support, deep IPTC/EXIF cataloging and powerful batch-conversion workflows	Fast customizable desktop image, video and folder browsing
 zoviz	Zóviz	no	-	Automated AI logo generation and instant matching brand-kit assets	

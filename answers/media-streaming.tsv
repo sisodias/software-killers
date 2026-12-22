@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+1of10	1of10	no	-	YouTube outlier video database, AI thumbnail generator and title ideation	
 adobe-media-player	Adobe Media Player	yes	vlc	Legacy Flash/TV-network episode syndication feeds and Adobe AIR UI	Local desktop video playback, playlists and format support
 allplayer	ALLPlayer	yes	vlc	Automatic Polish subtitle matching and built-in voiceover subtitle reader	Desktop video playback, subtitle loading and codec support
 amazon-music	Amazon Music	no	-	Licensed HD music catalog and native Alexa voice streaming	
@@ -6,12 +7,11 @@ amazon-prime	Amazon Prime	no	-	Fast Amazon delivery, Prime Video catalog and mem
 amazon-prime-video	Amazon Prime Video	no	-	Licensed movies, Amazon Originals, live sports and channel add-ons	
 anghami	Anghami	no	-	Licensed Arabic and international music catalog, playlists and offline streaming	
 apple-music	Apple Music	no	-	Licensed streaming catalog, Spatial Audio and Siri/HomePod integration	
-apple-podcasts	Apple Podcasts	part	audiobookshelf	Apple Podcasts paid creator channels, curated discovery and native iOS sync	Podcast subscriptions, episode downloads and playback progress
 apple-tv	Apple TV	no	-	Apple Originals catalog, live MLS/MLB sports and studio movie rentals	
-apple-tv-plus	Apple TV+	no	-	Apple Original series, films and live MLS/MLB broadcasts	
 audible	Audible	no	-	Licensed audiobook store, monthly credits and exclusive Audible Originals catalog	
 audiomack	Audiomack	no	-	Artist-uploaded streaming music catalog, trending charts and offline mobile listening	
-dailymotion	Dailymotion	no	-	Built-in viewer discovery, publisher ad revenue and licensed video content	
+audiorelay	AudioRelay	part	phone-input	iOS support, ultra-low-latency multi-room audio sync, and polished AudioRelay drivers	Android phone as wireless/USB PC mic, speaker
+crunchyroll	Crunchyroll	no	-	Licensed anime catalog, Japan simulcasts and official subtitles and dubs	
 deezer	Deezer	no	-	Licensed music catalog, Flow radio mixes and HiFi streaming	
 discogs	Discogs	no	-	Global release database, marketplace pricing data and vinyl buying/selling	
 disney-plus	Disney+	no	-	Disney, Pixar, Marvel and Star Wars streaming catalog	
@@ -20,6 +20,7 @@ emby	Emby	yes	jellyfin	Polished smart TV apps and Emby Premiere cloud sync	Self-
 fandango	Fandango	no	-	Live cinema showtimes, reserved theater seat booking and ticket purchases	
 filebot	FileBot	no	-	Automated batch renaming of video files using TMDB, TVDB and AniDB	
 free-radio-network	Free Radio Network	no	-	VoIP-to-two-way radio gateway linking PMR/CB transceivers over the internet	
+freemake-video-downloader	Freemake Video Downloader	yes	open-video-downloader	Freemake's Windows-specific preset profiles and automatic cloud-drive upload buttons	Simple GUI downloading of YouTube and web videos or MP3 audio
 gom-player	GOM Player	yes	vlc	Built-in automatic subtitle database lookup and 360-degree VR player UI	Local video/audio playback, damaged-file support and subtitle controls
 hulu	Hulu	no	-	Licensed next-day TV episodes, Hulu Originals and live TV add-on	
 ilife	iLife	no	-	Integrated macOS photo organizer, video editor and GarageBand music studio	
@@ -27,7 +28,7 @@ infuse	Infuse	part	vlc	Dolby Vision/Atmos polish, iCloud metadata sync and Apple
 kindle	Kindle	no	-	Amazon ebook store, Kindle Unlimited catalog and cross-device Whispersync	
 kmplayer	KMPlayer	yes	vlc	Built-in cloud media browser and mobile gesture presets	Local playback of virtually any video codec
 kugou	KuGou	no	-	Licensed Chinese music catalog, live karaoke rooms and curated playlists	
-last-fm	Last.fm	part	listenbrainz	Decades of community charts and artist pages	Listening history and charts from your own players
+landr	LANDR	part	matchering	Spotify and Apple Music distribution, VST plugins, sample packs and cloud collaboration	Automated reference-based audio track mastering
 max	Max	no	-	HBO Originals, Warner Bros films and Discovery streaming catalog	
 medal	Medal	no	-	Automatic game highlight clipping, instant cloud links and gaming social feed	
 movies-anywhere	Movies Anywhere	no	-	Cross-retailer studio DRM movie locker linking Apple, Amazon and Google purchases	
@@ -39,7 +40,6 @@ netflix-it	Netflix. It	no	-	Licensed streaming catalog, originals and regional I
 nintendo-music	Nintendo Music	no	-	Official Nintendo game soundtrack library, track extension loops and spoiler filters	
 pandora-pandora	Pandora	no	-	Licensed Music Genome radio stations and on-demand streaming catalog	
 paramount-plus	Paramount+	no	-	CBS/Paramount catalog, Showtime originals and live NFL/UEFA sports	
-peacock	Peacock	no	-	NBCUniversal catalog, originals and live sports broadcasts	
 plex	Plex	yes	jellyfin	Zero-config remote relay, polished smart TV apps and ad-supported channels	Self-hosted media library, hardware transcoding and streaming
 plexamp	Plexamp	part	navidrome	Sonic Analysis mixes, gapless sweet fades and native mobile player polish	Streaming your personal music collection everywhere
 pluto-tv	Pluto TV	no	-	Hundreds of licensed live TV channels and ad-supported studio movie catalog	
@@ -49,7 +49,6 @@ radioss	Radioss	no	-	Explicit finite-element solver for automotive crash, impact
 realplayer	RealPlayer	yes	vlc	Built-in web video downloader and cloud video storage locker	Local video/audio playback, playlists and broad codec support
 roon	Roon	part	navidrome	Tidal/Qobuz integration, RAAT multi-room protocol, DSP and rich liner notes	Streaming your own lossless local music library
 simkl	Simkl	part	ryot	Auto-tracking from Netflix/Crunchyroll, two-way calendar sync and community lists	Manual tracking of TV, movies and anime
-sling-tv	Sling TV	no	-	Licensed live cable TV channels and cloud DVR recordings	
 sonique	Sonique	yes	vlc	Classic freeform Sonique desktop skins and vintage audio visualizer plugins	Local MP3 audio playback, playlists and equalizer
 soundcloud	SoundCloud	no	-	Built-in listener discovery network, track comments and artist distribution	
 spotify	Spotify	no	-	Licensed music catalog, algorithmic discovery playlists and bundled audiobooks	

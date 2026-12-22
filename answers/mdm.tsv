@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 addigy	Addigy	part	fleet	Multi-tenant MSP client hierarchy, built-in LiveDesktop remote control and turnkey app catalog	Apple MDM profiles, osquery telemetry, scripts and checks
 data-studio	Data Studio	no	-	Master data cleansing, entity matching, address enrichment and data quality pipelines	
+furmark	FurMark	no	-	OpenGL/Vulkan GPU thermal burn-in stress testing, hardware stability checks and FPS benchmarks	
 hexnode	Hexnode	part	fleet	Kiosk and signage lockdown UI, Fire OS support, geofencing and remote view	Cross-platform MDM profiles, osquery inventory and remote lock
 jamf	Jamf	part	fleet	Jamf Protect EDR, Jamf Connect, Self Service catalog and Apple SLA	macOS/iOS MDM profiles, FileVault policies and osquery
 kandji	Kandji	part	fleet	200+ turnkey auto-patched Mac apps, Liftoff onboarding UI, Passport login and SaaS	GitOps Apple MDM profiles, osquery checks and commands

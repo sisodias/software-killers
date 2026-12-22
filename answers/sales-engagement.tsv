@@ -3,7 +3,6 @@ id	product	answer	replacement	you lose	you keep
 ai-first	AI First	no	-	Generic marketing phrase rather than a real paid product	
 aisdr-inc	AiSDR Inc.	no	-	Bundled B2B contact database, hosted AI SDR model and mailbox warmup	
 apollo-io	Apollo.io	no	-	275M+ B2B contact and direct-dial phone database, LinkedIn extension, and intent	
-authoredup	AuthoredUp	no	-	LinkedIn post previewer, rich text formatter and profile analytics extension	
 bitscale	Bitscale	part	bricks	Bundled multi-provider B2B data credits, hosted scraping and LLM tokens	Spreadsheet lead enrichment grid, waterfall rules and export
 buzz-ai	Buzz.ai	no	-	B2B prospect database, automated LinkedIn sequences and managed warm-up	
 clay	Clay	no	-	Bundled 100+ B2B data provider credits, spreadsheet waterfall UI, and Claygent	
@@ -25,10 +24,8 @@ lavender-lavender-ai	Lavender	no	-	Real-time Gmail/Outlook coaching extension, r
 leadfeeder	Leadfeeder	no	-	Proprietary IP-to-company visitor identification database and CRM lead alerts	
 lemlist	Lemlist	part	quickly	Lemwarm warmup pool, LinkedIn steps, personalized images, and lead database	Cold email sequences, inbox rotation, reply tracking
 linked-helper	Linked Helper	no	-	Automated LinkedIn browser actions, connection sequences and profile scraping	
-mailivery	Mailivery	no	-	Peer-to-peer network of real inboxes warming email sender reputation	
 mypicnow	MyPicNow	no	-	Hosted AI image generation and managed photo processing	
 outreach	Outreach	no	-	SDR sales sequences, Kaia live call coaching, VoIP dialer, and forecasting	
-postnitro-ai	PostNitro.ai	no	-	AI carousel slide designer, brand templates and LinkedIn/Instagram export	
 prosp	PROSP	no	-	Cloud LinkedIn outreach automation, AI voice notes and unified LinkedIn inbox	
 qualified	Qualified	no	-	Salesforce buyer-intent routing, real-time sales alerts and hosted Piper AI	
 reddgrow	ReddGrow	no	-	Continuous Reddit keyword monitoring, lead alerts and subreddit reply tracking	
@@ -38,7 +35,6 @@ salesblink	SalesBlink	part	quickly	Peer inbox warmup network, managed deliverabi
 salesflow	Salesflow	no	-	Cloud LinkedIn campaign automation, agency seat management and safe limits	
 salesforge	Salesforge	part	quickly	Warmforge warmup network, managed mailbox infrastructure and hosted AI writing	Multi-inbox cold email sequences and campaign scheduling
 salesloft	Salesloft	no	-	Sales VoIP power dialer, call recording, SDR cadences, and Salesforce sync	
-salesmate	Salesmate	no	-	Sales deal pipeline CRM, built-in cloud calling/SMS and team inbox	
 salesrobot	SalesRobot	no	-	Cloud LinkedIn automation, Sales Navigator scraping and safe daily throttling	
 salestarget-ai	SalesTarget.ai	part	quickly	Built-in B2B prospect database, inbox warmup and hosted AI copy	Cold email sequence scheduling and reply tracking
 sbl-so	Sbl.so	no	-	Managed outreach workflow software and hosted prospect tools	

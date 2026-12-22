@@ -9,7 +9,7 @@ permissions:
 concurrency: fix-${{ github.event.issue.number }}
 jobs:
   fix:
-    if: contains(github.event.issue.labels.*.name, 'fix') && github.event.issue.state == 'open'
+    if: (contains(github.event.issue.labels.*.name, 'fix') || contains(github.event.issue.labels.*.name, 'add')) && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -29,11 +29,12 @@ jobs:
             exit 0
           fi
           rm -f why.txt
-          git diff --quiet -- answers && [ -z "$(git status --porcelain answers)" ] && { gh issue comment "$N" --body "The list already says this."; exit 0; }
+          [ -z "$(git status --porcelain answers missing.tsv)" ] && { gh issue comment "$N" --body "The list already says this."; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "fix-$N"
-          git add answers
-          git commit -m "Fix $(cut -d' ' -f2 did.txt)" -m "Co-authored-by: $WHO <$WHO_ID+$WHO@users.noreply.github.com>"
+          what="$(grep -q '^missing' did.txt && echo Add || echo Fix) $(cut -d' ' -f2- did.txt)"
+          git add answers missing.tsv
+          git commit -m "$what" -m "Co-authored-by: $WHO <$WHO_ID+$WHO@users.noreply.github.com>"
           git push --force origin "fix-$N" # this robot's own branch: an edited form replaces what it said before
-          gh pr view "fix-$N" --json number > /dev/null 2>&1 || gh pr create --head "fix-$N" --title "Fix $(cut -d' ' -f2 did.txt)" --body "From #$N. Closes #$N."
+          gh pr view "fix-$N" --json number > /dev/null 2>&1 || gh pr create --head "fix-$N" --title "$what" --body "From #$N. Closes #$N."

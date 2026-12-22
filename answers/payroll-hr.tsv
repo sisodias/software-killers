@@ -16,8 +16,8 @@ rippling	Rippling	no	-	Regulated global payroll, tax filing, IT device MDM and a
 sap-successfactors	SAP SuccessFactors	no	-	Multi-country SAP payroll, enterprise LMS, succession planning and S/4HANA sync	
 sapling-saplinghr	Sapling	part	frappe-hr	Turnkey ADP/Greenhouse/Okta connectors, digital offer e-signatures and hosted cloud UX	Employee directory, onboarding checklists, leave tracking and HR workflows
 spine	Spine	no	-	Regulated payroll tax filings, ACH payouts, health benefits brokerage and state compliance	
+toggl	Toggl	yes	kimai	Browser extension timers, sleek mobile apps and 100+ SaaS integrations	Team project timers, billable rates, reports and exports
 ukg	UKG	no	-	Regulated payroll tax filing, Kronos time-clock hardware and union compliance scheduling	
 ukg-pro	UKG Pro	no	-	Regulated payroll processing, automated tax filing, benefits administration and enterprise HR compliance	
 workday	Workday	no	-	Enterprise global payroll, cloud financials, workforce planning and compliance audits	
-workramp	WorkRamp	no	-	Sales enablement coaching, interactive training guides, customer academies and Salesforce LMS sync	
 zoho-people	Zoho People	yes	frappe-hr	Native Zoho suite sync, built-in e-signatures and zero-ops SaaS hosting	Employee directory, leave, attendance, shifts, onboarding and appraisals

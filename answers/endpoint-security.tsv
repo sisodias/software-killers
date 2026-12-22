@@ -6,6 +6,7 @@ crowdstrike	CrowdStrike	part	wazuh	Lightweight kernel EDR prevention, global thr
 darktrace	Darktrace	part	security-onion	Self-learning AI network baselines, Antigena autonomous blocking and turnkey appliances	Deep packet inspection, intrusion alerts and threat hunting
 eset	ESET	no	-	Real-time heuristic malware blocking, ransomware shield and centralized endpoint console	
 fortinet	Fortinet	part	opnsense	FortiGate ASIC hardware, FortiGuard threat feeds, SD-WAN and centralized FortiManager	Stateful firewalling, WireGuard/IPsec VPNs, VLANs and Suricata IDS
+glasswire	GlassWire	part	portmaster	Android app, polished historical bandwidth timeline and GlassWire threat intelligence alerts	Per-app internet traffic visibility and one-click app blocking
 gmer	GMER	no	-	Low-level Windows kernel rootkit, hidden-driver and SSDT hook detection and removal	
 kaspersky	Kaspersky	no	-	Real-time behavioral blocking, System Watcher ransomware rollback and banking protection	
 little-snitch	Little Snitch	yes	lulu	Interactive connection map, live traffic graphs and automatic network profiles	Per-application outbound firewall alerts and rules on macOS

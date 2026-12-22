@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-amazon-rds	Amazon RDS	part	cloudnativepg	Managed hosting, MySQL and automatic patching	Postgres with failover and backups on your own Kubernetes
 datagrip	DataGrip	yes	dbeaver	JetBrains SQL autocomplete, schema-wide refactoring, local history and snappy UI	Multi-engine SQL, schema browsing, ER diagrams and exports
 flipper-apps-apple	Flipper	no	-	iOS camera roll mirror-photo editing effects and App Store utility	
 mongodb-compass	MongoDB Compass	part	dbgate	Visual Aggregation Pipeline previewer, schema distribution analyzer and Atlas explain plans	MongoDB browsing, document editing, queries and JSON export

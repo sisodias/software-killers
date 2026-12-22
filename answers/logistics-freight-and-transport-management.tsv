@@ -10,4 +10,5 @@ oracle-transportation-management	Oracle Transportation Management	no	-	Multimoda
 project44	project44	no	-	Global multimodal carrier telematics network, ocean/air visibility feeds and predictive ETAs	
 rose-rocket	Rose Rocket	no	-	FTL/LTL freight brokerage EDI, Samsara/Motive ELD tracking, rate quoting and driver settlements	
 sap-tm	SAP TM	no	-	Native SAP S/4HANA integration, enterprise freight tendering, carrier EDI and freight settlement	
+trucker-guide	Trucker Guide	part	osmand	Live weigh-station status, truck-stop parking/fuel feeds and verified bridge clearances	Offline GPS navigation with basic height/weight routing
 turvo	Turvo	no	-	Multi-enterprise shipper-broker-carrier collaboration network, EDI automation and LTL/FTL shipment visibility	

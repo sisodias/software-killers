@@ -2,11 +2,14 @@ id	product	answer	replacement	you lose	you keep
 acquire-cobrowse	Acquire Cobrowse	no	-	Zero-download live browser co-browsing, sensitive-field masking and support agent controls	
 aniview-video-ad-player	Aniview Video Ad Player	no	-	Programmatic video ad demand, VAST/VPAID header bidding and managed ad yield	
 bambuser	Bambuser	no	-	In-video clickable product cards, e-commerce cart sync and live shopping checkout	
+bomb-bomb	Bomb Bomb	no	-	Video email recording, animated GIF previews, hosting and watch-time tracking	
 boutiq	Boutiq	no	-	1-on-1 retail clienteling video queues, in-call cart building and store integration	
 brightcove	Brightcove	no	-	Enterprise global CDN, Widevine/FairPlay DRM, SSAI ad monetization and OTT broadcast SLA	
-crunchyroll	Crunchyroll	no	-	Licensed anime catalog, Japan simulcasts and official subtitles and dubs	
 dacast	Dacast	part	peertube	Global Akamai/Fastly CDN scale, built-in PPV paywalls and 24/7 live-event SLA	Self-hosted live streaming, VOD library and embed players
+dailymotion	Dailymotion	no	-	Built-in viewer discovery, publisher ad revenue and licensed video content	
 go-instore	Go Instore	no	-	Store-associate video routing queue, e-commerce product push and retail conversion tracking	
+gumlet	Gumlet	no	-	Video transcoding, DRM piracy protection, adaptive streaming player and global CDN	
+hippo-video	Hippo Video	no	-	B2B personalized sales videos, CRM tracking, landing pages and interactive video CTAs	
 jw-player	JW Player	no	-	VAST/SSAI programmatic ad monetization, Widevine/FairPlay DRM, global CDN and OTT analytics	
 kaltura	Kaltura	part	opencast	Managed cloud CDN, interactive virtual classrooms, commercial DRM and enterprise webinars	Self-hosted institutional video, lecture capture and LMS LTI
 my-drama	My Drama	no	-	Licensed original short-drama series catalog and consumer mobile streaming app	

@@ -3,7 +3,6 @@ adobe-firefly	Adobe Firefly	part	comfyui	Native Photoshop Generative Fill integr
 adwisely	Adwisely	no	-	Automated Meta and Google Shopping ad management and ROAS optimization	
 aitubo	Aitubo	part	comfyui	Hosted cloud GPUs, one-click web UI and curated hosted style models	Local AI image generation, LoRAs and style workflows
 apiframe	Apiframe	no	-	Hosted REST API access to Midjourney and proprietary models without GPUs	
-arcads	Arcads	part	open-ai-ugc	Licensed human-actor avatar library, hosted GPU rendering and turnkey ad voices	Self-hosted AI UGC talking-head video generation pipeline
 backlog-by-nulab-inc	Backlog by Nulab Inc	no	-	Team project tracking, Gantt charts, wikis and integrated Git repositories	
 canva-ai	Canva AI	no	-	100k+ design templates, Brand Kits, drag-and-drop editor and hosted Magic Studio	
 canva-ai-photo-and-video-editor	Canva AI Photo & Video Editor	no	-	Drag-and-drop graphic design templates, brand kits, stock library and team editing	
@@ -11,7 +10,6 @@ cara	Cara	no	-	Human artist social network, portfolio hosting, job board and Gla
 dall-e	DALL-E	part	comfyui	Zero-GPU cloud generation, ChatGPT conversational image editing and simple prompting	Local text-to-image generation using open-weights models on GPU
 dall-e-3	DALL-E 3	part	comfyui	OpenAI's hosted DALL-E 3 model, ChatGPT integration and cloud compute	Local prompt-to-image generation using open FLUX/SDXL models
 domer-ai	Domer AI	no	-	Hosted AI media generation and managed cloud compute	
-domoai	DomoAI	part	comfyui	Hosted cloud GPUs, turnkey anime style presets and one-click video restyling	Local AI video stylization, ControlNet and frame animation
 dzine	Dzine	part	invokeai	Hosted cloud GPUs, curated commercial style presets and web team access	Layered AI design canvas, inpainting, ControlNet and composition
 fast-flux	Fast flux	no	-	Hosted business workflow automation and managed cloud AI execution	
 flora-flora-ai	FLORA	part	comfyui	Multiplayer web canvas, cloud GPUs and bundled proprietary video/image APIs	Node-based chaining of image and video AI models
@@ -26,18 +24,15 @@ kling-ai	Kling AI	no	-	Hosted Kling models, cloud GPU rendering, web studio and 
 krea	Krea	part	comfyui	Zero-GPU instant real-time canvas painting, multi-model video suite and easy enhancer	Local AI upscaling, ControlNet and customizable generation nodes
 leonardo-ai	Leonardo AI	part	comfyui	Managed cloud GPUs, one-click cloud LoRA training and game-asset web studio	Custom LoRA workflows, ControlNet and local image/video pipelines
 limewire	LimeWire	part	comfyui	Cloud GPU compute, hosted proprietary models and creator monetization marketplace	Local AI image and video generation with weights
-logoai	LogoAI	no	-	Editable vector SVG logos, font pairings and matched brand identity kits	
 luma-ai	Luma AI	part	wan2-1	Zero-GPU cloud video rendering, Ray2 motion control and mobile 3D capture	Local open-weights text-to-video and image-to-video generation on GPU
 luma-ai-dream-machine	Luma AI (Dream Machine)	part	wan2-1	Luma's proprietary Ray video model, cloud GPU cluster and 3D capture app	Local text-to-video and image-to-video generation on own GPU
 midjourney	Midjourney	part	comfyui	Midjourney proprietary aesthetic engine, zero-GPU fast cloud and style references	Local high-res AI image generation and workflow control
-openart	OpenArt	part	comfyui	Hosted cloud GPUs, one-click character training and bundled proprietary video models	Node-based image generation, ControlNet, LoRAs and inpainting
 photoroom	Photoroom	part	rembg	AI product scene generation, realistic shadows, mobile studio app, and store templates	Automated subject cutout and transparent background removal
 pika	Pika	no	-	Hosted Pika video models, Pikaffects presets, cloud GPUs and web editor	
 pinin	Pinin	no	-	Hosted creative platform and managed cloud tools	
 playground-ai	Playground AI	part	invokeai	Cloud GPU generation, Playground proprietary models and community remix feed	Layered canvas AI image generation, inpainting and outpainting
 playground-playgroundai	Playground	part	invokeai	Cloud GPUs, ready-made graphic design templates and clean SVG cut files	Local AI image generation, canvas editing and inpainting
 promeai	PromeAI	part	comfyui	Cloud GPUs, turnkey architectural render presets and zero-setup web workflow	Sketch-to-image ControlNet rendering and local high-res upscaling
-reface	Reface	part	faceswap	Instant mobile app, curated viral templates and zero-GPU cloud rendering	Local face-swapping on photos and videos with control
 remove-bg	remove.bg	yes	rembg	Zero-install web UI, Photoshop plugin integration, and finest hair-edge refinement	Automatic single and bulk image background removal
 runway	Runway	no	-	Hosted Gen-4 models, cloud GPUs, Act-One and browser video editor	
 shedevrum	Shedevrum	no	-	Mobile social feed, YandexART hosted model and free cloud generation	
@@ -47,6 +42,5 @@ suno	Suno	part	yue	Hosted cloud GPUs, frontier vocal realism, remix studio and c
 synthesia	Synthesia	no	-	Licensed studio avatars, 140-language TTS, slide-to-video editor and cloud rendering	
 thinkdiffusion	ThinkDiffusion	part	comfyui	Zero-setup cloud GPUs in the browser without buying local GPU hardware	Same ComfyUI workflows, LoRAs and open diffusion models
 topaz-labs	Topaz Labs	part	upscayl	Topaz Video AI upscaling/interpolation, RAW denoising, sharpening and Lightroom plugins	Offline local GPU AI image upscaling on desktop
-verloop	Verloop	no	-	Omnichannel customer support chatbots, WhatsApp automation and voice AI	
 wavespeedai	WaveSpeedAI	no	-	Sub-second serverless cloud GPU inference API without managing GPU servers	
 wombo	Wombo	no	-	Instant mobile app experience, cloud GPU rendering and lip-sync meme presets	

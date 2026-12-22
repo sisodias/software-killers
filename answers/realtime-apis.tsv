@@ -7,4 +7,3 @@ google-hangouts	Google Hangouts	no	-	Ready-to-use consumer messaging and video-c
 kreya	Kreya	part	chapar	WebSocket debugging GUI, advanced gRPC scripting polish and managed team sync	Offline desktop API client for REST and gRPC
 netcore-cloud	Netcore Cloud	no	-	Carrier email, SMS and WhatsApp delivery, journey orchestration and personalization	
 pubnub	PubNub	part	centrifugo	Globally replicated zero-ops edge network, built-in mobile push and HIPAA/SOC2 SaaS	Real-time pub/sub messaging, presence tracking and message history
-xender	Xender	part	localsend	Native offline mobile Wi-Fi Direct hotspot app and phone-clone migration tools	Fast local P2P file transfers across phones/computers

@@ -12,8 +12,8 @@ github-actions-github-co-jp	GitHub Actions	part	woodpecker-ci	Managed GitHub clo
 github-actions-runners	GitHub Actions Runners	part	runson	Zero-setup GitHub-managed macOS/Windows runners and single-bill GitHub hosting	Fast ephemeral Linux GitHub Actions runners on AWS
 harness	Harness	part	gitness	AI deployment verification, feature flags, cloud cost optimization and chaos testing	Self-hosted Git repositories, CI pipelines and container delivery
 octopus-deploy	Octopus Deploy	part	gocd	Windows Tentacle agents, IIS/VM deployment templates and multi-tenant release matrices	Multi-stage release promotion pipelines and environment deployment approvals
+red-hat-ansible	Red Hat Ansible	yes	ansible	Red Hat certified enterprise collections, commercial SLA support and lifecycle guarantees	Identical Ansible playbooks, roles, modules and agentless automation
 semaphore-ci	Semaphore CI	yes	semaphore	Managed cloud Linux/macOS build fleets and zero-ops hosted SaaS	Identical Semaphore YAML pipelines, promotions and monorepo workflows
 teamcity	TeamCity	yes	jenkins	Kotlin DSL build chains, native IntelliJ/Rider test integration and polished UI	Self-hosted build agents, artifact pipelines and CI plugins
-testerarmy	TesterArmy	no	-	Managed QA testing platform or crowd-testing service	
 travis-ci	Travis CI	yes	woodpecker-ci	Managed cloud build VMs and turnkey macOS/Windows build images	YAML-configured automated CI builds and tests on commits
 tricentis	Tricentis	no	-	Codeless SAP/enterprise UI test automation, qTest management and risk-based QA	

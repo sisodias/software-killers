@@ -26,6 +26,7 @@ msn-messenger	MSN Messenger	yes	signal	Email-based login without phone numbers, 
 mxit	Mxit	no	-	J2ME feature-phone low-data support, public chatrooms and Moola micro-apps	
 purestatus	PureStatus	no	-	WhatsApp Status HD video encoding presets and mobile AI studio	
 pushdaddy-whatsapp-chat	PushDaddy Whatsapp Chat	no	-	Shopify storefront WhatsApp button, automated order alerts and cart recovery	
+rambox	Rambox	part	ferdium	Preconfigured app directory, workspace cloud sync and extension support	Grouped desktop tabs for multiple web apps
 skype	Skype	part	jitsi-meet	PSTN phone numbers, international landline calling and persistent contact chat	Free encrypted video calls, screen sharing and meetings
 skype-for-business	Skype for Business	part	wire	Microsoft 365 presence, Active Directory integration and PSTN phone calling	Encrypted enterprise team chat, voice and video meetings
 superlemon-app	SuperLemon app	no	-	Shopify WhatsApp order notifications, cart recovery flows and customer chat widget	

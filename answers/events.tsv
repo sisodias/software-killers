@@ -6,6 +6,7 @@ easychair	EasyChair	yes	indico	Existing EasyChair reviewer account network and t
 etix	Etix	part	pretix	Managed box-office call center, venue merchant processing and consumer ticket marketplace	Self-hosted reserved seating, ticket sales, POS and check-in
 eventbrite	Eventbrite	part	hi-events	Built-in local consumer event marketplace, promoted listings, and zero-ops hosting	Event pages, ticket tiers, promo codes, check-in
 hopin	Hopin	no	-	Live multi-stage video streaming, backstage studio, expo booths, and networking	
+jw-library	JW Library	part	jwapi	Official iOS/Android/Windows apps, full JW media library and interactive study sync	Open-source access to JW Bible and publication content
 luma	Luma	no	-	Hosted AI video and 3D scene generation models (Dream Machine)	
 luma-events	Luma Events	yes	hi-events	Lu.ma city discovery calendars, one-click user RSVPs, and zero-ops hosting	Event pages, ticket sales, check-in, Stripe checkout
 meetup	Meetup	part	mobilizon	Meetup's built-in local member discovery network and consumer mobile app	Community group pages, event RSVPs, member calendars

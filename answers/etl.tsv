@@ -1,5 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 alteryx	Alteryx	yes	knime	Alteryx Server scheduling governance, spatial data packs, and native .yxmd files	Visual data prep, blending, analytics, ML workflows
+amazon-sqs	Amazon SQS	yes	rabbitmq	Managed AWS queue infrastructure, IAM policies and pay-per-message pricing	Reliable background job queues and retry handling
 astronomer	Astronomer	yes	apache-airflow	Managed Astro cloud deployments, Astro observability dashboards, and enterprise SLA	Apache Airflow DAGs, providers, scheduling, and task execution
 aws-glue	AWS Glue	part	apache-hop	Serverless Spark clusters, Glue Data Catalog crawlers, and AWS IAM integration	Batch ETL pipelines, schema transforms, and multi-engine execution
 azure-data-factory	Azure Data Factory	part	apache-hop	Serverless Azure compute scaling, native Azure RBAC, and managed cloud ops	Visual ETL pipelines, transformations, scheduled job runs

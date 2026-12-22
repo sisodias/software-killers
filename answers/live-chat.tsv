@@ -24,7 +24,6 @@ crisp	Crisp	yes	chatwoot	Built-in status page, co-browsing, and drip email campa
 crisp-live-chat	Crisp Live Chat	part	chatwoot	Built-in screen co-browsing, status page and automated drip campaigns	Live chat widget, omnichannel inbox and help center
 czater	Czater	part	chatwoot	Built-in browser video chat, phone callback and Polish CRM tools	Website live chat, visitor tracking and agent inbox
 decagon	Decagon	no	-	Hosted AI models, managed deployment, and turnkey enterprise support ops	
-dialzara	Dialzara	no	-	Hosted phone numbers, voice AI models, and turnkey call setup	
 docsbot	DocsBot	no	-	Hosted AI models and automatic doc crawling and indexing	
 dotdigital-chat	Dotdigital Chat	part	chatwoot	Native Dotdigital customer profiles, email campaigns and commerce attribution	Website live chat, team inbox and canned replies
 drift	Drift	part	chatwoot	Visitor company identification, ABM routing, and sales playbooks	Website live chat widget and team inbox
@@ -75,7 +74,6 @@ robofy	Robofy	part	botpress	Bundled hosted LLM inference, auto-crawling and zero
 sierra	Sierra	no	-	Hosted multi-model orchestration, managed deployment, and outcome-backed SLA	
 sitegpt	SiteGPT	part	botpress	Bundled hosted LLM credits, automatic site recrawling and zero-ops hosting	Website Q&A chatbot, KB sources and embed widget
 smartsupp	Smartsupp	part	chatwoot	Built-in visitor session recordings and hosted zero-setup widget	Website live chat, shared team inbox and bots
-smith-ai	Smith.ai	no	-	Live human receptionists, phone lines, and managed call intake	
 snapengage	SnapEngage	part	chatwoot	Managed HIPAA compliance, Health Cloud connectors and turnkey CRM sync	Website live chat, routing rules and team inbox
 snatchbot	SnatchBot	part	botpress	Managed cloud bot hosting, built-in voice channels and payment blocks	Visual chatbot builder, multi-channel deployment and NLP flows
 social-intents	Social Intents	part	chatwoot	Native Microsoft Teams and Google Chat reply-from-channel live chat	Website live chat widget, canned replies and routing
@@ -86,6 +84,7 @@ trengo	Trengo	yes	chatwoot	Built-in phone channel and visual flowbot builder	Sha
 uchat	Uchat	part	typebot	Instagram/Messenger/Voice IVR channels, built-in e-commerce checkout and agency white-labeling	Visual no-code chatbot flows, webhooks and WhatsApp/web embeds
 upfirst	Upfirst	no	-	Bundled phone line, hosted voice AI, and no-code call setup	
 userlike	UserLike	yes	chatwoot	Built-in browser audio/video calls and managed German cloud hosting	GDPR self-hosted web chat, WhatsApp and team inbox
+verloop	Verloop	no	-	Omnichannel customer support chatbots, WhatsApp automation and voice AI	
 virtualspirits	VirtualSpirits	part	botpress	Managed hosting, turnkey industry templates and bundled lead scripts	Website chatbot widget, lead forms and conversation flows
 wati	WATI	part	chatwoot	WhatsApp broadcast campaigns, visual bot builder, and Meta BSP onboarding	Shared WhatsApp team inbox and agent routing
 widgetwhats	WidgetWhats	no	-	Lightweight floating WhatsApp redirect button without hosting a server	

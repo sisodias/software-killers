@@ -6,7 +6,6 @@ ea-app	EA App	no	-	EA PC game store, EA Play subscription, DRM authentication an
 epic-games-store	Epic Games Store	part	heroic	Epic storefront purchasing, weekly free game claims and social overlay	Installing, updating and launching owned Epic Games titles
 geforce-now	GeForce NOW	no	-	NVIDIA cloud RTX GPU hardware and instant browser game streaming	
 gog-galaxy	GOG Galaxy	part	heroic	GOG storefront browsing, Steam library unification and friends achievement overlay	Installing, launching and cloud-saving owned GOG PC games
-hypertune	Hypertune	no	-	Automated CPU and GPU overclocking and gaming system tuning	
 legacy-launcher	Legacy Launcher	yes	prism-launcher	Unofficial offline account support without owning a paid Minecraft license	Multi-instance Minecraft launching, Java management and modpack installs
 nitrado	Nitrado	part	pterodactyl	Rented game-server hardware, global regions, DDoS protection and instant setup	Web control panel for running game servers
 razer-cortex	Razer Cortex	part	playnite	Razer Silver rewards, automatic RAM game booster and store deal alerts	Unified PC game library across multiple storefronts

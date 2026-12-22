@@ -2,7 +2,6 @@ id	product	answer	replacement	you lose	you keep
 appcues	Appcues	part	usertour	Native iOS/Android mobile flows, NPS surveys, lifecycle emails and Segment integrations	No-code web product tours, tooltips, modals and checklists
 chameleon	Chameleon	part	usertour	In-app microsurveys, launcher menus, A/B experiment splits and Mixpanel/HubSpot sync	Visual in-app onboarding tours, tooltips, modals and targeting
 dubble	Dubble	no	-	Automatic workflow recording into step-by-step guides, annotated screenshots and videos	
-folge	Folge	part	stepforge	Polished screenshot redaction, Word/PowerPoint/Confluence exports and mature macOS/Windows stability	Local desktop capture turning clicks into visual guides
 guideflow	Guideflow	no	-	Browser capture of interactive clickable demos, hosted share links and viewer analytics	
 hansel	Hansel	part	usertour	Native mobile SDK nudges, behavioral user segmentation and A/B funnel analytics	No-code web product tours and user onboarding flows
 product-fruits	Product Fruits	part	usertour	Help-center life-ring widget, in-app feedback portal and built-in AI copilot	No-code in-app onboarding tours, hints, banners and checklists
@@ -10,6 +9,7 @@ tango-tango-me	Tango	part	mango-hexadecinull	Team SOP library, automatic PII scr
 userflow	Userflow	part	usertour	In-app surveys, resource center widgets, Segment/HubSpot sync and turnkey cloud hosting	Visual no-code in-app tours, tooltips, modals and checklists
 userguiding	UserGuiding	part	usertour	In-app NPS surveys, self-serve resource center widgets and turnkey analytics polish	No-code visual product tours, tooltips, modals and checklists
 userlane	Userlane	no	-	Third-party SAP/Workday/Salesforce browser overlays, enterprise adoption analytics and SSO governance	
+userlist	Userlist	part	dittofeed	Native SaaS company-level relationships, managed SMTP deliverability and turnkey onboarding	Event-triggered behavioral user segments and lifecycle emails
 userpilot	Userpilot	part	usertour	Built-in funnel analytics, session replay, NPS surveys and resource center widgets	Visual no-code product tours, modals, tooltips and checklists
 walkme	WalkMe	no	-	Cross-app SAP/Salesforce/Workday overlays, workflow automation bots and enterprise DAP analytics	
 whatfix	Whatfix	no	-	Third-party enterprise app overlays, Mirror simulation sandboxes, desktop support and enterprise analytics	

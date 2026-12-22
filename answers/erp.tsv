@@ -7,6 +7,7 @@ infor	Infor	part	erpnext	Deep vertical packs for aerospace, food and healthcare 
 microsoft-dynamics-365-business-central	Microsoft Dynamics 365 Business Central	part	erpnext	Native Outlook, Excel and Power BI integration, certified localizations and AppSource	Accounting, inventory, purchasing, sales orders and light MRP
 microsoft-dynamics-365-finance-and-operations	Microsoft Dynamics 365 Finance and Operations	part	erpnext	Native Microsoft 365 and Power BI integration plus enterprise global localization	Core financials, supply chain, inventory and manufacturing
 odoo-enterprise	Odoo Enterprise	part	odoo	Official Accounting bank sync, Studio builder, Sign, Helpdesk, mobile app and upgrades	Odoo core, CRM, sales, inventory and OCA modules
+oracle-e-business-suite	Oracle E-Business Suite	no	-	Enterprise ERP financials, supply chain, manufacturing, HR and audit compliance	
 oracle-fusion-erp	Oracle Fusion ERP	no	-	Global multi-country statutory close, enterprise EPM, SOX controls and Fortune 500 scale	
 oracle-netsuite	Oracle NetSuite	part	erpnext	OneWorld consolidation, ASC 606 revenue recognition, SuiteTax and SOX SaaS compliance	Multi-company accounting, inventory, purchasing, sales and reporting
 sage-intacct	Sage Intacct	part	erpnext	Dimensional CFO reporting, ASC 606 revenue recognition, AP automation and audit trails	Multi-company double-entry accounting, cost centers and financial reports

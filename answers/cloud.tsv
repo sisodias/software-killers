@@ -1,5 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 acquia-cloud-platform	Acquia Cloud Platform	no	-	Managed Drupal cloud infrastructure, Dev/Stage/Prod pipelines, CDN and 24/7 Drupal SLA	
+amazon-ec2	Amazon EC2	no	-	On-demand cloud virtual servers, autoscaling compute and AWS networking	
 amazon-web-services	Amazon Web Services	no	-	Global AWS datacenter hardware, S3, RDS, Lambda and 200+ managed services	
 citrix-hypervisor	Citrix Hypervisor	yes	xcp-ng	Official Citrix commercial support SLA and enterprise XenCenter features	Drop-in Xen-based hypervisor, live migration and VM clustering
 citrix-workspace	Citrix Workspace	no	-	Managed enterprise VDI broker, Citrix HDX remote-app streaming and unified endpoint client	
@@ -9,6 +10,7 @@ fenicio	Fenicio	no	-	Managed LatAm ecommerce storefront, local payment gateways 
 google-cloud	Google Cloud	no	-	Google global fiber network, rented compute, BigQuery and managed GCP services	
 hyper-v	Hyper-V	yes	proxmox-ve	Native Windows Server licensing integration, SCVMM and Active Directory guest management	On-premise VM hosting, clustering, migration and backups
 ibm-cloud	IBM Cloud	no	-	Rented global IBM datacenters, bare-metal hardware and managed Watsonx services	
+infomaniak	Infomaniak	no	-	Swiss physical datacenter servers, managed VPS/OpenStack hardware, domains and Swiss email	
 linode	Linode	no	-	Rented Akamai global cloud VMs, object storage and managed Kubernetes nodes	
 microsoft-azure	Microsoft Azure	no	-	Global Microsoft datacenters, rented compute hardware and managed Azure PaaS services	
 nutanix	Nutanix	part	proxmox-ve	Nutanix Prism single-pane polish, certified hardware appliances and one-click firmware upgrades	Hyperconverged KVM virtualization with distributed Ceph cluster storage

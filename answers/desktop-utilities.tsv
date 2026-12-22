@@ -18,8 +18,6 @@ drivedroid	DriveDroid	yes	bootstick	Built-in Linux distro ISO downloader catalog
 foursixty	Foursixty	no	-	Shoppable Instagram/TikTok photo galleries synced to ecommerce product pages	
 google-translate	Google Translate	part	libretranslate	200+ languages, camera OCR, live voice translation and translation accuracy	Self-hosted text translation across major European languages
 grammarly	Grammarly	part	languagetool	Native universal desktop overlay, generative tone rewrites, and team style guides	Grammar and spelling checks across browsers and editors
-istat-menus	iStat Menus	yes	stats	Weather in the menu bar	Processor, memory, network, fan and sensor readings in the menu bar
-listary	Listary	part	flow-launcher	Windows Open and Save dialog quick-jump integration	Instant Windows file search, app launching and plugins
 locket-widget	Locket Widget	no	-	Social friend network pushing live camera photos to iOS/Android home-screen widgets	
 mit	MIT	no	-	Unidentified product functionality and support	
 moom	Moom	yes	rectangle	Saved multi-window layout snapshots and green-button hover menu	macOS window snapping, resizing and keyboard shortcuts
@@ -27,11 +25,13 @@ msi-center	MSI center	no	-	MSI fan curves, battery limits, MUX switch and driver
 nitrosense	NitroSense	yes	raptorsense	Official Acer firmware updates and warranty-backed presets	Fan speed control, power modes and thermal monitoring
 optery	Optery	part	privacyscrub	Managed CAPTCHA handling, human-assisted removals and screenshot proof	Data broker directory scanning and self-hosted opt-out requests
 paste	Paste	part	maccy	iOS app, iCloud cross-device sync, visual pinboards and sharing	Fast macOS clipboard history, search and instant pasting
+personizely	Personizely	no	-	Website popups, visitor personalization widgets and A/B testing	
 predatorsense	PredatorSense	yes	raptorsense	Official Acer firmware presets and game-specific auto profiles	Fan curves, thermal telemetry and performance mode switching
 raycast	Raycast	part	sol	Raycast Extension Store, bundled AI, team sync and Windows version	Fast macOS launcher, clipboard history and window actions
 sennheiser-smart-control	Sennheiser Smart Control	no	-	Sennheiser headphone firmware updates, ANC tuning and hardware EQ	
 shimeji	Shimeji	part	desksprite	Native desktop window climbing and Shimeji character pack library	Interactive animated mascot pet widget
 speedsize	SpeedSize	no	-	Automated AI psycho-visual image/video compression proxy and edge media delivery	
+tagembed	Tagembed	no	-	Embeddable website social feed widgets, review aggregation and moderation	
 textexpander	TextExpander	part	espanso	Visual GUI editor, hosted team snippet sync, admin permissions and iOS keyboard	Cross-platform desktop text expansion, forms and dynamic snippets
 total-commander	Total Commander	yes	double-commander	Decades of Total Commander Windows polish and full proprietary plugin binary compatibility	Dual-pane file browsing, multi-rename, tabs, FTP and archives
 winrar	WinRAR	yes	7-zip	Creating proprietary RAR archives and built-in RAR recovery records	Fast ZIP/7z compression, RAR extraction and AES encryption

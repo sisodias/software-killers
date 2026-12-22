@@ -1,0 +1,37 @@
+name: Add software
+description: Something people pay for, or an open source project, that the site does not have yet.
+title: "Add: "
+labels: [add]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations: { required: true }
+  - type: input
+    id: address
+    attributes:
+      label: Its own web address
+      description: The product's site, or the project's page on GitHub. Not a shop, a list or an article.
+      placeholder: https://
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Open source
+        - Paid or closed
+    validations: { required: true }
+  - type: input
+    id: does
+    attributes:
+      label: What does it do?
+      placeholder: Invoices and payments for small businesses
+    validations: { required: true }
+  - type: input
+    id: instead
+    attributes:
+      label: Which paid products can it stand in for?
+      description: Only for open source. Names with commas between them.
+      placeholder: FreshBooks, Wave

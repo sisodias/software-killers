@@ -18,5 +18,4 @@ naver-maps	Naver Maps	part	openstreetmap	South Korean street view, business revi
 neshan	Neshan	part	osmand	Live Iranian crowd-sourced traffic, speed-camera alerts, traffic-zone rules and local POIs	Offline Iranian street maps, GPS navigation and bookmarks
 tomtom	TomTom	part	organic-maps	Live HD traffic, speed-camera alerts, real-time EV chargers and CarPlay lane polish	Offline turn-by-turn GPS navigation for driving and cycling
 tomtom-maps	TomTom Maps	part	headway	Real-time floating-car traffic, live EV charger status and managed global API SLA	Self-hosted vector map tiles, geocoding and turn-by-turn routing
-trucker-guide	Trucker Guide	part	osmand	Live weigh-station status, truck-stop parking/fuel feeds and verified bridge clearances	Offline GPS navigation with basic height/weight routing
 waze	Waze	no	-	Real-time traffic rerouting and crowdsourced police, speed-trap and hazard alerts	

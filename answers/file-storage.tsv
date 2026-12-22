@@ -5,7 +5,6 @@ citrix-sharefile	Citrix ShareFile	part	nextcloud	Built-in RightSignature e-signa
 dropbox	Dropbox	yes	nextcloud	Managed cloud storage, block-level LAN sync speed and Dropbox Sign/Replay	Cross-device file syncing, virtual files, history and links
 egnyte	Egnyte	part	nextcloud	Automated DLP/PII governance, ransomware protection, CAD caching and GxP compliance	Self-hosted team file server, permissions, syncing and sharing
 google-drive	Google Drive	yes	nextcloud	Managed Google storage, native Google Docs ecosystem and zero-ops sharing	Cloud file storage, desktop/mobile sync and web editing
-icloud	iCloud	part	nextcloud	Native iPhone/iPad backups, iCloud Keychain, Find My and CloudKit app sync	Files, contacts, calendars and photo backups across devices
 icloud-drive	iCloud Drive	yes	nextcloud	Automatic macOS Desktop/Documents sync, zero-ops storage and Apple app containers	Cross-device cloud folders, sharing and Apple Files integration
 loom-54	Loom	yes	ente-photos-open-source-end-to-end-encrypted-al	Legacy Dropbox Carousel ecosystem and managed third-party storage	Automatic mobile photo/video backup, albums and search
 mega	MEGA	part	nextcloud	Managed multi-terabyte storage, browser-decrypted zero-knowledge links and bundled VPN	Self-hosted file sync, sharing, backups and optional encryption
@@ -17,7 +16,6 @@ pcloud-encryption	pCloud Encryption	yes	cryptomator	Built-in pCloud web browser 
 pinata	Pinata	no	-	Managed IPFS content pinning, global IPFS gateway CDN and NFT/Web3 metadata APIs	
 resilio-sync-resilio	Resilio Sync	yes	syncthing	Selective placeholder sync on demand and commercial Resilio enterprise WAN acceleration	Serverless peer-to-peer folder sync across desktop and mobile
 sharefile	ShareFile	part	nextcloud	Built-in RightSignature e-signatures, managed HIPAA/FINRA compliance and Outlook encryption plugin	Self-hosted encrypted client portals, upload links and audits
-simplebackups	SimpleBackups	part	restic	Web scheduler UI, managed database dump connectors, retention rules and alerts	Automated scripted backups across S3 and cloud storage
 sync-com	Sync.com	part	nextcloud	Zero-knowledge web previews, encrypted external links, managed storage and HIPAA BAA	Self-hosted file sync, client encryption and team folders
 tresorit	Tresorit	part	nextcloud	Zero-knowledge web viewer, encrypted external share links, DRM and Swiss hosting	Self-hosted file sync, client encryption and folder permissions
 windows-live-mesh	Windows Live Mesh	yes	nextcloud	Built-in Windows Live remote desktop access and Microsoft account zero-setup	Cross-device folder sync, cloud access and version history

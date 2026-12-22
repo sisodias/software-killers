@@ -9,7 +9,12 @@ Look anything up at [software.sisolabs.space](https://software.sisolabs.space). 
 - **Fastest:** [fill in the form](../../issues/new?template=fix.yml). A robot turns it into a change and we review it.
 - **By hand:** open the file for that job in [answers](answers), press the pencil, change the line, and propose it.
 
-Once we accept it, the product's page changes within a few minutes, and the change keeps your name.
+Once we accept a fix, the product's page changes within a few minutes, and the change keeps your name.
+
+## Something missing?
+
+[Add it with this form](../../issues/new?template=add.yml): a paid product, or an open source project. It lands in
+[missing.tsv](missing.tsv), and joins the site when it is next rebuilt.
 
 ## What a line says
 
@@ -33,7 +38,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 <!-- list -->
 
-875 of the 5,784 paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).
+863 of the 5,761 paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).
 
 ### [3D, VFX and animation](https://software.sisolabs.space/jobs/3d-animation)
 
@@ -77,6 +82,10 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [LM Studio](https://software.sisolabs.space/s/lm-studio) → [Jan](https://software.sisolabs.space/s/jan). You lose: Native Apple MLX engine polish, hardware RAM estimator and developer inspector
 
+### [AI research and answers](https://software.sisolabs.space/jobs/ai-research)
+
+- [Connected Papers](https://software.sisolabs.space/s/connected-papers) → [openpapers](https://software.sisolabs.space/s/openpapers). You lose: Connected Papers's co-citation similarity weighting and hosted instant search
+
 ### [AI writing](https://software.sisolabs.space/jobs/ai-writing)
 
 - [Amazon SQS Daemon](https://software.sisolabs.space/s/amazon-sqs-daemon) → [sqsd](https://software.sisolabs.space/s/sqsd). You lose: Official AWS Elastic Beanstalk support and bundled AMI integration
@@ -107,7 +116,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Audio and music production](https://software.sisolabs.space/jobs/audio)
 
 - [Finale](https://software.sisolabs.space/s/finale) → [MuseScore](https://software.sisolabs.space/s/musescore). You lose: Native Finale .musx file opening and legacy JW/TGTools engraving plugins
-- [GoldWave](https://software.sisolabs.space/s/goldwave) → [Audacity](https://software.sisolabs.space/s/audacity). You lose: GoldWave's expression-evaluator generator and saved GoldWave batch preset files
 - [Reaper](https://software.sisolabs.space/s/reaper) → [Ardour](https://software.sisolabs.space/s/ardour). You lose: ReaScript customization ecosystem, ultra-lightweight footprint and Windows stability polish
 - [Sibelius](https://software.sisolabs.space/s/sibelius) → [MuseScore](https://software.sisolabs.space/s/musescore). You lose: Native .sib compatibility, ManuScript engraving plugins, and iPad score editing
 
@@ -149,7 +157,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [CAD and engineering design](https://software.sisolabs.space/jobs/cad)
 
 - [Autodesk Eagle](https://software.sisolabs.space/s/autodesk-eagle) → [KiCad](https://software.sisolabs.space/s/kicad). You lose: Native Fusion 360 mechanical co-design sync and Autodesk cloud libraries
-- [EasyEDA](https://software.sisolabs.space/s/easyeda) → [KiCad](https://software.sisolabs.space/s/kicad). You lose: Browser-native editing and built-in one-click LCSC parts and JLCPCB assembly
 - [TurboCAD](https://software.sisolabs.space/s/turbocad) → [FreeCAD](https://software.sisolabs.space/s/freecad). You lose: Native AutoCAD DWG fidelity, photorealistic RedSDK rendering and commercial support
 - [VariCAD](https://software.sisolabs.space/s/varicad) → [FreeCAD](https://software.sisolabs.space/s/freecad). You lose: Built-in ANSI/DIN standard mechanical parts catalog and VariCAD shell-unbending tools
 
@@ -166,7 +173,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Doodle](https://software.sisolabs.space/s/doodle) → [Rallly](https://software.sisolabs.space/s/rallly). You lose: Managed public hosting and direct calendar booking pages in one tool
 - [SavvyCal](https://software.sisolabs.space/s/savvycal) → [Easy!Appointments](https://software.sisolabs.space/s/easy-appointments). You lose: Managed hosting, ranked time preferences and ultra-fast recipient calendar overlay
 - [TidyCal](https://software.sisolabs.space/s/tidycal) → [Easy!Appointments](https://software.sisolabs.space/s/easy-appointments). You lose: Zero-setup hosted pages and one-time lifetime SaaS convenience
-- [When2meet](https://software.sisolabs.space/s/when2meet) → [Crab Fit](https://software.sisolabs.space/s/crab-fit). You lose: Zero-host public web availability without deploying your own instance
 - [YouCanBookMe](https://software.sisolabs.space/s/youcanbookme) → [Easy!Appointments](https://software.sisolabs.space/s/easy-appointments). You lose: Managed cloud hosting and built-in SMS reminder credits
 
 ### [Cameras and video security](https://software.sisolabs.space/jobs/cctv)
@@ -204,6 +210,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Bamboo](https://software.sisolabs.space/s/bamboo) → [Jenkins](https://software.sisolabs.space/s/jenkins). You lose: Native out-of-the-box Jira/Bitbucket UI wiring and Atlassian Data Center support
 - [Buildkite](https://software.sisolabs.space/s/buildkite) → [Woodpecker CI](https://software.sisolabs.space/s/woodpecker-ci). You lose: Managed SaaS control plane, dynamic pipeline generation and Test Engine analytics
 - [Codefresh](https://software.sisolabs.space/s/codefresh) → [Argo CD](https://software.sisolabs.space/s/argo-cd). You lose: Managed multi-cluster control plane, hosted CI pipelines and enterprise DORA dashboards
+- [Red Hat Ansible](https://software.sisolabs.space/s/red-hat-ansible) → [Ansible](https://software.sisolabs.space/s/ansible). You lose: Red Hat certified enterprise collections, commercial SLA support and lifecycle guarantees
 - [Semaphore CI](https://software.sisolabs.space/s/semaphore-ci) → [Semaphore](https://software.sisolabs.space/s/semaphore). You lose: Managed cloud Linux/macOS build fleets and zero-ops hosted SaaS
 - [TeamCity](https://software.sisolabs.space/s/teamcity) → [Jenkins](https://software.sisolabs.space/s/jenkins). You lose: Kotlin DSL build chains, native IntelliJ/Rider test integration and polished UI
 - [Travis CI](https://software.sisolabs.space/s/travis-ci) → [Woodpecker CI](https://software.sisolabs.space/s/woodpecker-ci). You lose: Managed cloud build VMs and turnkey macOS/Windows build images
@@ -243,6 +250,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [RJ TextEd](https://software.sisolabs.space/s/rj-texted) → [Notepad++](https://software.sisolabs.space/s/notepad-plus-plus). You lose: Built-in CSS/HTML preview, SFTP client and dual-pane file explorer
 - [Sublime Text](https://software.sisolabs.space/s/sublime-text) → [Zed](https://software.sisolabs.space/s/zed). You lose: Package Control Python plugins and decades of mature syntax grammars
 - [TED Notepad](https://software.sisolabs.space/s/ted-notepad) → [Notepad++](https://software.sisolabs.space/s/notepad-plus-plus). You lose: Tiny single-kilobyte footprint and quirky built-in text-sorting menu shortcuts
+- [Typora](https://software.sisolabs.space/s/typora) → [Zettlr](https://software.sisolabs.space/s/zettlr). You lose: Typora seamless live WYSIWYG polish and theme gallery
 - [WebStorm](https://software.sisolabs.space/s/webstorm) → [VS Code](https://software.sisolabs.space/s/vs-code). You lose: Out-of-the-box refactoring, local history and built-in database tools
 - [WinEdt](https://software.sisolabs.space/s/winedt) → [VS Code](https://software.sisolabs.space/s/vs-code). You lose: Native Windows TeX toolbar buttons and built-in MiKTeX shell menus
 
@@ -274,7 +282,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Containers and Kubernetes](https://software.sisolabs.space/jobs/containers)
 
-- [Amazon ECR](https://software.sisolabs.space/s/amazon-ecr) → [Harbor](https://software.sisolabs.space/s/harbor). You lose: Native AWS IAM authentication, serverless S3 scaling and VPC pull speeds
 - [Docker Desktop](https://software.sisolabs.space/s/docker-desktop) → [Podman](https://software.sisolabs.space/s/podman). You lose: Docker Scout, Extensions marketplace and seamless default Docker Compose compatibility
 - [Kubernetes Pod Security Policy](https://software.sisolabs.space/s/kubernetes-pod-security-policy) → [Kubernetes](https://software.sisolabs.space/s/kubernetes). You lose: Legacy mutating PSP defaults without adding Kyverno or OPA Gatekeeper
 - [Lens](https://software.sisolabs.space/s/lens) → [k9s](https://software.sisolabs.space/s/k9s). You lose: Point-and-click desktop GUI, charts and Lens Desktop team spaces
@@ -307,10 +314,10 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [Bigin](https://software.sisolabs.space/s/bigin) → [Twenty](https://software.sisolabs.space/s/twenty). You lose: Native mobile app, built-in calling and Zoho ecosystem integrations
 - [Capsule CRM](https://software.sisolabs.space/s/capsule-crm) → [Twenty](https://software.sisolabs.space/s/twenty). You lose: Managed SaaS simplicity, Xero/QuickBooks connectors and project tracks
+- [Google Contacts](https://software.sisolabs.space/s/google-contacts) → [Radicale](https://software.sisolabs.space/s/radicale). You lose: Gmail auto-complete sync, Google Workspace directory, and zero-setup cloud hosting
 - [Insightly](https://software.sisolabs.space/s/insightly) → [Odoo](https://software.sisolabs.space/s/odoo). You lose: Turnkey SaaS simplicity and prebuilt marketing add-ons
 - [Less Annoying CRM](https://software.sisolabs.space/s/less-annoying-crm) → [Twenty](https://software.sisolabs.space/s/twenty). You lose: Zero-setup cloud hosting and live human phone support
 - [Nutshell](https://software.sisolabs.space/s/nutshell) → [Twenty](https://software.sisolabs.space/s/twenty). You lose: Built-in email marketing blasts, native phone dialer and managed hosting
-- [Pipedrive](https://software.sisolabs.space/s/pipedrive) → [Twenty](https://software.sisolabs.space/s/twenty). You lose: Sales forecasting reports, built-in caller add-on and 400+ marketplace apps
 - [SugarCRM](https://software.sisolabs.space/s/sugarcrm) → [SuiteCRM](https://software.sisolabs.space/s/suitecrm). You lose: Sugar Predict AI, SugarMarket add-on and vendor enterprise SLA
 
 ### [Crypto wallets](https://software.sisolabs.space/jobs/crypto-wallets)
@@ -339,6 +346,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Data pipelines](https://software.sisolabs.space/jobs/etl)
 
 - [Alteryx](https://software.sisolabs.space/s/alteryx) → [KNIME](https://software.sisolabs.space/s/knime). You lose: Alteryx Server scheduling governance, spatial data packs, and native .yxmd files
+- [Amazon SQS](https://software.sisolabs.space/s/amazon-sqs) → [RabbitMQ](https://software.sisolabs.space/s/rabbitmq). You lose: Managed AWS queue infrastructure, IAM policies and pay-per-message pricing
 - [Astronomer](https://software.sisolabs.space/s/astronomer) → [Apache Airflow](https://software.sisolabs.space/s/apache-airflow). You lose: Managed Astro cloud deployments, Astro observability dashboards, and enterprise SLA
 - [dbt Cloud](https://software.sisolabs.space/s/dbt-cloud) → [dbt Core](https://software.sisolabs.space/s/dbt-core). You lose: Browser IDE, managed scheduler, dbt Explorer UI, and hosted Semantic Layer
 - [Google Cloud Composer](https://software.sisolabs.space/s/google-cloud-composer) → [Apache Airflow](https://software.sisolabs.space/s/apache-airflow). You lose: Managed GKE cluster operations, automated upgrades, and turnkey GCP IAM
@@ -374,7 +382,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Bartender](https://software.sisolabs.space/s/bartender) → [Ice](https://software.sisolabs.space/s/ice). You lose: Trigger rules for icon visibility and custom preset profiles
 - [CCleaner](https://software.sisolabs.space/s/ccleaner) → [BleachBit](https://software.sisolabs.space/s/bleachbit). You lose: Automated Windows driver updater, startup manager and consumer-friendly one-click Health Check
 - [DriveDroid](https://software.sisolabs.space/s/drivedroid) → [bootstick](https://software.sisolabs.space/s/bootstick). You lose: Built-in Linux distro ISO downloader catalog
-- [iStat Menus](https://software.sisolabs.space/s/istat-menus) → [Stats](https://software.sisolabs.space/s/stats). You lose: Weather in the menu bar
 - [Moom](https://software.sisolabs.space/s/moom) → [Rectangle](https://software.sisolabs.space/s/rectangle). You lose: Saved multi-window layout snapshots and green-button hover menu
 - [NitroSense](https://software.sisolabs.space/s/nitrosense) → [RaptorSense](https://software.sisolabs.space/s/raptorsense). You lose: Official Acer firmware updates and warranty-backed presets
 - [PredatorSense](https://software.sisolabs.space/s/predatorsense) → [RaptorSense](https://software.sisolabs.space/s/raptorsense). You lose: Official Acer firmware presets and game-specific auto profiles
@@ -399,14 +406,16 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Digital painting](https://software.sisolabs.space/jobs/digital-painting)
 
+- [Artweaver](https://software.sisolabs.space/s/artweaver) → [Krita](https://software.sisolabs.space/s/krita). You lose: Artweaver collaborative team-painting sessions and native AWD project files
+- [FireAlpaca](https://software.sisolabs.space/s/firealpaca) → [Krita](https://software.sisolabs.space/s/krita). You lose: FireAlpaca's lighter memory footprint on older laptops and simpler beginner menus
 - [PaintTool SAI](https://software.sisolabs.space/s/painttool-sai) → [Krita](https://software.sisolabs.space/s/krita). You lose: Ultra-low RAM on old Windows PCs and SAI's specific ink stabilizer feel
 - [SAI](https://software.sisolabs.space/s/sai-systemax-jp) → [Krita](https://software.sisolabs.space/s/krita). You lose: SAI's ultra-lightweight footprint and exact watercolor blending brush feel
 - [Sketchbook](https://software.sisolabs.space/s/sketchbook) → [Krita](https://software.sisolabs.space/s/krita). You lose: iPad/iOS app, minimalist radial UI and official Copic marker color palettes
 
 ### [Digital products and memberships](https://software.sisolabs.space/jobs/digital-products)
 
-- [12ft](https://software.sisolabs.space/s/12ft) → [ladder](https://software.sisolabs.space/s/ladder). You lose: Zero-setup hosted web URL without running your own proxy
-- [12ft.io](https://software.sisolabs.space/s/12ft-io) → [ladder](https://software.sisolabs.space/s/ladder). You lose: Public hosted service without deploying a self-hosted proxy server
+- [12ft](https://software.sisolabs.space/s/12ft) → [Ladder](https://software.sisolabs.space/s/ladder). You lose: Zero-setup hosted web URL without running your own proxy
+- [12ft io](https://software.sisolabs.space/s/12ft-io) → [Ladder](https://software.sisolabs.space/s/ladder). You lose: Public hosted service without deploying a self-hosted proxy server
 
 ### [Docs and wiki](https://software.sisolabs.space/jobs/docs-wiki)
 
@@ -419,6 +428,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Document management](https://software.sisolabs.space/jobs/document-management)
 
 - [DocSend](https://software.sisolabs.space/s/docsend) → [Papermark](https://software.sisolabs.space/s/papermark). You lose: Turnkey Dropbox integration, hosted zero-ops reliability and polished enterprise VDR billing
+- [Paperpile](https://software.sisolabs.space/s/paperpile) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Native Google Drive PDF storage and Paperpile's ultra-fast Google Docs UX
 
 ### [Domains and DNS](https://software.sisolabs.space/jobs/dns)
 
@@ -426,14 +436,13 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Downloaders](https://software.sisolabs.space/jobs/downloaders)
 
-- [BitTorrent](https://software.sisolabs.space/s/bittorrent) → [qBittorrent](https://software.sisolabs.space/s/qbittorrent). You lose: Official BitTorrent Web browser streaming mode and bundled BTT Speed crypto
 - [Folx](https://software.sisolabs.space/s/folx) → [Motrix](https://software.sisolabs.space/s/motrix). You lose: Native Safari extension, Apple Music tagging and smart bandwidth scheduler
-- [Freemake Video Downloader](https://software.sisolabs.space/s/freemake-video-downloader) → [Open Video Downloader](https://software.sisolabs.space/s/open-video-downloader). You lose: Freemake's Windows-specific preset profiles and automatic cloud-drive upload buttons
 - [GetRight](https://software.sisolabs.space/s/getright) → [Motrix](https://software.sisolabs.space/s/motrix). You lose: Classic Windows shell-only scripting and legacy GetRight segmented server-mirror lists
 - [IDM](https://software.sisolabs.space/s/idm) → [AB Download Manager](https://software.sisolabs.space/s/ab-download-manager). You lose: Built-in browser video panel grabbing and mature Windows shell integration
 - [Internet Download Manager](https://software.sisolabs.space/s/internet-download-manager) → [AB Download Manager](https://software.sisolabs.space/s/ab-download-manager). You lose: IDM's automatic in-page streaming video grabber bar and decades of Windows polish
 - [Orbit Downloader](https://software.sisolabs.space/s/orbit-downloader) → [Xtreme Download Manager](https://software.sisolabs.space/s/xtreme-download-manager). You lose: Legacy Windows XP/IE browser hooks from the old Orbit era
 - [uTorrent](https://software.sisolabs.space/s/utorrent) → [qBittorrent](https://software.sisolabs.space/s/qbittorrent). You lose: uTorrent Web browser streaming and legacy mobile client interface
+- [WebCopy](https://software.sisolabs.space/s/webcopy) → [WebScoop](https://software.sisolabs.space/s/webscoop). You lose: Windows GUI crawl-rule editor and Cyotek form-login capture
 
 ### [E-signature](https://software.sisolabs.space/jobs/e-signature)
 
@@ -499,12 +508,18 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [Cypress Dashboard](https://software.sisolabs.space/s/cypress-dashboard) → [sorry-cypress](https://software.sisolabs.space/s/sorry-cypress). You lose: Managed cloud hosting, smart orchestration and official Cypress v13 support
 - [Epic Games Launcher](https://software.sisolabs.space/s/epic-games-launcher) → [Heroic](https://software.sisolabs.space/s/heroic). You lose: Epic store browsing, social overlay and Unreal Engine manager
+- [Google Notebook](https://software.sisolabs.space/s/google-notebook) → [Joplin](https://software.sisolabs.space/s/joplin). You lose: Clipping straight into a Google account
 - [ListView](https://software.sisolabs.space/s/listview) → [super_sliver_list](https://software.sisolabs.space/s/super-sliver-list). You lose: Built-in Flutter SDK maintenance without third-party dependencies
 - [MediatR](https://software.sisolabs.space/s/mediatr) → [DispatchR](https://software.sisolabs.space/s/dispatchr). You lose: Mature MediatR ecosystem extensions and third-party pipeline packages
+- [Microsoft Office 2013](https://software.sisolabs.space/s/microsoft-office-2013) → [LibreOffice](https://software.sisolabs.space/s/libreoffice). You lose: Complex VBA macros and exact page layout
+- [Microsoft Office 2016](https://software.sisolabs.space/s/microsoft-office-2016) → [LibreOffice](https://software.sisolabs.space/s/libreoffice). You lose: Complex VBA macros and exact page layout
+- [Microsoft Office 2019](https://software.sisolabs.space/s/microsoft-office-2019) → [LibreOffice](https://software.sisolabs.space/s/libreoffice). You lose: Complex VBA macros and exact page layout
+- [Microsoft Office 2021](https://software.sisolabs.space/s/microsoft-office-2021) → [LibreOffice](https://software.sisolabs.space/s/libreoffice). You lose: Complex VBA macros and exact page layout
 - [Microsoft TrueSkill](https://software.sisolabs.space/s/microsoft-trueskill) → [openskill.js](https://software.sisolabs.space/s/openskill-js). You lose: Exact TrueSkill 2 model tuning and Xbox Live integration
 - [NSCache](https://software.sisolabs.space/s/nscache) → [LRUCache](https://software.sisolabs.space/s/lrucache). You lose: Automatic OS memory-warning eviction policies
 - [SQL Server Profiler](https://software.sisolabs.space/s/sql-server-profiler) → [expressprofiler](https://software.sisolabs.space/s/expressprofiler). You lose: Trace replay, server-side trace templates and deadlock graphs
 - [SwiftData](https://software.sisolabs.space/s/swiftdata) → [sqlite-data](https://software.sisolabs.space/s/sqlite-data). You lose: First-party Apple @Model macros and native Xcode support
+- [TinyTask](https://software.sisolabs.space/s/tinytask) → [OntyTask](https://software.sisolabs.space/s/ontytask). You lose: Classic TinyTask single-EXE compilation export and decades-old familiarity
 - [UIAlertView](https://software.sisolabs.space/s/uialertview) → [LMAlertView](https://software.sisolabs.space/s/lmalertview). You lose: Native iOS system styling and modern UIKit maintenance
 - [UIImagePickerController](https://software.sisolabs.space/s/uiimagepickercontroller) → [TZImagePickerController](https://software.sisolabs.space/s/tzimagepickercontroller). You lose: System out-of-process privacy picker and Apple OS maintenance
 - [UIPageControl](https://software.sisolabs.space/s/uipagecontrol) → [SMPageControl](https://software.sisolabs.space/s/smpagecontrol). You lose: Modern iOS continuous scroll interaction and Apple maintenance
@@ -536,7 +551,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Convertio](https://software.sisolabs.space/s/convertio) → [ConvertX](https://software.sisolabs.space/s/convertx). You lose: Zero-setup public website, built-in cloud OCR and Google Drive picker
 - [Eac3to](https://software.sisolabs.space/s/eac3to) → [FFmpeg](https://software.sisolabs.space/s/ffmpeg). You lose: Blu-ray seamless-branching audio gap fixes and legacy proprietary DTS decoder hooks
 - [FreeConvert](https://software.sisolabs.space/s/freeconvert) → [ConvertX](https://software.sisolabs.space/s/convertx). You lose: Zero-host public website and one-click cloud drive file imports
-- [Freemake Video Converter](https://software.sisolabs.space/s/freemake-video-converter) → [HandBrake](https://software.sisolabs.space/s/handbrake). You lose: DVD menu authoring, audio-only format output, and built-in clip joining
 - [Online-Convert](https://software.sisolabs.space/s/online-convert) → [ConvertX](https://software.sisolabs.space/s/convertx). You lose: Public zero-hosting web convenience without deploying your own server
 - [Permute](https://software.sisolabs.space/s/permute) → [VERT](https://software.sisolabs.space/s/vert). You lose: Native macOS menu-bar integration, Downie handoff and batch AppleScript actions
 
@@ -547,12 +561,10 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Boxcryptor](https://software.sisolabs.space/s/boxcryptor) → [Cryptomator](https://software.sisolabs.space/s/cryptomator). You lose: Enterprise central team key management, AD/SSO policies and Whisply link sharing
 - [Folder Lock](https://software.sisolabs.space/s/folder-lock) → [VeraCrypt](https://software.sisolabs.space/s/veracrypt). You lose: One-click Windows folder hiding, mobile photo vault app and digital wallet cards
 - [ghostbin](https://software.sisolabs.space/s/ghostbin) → [PrivateBin](https://software.sisolabs.space/s/privatebin). You lose: The public site, so you need your own server
-- [hastebin](https://software.sisolabs.space/s/hastebin) → [PrivateBin](https://software.sisolabs.space/s/privatebin). You lose: Instant raw text addresses, a public server to paste to
 - [Rubberhose](https://software.sisolabs.space/s/rubberhose) → [VeraCrypt](https://software.sisolabs.space/s/veracrypt). You lose: Arbitrary multi-aspect deniable layers beyond a single hidden volume
 
 ### [File managers and cleaners](https://software.sisolabs.space/jobs/file-managers)
 
-- [AppCleaner](https://software.sisolabs.space/s/appcleaner) → [Pearcleaner](https://software.sisolabs.space/s/pearcleaner). You lose: Ultra-minimal legacy single-window drag-and-drop simplicity
 - [ES File Explorer](https://software.sisolabs.space/s/es-file-explorer) → [Material Files](https://software.sisolabs.space/s/material-files). You lose: Built-in cloud-drive connectors like Google Drive/Dropbox and APK extractor
 - [Norton Commander](https://software.sisolabs.space/s/norton-commander) → [Double Commander](https://software.sisolabs.space/s/double-commander). You lose: Native 16-bit MS-DOS blue-screen compatibility on retro PCs
 - [Solid Explorer](https://software.sisolabs.space/s/solid-explorer) → [Material Files](https://software.sisolabs.space/s/material-files). You lose: Side-by-side dual-pane phone view, encrypted vault and Google Drive-Dropbox plugins
@@ -575,6 +587,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Adobe Media Player](https://software.sisolabs.space/s/adobe-media-player) → [VLC](https://software.sisolabs.space/s/vlc). You lose: Legacy Flash/TV-network episode syndication feeds and Adobe AIR UI
 - [ALLPlayer](https://software.sisolabs.space/s/allplayer) → [VLC](https://software.sisolabs.space/s/vlc). You lose: Automatic Polish subtitle matching and built-in voiceover subtitle reader
 - [Emby](https://software.sisolabs.space/s/emby) → [Jellyfin](https://software.sisolabs.space/s/jellyfin). You lose: Polished smart TV apps and Emby Premiere cloud sync
+- [Freemake Video Downloader](https://software.sisolabs.space/s/freemake-video-downloader) → [Open Video Downloader](https://software.sisolabs.space/s/open-video-downloader). You lose: Freemake's Windows-specific preset profiles and automatic cloud-drive upload buttons
 - [GOM Player](https://software.sisolabs.space/s/gom-player) → [VLC](https://software.sisolabs.space/s/vlc). You lose: Built-in automatic subtitle database lookup and 360-degree VR player UI
 - [KMPlayer](https://software.sisolabs.space/s/kmplayer) → [VLC](https://software.sisolabs.space/s/vlc). You lose: Built-in cloud media browser and mobile gesture presets
 - [Plex](https://software.sisolabs.space/s/plex) → [Jellyfin](https://software.sisolabs.space/s/jellyfin). You lose: Zero-config remote relay, polished smart TV apps and ad-supported channels
@@ -608,6 +621,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Forms and surveys](https://software.sisolabs.space/jobs/surveys-forms)
 
 - [123FormBuilder](https://software.sisolabs.space/s/123formbuilder) → [HeyForm](https://software.sisolabs.space/s/heyform). You lose: Managed hosting, HIPAA tier and turnkey Salesforce/Wix connectors
+- [AhaSlides](https://software.sisolabs.space/s/ahaslides) → [Claper](https://software.sisolabs.space/s/claper). You lose: Managed cloud hosting, spinner wheels, and pre-built classroom quiz templates
 - [Delighted](https://software.sisolabs.space/s/delighted) → [Formbricks](https://software.sisolabs.space/s/formbricks). You lose: Built-in SMS survey delivery and turnkey managed email sending
 - [Formester](https://software.sisolabs.space/s/formester) → [HeyForm](https://software.sisolabs.space/s/heyform). You lose: Hosted HTML form-endpoint mode, built-in spam filter and e-sign
 - [Google Forms](https://software.sisolabs.space/s/google-forms) → [OpnForm](https://software.sisolabs.space/s/opnform). You lose: Zero-setup Google Sheets live sync, quiz auto-grading and Workspace SSO
@@ -663,7 +677,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Health and fitness tracking](https://software.sisolabs.space/jobs/health-fitness)
 
-- [Brick](https://software.sisolabs.space/s/brick-apps-apple) → [Foqos](https://software.sisolabs.space/s/foqos). You lose: Official machined magnetic Brick hardware tag and branded packaging
 - [Calm](https://software.sisolabs.space/s/calm) → [Medito](https://software.sisolabs.space/s/medito). You lose: Celebrity-narrated Sleep Stories, Masterclasses and large licensed ambient music catalog
 - [Flo](https://software.sisolabs.space/s/flo) → [drip](https://software.sisolabs.space/s/drip). You lose: Pregnancy week-by-week tracking, AI symptom chatbot, partner sync and health articles
 - [Headspace](https://software.sisolabs.space/s/headspace) → [Medito](https://software.sisolabs.space/s/medito). You lose: Animated mindfulness lessons, clinical mental-health coaching and employer wellness perks
@@ -672,7 +685,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [Inspectlet](https://software.sisolabs.space/s/inspectlet) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Dedicated form-field hesitation metrics and zero-infrastructure hosted setup
 - [Kissmetrics](https://software.sisolabs.space/s/kissmetrics) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Managed SaaS hosting, turnkey e-commerce revenue presets and dedicated support
-- [LiveSession](https://software.sisolabs.space/s/livesession) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Zero-ops managed SaaS hosting and LiveSession's lightweight session-only workspace
 - [Lucky Orange](https://software.sisolabs.space/s/lucky-orange) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Built-in live visitor chat, form field drop-off reports, and zero-ops setup
 
 ### [Help centre and docs site](https://software.sisolabs.space/jobs/knowledge-base)
@@ -691,15 +703,9 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Help Scout](https://software.sisolabs.space/s/help-scout) → [FreeScout](https://software.sisolabs.space/s/freescout). You lose: Built-in SaaS Beacon widget polish, AI drafts and managed hosting
 - [Kayako](https://software.sisolabs.space/s/kayako) → [Zammad](https://software.sisolabs.space/s/zammad). You lose: Managed cloud hosting and unified customer journey event timeline
 
-### [Home services](https://software.sisolabs.space/jobs/home-services-home-services)
-
-- [FireAlpaca](https://software.sisolabs.space/s/firealpaca) → [Krita](https://software.sisolabs.space/s/krita). You lose: FireAlpaca's lighter memory footprint on older laptops and simpler beginner menus
-
 ### [Hosting and deploys](https://software.sisolabs.space/jobs/hosting-paas)
 
 - [DigitalOcean App Platform](https://software.sisolabs.space/s/digitalocean-app-platform) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Zero-ops Droplet maintenance, built-in CDN, and managed autoscaling
-- [GitHub Pages](https://software.sisolabs.space/s/github-pages) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Free GitHub-hosted bandwidth and global Fastly edge CDN
-- [Heroku](https://software.sisolabs.space/s/heroku) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Managed server maintenance, Heroku add-on marketplace, and instant dyno scaling
 - [Laravel Forge](https://software.sisolabs.space/s/laravel-forge) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Native bare-metal Nginx-PHP-FPM Laravel presets, zero-ops SaaS and one-click cloud droplet provisioning
 - [Railway](https://software.sisolabs.space/s/railway) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Zero-ops hardware management, usage-based sleep scaling, and managed multi-region
 - [Render](https://software.sisolabs.space/s/render) → [Coolify](https://software.sisolabs.space/s/coolify). You lose: Managed server patching, DDoS protection, and zero-ops autoscaling
@@ -716,6 +722,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [HR and payroll](https://software.sisolabs.space/jobs/payroll-hr)
 
+- [Toggl](https://software.sisolabs.space/s/toggl) → [Kimai](https://software.sisolabs.space/s/kimai). You lose: Browser extension timers, sleek mobile apps and 100+ SaaS integrations
 - [Zoho People](https://software.sisolabs.space/s/zoho-people) → [Frappe HR](https://software.sisolabs.space/s/frappe-hr). You lose: Native Zoho suite sync, built-in e-signatures and zero-ops SaaS hosting
 
 ### [Infrastructure as code](https://software.sisolabs.space/jobs/infra-as-code)
@@ -725,7 +732,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Chef](https://software.sisolabs.space/s/chef) → [Ansible](https://software.sisolabs.space/s/ansible). You lose: Ruby cookbook compatibility, Chef InSpec compliance auditing and pull-based agent model
 - [Pulumi Cloud](https://software.sisolabs.space/s/pulumi-cloud) → [Pulumi](https://software.sisolabs.space/s/pulumi). You lose: Managed web console, Pulumi Insights search, ESC secrets and hosted deployments
 - [Puppet Enterprise](https://software.sisolabs.space/s/puppet-enterprise) → [Puppet](https://software.sisolabs.space/s/puppet). You lose: Puppet Enterprise web console, role-based access control, Code Manager and SLA support
-- [Red Hat Ansible](https://software.sisolabs.space/s/red-hat-ansible) → [Ansible](https://software.sisolabs.space/s/ansible). You lose: Red Hat certified enterprise collections, commercial SLA support and lifecycle guarantees
 
 ### [Interface design](https://software.sisolabs.space/jobs/design)
 
@@ -747,6 +753,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Internal tools](https://software.sisolabs.space/jobs/internal-tools)
 
 - [Airplane](https://software.sisolabs.space/s/airplane) → [Windmill](https://software.sisolabs.space/s/windmill). You lose: Managed SaaS execution without self-hosting worker infrastructure
+- [Jetadmin](https://software.sisolabs.space/s/jetadmin) → [Budibase](https://software.sisolabs.space/s/budibase). You lose: Managed SaaS hosting and some turnkey SaaS connectors like HubSpot/Salesforce
 - [Retool](https://software.sisolabs.space/s/retool) → [Appsmith](https://software.sisolabs.space/s/appsmith). You lose: Retool Mobile, Retool Workflows, managed cloud and free SAML SSO
 - [UI Bakery](https://software.sisolabs.space/s/ui-bakery) → [Appsmith](https://software.sisolabs.space/s/appsmith). You lose: Managed SaaS hosting, AI app generator and turnkey enterprise SSO
 
@@ -780,7 +787,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Landing pages and pop-ups](https://software.sisolabs.space/jobs/landing-pages)
 
-- [FormSpree](https://software.sisolabs.space/s/formspree) → [formlander](https://software.sisolabs.space/s/formlander). You lose: Zero-ops managed cloud hosting and turnkey SaaS integrations
 - [JavaScript's "alert](https://software.sisolabs.space/s/javascript-s-alert) → [sweetalert2](https://software.sisolabs.space/s/sweetalert2). You lose: Built-in zero-bundle synchronous browser pause behavior
 - [JavaScript's popup boxes](https://software.sisolabs.space/s/javascript-s-popup-boxes) → [sweetalert2](https://software.sisolabs.space/s/sweetalert2). You lose: Zero-dependency browser-blocking synchronous execution without bundling a JavaScript library
 
@@ -873,11 +879,13 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Axiom](https://software.sisolabs.space/s/axiom) → [OpenObserve](https://software.sisolabs.space/s/openobserve). You lose: Managed serverless ingestion, APL query language and Vercel native integration
 - [Cribl Stream](https://software.sisolabs.space/s/cribl-stream) → [Vector](https://software.sisolabs.space/s/vector). You lose: Visual pipeline UI, fleet management console and point-and-click replay
 - [Dash0](https://software.sisolabs.space/s/dash0) → [SigNoz](https://software.sisolabs.space/s/signoz). You lose: Zero-ops managed SaaS, PromQL-native UI polish and automatic OTel enrichment
+- [iStat Menus](https://software.sisolabs.space/s/istat-menus) → [Stats](https://software.sisolabs.space/s/stats). You lose: Weather in the menu bar
 - [Lightstep](https://software.sisolabs.space/s/lightstep) → [SigNoz](https://software.sisolabs.space/s/signoz). You lose: ServiceNow ITSM integration, managed enterprise scale and automated change intelligence
 - [Loggly](https://software.sisolabs.space/s/loggly) → [OpenObserve](https://software.sisolabs.space/s/openobserve). You lose: Zero-ops hosted log intake and prebuilt SolarWinds alert packs
 - [Paessler PRTG](https://software.sisolabs.space/s/paessler-prtg) → [Zabbix](https://software.sisolabs.space/s/zabbix). You lose: Point-and-click Windows setup, native NetFlow collectors and turnkey sensor presets
 - [Papertrail](https://software.sisolabs.space/s/papertrail) → [OpenObserve](https://software.sisolabs.space/s/openobserve). You lose: Zero-setup hosted syslog intake and instant Heroku add-on pairing
 - [Pulsetic](https://software.sisolabs.space/s/pulsetic) → [Uptime Kuma](https://software.sisolabs.space/s/uptime-kuma). You lose: Hosted multi-region global check nodes and built-in SMS/call credits
+- [ScreenConnect](https://software.sisolabs.space/s/screenconnect) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Hidden Backstage admin shell, ConnectWise PSA sync and zero-ops cloud relay
 
 ### [Network management](https://software.sisolabs.space/jobs/network-management)
 
@@ -889,7 +897,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [No-code database](https://software.sisolabs.space/jobs/no-code-database)
 
-- [Jetadmin](https://software.sisolabs.space/s/jetadmin) → [Budibase](https://software.sisolabs.space/s/budibase). You lose: Managed SaaS hosting and some turnkey SaaS connectors like HubSpot/Salesforce
 - [Microsoft Lists](https://software.sisolabs.space/s/microsoft-lists) → [Baserow](https://software.sisolabs.space/s/baserow). You lose: Native Microsoft Teams embedding, SharePoint permissions, and Power Automate triggers
 
 ### [Notes](https://software.sisolabs.space/jobs/notes)
@@ -899,7 +906,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Google Keep](https://software.sisolabs.space/s/google-keep) → [Memos](https://software.sisolabs.space/s/memos). You lose: Native offline mobile apps, voice transcription, reminders and instant Google sync
 - [Notebook](https://software.sisolabs.space/s/notebook) → [Joplin](https://software.sisolabs.space/s/joplin). You lose: Visual notebook covers, dedicated sketch/audio cards and built-in Zoho sync
 - [Roam Research](https://software.sisolabs.space/s/roam-research) → [Logseq](https://software.sisolabs.space/s/logseq). You lose: Instant hosted web sync, live multiplayer graphs and Roam Depot extensions
-- [Typora](https://software.sisolabs.space/s/typora) → [Zettlr](https://software.sisolabs.space/s/zettlr). You lose: Typora seamless live WYSIWYG polish and theme gallery
 
 ### [Novels and scripts](https://software.sisolabs.space/jobs/story-writing)
 
@@ -936,7 +942,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [EKM](https://software.sisolabs.space/s/ekm) → [WooCommerce](https://software.sisolabs.space/s/woocommerce). You lose: UK managed hosting and dedicated account setup support
 - [ePages](https://software.sisolabs.space/s/epages) → [PrestaShop](https://software.sisolabs.space/s/prestashop). You lose: Bundled hosting through ISP partners and guided setup
 - [Jumpseller](https://software.sisolabs.space/s/jumpseller) → [WooCommerce](https://software.sisolabs.space/s/woocommerce). You lose: Managed hosting and pre-wired regional LatAm carrier integrations
-- [Magento](https://software.sisolabs.space/s/magento) → [Magento Open Source](https://software.sisolabs.space/s/magento-open-source). You lose: Adobe Commerce cloud hosting, B2B module, and enterprise support
 - [PinnacleCart](https://software.sisolabs.space/s/pinnaclecart) → [WooCommerce](https://software.sisolabs.space/s/woocommerce). You lose: Managed hosting and bundled phone merchant support
 - [Shift4Shop](https://software.sisolabs.space/s/shift4shop) → [WooCommerce](https://software.sisolabs.space/s/woocommerce). You lose: Managed hosting and bundled Shift4 merchant processing deal
 - [Shopware](https://software.sisolabs.space/s/shopware) → [Shopware Community](https://software.sisolabs.space/s/shopware-community). You lose: B2B suite, commercial Flow Builder triggers, and vendor SLA support
@@ -951,11 +956,11 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Operating systems](https://software.sisolabs.space/jobs/operating-system)
 
 - [BeOS](https://software.sisolabs.space/s/beos) → [Haiku](https://software.sisolabs.space/s/haiku). You lose: Original proprietary BeOS hardware drivers and unported commercial apps
-- [centos](https://software.sisolabs.space/s/centos) → [Rocky Linux](https://software.sisolabs.space/s/rocky-linux). You lose: CentOS Stream early previews of upcoming RHEL packages
 - [fedora](https://software.sisolabs.space/s/fedora) → [Linux](https://software.sisolabs.space/s/linux). You lose: Fedora's DNF package repos and curated desktop releases
 - [Freespire](https://software.sisolabs.space/s/freespire) → [Linux](https://software.sisolabs.space/s/linux). You lose: Pre-bundled proprietary codecs and Freespire default desktop theme
 - [gOS](https://software.sisolabs.space/s/gos) → [Linux](https://software.sisolabs.space/s/linux). You lose: Preconfigured Google web-app dock shortcuts from the old distro
 - [Red Hat Enterprise Linux](https://software.sisolabs.space/s/red-hat-enterprise-linux) → [Rocky Linux](https://software.sisolabs.space/s/rocky-linux). You lose: Commercial Red Hat support SLA, FIPS certifications, and Insights
+- [Stardock Fences](https://software.sisolabs.space/s/stardock-fences) → [PecoFence](https://software.sisolabs.space/s/pecofence). You lose: Multi-page desktop roll-ups, folder portals and mature Stardock commercial polish
 
 ### [Password managers](https://software.sisolabs.space/jobs/password-manager)
 
@@ -990,7 +995,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Personal finance](https://software.sisolabs.space/jobs/personal-finance)
 
-- [goodbudget](https://software.sisolabs.space/s/goodbudget) → [Actual Budget](https://software.sisolabs.space/s/actual-budget). You lose: Native iOS and Android store apps and zero-setup cloud sync
 - [Moneydance](https://software.sisolabs.space/s/moneydance) → [GnuCash](https://software.sisolabs.space/s/gnucash). You lose: Paid Plaid bank sync, official mobile companion apps, and modern UI polish
 - [Splitwise](https://software.sisolabs.space/s/splitwise) → [Spliit](https://software.sisolabs.space/s/spliit). You lose: Native iOS and Android apps, Venmo settlement links, and receipt OCR
 - [YNAB](https://software.sisolabs.space/s/ynab) → [Actual Budget](https://software.sisolabs.space/s/actual-budget). You lose: Built-in Plaid bank auto-import, native iOS widgets, and managed cloud sync
@@ -1011,16 +1015,10 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [Vysor](https://software.sisolabs.space/s/vysor) → [scrcpy](https://software.sisolabs.space/s/scrcpy). You lose: Browser-link remote device sharing across the internet and paid enterprise GUI
 
-### [Phone, contacts and call blocking](https://software.sisolabs.space/jobs/caller-id)
-
-- [Google Contacts](https://software.sisolabs.space/s/google-contacts) → [Radicale](https://software.sisolabs.space/s/radicale). You lose: Gmail auto-complete sync, Google Workspace directory, and zero-setup cloud hosting
-
 ### [Photo editing](https://software.sisolabs.space/jobs/photo-editing)
 
 - [ACDSee](https://software.sisolabs.space/s/acdsee) → [digiKam](https://software.sisolabs.space/s/digikam). You lose: Full layered Edit mode, proprietary AI sky/face tools and Windows speed polish
 - [Adobe Lightroom](https://software.sisolabs.space/s/adobe-lightroom) → [darktable](https://software.sisolabs.space/s/darktable). You lose: Adobe cloud mobile sync, one-click AI masking/denoise and Lightroom presets
-- [Artweaver](https://software.sisolabs.space/s/artweaver) → [Krita](https://software.sisolabs.space/s/krita). You lose: Artweaver collaborative team-painting sessions and native AWD project files
-- [Corel PaintShop Pro](https://software.sisolabs.space/s/corel-paintshop-pro) → [GIMP](https://software.sisolabs.space/s/gimp). You lose: Built-in AI background/upscale tools and Corel proprietary .pspimage files
 - [Deluxe Paint](https://software.sisolabs.space/s/deluxe-paint) → [PixiEditor](https://software.sisolabs.space/s/pixieditor). You lose: Retro Amiga/DOS color-cycling animation tricks and native IFF/LBM file format
 - [DxO PhotoLab](https://software.sisolabs.space/s/dxo-photolab) → [darktable](https://software.sisolabs.space/s/darktable). You lose: DeepPRIME AI denoising, lab-measured optical modules and U-Point local masks
 - [Microsoft Paint](https://software.sisolabs.space/s/microsoft-paint) → [GIMP](https://software.sisolabs.space/s/gimp). You lose: Instant lightweight simplicity and Windows built-in Copilot AI image tools
@@ -1048,7 +1046,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Presentations](https://software.sisolabs.space/jobs/presentations)
 
-- [AhaSlides](https://software.sisolabs.space/s/ahaslides) → [Claper](https://software.sisolabs.space/s/claper). You lose: Managed cloud hosting, spinner wheels, and pre-built classroom quiz templates
 - [Keynote](https://software.sisolabs.space/s/keynote) → [LibreOffice](https://software.sisolabs.space/s/libreoffice). You lose: Magic Move transitions, native iPad and iPhone apps, and iCloud collaboration
 - [Mentimeter](https://software.sisolabs.space/s/mentimeter) → [Claper](https://software.sisolabs.space/s/claper). You lose: Zero-setup cloud scaling for huge audiences, PowerPoint add-in, and AI builder
 - [Slido](https://software.sisolabs.space/s/slido) → [Claper](https://software.sisolabs.space/s/claper). You lose: Native PowerPoint, Google Slides, Zoom, and Webex plugins plus managed cloud
@@ -1115,9 +1112,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Queues and background jobs](https://software.sisolabs.space/jobs/background-jobs)
 
 - [Amazon Kinesis](https://software.sisolabs.space/s/amazon-kinesis) → [Apache Kafka](https://software.sisolabs.space/s/apache-kafka). You lose: Serverless AWS auto-scaling, IAM integration and zero broker operations
-- [Amazon SQS](https://software.sisolabs.space/s/amazon-sqs) → [RabbitMQ](https://software.sisolabs.space/s/rabbitmq). You lose: Managed AWS queue infrastructure, IAM policies and pay-per-message pricing
 - [AWS SQS](https://software.sisolabs.space/s/aws-sqs) → [RabbitMQ](https://software.sisolabs.space/s/rabbitmq). You lose: Serverless zero-ops scaling, per-request billing and native AWS Lambda triggers
-- [AWS Step Functions](https://software.sisolabs.space/s/aws-step-functions) → [Temporal](https://software.sisolabs.space/s/temporal). You lose: Serverless zero-ops hosting, visual workflow designer and native AWS IAM triggers
 - [Azure Durable Functions](https://software.sisolabs.space/s/azure-durable-functions) → [Temporal](https://software.sisolabs.space/s/temporal). You lose: Serverless scale-to-zero Azure hosting and native Functions bindings
 - [Azure Service Bus](https://software.sisolabs.space/s/azure-service-bus) → [RabbitMQ](https://software.sisolabs.space/s/rabbitmq). You lose: Serverless Azure hosting, Managed Identity auth and turnkey geo-disaster recovery
 - [Confluent](https://software.sisolabs.space/s/confluent) → [Apache Kafka](https://software.sisolabs.space/s/apache-kafka). You lose: Managed cloud brokers, proprietary connectors, governance UI and enterprise SLA
@@ -1128,6 +1123,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Quick graphics](https://software.sisolabs.space/jobs/graphic-design)
 
+- [Corel PaintShop Pro](https://software.sisolabs.space/s/corel-paintshop-pro) → [GIMP](https://software.sisolabs.space/s/gimp). You lose: Built-in AI background/upscale tools and Corel proprietary .pspimage files
 - [Lunacy](https://software.sisolabs.space/s/lunacy) → [Penpot](https://software.sisolabs.space/s/penpot). You lose: Native offline desktop app, .sketch file support and bundled Icons8 stock assets
 
 ### [Quizzes and classroom tools](https://software.sisolabs.space/jobs/schools-quizzes-and-classroom-tools)
@@ -1161,12 +1157,10 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [References and research papers](https://software.sisolabs.space/jobs/reference-manager)
 
 - [Citavi](https://software.sisolabs.space/s/citavi) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Structured outline knowledge-item organizer and built-in research task planner
-- [Connected Papers](https://software.sisolabs.space/s/connected-papers) → [openpapers](https://software.sisolabs.space/s/openpapers). You lose: Connected Papers's co-citation similarity weighting and hosted instant search
 - [EndNote](https://software.sisolabs.space/s/endnote) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Native .enl library format, Web of Science bundle, and institutional tech support
 - [LEd](https://software.sisolabs.space/s/led) → [TeXstudio](https://software.sisolabs.space/s/texstudio). You lose: LEd's legacy Windows-specific UI shortcuts and integrated DVI preview workflow
 - [Mendeley](https://software.sisolabs.space/s/mendeley) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Free 2GB default cloud PDF storage and Elsevier Scopus profile links
 - [Overleaf](https://software.sisolabs.space/s/overleaf) → [Overleaf Community](https://software.sisolabs.space/s/overleaf-community). You lose: Track Changes review comments, Git or Dropbox sync, and managed cloud hosting
-- [Paperpile](https://software.sisolabs.space/s/paperpile) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Native Google Drive PDF storage and Paperpile's ultra-fast Google Docs UX
 - [Papers](https://software.sisolabs.space/s/papers) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Enhanced clickable inline PDF citations, auto full-text fetch, and AI chat
 - [ReadCube](https://software.sisolabs.space/s/readcube) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: Enterprise article licensing rentals, Enhanced PDF links, and AI monitoring
 - [RefWorks](https://software.sisolabs.space/s/refworks) → [Zotero](https://software.sisolabs.space/s/zotero). You lose: University-paid unlimited cloud storage and direct ProQuest institutional SSO
@@ -1177,7 +1171,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Chrome Remote Desktop](https://software.sisolabs.space/s/chrome-remote-desktop) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Zero-setup Google account sign-in and managed Google relay servers
 - [Getscreen.me](https://software.sisolabs.space/s/getscreen-me) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Browser-only zero-install client access and managed cloud relay
 - [LogMeIn](https://software.sisolabs.space/s/logmein) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Remote printing, bundled endpoint antivirus and managed cloud control plane
-- [ScreenConnect](https://software.sisolabs.space/s/screenconnect) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Hidden Backstage admin shell, ConnectWise PSA sync and zero-ops cloud relay
 - [Splashtop](https://software.sisolabs.space/s/splashtop) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Managed cloud relay, enterprise audit logs and Splashtop SOS billing console
 - [TeamViewer](https://software.sisolabs.space/s/teamviewer) → [RustDesk](https://software.sisolabs.space/s/rustdesk). You lose: Managed global relay fleet, enterprise Tensor SSO and AR remote support
 
@@ -1189,7 +1182,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [Axiom.ai](https://software.sisolabs.space/s/axiom-ai) → [Automa](https://software.sisolabs.space/s/automa). You lose: Managed cloud bot execution servers, Google Sheets polish and turnkey commercial support
 - [Browserflow](https://software.sisolabs.space/s/browserflow) → [Automa](https://software.sisolabs.space/s/automa). You lose: Managed 24/7 cloud browser runners without keeping your own computer open
-- [TinyTask](https://software.sisolabs.space/s/tinytask) → [OntyTask](https://software.sisolabs.space/s/ontytask). You lose: Classic TinyTask single-EXE compilation export and decades-old familiarity
 
 ### [Run another system](https://software.sisolabs.space/jobs/virtual-machines)
 
@@ -1226,9 +1218,9 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Send big files](https://software.sisolabs.space/jobs/file-transfer)
 
+- [BitTorrent](https://software.sisolabs.space/s/bittorrent) → [qBittorrent](https://software.sisolabs.space/s/qbittorrent). You lose: Official BitTorrent Web browser streaming mode and bundled BTT Speed crypto
 - [Core FTP](https://software.sisolabs.space/s/core-ftp) → [WinSCP](https://software.sisolabs.space/s/winscp). You lose: Commercial Core FTP Pro scheduled PGP encryption and legacy site profiles
 - [FileZilla Pro](https://software.sisolabs.space/s/filezilla-pro) → [Cyberduck](https://software.sisolabs.space/s/cyberduck). You lose: Classic dual-pane local/remote FileZilla layout and site-manager migration
-- [GitHub Gist](https://software.sisolabs.space/s/github-gist) → [Opengist](https://software.sisolabs.space/s/opengist). You lose: GitHub's public discoverability, GitHub account identity and zero-ops hosting
 - [Quick Share](https://software.sisolabs.space/s/quick-share) → [LocalSend](https://software.sisolabs.space/s/localsend). You lose: OS-built-in share-sheet discovery without installing an app on both devices
 - [Smash](https://software.sisolabs.space/s/smash) → [Send](https://software.sisolabs.space/s/send). You lose: Managed European cloud bandwidth, custom branded download pages and mobile apps
 - [WeTransfer](https://software.sisolabs.space/s/wetransfer) → [Send](https://software.sisolabs.space/s/send). You lose: Managed cloud bandwidth, branded wallpaper portals and recipient review tools
@@ -1246,7 +1238,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Tick](https://software.sisolabs.space/s/tick) → [Kimai](https://software.sisolabs.space/s/kimai). You lose: Managed SaaS hosting, mobile companion app and native Basecamp sync
 - [Timetracker](https://software.sisolabs.space/s/timetracker-timetracker-in) → [Kimai](https://software.sisolabs.space/s/kimai). You lose: Hosted zero-setup cloud workspace and vendor mobile apps
 - [TMetric](https://software.sisolabs.space/s/tmetric) → [Kimai](https://software.sisolabs.space/s/kimai). You lose: One-click browser extension timers inside Jira/Asana and managed SaaS hosting
-- [Toggl](https://software.sisolabs.space/s/toggl) → [Kimai](https://software.sisolabs.space/s/kimai). You lose: Browser extension timers, sleek mobile apps and 100+ SaaS integrations
 - [Toggl Track](https://software.sisolabs.space/s/toggl-track) → [solidtime](https://software.sisolabs.space/s/solidtime). You lose: Browser extension button overlays, Jira/Asana native sync and polished mobile apps
 
 ### [Short links and QR](https://software.sisolabs.space/jobs/link-shortener)
@@ -1268,6 +1259,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Simulation and maths](https://software.sisolabs.space/jobs/simulation)
 
 - [Arena](https://software.sisolabs.space/s/arena) → [JaamSim](https://software.sisolabs.space/s/jaamsim). You lose: OptQuest automated parameter optimization, legacy SIMAN models and Rockwell support
+- [EasyEDA](https://software.sisolabs.space/s/easyeda) → [KiCad](https://software.sisolabs.space/s/kicad). You lose: Browser-native editing and built-in one-click LCSC parts and JLCPCB assembly
 - [Maple](https://software.sisolabs.space/s/maple) → [SageMath](https://software.sisolabs.space/s/sagemath). You lose: Polished interactive Maple worksheet UI, MapleSim and niche symbolic solvers
 
 ### [Slicers and print farms](https://software.sisolabs.space/jobs/3d-printing-slicers-and-print-farms)
@@ -1349,6 +1341,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Pumble](https://software.sisolabs.space/s/pumble) → [Mattermost](https://software.sisolabs.space/s/mattermost). You lose: Managed cloud hosting, free guest accounts and turnkey group video calls
 - [Twist](https://software.sisolabs.space/s/twist) → [Zulip](https://software.sisolabs.space/s/zulip). You lose: Managed cloud hosting, ultra-minimal interface and Todoist native integration
 - [Workplace](https://software.sisolabs.space/s/workplace) → [HumHub](https://software.sisolabs.space/s/humhub). You lose: Native Meta live video streaming, managed cloud and polished mobile notifications
+- [Zoho Cliq](https://software.sisolabs.space/s/zoho-cliq) → [Mattermost](https://software.sisolabs.space/s/mattermost). You lose: Native Zoho CRM-Desk-Mail sidebar integrations and zero-ops managed SaaS hosting
 
 ### [Terminals and SSH](https://software.sisolabs.space/jobs/terminal)
 
@@ -1364,7 +1357,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Translation and localisation](https://software.sisolabs.space/jobs/translation)
 
 - [Crowdin](https://software.sisolabs.space/s/crowdin) → [Tolgee](https://software.sisolabs.space/s/tolgee). You lose: Crowdin translator marketplace, Figma plugin and turnkey enterprise connectors
-- [OneTab](https://software.sisolabs.space/s/onetab) → [NiceTab](https://software.sisolabs.space/s/nicetab). You lose: OneTab's hosted share-as-web-page link service
 - [POEditor](https://software.sisolabs.space/s/poeditor) → [Tolgee](https://software.sisolabs.space/s/tolgee). You lose: Turnkey hosted SaaS and on-demand human translation ordering
 - [Toby](https://software.sisolabs.space/s/toby) → [NiceTab](https://software.sisolabs.space/s/nicetab). You lose: Team cloud sync workspaces, shared org collections and hosted Toby account
 
@@ -1381,7 +1373,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Uptime and status pages](https://software.sisolabs.space/jobs/uptime-status)
 
-- [Atlassian Statuspage](https://software.sisolabs.space/s/atlassian-statuspage) → [OpenStatus](https://software.sisolabs.space/s/openstatus). You lose: Built-in SMS subscriber alerts, private SSO employee pages and Atlassian hosting
 - [Cronitor](https://software.sisolabs.space/s/cronitor) → [Healthchecks](https://software.sisolabs.space/s/healthchecks). You lose: Multi-region website/API probes, managed SaaS hosting and cron CLI discovery
 - [Freshping](https://software.sisolabs.space/s/freshping) → [Uptime Kuma](https://software.sisolabs.space/s/uptime-kuma). You lose: Multi-region hosted probe locations and zero-maintenance SaaS hosting
 - [Instatus](https://software.sisolabs.space/s/instatus) → [OpenStatus](https://software.sisolabs.space/s/openstatus). You lose: Built-in SMS subscriber delivery, edge-cached managed hosting and third-party status embeds
@@ -1397,6 +1388,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 ### [Video editing](https://software.sisolabs.space/jobs/video-editing)
 
 - [AutoPod](https://software.sisolabs.space/s/autopod) → [multitrack-switcher](https://software.sisolabs.space/s/multitrack-switcher). You lose: One-click social clip reframing and commercial Premiere support updates
+- [Freemake Video Converter](https://software.sisolabs.space/s/freemake-video-converter) → [HandBrake](https://software.sisolabs.space/s/handbrake). You lose: DVD menu authoring, audio-only format output, and built-in clip joining
 - [iMovie](https://software.sisolabs.space/s/imovie) → [Shotcut](https://software.sisolabs.space/s/shotcut). You lose: iOS/iPad app, Apple Photos library sync and one-click movie trailer themes
 - [Movavi Video Editor](https://software.sisolabs.space/s/movavi-video-editor) → [Kdenlive](https://software.sisolabs.space/s/kdenlive). You lose: Movavi Effects Store sticker/title packs, AI background removal and beginner wizard UI
 - [sony vegas pro](https://software.sisolabs.space/s/sony-vegas-pro) → [Kdenlive](https://software.sisolabs.space/s/kdenlive). You lose: Vegas timeline shortcuts, bundled audio plugins and .veg project compatibility
@@ -1429,6 +1421,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Voice recorders](https://software.sisolabs.space/jobs/voice-recorder)
 
+- [GoldWave](https://software.sisolabs.space/s/goldwave) → [Audacity](https://software.sisolabs.space/s/audacity). You lose: GoldWave's expression-evaluator generator and saved GoldWave batch preset files
 - [Smart Voice Recorder](https://software.sisolabs.space/s/smart-voice-recorder) → [Fossify Voice Recorder](https://software.sisolabs.space/s/fossify-voice-recorder). You lose: Automatic silence-skipping during long recordings and live mic gain slider
 
 ### [Voice, video and chat APIs](https://software.sisolabs.space/jobs/realtime-apis)
@@ -1447,16 +1440,12 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 - [HP OMEN Gaming Hub](https://software.sisolabs.space/s/hp-omen-gaming-hub) → [OmenXHub](https://software.sisolabs.space/s/omenxhub). You lose: HP official telemetry updates, game booster overlays, and bundled HP Rewards
 
-### [Weather](https://software.sisolabs.space/jobs/weather)
-
-- [Stardock Fences](https://software.sisolabs.space/s/stardock-fences) → [PecoFence](https://software.sisolabs.space/s/pecofence). You lose: Multi-page desktop roll-ups, folder portals and mature Stardock commercial polish
-
 ### [Web analytics](https://software.sisolabs.space/jobs/web-analytics)
 
 - [Clicky](https://software.sisolabs.space/s/clicky) → [Matomo](https://software.sisolabs.space/s/matomo). You lose: Free built-in heatmaps, uptime checks and zero-hosting script snippet
 - [Fathom](https://software.sisolabs.space/s/fathom) → [Plausible](https://software.sisolabs.space/s/plausible). You lose: Managed EU-isolation hosting, zero server ops and instant uptime alerts
-- [Fathom Analytics](https://software.sisolabs.space/s/fathom-analytics) → [Plausible](https://software.sisolabs.space/s/plausible). You lose: Managed global CDN collector, custom-domain proxy and zero maintenance
 - [Humblytics](https://software.sisolabs.space/s/humblytics) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Zero-ops SaaS hosting and one-click Webflow-native visual split testing
+- [LiveSession](https://software.sisolabs.space/s/livesession) → [PostHog](https://software.sisolabs.space/s/posthog). You lose: Zero-ops managed SaaS hosting and LiveSession's lightweight session-only workspace
 - [Matomo Analytics](https://software.sisolabs.space/s/matomo-analytics) → [Matomo](https://software.sisolabs.space/s/matomo). You lose: Managed UK sovereign hosting, vendor SLA and paid Matomo premium plugins
 - [Simple Analytics](https://software.sisolabs.space/s/simple-analytics) → [Plausible](https://software.sisolabs.space/s/plausible). You lose: Zero-ops managed SaaS hosting, tweet annotations and built-in AI query chat
 - [Statcounter](https://software.sisolabs.space/s/statcounter) → [Matomo](https://software.sisolabs.space/s/matomo). You lose: Paid-ad click-fraud alerts and zero-hosting paste-a-snippet simplicity
@@ -1485,19 +1474,18 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [SlimBrowser](https://software.sisolabs.space/s/slimbrowser) → [Mozilla Firefox](https://software.sisolabs.space/s/mozilla-firefox). You lose: Built-in multi-threaded video downloader and bundled form-filler UI
 - [UC Browser](https://software.sisolabs.space/s/uc-browser) → [Mozilla Firefox](https://software.sisolabs.space/s/mozilla-firefox). You lose: Server-side cloud page compression and built-in multi-threaded downloader
 - [Vivaldi](https://software.sisolabs.space/s/vivaldi) → [Mozilla Firefox](https://software.sisolabs.space/s/mozilla-firefox). You lose: Built-in mail/calendar/RSS client, native split-tab tiling and Chrome extensions
-- [Yandex](https://software.sisolabs.space/s/yandex) → [Brave](https://software.sisolabs.space/s/brave). You lose: Yandex Alice AI assistant, live video translation and Yandex account sync
 
 ### [Web scraping](https://software.sisolabs.space/jobs/web-scraping)
 
 - [ParseHub](https://software.sisolabs.space/s/parsehub) → [Maxun](https://software.sisolabs.space/s/maxun). You lose: Desktop scraper app, managed cloud runners, and bundled IP rotation
 - [Teleport Pro](https://software.sisolabs.space/s/teleport-pro) → [WebScoop](https://software.sisolabs.space/s/webscoop). You lose: Classic Windows GUI project wizard and legacy server-side map options
-- [WebCopy](https://software.sisolabs.space/s/webcopy) → [WebScoop](https://software.sisolabs.space/s/webscoop). You lose: Windows GUI crawl-rule editor and Cyotek form-login capture
 
 ### [Web search](https://software.sisolabs.space/jobs/web-search)
 
 - [DuckDuckGo](https://software.sisolabs.space/s/duckduckgo) → [SearXNG](https://software.sisolabs.space/s/searxng). You lose: Zero-ops hosted uptime, Duck.ai chat and DuckDuckGo browser/email privacy suite
 - [Startpage](https://software.sisolabs.space/s/startpage) → [SearXNG](https://software.sisolabs.space/s/searxng). You lose: Licensed CAPTCHA-free Google syndication feed and hosted Anonymous View proxy
 - [Yahoo Search](https://software.sisolabs.space/s/yahoo-search) → [SearXNG](https://software.sisolabs.space/s/searxng). You lose: Integrated Yahoo Finance, News and Sports portal cards and zero-ops hosting
+- [Yandex](https://software.sisolabs.space/s/yandex) → [Brave](https://software.sisolabs.space/s/brave). You lose: Yandex Alice AI assistant, live video translation and Yandex account sync
 
 ### [Website builder](https://software.sisolabs.space/jobs/website-builder)
 
@@ -1521,7 +1509,6 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 - [Webnode](https://software.sisolabs.space/s/webnode) → [WordPress](https://software.sisolabs.space/s/wordpress). You lose: Zero-ops bundled hosting and simplified one-screen drag-and-drop editor
 - [Wix](https://software.sisolabs.space/s/wix) → [WordPress](https://software.sisolabs.space/s/wordpress). You lose: Zero-ops hosting, freeform drag-and-drop editor and native Wix Bookings/Events apps
 - [Yola](https://software.sisolabs.space/s/yola) → [WordPress](https://software.sisolabs.space/s/wordpress). You lose: Bundled hosting, domain setup and simplified visual block editor
-- [Zoho Cliq](https://software.sisolabs.space/s/zoho-cliq) → [Mattermost](https://software.sisolabs.space/s/mattermost). You lose: Native Zoho CRM-Desk-Mail sidebar integrations and zero-ops managed SaaS hosting
 
 ### [Whiteboard](https://software.sisolabs.space/jobs/whiteboard)
 

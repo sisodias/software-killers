@@ -6,7 +6,6 @@ apollo-graphql	Apollo GraphQL	yes	wundergraph	Managed Apollo GraphOS cloud studi
 azure-api-management	Azure API Management	part	kong	Zero-ops Azure hosting, built-in developer portal and native Entra/Azure wiring	API proxy routing, auth, rate limiting and transforms
 ezproxy	EZproxy	part	canciella	OCLC maintained publisher stanzas, commercial support and battle-tested library scale	Library patron authentication proxy for off-campus journal access
 f5-nginx-plus	F5 NGINX Plus	yes	nginx	Active upstream health checks, built-in JWT/OIDC module, live dashboard and F5 SLA	Identical NGINX reverse proxy, load balancing and server
-imunify360	Imunify360	no	-	Automated Linux/PHP malware scanning, file cleanup, Proactive Defense and cPanel security UI	
 jetpero	JetPero	no	-	Unclear product scope so gateway replacement fit cannot be verified	
 kong-konnect	Kong Konnect	yes	kong	Managed SaaS control plane, enterprise Dev Portal, analytics and enterprise plugins	Identical Kong Gateway proxy, declarative config and plugins
 litespeed-web-server	LiteSpeed Web Server	yes	nginx	Drop-in Apache .htaccess compatibility and LiteSpeed LSCache WordPress plugin integration	High-concurrency HTTP/3 serving, reverse proxy, TLS and caching
