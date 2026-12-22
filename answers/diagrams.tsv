@@ -4,7 +4,6 @@ code-to-flowchart	Code to Flowchart	no	-	Automated source-code parsing generatin
 creately	Creately	part	draw-io	Real-time multiplayer cloud canvas, database-linked shapes and team comment threads	Business diagrams, flowcharts, UML, org charts and templates
 dbdiagram-io	dbdiagram.io	yes	drawdb	Live side-by-side DBML code editing, hosted dbdocs portals and team cloud	Database ERD diagrams with DBML and DDL export
 dependency-walker	Dependency Walker	no	-	Windows PE binary DLL import/export tree inspection and missing-module diagnostics	
-diptrace	DipTrace	no	-	Electronic schematic capture, multi-layer PCB autorouting, DRC checks and Gerber output	
 drawsql	DrawSQL	yes	drawdb	Hosted team collaboration links, version history and 200+ framework schema templates	Visual SQL ERD modeling and DDL import/export scripts
 enterprise-architect	Enterprise Architect	no	-	Semantic UML/SysML/ArchiMate model repository, requirements traceability, simulation and code generation	
 flowgorithm	Flowgorithm	no	-	Executable flowchart runtime, step-by-step variable debugger and code export	

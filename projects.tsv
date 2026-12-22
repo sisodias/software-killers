@@ -117,7 +117,7 @@ camunda	Camunda	https://github.com/camunda/camunda
 canciella	canciella	https://github.com/ajspadial-science/canciella
 cap	Cap	https://github.com/CapSoftware/Cap
 cap-tiagozip	Cap	https://github.com/tiagozip/cap
-capgo	Capgo	https://github.com/Cap-go/capgo
+capgo	Capgo	https://github.com/Cap-go/capgo.app
 carbon	Carbon	https://github.com/crbnos/carbon
 casaos	CasaOS	https://github.com/IceWhaleTech/CasaOS
 casparcg	CasparCG	https://github.com/CasparCG/server
@@ -144,6 +144,7 @@ clapshot	Clapshot	https://github.com/elonen/clapshot
 classquiz	ClassQuiz	https://github.com/mawoka-myblock/ClassQuiz
 clickhouse	ClickHouse	https://github.com/ClickHouse/ClickHouse
 cline	Cline	https://github.com/cline/cline
+cloudnativepg	CloudNativePG	https://github.com/cloudnative-pg/cloudnative-pg
 code-server	code-server	https://github.com/coder/code-server
 coder	Coder	https://github.com/coder/coder
 colima	Colima	https://github.com/abiosoft/colima
@@ -165,6 +166,7 @@ courselit	CourseLit	https://github.com/codelitdev/courselit
 courtlistener	CourtListener	https://github.com/freelawproject/courtlistener
 cozystack	Cozystack	https://github.com/cozystack/cozystack
 cra	Cra	https://github.com/crabrowser/cra
+crab-fit	Crab Fit	https://github.com/GRA0007/crab.fit
 crawlee	Crawlee	https://github.com/apify/crawlee
 crawlseo	crawlseo	https://github.com/crawlseo/crawlseo
 crewai	CrewAI	https://github.com/crewAIInc/crewAI
@@ -239,7 +241,6 @@ evmap-ev-chargers	EVMap - EV chargers	https://github.com/ev-map/EVMap
 excalidraw	Excalidraw	https://github.com/excalidraw/excalidraw
 executor	Executor	https://github.com/UsefulSoftwareCo/executor
 expressprofiler	expressprofiler	https://github.com/OleksiiKovalov/expressprofiler
-fabric	Fabric	https://github.com/danielmiessler/Fabric
 faceswap	Faceswap	https://github.com/deepfakes/faceswap
 farmos	farmOS	https://github.com/farmOS/farmOS
 fastlane	fastlane	https://github.com/fastlane/fastlane
@@ -264,6 +265,7 @@ fontforge	FontForge	https://github.com/fontforge/fontforge
 foqos	Foqos	https://github.com/foqos-community/foqos
 formance	Formance	https://github.com/formancehq/ledger
 formbricks	Formbricks	https://github.com/formbricks/formbricks
+formlander	formlander	https://github.com/karloscodes/formlander
 fossbilling	FOSSBilling	https://github.com/FOSSBilling/FOSSBilling
 fossify-voice-recorder	Fossify Voice Recorder	https://github.com/FossifyOrg/Voice-Recorder
 frappe-hr	Frappe HR	https://github.com/frappe/hrms
@@ -438,7 +440,7 @@ libreclinica	LibreClinica	https://github.com/reliatec-gmbh/LibreClinica
 librecrawl	LibreCrawl	https://github.com/PhialsBasement/LibreCrawl
 librenms	LibreNMS	https://github.com/librenms/librenms
 libreoffice	LibreOffice	https://github.com/LibreOffice/core
-librespeed	LibreSpeed	https://github.com/librespeed/speedtest-android
+librespeed	LibreSpeed	https://github.com/librespeed/speedtest
 libretranslate	LibreTranslate	https://github.com/LibreTranslate/LibreTranslate
 lichess	Lichess	https://github.com/lichess-org/lila
 lichtblick	Lichtblick	https://github.com/lichtblick-suite/lichtblick
@@ -493,7 +495,7 @@ material-files	Material Files	https://github.com/zhanghai/MaterialFiles
 matomo	Matomo	https://github.com/matomo-org/matomo
 mattermost	Mattermost	https://github.com/mattermost/mattermost
 mautic	Mautic	https://github.com/mautic/mautic
-maxkb	MaxKB	
+maxkb	MaxKB	https://github.com/1Panel-dev/MaxKB
 maxun	Maxun	https://github.com/getmaxun/maxun
 mayan-edms	Mayan EDMS	https://github.com/mayan-edms/Mayan-EDMS
 mealie	Mealie	https://github.com/mealie-recipes/mealie
@@ -557,7 +559,7 @@ nginx	NGINX	https://github.com/nginx/nginx
 nicetab	NiceTab	https://github.com/web-dahuyou/NiceTab
 nightscout	Nightscout	https://github.com/nightscout/cgm-remote-monitor
 nocobase	NocoBase	https://github.com/nocobase/nocobase
-nonograph	Nonograph	
+nonograph	Nonograph	https://github.com/du82/nonograph
 nopcommerce	nopCommerce	https://github.com/nopSolutions/nopCommerce
 notepad-plus-plus	Notepad++	https://github.com/notepad-plus-plus/notepad-plus-plus
 novelwriter	novelWriter	https://github.com/saga-soft/novelWriter
@@ -615,6 +617,7 @@ openemr	OpenEMR	https://github.com/openemr/openemr
 openems	OpenEMS	https://github.com/OpenEMS/openems
 openfieldservice	OpenFieldService	https://github.com/clawnify/OpenFieldService
 openfoam	OpenFOAM	https://github.com/OpenFOAM/OpenFOAM-dev
+opengist	Opengist	https://github.com/thomiceli/opengist
 openhands	OpenHands	https://github.com/OpenHands/OpenHands
 openinspection	OpenInspection	https://github.com/InspectorHub/OpenInspection
 openkeys	OpenKeys	https://github.com/PaulJoshi/OpenKeys
@@ -672,7 +675,7 @@ owlmic	owlmic	https://github.com/diveshpatil9104/owlmic
 owntracks	OwnTracks	https://github.com/owntracks/android
 pa11y	Pa11y	https://github.com/pa11y/pa11y
 paddleocr	PaddleOCR	https://github.com/PaddlePaddle/PaddleOCR
-pagecord	Pagecord	https://pagecord.com
+pagecord	Pagecord	https://github.com/lylo/pagecord
 pandasai	PandasAI	https://github.com/sinaptik-ai/pandas-ai
 pane	pane	https://github.com/ColeMei/pane
 pangolin	Pangolin	https://github.com/fosrl/pangolin
@@ -774,7 +777,7 @@ rembg	rembg	https://github.com/danielgatis/rembg
 remmina	Remmina	https://remmina.org
 ren-py	Ren'Py	https://github.com/renpy/renpy
 rescuezilla	Rescuezilla	https://github.com/rescuezilla/rescuezilla
-resourcespace	ResourceSpace	https://www.resourcespace.com
+resourcespace	ResourceSpace	https://github.com/resourcespace/resourcespace
 restic	restic	https://github.com/restic/restic
 restreamer	Restreamer	https://github.com/datarhei/restreamer
 resume-matcher	Resume Matcher	https://github.com/srbhr/Resume-Matcher
@@ -792,6 +795,7 @@ roomgpt-using-next-js	roomGpt-using-next.js	https://github.com/PopStar0724/roomG
 ros2-ros-bt-py	ros2_ros_bt_py	https://github.com/fzi-forschungszentrum-informatik/ros2_ros_bt_py
 roundcube	Roundcube	https://github.com/roundcube/roundcubemail
 rspamd	Rspamd	https://github.com/rspamd/rspamd
+rtm-dofastted	rtm	https://github.com/dofastted/rtm
 ruffle	Ruffle	https://github.com/ruffle-rs/ruffle
 rundeck	Rundeck	https://github.com/rundeck/rundeck
 runson	RunsOn	https://github.com/runs-on/runs-on
@@ -844,6 +848,7 @@ simplewall	Simplewall	https://github.com/henrypp/simplewall
 siril	Siril	https://gitlab.com/free-astro/siril
 sish	sish	https://github.com/antoniomika/sish
 skypilot	SkyPilot	https://github.com/skypilot-org/skypilot
+skysend	SkySend	https://github.com/Skyfay/SkySend
 sloptotal	SlopTotal	https://github.com/pablocaeg/sloptotal
 smallstep	Smallstep	https://github.com/smallstep/certificates
 smpagecontrol	SMPageControl	https://github.com/Spaceman-Labs/SMPageControl

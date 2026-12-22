@@ -9,6 +9,7 @@ cyberghost	CyberGhost	no	-	Global network of shared-IP servers in 100 countries 
 expressvpn	ExpressVPN	no	-	Global exit server network in 105 countries and streaming unblocking	
 forticlient	FortiClient	part	tunnelkit	FortiClient EMS endpoint security, ZTNA posture tags and IPsec SAML	Connecting desktop machines to FortiGate SSL-VPN gateways
 hamachi	Hamachi	yes	zerotier	LogMeIn's zero-server hosted account portal and legacy Windows Hamachi UI	Virtual Layer-2 private LAN mesh without port forwarding
+hotspot-shield	Hotspot Shield	no	-	Global commercial VPN server network and streaming geo-unblocking	
 ngrok	ngrok	part	frp	Zero-VPS hosted edge network, HTTP traffic replay inspector, and edge OAuth	Secure TCP and HTTPS tunnels to local services
 nordvpn	NordVPN	no	-	6000+ global shared-IP exit servers and streaming geo-unblocking	
 palo-alto-globalprotect	Palo Alto GlobalProtect	part	openvpn	Palo Alto firewall integration, device posture checks and Prisma SASE inspection	Encrypted corporate remote-access VPN tunnels and site routing

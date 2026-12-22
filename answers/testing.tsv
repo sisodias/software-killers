@@ -10,6 +10,7 @@ katalon-studio	Katalon Studio	part	playwright	Codeless keyword IDE, native iOS/A
 lambdatest	LambdaTest	no	-	Cloud farm of real iOS, Android devices and browser VMs	
 loadrunner	LoadRunner	part	k6	SAP, Citrix, RDP and legacy protocol emulation and enterprise support	High-scale HTTP, API, gRPC and browser load testing
 mabl	mabl	part	playwright	Low-code test authoring, AI self-healing selectors and managed cloud runners	Cross-browser E2E tests, codegen recorder and CI runs
+momentic	Momentic	no	-	AI-driven browser test authoring, self-healing assertions, and cloud QA runs	
 percy	Percy	yes	argos	BrowserStack hosted cross-browser rendering and managed visual review cloud	CI screenshots, baseline approvals and PR visual diffs
 qa-wolf	QA Wolf	no	-	Managed QA engineers writing tests, 24-hour flake triage and parallel cloud	
 ranorex	Ranorex	part	playwright	Windows desktop and mobile UI testing, Ranorex Spy and codeless studio	Automated web application UI testing
@@ -19,4 +20,5 @@ testerarmy	TesterArmy	no	-	Managed QA testing platform or crowd-testing service
 testrail	TestRail	yes	kiwi-tcms	Polished SaaS UI, enterprise Jira sync and turnkey cloud hosting	Test cases, plans, execution runs and bug links
 testrigor	testRigor	part	playwright	Plain-English no-code tests, mobile app testing and managed cloud runners	Automated cross-browser web E2E testing in CI
 testsigma	Testsigma	part	playwright	Plain-English no-code authoring, mobile testing, AI healing and hosted grid	Scripted cross-browser web and API E2E testing
+tricentis	Tricentis	no	-	Codeless SAP/enterprise UI test automation, qTest management and risk-based QA	
 tricentis-tosca	Tricentis Tosca	no	-	SAP GUI, mainframe and desktop testing, model-based codeless design and governance	

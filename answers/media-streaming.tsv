@@ -8,6 +8,7 @@ amazon-prime-video	Amazon Prime Video	no	-	Licensed movies, Amazon Originals, li
 anghami	Anghami	no	-	Licensed Arabic and international music catalog, playlists and offline streaming	
 apple-music	Apple Music	no	-	Licensed streaming catalog, Spatial Audio and Siri/HomePod integration	
 apple-tv	Apple TV	no	-	Apple Originals catalog, live MLS/MLB sports and studio movie rentals	
+apple-tv-plus	Apple TV+	no	-	Apple Original series, films and live MLS/MLB broadcasts	
 audible	Audible	no	-	Licensed audiobook store, monthly credits and exclusive Audible Originals catalog	
 audiomack	Audiomack	no	-	Artist-uploaded streaming music catalog, trending charts and offline mobile listening	
 audiorelay	AudioRelay	part	phone-input	iOS support, ultra-low-latency multi-room audio sync, and polished AudioRelay drivers	Android phone as wireless/USB PC mic, speaker
@@ -40,6 +41,7 @@ netflix-it	Netflix. It	no	-	Licensed streaming catalog, originals and regional I
 nintendo-music	Nintendo Music	no	-	Official Nintendo game soundtrack library, track extension loops and spoiler filters	
 pandora-pandora	Pandora	no	-	Licensed Music Genome radio stations and on-demand streaming catalog	
 paramount-plus	Paramount+	no	-	CBS/Paramount catalog, Showtime originals and live NFL/UEFA sports	
+peacock	Peacock	no	-	NBCUniversal catalog, originals and live sports broadcasts	
 plex	Plex	yes	jellyfin	Zero-config remote relay, polished smart TV apps and ad-supported channels	Self-hosted media library, hardware transcoding and streaming
 plexamp	Plexamp	part	navidrome	Sonic Analysis mixes, gapless sweet fades and native mobile player polish	Streaming your personal music collection everywhere
 pluto-tv	Pluto TV	no	-	Hundreds of licensed live TV channels and ad-supported studio movie catalog	
@@ -49,6 +51,7 @@ radioss	Radioss	no	-	Explicit finite-element solver for automotive crash, impact
 realplayer	RealPlayer	yes	vlc	Built-in web video downloader and cloud video storage locker	Local video/audio playback, playlists and broad codec support
 roon	Roon	part	navidrome	Tidal/Qobuz integration, RAAT multi-room protocol, DSP and rich liner notes	Streaming your own lossless local music library
 simkl	Simkl	part	ryot	Auto-tracking from Netflix/Crunchyroll, two-way calendar sync and community lists	Manual tracking of TV, movies and anime
+sling-tv	Sling TV	no	-	Licensed live cable TV channels and cloud DVR recordings	
 sonique	Sonique	yes	vlc	Classic freeform Sonique desktop skins and vintage audio visualizer plugins	Local MP3 audio playback, playlists and equalizer
 soundcloud	SoundCloud	no	-	Built-in listener discovery network, track comments and artist distribution	
 spotify	Spotify	no	-	Licensed music catalog, algorithmic discovery playlists and bundled audiobooks	

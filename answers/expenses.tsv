@@ -3,6 +3,7 @@ airbase	Airbase	no	-	Issued virtual/physical corporate cards, automated ACH/wire
 brex	Brex	no	-	Corporate credit cards, business treasury accounts, global reimbursements and automated bill pay	
 dext	Dext	part	taxhacker	Direct Xero/QuickBooks/Sage publishing, accountant multi-client portal and mobile fetch rules	AI-assisted receipt OCR, categorization and expense ledger tracking
 expensify	Expensify	part	frappe-hr	SmartScan mobile OCR, live card feeds, next-day ACH and QBO/Xero sync	Employee expense claims, policy checks and manager approvals
+goodbudget	Goodbudget	yes	actual-budget	Native iOS and Android store apps and zero-setup cloud sync	Envelope budgeting, shared household budgets, and spending reports
 navan	Navan	no	-	Live flight/hotel booking inventory, 24/7 travel agents and auto-reconciled corporate cards	
 payhawk	Payhawk	no	-	Multi-currency corporate Visa cards, live card controls, SEPA/SWIFT payouts and ERP sync	
 pleo	Pleo	no	-	Issued smart company Mastercards, instant tap-to-receipt prompts and real-time card limits	

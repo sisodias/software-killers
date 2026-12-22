@@ -7,6 +7,7 @@ amazon-bedrock-agentcore	Amazon Bedrock AgentCore	no	-	Managed AWS microVM sandb
 antigravity	Antigravity	no	-	Hosted Gemini models, integrated IDE and browser control	
 bee-apps-apple	Bee	no	-	Always-on wearable hardware, ambient listening and iOS memory app	
 blaxel	Blaxel	no	-	Managed global microVM sandboxes and serverless agent hosting	
+bull-board	bull-board	part	queuescope	Cross-platform web UI embeddable inside Express, NestJS or Fastify servers	Inspecting and retrying BullMQ Redis queues on macOS
 claude-duet	Claude Duet	no	-	Hosted Claude models and Anthropic desktop app integration	
 claude-managed-agents	Claude Managed Agents	no	-	Hosted Claude models, managed sandboxes and Anthropic runtime	
 claude-tag	Claude Tag	no	-	Hosted Claude models and managed Anthropic features	

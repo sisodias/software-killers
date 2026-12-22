@@ -7,7 +7,6 @@ demi-ai	Demi AI	part	inbox-zero	Hosted AI email assistant models and turnkey inb
 em-client	eM Client	yes	mozilla-thunderbird	Built-in AI reply assistant, native mobile companion and sleeker UI	Windows and Mac email, calendar, contacts and tasks
 fastmail	Fastmail	part	stalwart	Managed mail deliverability, spam reputation and zero-ops server maintenance	Custom-domain JMAP, IMAP, calendars and contacts
 foxmail	Foxmail	yes	mozilla-thunderbird	Native QQ/WeCom enterprise mail quirks and Foxmail's lightweight Windows feel	Multi-account desktop email, calendars, contacts and local archiving
-fyxer	Fyxer	part	inbox-zero	AI meeting note-taker, hosted AI models and voice-matched auto-drafts	Automated inbox labeling, rules and AI reply drafting
 gmail	Gmail	part	proton-mail	Google Workspace apps, 15GB free storage and @gmail.com address	Private webmail, custom-domain email and mobile apps
 gyazmail	GyazMail	yes	mozilla-thunderbird	Native macOS Cocoa minimalism and legacy GyazMail mailbox format	Desktop IMAP/POP3 email, filtering rules and local archives
 hey	Hey	no	-	The Screener, Imbox, Feed, Paper Trail workflow and @hey.com address	

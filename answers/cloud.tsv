@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 acquia-cloud-platform	Acquia Cloud Platform	no	-	Managed Drupal cloud infrastructure, Dev/Stage/Prod pipelines, CDN and 24/7 Drupal SLA	
 amazon-ec2	Amazon EC2	no	-	On-demand cloud virtual servers, autoscaling compute and AWS networking	
+amazon-ecr	Amazon ECR	yes	harbor	Native AWS IAM authentication, serverless S3 scaling and VPC pull speeds	Private OCI container registry, signing and vulnerability scanning
 amazon-web-services	Amazon Web Services	no	-	Global AWS datacenter hardware, S3, RDS, Lambda and 200+ managed services	
 citrix-hypervisor	Citrix Hypervisor	yes	xcp-ng	Official Citrix commercial support SLA and enterprise XenCenter features	Drop-in Xen-based hypervisor, live migration and VM clustering
 citrix-workspace	Citrix Workspace	no	-	Managed enterprise VDI broker, Citrix HDX remote-app streaming and unified endpoint client	
