@@ -35,7 +35,7 @@ async function answer(url) {
 export const alive = (a) => (a.code >= 200 && a.code < 400) || a.code === 401 || (a.code === 403 && !!a.door);
 // What a reader types when a recipe asks for something: the right shape, so that the app is tested and not the answer.
 export const given = (k) =>
-  /EMAIL|MAIL_FROM/.test(k) ? 'you@example.com' : /MAIL_DRIVER/.test(k) ? 'log' : /_IP$/.test(k) ? '127.0.0.1' : /(URL|ENDPOINT)$/.test(k) ? 'https://example.com' : 'to-be-filled-in';
+  /EMAIL|MAIL_FROM/.test(k) ? 'you@example.com' : /MAIL_DRIVER/.test(k) ? 'smtp' : /_IP$/.test(k) ? '127.0.0.1' : /(URL|ENDPOINT)$/.test(k) ? 'https://example.com' : 'to-be-filled-in';
 // Some have nothing at "/": their sign-in page or their manual is where people start.
 const DOORS = ['admin/', '_/', 'login', 'docs', 'ui/', 'health', 'rest/health'];
 const trouble = (e) => {
@@ -65,7 +65,7 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     let url = root;
     let got = {};
     while (Date.now() - t0 < 300e3 && !alive((got = await answer(url)))) {
-      if (got.code === 404 && Date.now() - t0 > 30e3)
+      if (got.code === 404 && Date.now() - t0 > 5e3)
         for (const door of DOORS) if (!alive(got) && alive((got = await answer(root + door)))) url = root + door;
       if (alive(got)) break;
       await sleep(1000);

@@ -48,7 +48,7 @@ denokv	deno-kv	4512	1	PASSWORD_DENOKV=hex:16			https://docs.deno.com/deploy/kv/m
 dify	dify	8080	15	PASSWORD_64_SECRETKEY=hex:32 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_WEAVIATE=hex:16 PASSWORD_SANDBOX=hex:16 PASSWORD_64_PLUGINDAEMON=hex:32 PASSWORD_64_PLUGININNER=hex:32 PASSWORD_64_AGENTAPI=hex:32 PASSWORD_64_AGENTSANDBOX=hex:32 PASSWORD_64_AGENTSERVER=hex:32			https://docs.dify.ai
 directus	directus	8055	1	BASE64_64_KEY=hex:32 BASE64_64_SECRET=hex:32 PASSWORD_ADMIN=hex:16			https://directus.io
 docling	docling	5001	1				https://github.com/DS4SD/docling-serve
-docmost	docmost	3000	3	BASE64_APPKEY=hex:16 PASSWORD_POSTGRES=hex:16	MAIL_DRIVER		https://docmost.com/docs/
+docmost	docmost	3000	3	BASE64_APPKEY=hex:16 PASSWORD_POSTGRES=hex:16			https://docmost.com/docs/
 documenso	documenso	3000	2	BASE64_AUTHSECRET=hex:16 BASE64_ENCRYPTIONKEY=hex:16 BASE64_SECONDARYENCRYPTIONKEY=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_DOCUMENSO=hex:16			https://docs.documenso.com/
 docuseal	docuseal	3000	1				https://www.docuseal.co/
 dograh	dograh	9000	6	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_MINIO=hex:16 PASSWORD_64_OSSJWT=hex:32 PASSWORD_64_TURN=hex:32	TURN_EXTERNAL_IP		https://docs.dograh.com
@@ -99,7 +99,7 @@ heyform	heyform	9157	3	BASE64_64_SESSION=hex:32 BASE64_64_FORM=hex:32 PASSWORD_K
 hi-events	hi-events	8080	3	REALBASE64_APPKEY=base64:32 REALBASE64_JWTSECRET=base64:32 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://hi.events/docs
 homarr	homarr	7575	1	HEX_64_HOMARR=hex:32		docker	https://homarr.dev
 home-assistant	home-assistant	8123	1				https://www.home-assistant.io/installation/linux#docker-compose
-homebox	homebox	7745	1				https://github.com/sysadminsmedia/homebox
+homebox	homebox	7745	1	HEX_64_PEPPER=hex:32			https://github.com/sysadminsmedia/homebox
 homepage-by-gethomepage	homepage	3000	1				https://gethomepage.dev/latest/
 hoppscotch	hoppscotch	8080	3	PASSWORD_POSTGRES=hex:16 BASE64_DATAENCRYPTIONKEY=hex:16			https://docs.hoppscotch.io
 imgcompress	imgcompress	5000	1				https://imgcompress.karimzouine.com
