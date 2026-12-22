@@ -20,9 +20,9 @@ backrest	yes	2026-12-22	2	10	84	1	v1.14.1-alpine	Backrest	8313850870
 bentopdf	yes	2026-12-22	5	4	176	1	v2.8.11	BentoPDF - Free Online PDF Tools | Privacy-First PDF Toolkit	57dc0b70c5	
 beszel	yes	2026-12-22	1	12	18	2	0.21.2	Beszel	0bcca16956	
 bookstack	yes	2026-12-22	22	155	229	2	26.09.3	BookStack	0975fd78c1	
-browserless	no	2026-12-22							c30b4d47aa	no page within 5 minutes (404)
+browserless	yes	2026-12-22	30	281	1056	1	v2.63.1	Browserless Docs	c30b4d47aa	first page /docs
 budibase	yes	2026-12-22	14	2319	1212	6	v4.0.1	Budibase	ee3dabed78	
-bugsink	no	2026-12-22							2772ae2e34	no page within 5 minutes (ECONNREFUSED)
+bugsink	yes	2026-12-22	15	372	197	2	2	Log in · Bugsink	2772ae2e34	
 buzz-block	yes	2026-12-22	19	180	297	4	0.3.0		d4f8d5a6ac	
 calibre-web	yes	2026-12-22	45	234	271	1	0.6.27	Calibre-Web | Login	d7862d5fea	
 campfire	yes	2026-12-22	9	371	366	1	v1.5.10	Set up Campfire	ec1f7d9902	
@@ -32,7 +32,7 @@ change-detection	yes	2026-12-22	7	128	931	2	0.70.3	Change Detection	6deb222725
 chatwoot	yes	2026-12-22	28	872	952	4	v4.19.1	SuperAdmin | Chatwoot	06b11b1e0c	
 checkmate	yes	2026-12-22	16	258	703	2	v3.9.2	Checkmate	1ac711bd2c	
 chibisafe	yes	2026-12-22	5	320	413	3	2-alpine	change-me	06fbf9035d	
-chroma	no	2026-12-22							7d8eccd0e0	no page within 5 minutes (404)
+chroma	yes	2026-12-22	30	11	176	1	1.5.9	Swagger UI	7d8eccd0e0	first page /docs
 classroomio	no	2026-12-22							4250146058	no page within 5 minutes (403)
 cloudbeaver	no	2026-12-22							34b6c70283	downloading: Error response from daemon: failed to resolve reference "docker.io/dbeaver/cloudbeaver:26": docker.io/dbeaver/cloudbeaver:26: not found
 cloudreve	yes	2026-12-22	16	165	712	3	4.19.1	Cloudreve	0cc060d678	
@@ -91,7 +91,7 @@ gramps-web	yes	2026-12-22	12	499	780	3	26.11.2	Gramps Web	4eedfc5e61
 grimmory	yes	2026-12-22	34	932	338	2	v3.5.0	Grimmory	33dc7a227d	
 grist	yes	2026-12-22	17	286	513	3	1.7.22	Loading... - Suffix	6992044ae8	
 grocy	yes	2026-12-22	4	32	87	1	4.7.1	Login | Grocy	197bad40b3	
-hatchet	no	2026-12-22							674b4a4dac	reading the recipe: validating /tmp/boot/hatchet/compose.yaml: services.migration.restart must be a string
+hatchet	yes	2026-12-22	13	351	351	4	v0.120.6	Hatchet	c064fcf6be	
 healthchecks	yes	2026-12-22	4	366	107	1	v5.0.3	Log In - Mychecks	87dcb61c48	
 heimdall	yes	2026-12-22	3	145	53	1	2.8.4	Heimdall	95aee69529	
 hermes-agent	yes	2026-12-22	18	389	968	1	v2026.9.24	Sign in — Hermes Agent	472e833766	
@@ -118,7 +118,7 @@ keycloak	yes	2026-12-22	22	884	265	1	26.8	Keycloak Administration Console	0e9f2e
 kimai	yes	2026-12-22	31	531	562	2	2.72.0	Kimai	bfbc4a226b	
 kuzzle	yes	2026-12-22	25	956	769	3	2.61.2		94ba8fe9c4	
 label-studio	yes	2026-12-22	40	295	499	2	1.23.2	Label Studio	172c4a6945	
-langflow	no	2026-12-22							bb37c1996a	no page within 5 minutes (ECONNREFUSED)
+langflow	no	2026-12-22							bb37c1996a	no page within 5 minutes (ECONNRESET)
 langfuse	yes	2026-12-22	30	1199	907	5	4	Langfuse	fc96403cfd	
 leantime	yes	2026-12-22	37	574	563	3	3.15.0	Leantime	827af941b8	
 libreoffice	yes	2026-12-22	6	89	879	1	25.8.7	Selkies	1038c444b1	
@@ -181,13 +181,13 @@ paymenter	yes	2026-12-22	19	251	334	3	v1.5.9	Paymenter	841bde4bf8
 peertube	no	2026-12-22							07582a023d	no page within 5 minutes (ECONNREFUSED)
 penpot	no	2026-12-22							adcbbad190	starting: dependency failed to start: container penpot-penpot-exporter-1 is unhealthy
 pg-back-web	yes	2026-12-22	14	54	1059	2	0.5.2	Create first user - PG Back Web	4fce34812e	
-pgadmin	no	2026-12-22							faf3df39f3	no page within 5 minutes (ECONNREFUSED)
+pgadmin	yes	2026-12-22	21	240	160	1	9.19.0	pgAdmin 4	faf3df39f3	
 phpmyadmin	yes	2026-12-22	2	39	55	1	5.2.3	phpMyAdmin	974e071e1c	
-pi-hole	no	2026-12-22							9717ad1eb5	no page within 5 minutes (404)
+pi-hole	yes	2026-12-22	31	10	42	1	2026.11.0	Pi-hole 30cd180a5fa0	9717ad1eb5	first page /admin/
 plane	yes	2026-12-22	7	1150	1082	13	v1.4.3	Plane | Simple, extensible, open-source project management tool.	a6ed5b913d	
 plunk	yes	2026-12-22	16	768	899	4	0.18.0	Plunk | Email Platform Dashboard	a17b7b1d95	
 pocket-id	yes	2026-12-22	2	17	35	1	v2.19		95899094e5	
-pocketbase	no	2026-12-22							642b32f399	no page within 5 minutes (404)
+pocketbase	yes	2026-12-22	30	13	17	1	0.42.2	PocketBase	642b32f399	first page /_/
 portabase	no	2026-12-22							abfc5dd5dd	starting: dependency failed to start: container portabase-postgres-1 is unhealthy
 portainer	yes	2026-12-22	1	20	49	1	2.45.3-alpine	Portainer	796b9f1539	
 postiz	yes	2026-12-22	39	2247	2382	5	v2.26.0	Postiz Register	4df77e5eb4	
@@ -199,7 +199,7 @@ qbittorrent	yes	2026-12-22	3	49	172	2	2.7.4	VueTorrent	f85a8fcd7b
 qdrant	yes	2026-12-22	2	26	74	1	v1.20.1		afbf2b6a2c	
 rabbitmq	yes	2026-12-22	5	135	139	1	4-management	RabbitMQ Management	825a870b15	
 radarr	yes	2026-12-22	4	102	97	1	7.0.3	Radarr	baf95c7cc6	
-rallly	no	2026-12-22							de860c3d30	no page within 5 minutes (500)
+rallly	yes	2026-12-22	16	292	469	2	4.17.0	Home	de860c3d30	
 reactive-resume	yes	2026-12-22	11	322	590	2	v6	Free resume builder with PDF &amp; Word downloads | Reactive Resume	a0b8c98d4b	
 readeck	yes	2026-12-22	1	19	31	1	0.23.5	Welcome to Readeck! - Readeck	889a58a0e9	
 redis-insight	yes	2026-12-22	6	160	91	1	2.70	Redis Insight	1ef59ca358	
@@ -213,7 +213,7 @@ searxng	yes	2026-12-22	9	110	125	2	2026.11.15-2d500cb6b	SearXNG	94b9bddaae
 seaweedfs	no	2026-12-22							b66b7b46f4	no page within 5 minutes (403)
 sequin	yes	2026-12-22	15	427	435	3	v0.14.6	Sequin	1b114fd91e	
 sftpgo	yes	2026-12-22	9	57	148	2	v2.7-alpine		639005ef41	
-shlink	no	2026-12-22							e3e3f68090	no page within 5 minutes (404)
+shlink	yes	2026-12-22	31	242	143	2	5.1.8		e3e3f68090	first page /rest/health
 shoutrrr-coollabsio	yes	2026-12-22	9	342	644	1	1.6.0	Shoutrrr	5caeb5a10b	
 signoz	yes	2026-12-22	144	1166	631	4	v0.150.0	Open source Observability platform | SigNoz	8f4ab9c14f	
 silverbullet	yes	2026-12-22	3	4	347	1	v2	SilverBullet Setup	b3a528d464	
@@ -224,7 +224,7 @@ snipe-it	yes	2026-12-22	15	230	423	2	v8.8.3	Create a User :: Snipe-IT Setup	d8b7
 soketi	yes	2026-12-22	2	44	106	1	1.6-16-debian		6fb3b75b51	
 sonarr	yes	2026-12-22	6	94	88	1	4.0.20.3014-ls5	Sonarr	84db34958f	
 sparkyfitness	yes	2026-12-22	5	533	424	3	v1.12.1	SparkyFitness	6c61177859	
-stalwart	no	2026-12-22							80ae1c456c	no page within 5 minutes (404)
+stalwart	yes	2026-12-22	30	15	124	1	v1.1.0	Sign in	80ae1c456c	first page /login
 statusnook	yes	2026-12-22	1	5	13	1		Domain - Statusnook Setup	954bbaf937	
 stirling-pdf	yes	2026-12-22	22	814	1130	1	3.3.0	Stirling PDF - 30M+ Downloads	0f81559650	
 strapi	yes	2026-12-22	16	1604	2081	2	v5.62.0	Strapi Admin	6d57d60a57	
@@ -242,7 +242,7 @@ trailbase	yes	2026-12-22	2	225	48	1	0.35.12		425684ffb7
 transmission	yes	2026-12-22	1	6	34	1	4.1.4		9e46b7c191	
 triliumnext	yes	2026-12-22	3	65	134	1	v0.107.0	Trilium Notes	b99b0c0584	
 twenty	yes	2026-12-22	89	1965	382	4	v2.58	Twenty	5ccf9b35d7	
-typesense	no	2026-12-22							6b40b974d0	no page within 5 minutes (404)
+typesense	yes	2026-12-22	30	34	371	1	30.2		6b40b974d0	first page /health
 umami	yes	2026-12-22	22	161	431	2	3.5.0	Umami	cdb14a1b91	
 unleash	yes	2026-12-22	14	134	261	2	8.3.1	Unleash	b21e4a1203	
 unstructured	no	2026-12-22							715ecd9fd9	no page within 5 minutes (404)
@@ -251,7 +251,7 @@ usesend	yes	2026-12-22	18	167	336	3	v1.10.3	useSend	8a699de231
 vault	yes	2026-12-22	2	29	203	1	2.2.2	Vault	fd74db1109	
 vaultwarden	yes	2026-12-22	2	8	93	1	1.37.5	Vaultwarden Web	630f9b444c	
 vert	yes	2026-12-22	2	11	93	1		VERT.sh	547b7b13ab	
-vikunja	no	2026-12-22							6c20c3ccaf	reading the recipe: validating /tmp/boot/vikunja/compose.yaml: services.init.restart must be a string
+vikunja	yes	2026-12-22	1	44	57	1	2.8.0	Vikunja	1530e84b3d	
 wakapi	yes	2026-12-22	7	66	139	2	2.18.2	Wakapi – Coding Statistics	2b087c7076	
 weaviate	yes	2026-12-22	1	42	89	1	1.40.5		b19bf1eeef	
 weblate	yes	2026-12-22	65	2436	599	3	2026.11.2.0	Weblate	3808700416	
