@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+cmg	CMG	part	opm-flow	STARS thermal/steam EOR physics, CMOST optimization, Builder GUI and vendor SLA	Black-oil and CO2 reservoir simulation on MPI clusters
+datamine	Datamine	no	-	Mine-pit optimization, underground stope design, ore-reserve kriging and production scheduling	
+eclipse-software-slb	ECLIPSE	part	opm-flow	Full ECLIPSE 300 compositional/thermal keywords, Petrel integration and SLB commercial validation	ECLIPSE .DATA deck black-oil reservoir simulation on clusters
+halliburton-landmark	Halliburton Landmark	no	-	Integrated seismic interpretation, petrophysics, directional well-drilling planning and enterprise OpenWorks DB	
+kingdom	Kingdom	part	opendtect	Integrated petrophysics well-ties, geosteering, commercial seismic plugins and .tks project files	Open-source 2D/3D seismic horizon interpretation and attributes
+leapfrog-geo	Leapfrog Geo	part	gempy	Interactive 3D GUI, drillhole QA/QC, orebody vein tools and Central team versioning	Python-based 3D implicit structural geological modeling and interpolation
+petrel	Petrel	no	-	Unified 3D seismic interpretation, well-log correlation, facies gridding and commercial GUI	
+surpac	Surpac	no	-	Open-pit and underground mine design, block-model kriging, drill-and-blast and JORC workflows	

@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+atlas-ti	ATLAS.ti	part	qualcoder	Cloud team collaboration, AI auto-coding, polished network maps, and project imports	Qualitative coding of text, PDFs, audio, video
+eviews	EViews	part	gretl	EViews .wf1 workfiles, live Bloomberg or Haver feeds, and EViews scripting	GUI econometrics, ARIMA, VAR, GARCH, regression models
+graphpad-prism	GraphPad Prism	part	labplot	Guided pharmacology dose-response templates, biostatistics checklists, and .pzfx sharing	Scientific graphs, error bars, nonlinear curve fitting
+igor-pro	IGOR Pro	part	labplot	Electrophysiology/spectroscopy waveform tools, IGOR scripting language and .pxp lab templates	Scientific plotting, curve fitting, FFT analysis and statistics
+jmp	JMP	part	jasp	Dynamically linked visual brushing, industrial Custom DOE builder, and JSL scripts	Point-and-click stats, regression, ANOVA, clean output tables
+medcalc	MedCalc	part	jasp	Turnkey clinical ROC comparison, Passing-Bablok/Deming regression and medical reference intervals	Point-and-click statistical tests, regression, survival and tables
+minitab	Minitab	part	jasp	Deep Six Sigma DOE wizards, Minitab Assistant, and industrial QA validation	Point-and-click ANOVA, regression, SPC charts, Gage R&R
+nvivo	NVivo	part	qualcoder	Cloud team coding, built-in transcription, mixed-methods imports, and matrix queries	Local qualitative coding of transcripts, PDFs, media
+originpro	OriginPro	part	labplot	Spectroscopy peak-fitting apps, LabTalk scripting, and native .opju project files	Scientific worksheets, publication plots, curve fitting, FFT
+sas	SAS	part	r	Legacy SAS script execution, vendor-validated pharma procedures, and enterprise SLA	Statistical modeling, clinical biostatistics, data wrangling, and reporting
+spss	SPSS	yes	jasp	SPSS Syntax automation scripts, IBM Amos SEM add-on, and corporate support	Point-and-click stats, .sav import, ANOVA, APA tables
+stata	Stata	yes	r	Stata .do script compatibility, unified GUI menus, and official command syntax	Econometrics, panel regression, survival analysis, and reproducible scripts
+xlstat	XLSTAT	part	jasp	Native Microsoft Excel ribbon integration, live cell links, and sensory modules	Point-and-click ANOVA, regression, factor analysis, and publication tables

@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+awario	Awario	no	-	Continuous web-wide brand keyword crawling, social mention feeds, and reach metrics	
+brand24	Brand24	no	-	Global social media firehose crawlers, podcast transcripts, sentiment, and reach scores	
+brandwatch	Brandwatch	no	-	Historical social firehose archive, visual logo recognition, and enterprise consumer analytics	
+distill	Distill	yes	changedetection-io	Local browser extension monitoring logged-in tabs and zero-setup cloud checks	Scheduled webpage monitoring, CSS/XPath selectors, visual diffs
+hexowatch	Hexowatch	yes	changedetection-io	Bundled residential proxies, tech-stack change checks, and hosted AI change summaries	Visual/text webpage change tracking, price alerts, webhooks
+meltwater	Meltwater	no	-	Licensed print news feeds, TV and radio broadcast monitoring, and journalist directory	
+mention	Mention	no	-	Real-time global keyword crawling across social networks, news, and review sites	
+talkwalker	Talkwalker	no	-	Global social and broadcast data feeds, visual logo detection, and PR analytics	
+visualping	Visualping	yes	changedetection-io	Managed cloud proxies, zero-ops web hosting, and hosted AI change summaries	Visual screenshot diffs, text alerts, scheduled checks

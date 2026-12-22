@@ -1,0 +1,35 @@
+id	product	answer	replacement	you lose	you keep
+akool	Akool	no	-	Hosted streaming avatars, cloud GPU face-swap models and commercial developer API	
+boolvideo	Boolvideo	no	-	Product-URL scraping into e-commerce ad templates, cloud GPU and hosted voices	
+capcut-ai	CapCut AI	no	-	Polished mobile/desktop timeline editor, trending TikTok templates and cloud AI effects	
+claude-motion	Claude Motion	part	open-motion-archive228	Bundled hosted Claude models and zero-setup web preview workspace	Turning written reports into code-generated animated motion videos
+deevid-ai	DeeVid AI	no	-	Cloud-hosted video diffusion models without owning an expensive local GPU	
+detail	Detail	no	-	iOS/Mac multi-cam recording, teleprompter, auto-cuts and instant creator captions	
+flexclip	FlexClip	no	-	Browser drag-and-drop timeline, licensed stock media library and ready-made templates	
+fliki	Fliki	part	moneyprinterturbo	Realistic hosted AI voices, talking avatars, licensed stock media and web editor	Automated script-to-video assembly with captions and voiceover
+grok-imagine	Grok Imagine	no	-	Hosted xAI image/video models, cloud GPUs and instant X app generation	
+hailuo-ai	Hailuo AI	part	comfyui	Proprietary MiniMax video model quality and instant cloud GPU generation	Self-hosted text-to-video and image-to-video generation with open models
+hedra	Hedra	no	-	Proprietary Character-model lip-sync quality, expressive acting and cloud GPU hosting	
+invideo	InVideo	part	moneyprinterturbo	Thousands of marketing templates, licensed stock footage and drag-and-drop browser editor	Automated short-form video creation from topics and scripts
+invideo-ai	InVideo AI	part	moneyprinterturbo	Licensed iStock/Storyblocks footage, natural voiceovers and conversational web video editing	Automated topic-to-video generation with script, clips and captions
+invideo-invideoai	InVideo	no	-	Licensed commercial stock library, browser timeline editor and cloud video rendering	
+luma-dream-machine	Luma Dream Machine	part	comfyui	Proprietary Luma Ray video quality, keyframe UI and cloud GPU rendering	Text-to-video and image-to-video generation on your own GPU
+lumen5	Lumen5	part	moneyprinterturbo	B2B brand templates, licensed stock video library and drag-and-drop team editor	Automated text-to-video assembly with captions and narration
+magic-hour	Magic Hour	no	-	Hosted cloud GPU studio, commercial API and zero-setup video-to-video pipelines	
+magiclight	MagicLight	no	-	Hosted cloud GPU rendering, consistent animated story models and zero local setup	
+makeugc	MakeUGC	no	-	Hosted AI video/voice models, licensed UGC actor library and cloud rendering	
+openart-ai	Openart AI	part	comfyui	Hosted cloud GPU credits, one-click web UI and bundled proprietary video models	Local AI image/video workflows, LoRAs and character pipelines
+opusclips	OpusClips	part	ai-youtube-shorts-generator	Cloud GPU speed, Virality Score, AI B-roll and stylized caption templates	Automated vertical short-clip cutting from long videos
+pictory	Pictory	part	moneyprinterturbo	Licensed Getty/Storyblocks media, brand kits and browser storyboard editing	Automated script-to-video generation with subtitles and narration
+revid	Revid	part	moneyprinterturbo	Cloud rendering, viral hook templates, hosted voices and browser editing UI	Automated script-to-short-video assembly with captions and stock clips
+sora-openai	Sora	no	-	Hosted OpenAI video model quality, physics coherence and zero GPU hardware	
+storyshort	StoryShort	part	moneyprinterturbo	Hosted AI image generation, ElevenLabs voices and automated TikTok/YouTube scheduling	Automated faceless short-video creation with voiceover and captions
+veo	Veo	no	-	Hosted Google Veo cinematic model, native audio generation and cloud compute	
+vid-ai	Vid.AI	no	-	Cloud-hosted AI video rendering, marketing analytics and hosted distribution tools	
+videogen	VideoGen	part	moneyprinterturbo	Hosted cloud rendering API, licensed stock library and commercial AI voices	Script-to-video assembly with narration, stock footage and subtitles
+vidiq-ai	vidIQ AI	no	-	YouTube keyword/view telemetry, channel audits, competitor tracking and AI title ideas	
+vidyo	Vidyo	part	ai-youtube-shorts-generator	Cloud processing, styled caption templates, multi-speaker layouts and social publishing	Automated clipping and vertical reframing of long-form videos
+viggle	VIGGLE	part	kawarimi-local-character-swap	Cloud GPU rendering, viral motion template library and mobile/web convenience	Local AI character swapping onto reference motion videos
+vizard	Vizard	part	ai-youtube-shorts-generator	Cloud timeline editor, branded caption templates, auto-scheduling and zero-GPU hosting	Automated vertical short-clip extraction from long videos
+vsub	Vsub	part	moneyprinterturbo	Prebuilt Reddit/fake-text/quiz templates, hosted cloud rendering and built-in voices	Automated faceless short-video generation with synced captions
+zebracat	Zebracat	part	moneyprinterturbo	Hosted AI scene generation, commercial voice library and web marketing editor	Prompt-to-short-video script, stock footage and caption assembly

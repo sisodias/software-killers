@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+arc-studio	Arc Studio	yes	starc	Turnkey real-time cloud co-writing, native iPad app, and Arc Studio templates	Standard screenplay formatting, beat boards, character sheets, PDFs
+autodesk-flow-production-tracking	Autodesk Flow Production Tracking	part	kitsu	Native Maya and Nuke Toolkit integration, TPN-audited cloud, and custom studio schemas	VFX shot/asset tracking, artist tasks, schedules, frame review
+boords	Boords	part	storyboarder	Cloud team collaboration, client approval links, browser access, and AI frame tools	Local storyboard frames, shot numbering, animatics, PDFs
+clueso	Clueso	no	-	Screen-recording auto-zoom, hosted AI voiceovers, captions, and automatic help docs	
+deadline	Deadline	yes	opencue	80+ pre-built DCC plugins, turnkey AWS Spot bursting, and simpler Windows setup	Distributed VFX render farm queuing, job priorities
+ftrack	ftrack	yes	kitsu	Managed cloud hosting, built-in sync live review sessions, and commercial studio SLAs	VFX/animation shot tracking, tasks, playlists, frame review
+ltx-studio	LTX Studio	no	-	Bundled hosted AI video models, cloud GPU rendering, and one-click character consistency	
+movie-magic-scheduling	Movie Magic Scheduling	no	-	Hollywood stripboard scheduling, Day-Out-of-Days reports, union rules, and studio file formats	
+storyboard-pro	Storyboard Pro	part	storyboarder	3D camera staging, pro vector brushes, multi-track animatics, and Harmony export	Fast 2D storyboard sketching, timing, shot notes, PDFs
+studiobinder	StudioBinder	part	starc	Automated crew call sheets, RSVP tracking, stripboard scheduling, and shot-list sync	Screenplay writing, scene breakdowns, character/location notes

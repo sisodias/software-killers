@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+beersmith	BeerSmith	yes	brewtarget	Cloud recipe sharing library, iOS and Android apps and commercial equipment packs	Desktop brewing recipes, mash schedules, IBU and gravity
+bevspot	BevSpot	no	-	Commercial bar POS pour-cost variance auditing, vendor liquor ordering and inventory counts	
+brewfather	Brewfather	part	brewtarget	Live wireless Tilt hydrometer charts, cloud mobile sync and automated brew-day timers	Homebrewing recipe formulation, mash profiles and BeerXML tools
+brewninja	BrewNinja	part	erpnext	Brewery-tailored tank fermentation logs, keg deposit tracking and TTB compliance reports	Inventory, batch production, sales invoicing and financial ledger
+ekos	Ekos	part	erpnext	Craft-brewery cellar lot tracking, state distributor portals and automated excise tax reporting	Production recipes, raw inventory, invoicing and general accounting
+ollie	Ollie	part	erpnext	Brewery cellar tank scheduling, keg fleet tracking and automated TTB filings	Batch manufacturing inventory, purchasing, sales orders and accounting
+untappd-for-business	Untappd for Business	no	-	Publishing live taproom menus to Untappd's consumer app and TV boards	
+winedirect	WineDirect	no	-	Tasting-room POS hardware, wine-club allocations, US alcohol shipping compliance and cold-chain fulfillment	

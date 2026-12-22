@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+amazon-api-gateway	Amazon API Gateway	part	apache-apisix	Serverless pay-per-call scaling, zero server ops and native Lambda/IAM integration	High-speed HTTP/WebSocket API routing, auth and rate limiting
+amazon-elb	Amazon ELB	part	haproxy	Managed multi-AZ AWS autoscaling, zero-ops hardware HA, ACM certs and AWS Shield	High-performance L4/L7 load balancing, health checks and TLS
+apigee	Apigee	part	apache-apisix	Turnkey API monetization, managed Google Cloud scaling and enterprise governance portal	API routing, auth, rate limiting and traffic policies
+apollo-graphql	Apollo GraphQL	yes	wundergraph	Managed Apollo GraphOS cloud studio and Apollo commercial enterprise support	Federated GraphQL supergraph routing and schema composition checks
+azure-api-management	Azure API Management	part	kong	Zero-ops Azure hosting, built-in developer portal and native Entra/Azure wiring	API proxy routing, auth, rate limiting and transforms
+ezproxy	EZproxy	part	canciella	OCLC maintained publisher stanzas, commercial support and battle-tested library scale	Library patron authentication proxy for off-campus journal access
+f5-nginx-plus	F5 NGINX Plus	yes	nginx	Active upstream health checks, built-in JWT/OIDC module, live dashboard and F5 SLA	Identical NGINX reverse proxy, load balancing and server
+imunify360	Imunify360	no	-	Automated Linux/PHP malware scanning, file cleanup, Proactive Defense and cPanel security UI	
+jetpero	JetPero	no	-	Unclear product scope so gateway replacement fit cannot be verified	
+kong-konnect	Kong Konnect	yes	kong	Managed SaaS control plane, enterprise Dev Portal, analytics and enterprise plugins	Identical Kong Gateway proxy, declarative config and plugins
+litespeed-web-server	LiteSpeed Web Server	yes	nginx	Drop-in Apache .htaccess compatibility and LiteSpeed LSCache WordPress plugin integration	High-concurrency HTTP/3 serving, reverse proxy, TLS and caching
+moesif	Moesif	part	monoscope	Usage-based API billing metering, Stripe revenue sync and customer retention funnels	API request analytics, error tracking and usage monitoring
+mulesoft-anypoint	MuleSoft Anypoint	part	kong	Anypoint ESB connectors for SAP/Salesforce, DataWeave transforms and enterprise API governance	API gateway proxying, security policies and rate limiting
+rapidapi	RapidAPI	no	-	Public marketplace of 40,000+ third-party APIs with unified billing and keys	
+stepzen	Stepzen	yes	wundergraph	Managed IBM cloud hosting and StepZen directive-based SDL tooling	Federated GraphQL layer over REST APIs and databases
+zuplo	Zuplo	part	kong	Global 300-PoP edge network, instant OpenAPI docs portal and zero-ops SaaS	Programmable API gateway, key auth and rate limiting

@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+cofense	Cofense	part	gophish	Cofense Triage mailbox quarantine, live human-curated phishing threat feeds and awareness courses	Self-hosted simulated phishing campaigns and employee click-rate reporting
+hoxhunt	Hoxhunt	part	gophish	Automated per-user adaptive simulations, gamified micro-training rewards and native Outlook/Gmail reporting	Manual self-hosted phishing simulations, templates and click tracking
+knowbe4	KnowBe4	part	gophish	1,000+ compliance training videos, LMS certificates, Phish Alert Button and templates	Internal phishing simulation emails, landing pages and metrics
+ninjio	Ninjio	no	-	Hollywood-produced animated security awareness videos, employee training LMS and compliance tracking	
+phished	Phished	part	gophish	Hands-off adaptive phishing automation, employee training academy and behavioral risk scoring	Self-hosted phishing simulations, capture pages and campaign analytics
+riot-tryriot	Riot	part	gophish	Interactive Slack/Teams training chatbot, automated posture scoring and turnkey phishing templates	Self-hosted simulated phishing email campaigns and click/credential tracking
+usecure	usecure	part	gophish	Automated awareness courses, dark-web credential monitoring, policy sign-offs and MSP multi-tenancy	Running simulated phishing campaigns and tracking click/submission rates

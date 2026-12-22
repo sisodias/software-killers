@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+clover	Clover	no	-	Proprietary Clover POS terminals, Fiserv card acquiring, and Clover app marketplace	
+epos-now	Epos Now	part	odoo	Bundled till hardware kits, integrated Epos Now Payments, and 24/7 phone support	Browser POS checkout, stock control, staff reporting
+hike-pos	Hike POS	part	odoo	Native iPad offline app, integrated EMV terminals, and turnkey Xero sync	Retail register, inventory, gift cards, multi-outlet tracking
+lightspeed	Lightspeed	part	odoo	Integrated Lightspeed Payments, native iPad register apps, and preloaded supplier catalogs	Web POS register, inventory, purchase orders, reports
+loyverse	Loyverse	part	odoo	Native iPhone and Android register apps, built-in KDS app, and cloud sync	POS checkout, item inventory, loyalty, receipt printing
+ncr-voyix	NCR Voyix	no	-	Enterprise self-checkout lanes, certified POS hardware, grocery scales, and payment terminals	
+revel-systems	Revel Systems	part	odoo	Native iPad restaurant app, DoorDash or UberEats sync, and integrated EMV terminals	Table ordering, register checkout, menu inventory, receipts
+shopify-pos	Shopify POS	part	odoo	Native Shopify store inventory sync, Shopify Payments tap readers, and iPad app	In-store checkout, barcode inventory, staff PINs, reporting
+square	Square	part	odoo	Bundled card payment processing, Square tap-to-pay readers, and instant bank payouts	POS register, item catalog, inventory, printed receipts
+sumup	SumUp	no	-	Pocket EMV card reader hardware, regulated card acquiring, and instant payouts	
+vend	Vend	part	odoo	Native iPad POS app, integrated EMV card terminals, and turnkey cloud hosting	Browser retail register, multi-store inventory, barcode scanning

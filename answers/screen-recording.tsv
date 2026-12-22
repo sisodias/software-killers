@@ -1,0 +1,24 @@
+id	product	answer	replacement	you lose	you keep
+auphonic	Auphonic	no	-	Automated podcast loudness mastering, multi-track leveling, hum removal and chapter encoding	
+bandicam	Bandicam	yes	obs-studio	Simple beginner UI and built-in live screen-drawing pen overlay	Hardware-accelerated Windows game, screen and webcam recording
+cleanshot	CleanShot	part	better-shot	Scrolling capture, OCR text extraction, CleanShot Cloud hosting and desktop pinning	Native macOS screenshots, annotations, screen recording and editing
+cleanshot-x	CleanShot X	part	better-shot	Scrolling capture, OCR text extraction, overlay pinning and CleanShot Cloud	macOS screenshots, annotations, screen recording and quick edits
+ecamm-live	Ecamm Live	yes	obs-studio	Built-in browser guest interviews, one-click comment overlays and native Mac polish	Multi-scene macOS live streaming, virtual camera and recording
+focusee	FocuSee	part	cap	Automatic cursor-tracking zoom keyframes, auto-captions and spotlight effects	Polished screen-and-camera demo recordings with backgrounds and zooms
+fraps	Fraps	yes	obs-studio	Built-in in-game FPS counter overlay and frametime CSV benchmark logger	High-framerate Windows DirectX/OpenGL/Vulkan gameplay recording with hardware encoding
+jumpshare	Jumpshare	part	cap	Hosted cloud file previews for 200+ formats, viewer analytics and zero-server hosting	Shareable screen recordings, webcam overlays and quick links
+keyholetv	KeyHoleTV	no	-	Live Japanese broadcast television and radio channel streams	
+loom	Loom	yes	cap	Zero-ops cloud hosting, Loom AI summaries/chapters and viewer engagement analytics	Screen-plus-camera recording, instant share links and studio mode
+monosnap	Monosnap	yes	sharex	Bundled Monosnap cloud storage links and cross-platform macOS parity	Screenshot capture, annotations, screen recording and custom uploads
+restream	Restream	part	restreamer	Cloud relay saving bandwidth, browser guest studio and unified chat overlay	Self-hosted RTMP multistreaming to YouTube, Twitch and custom
+riverside	Riverside	part	obs-studio	Local 4K/WAV recording on guests' browsers, progressive upload and AI editing	Local multi-track video/audio recording, scenes and live streaming
+screen-studio	Screen Studio	part	cap	Automatic cursor-smoothing, auto-zoom on clicks, iOS frame recording and timeline polish	Styled macOS screen-and-camera demos with backgrounds and zooms
+screenflow	ScreenFlow	part	obs-studio	Built-in multi-track timeline editor, callout animations, captions and stock media	High-quality multi-source screen, audio and webcam recording
+shotbase	Shotbase	no	-	Unidentified product workflow and managed hosting	
+snagit	Snagit	part	sharex	macOS support, Smart Move UI editing, step-guide templates and beginner UI	Windows screenshots, scrolling capture, annotations, OCR and recording
+streamyard	StreamYard	part	obs-studio	Browser-only cloud studio, one-click guest links, onscreen comment overlays and cloud multistreaming	Branded scenes, overlays, screen sharing and desktop streaming
+tella	Tella	part	cap	Multi-clip browser editing, AI silence removal, dynamic layouts and managed cloud	Styled screen-plus-camera recordings, custom backgrounds and shareable links
+vidyard	Vidyard	part	cap	HubSpot/Salesforce viewer tracking, in-video lead CTAs, AI avatars and video hub	Quick screen and webcam recording with shareable links
+vmix	vMix	part	obs-studio	vMix Call remote guests, sports slow-mo replay and commercial SDI broadcast polish	Multi-camera live switching, overlays, streaming, NDI and recording
+wirecast	Wirecast	yes	obs-studio	Built-in Rendezvous remote guest studio, native ISO multi-track recording and phone SLA	Multi-camera live switching, RTMP/SRT streaming, overlays and replays
+xsplit	XSplit	yes	obs-studio	Built-in XSplit VCam background blur app and turnkey beginner onboarding wizard	Multi-scene live streaming, game capture, overlays and recording

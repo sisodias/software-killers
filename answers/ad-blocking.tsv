@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+adblock	AdBlock	yes	ublock-origin	Chrome Manifest V3 full-filtering support without switching to Firefox or Lite	Browser ad, pop-up and tracker blocking with filters
+adblock-adblockios	AdBlock	yes	wblock	AdBlock's paid VPN/distraction bundle and cross-browser Chrome desktop sync	Native iOS/macOS Safari ad blocking and tracker shields
+adguard	AdGuard	part	adguard-home	Hosted global Anycast DNS on cellular networks and system-wide HTTPS cosmetic filtering	Network-wide DNS ad, tracker and malware blocking rules
+adlock	AdLock	part	zen	iOS and Android mobile in-app blocking and consumer-friendly installer support	System-wide desktop HTTPS ad and tracker filtering
+control-d	Control D	part	pi-hole	Global Anycast DoH/DoT DNS on mobile data and geo-unblocking proxy routing	Home-network DNS ad, tracker and malware filtering blocklists
+ghostery	Ghostery	yes	ublock-origin	Built-in cookie-consent auto-reject UI polish and WhoTracks.Me visual tracker cards	Fast browser tracker, ad and script blocking lists
+nextdns	NextDNS	part	pi-hole	Zero-VPN global Anycast DoH/DoT DNS on 5G/travel and effortless mobile profiles	Home-network DNS ad blocking, filters and query analytics
+stackoverflow	Stackoverflow.	no	-	24M+ searchable programming Q&A archive and active global developer community	
+total-adblock	Total Adblock	part	ublock-origin	iOS Safari mobile blocking, Chrome Manifest V3 parity and bundled TotalAV antivirus	Fast desktop browser ad, tracker and pop-up blocking

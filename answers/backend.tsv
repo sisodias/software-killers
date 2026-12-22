@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+aws-amplify	AWS Amplify	part	supabase	Native AWS Cognito/AppSync/DynamoDB wiring, managed Amplify CI hosting and AWS IAM billing	App database, user auth, file storage and APIs
+back4app	Back4App	yes	parse-server	Zero-ops managed MongoDB/Postgres hosting, auto-scaling and Back4App web console	Identical Parse Server APIs, Cloud Code and SDKs
+backendless	Backendless	part	directus	Codeless frontend UI builder, visual block programming and integrated push messaging	Visual database admin, instant REST/GraphQL APIs and permissions
+bereal	BeReal	no	-	Your real-world friends network, global synchronized daily prompt and App Store reach	
+clerk	Clerk	yes	better-auth	Hosted drop-in UI components, managed user admin dashboard and built-in bot protection	TypeScript auth, OAuth, passkeys, 2FA and B2B orgs
+convex-cloud	Convex Cloud	yes	convex	Zero-ops managed Convex Cloud hosting, automatic scaling and hosted backup dashboard	Identical reactive TypeScript backend, queries, mutations and storage
+firebase	Firebase	part	supabase	Firestore mobile offline sync, Firebase Crashlytics, FCM push and zero-ops Google scale	Postgres database, auth, file storage and edge functions
+firebase-studio	Firebase Studio	no	-	Browser cloud IDE, hosted Gemini app prototyping and one-click Firebase deploys	
+prisma-postgres	Prisma Postgres	yes	supabase	Global edge query caching via Prisma Accelerate and zero-ops serverless Postgres hosting	PostgreSQL database, connection pooling, studio and Prisma compatibility
+upstash	Upstash	part	valkey	Serverless HTTP edge API, pay-per-request scale-to-zero, global replication and QStash queues	High-speed Redis-compatible key-value caching, pub/sub and data structures
+xano	Xano	part	directus	Visual drag-and-drop API function stacks, step debugger and turnkey no-code hosting	Visual schema management, instant REST/GraphQL APIs and flows

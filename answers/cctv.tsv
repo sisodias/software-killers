@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+arlo	Arlo	no	-	Wire-free Arlo camera compatibility, cloud clip storage and instant mobile emergency dispatch	
+blue-iris	Blue Iris	yes	frigate	Native Windows desktop GUI, deep PTZ/audio quirks and mobile app	Local multi-camera RTSP recording, AI alerts and playback
+eagle-eye-networks	Eagle Eye Networks	part	frigate	Managed offsite cloud video retention, multi-site SaaS dashboard and plug-and-play bridges	ONVIF camera recording, local AI detection and alerts
+genetec	Genetec	part	frigate	Unified badge access control, AutoVu ANPR, multi-site federation and enterprise failover	Local IP camera recording, AI detection and playback
+google-nest	Google Nest	no	-	Native Nest camera/doorbell hardware compatibility, Google Home app and cloud familiar-face alerts	
+hikvision-ivms	Hikvision iVMS	yes	frigate	Native Hikvision camera firmware configuration, P2P Hik-Connect and door-intercom controls	Live RTSP feeds, continuous recording, AI alerts, playback
+milestone-xprotect	Milestone XProtect	part	frigate	Multi-site enterprise failover, badge access-control plugins and commercial SOC video walls	Local RTSP camera recording, AI detection and playback
+nest-cam	Nest Cam	no	-	Nest Cam hardware support, Google Home notifications and cloud 24/7 video history	
+rhombus	Rhombus	no	-	Proprietary Rhombus camera/sensor compatibility, cloud enterprise console and managed retention	
+ring-ring	Ring	no	-	Ring doorbell hardware compatibility, instant mobile two-way talk and 24/7 alarm monitoring	
+verkada	Verkada	no	-	Proprietary Verkada camera compatibility, cloud door access control and zero-NVR management	
+wyze	Wyze	no	-	Turnkey cheap Wyze hardware sync, cloud clip storage and native mobile app	

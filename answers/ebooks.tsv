@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+adobe-digital-editions	Adobe Digital Editions	part	thorium-reader	Official Adobe ADEPT .acsm DRM authorization for library and bookstore loans	Desktop EPUB/PDF reading, bookmarks and Readium LCP DRM
+apple-books	Apple Books	no	-	Apple Books commercial bookstore, FairPlay DRM books, AI audiobooks and iCloud sync	
+bookfusion	BookFusion	yes	readest	Managed cloud ebook hosting, official Calibre sync plugin and Notion/Obsidian export	Cross-device EPUB/PDF reading, bookmarks, highlights and synced progress
+comixology	ComiXology	no	-	Licensed Marvel, DC and indie comics, ComiXology Unlimited and Guided View	
+everand	Everand	no	-	Subscription access to millions of copyrighted publisher ebooks, audiobooks and podcasts	
+hoopla	Hoopla	no	-	Public library card instant borrowing of licensed ebooks, audiobooks, comics and movies	
+kobo	Kobo	no	-	Commercial ebook/audiobook store, Kobo Plus catalog and native Kobo e-reader store sync	
+libby-the-library-app	Libby, the library app	no	-	Local public library card borrowing, OverDrive catalog holds and DRM audiobooks	
+libro-fm	Libro.fm	no	-	Commercial store of 450k+ licensed publisher audiobooks and local-bookstore revenue sharing	
+manga-up	Manga Up!	no	-	Licensed Square Enix official manga catalog, simultaneous Japanese releases and chapter store	
+moon-plus-reader	Moon+ Reader	yes	koreader	Google Drive/Dropbox auto-sync polish, Material UI and built-in TTS audio reading	Customizable Android EPUB/PDF/CBZ reading, fonts, highlights and OPDS
+particle-particlenews-ai	Particle	no	-	Curated daily news feeds, multi-source AI story summaries and mobile news reader	
+readwise	Readwise	no	-	Auto-sync from Kindle, podcasts and web, Reader app and Obsidian/Notion export	
+scribd	Scribd	no	-	Subscription library of millions of uploaded documents, manuals, books and sheet music	
+storytel	Storytel	no	-	Licensed streaming catalog of hundreds of thousands of audiobooks and ebooks	

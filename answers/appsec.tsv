@@ -1,0 +1,22 @@
+id	product	answer	replacement	you lose	you keep
+acunetix	Acunetix	part	owasp-zap	AcuSensor IAST verification, low-false-positive tuning and executive compliance reports	Automated web application crawling and DAST vulnerability scanning
+aikido	Aikido	part	trivy	Unified dashboard, SAST, DAST, reachability filtering and automated fix PRs	CI scanning for dependencies, containers, secrets and IaC
+aws-guardduty	AWS GuardDuty	no	-	Managed AWS CloudTrail, VPC Flow and DNS runtime threat detection	
+black-duck	Black Duck	part	trivy	Source-snippet matching, binary OSS detection and enterprise legal license governance	Manifest dependency CVE scanning and SBOM generation
+burp-suite	Burp Suite	part	owasp-zap	Burp Collaborator OAST, BApp Store extensions, fast Intruder and Pro scanner	Intercepting HTTP proxy, request replay, fuzzing and scanning
+checkmarx	Checkmarx	part	semgrep	Deep interprocedural dataflow graphs, legacy language support and compliance dashboards	Fast custom-rule static security checks for modern languages
+enhanced-mitigation-experience-toolkit	Enhanced Mitigation Experience Toolkit	no	-	Windows runtime memory-exploit mitigations like ASLR, SEHOP and ROP protection	
+github-advanced-security	GitHub Advanced Security	part	semgrep	Native push-blocking secret protection, CodeQL cross-file queries and GitHub Security tab	Automated static code security checks in pull requests
+intruder	Intruder	part	openvas	Managed cloud attack-surface discovery, instant emerging-threat alerts and zero-ops SaaS reporting	Automated external IP and network CVE vulnerability scanning
+invicti	Invicti	part	owasp-zap	Proof-based false-positive verification, web asset discovery and enterprise fleet dashboards	Automated and manual DAST web vulnerability scanning
+metasploit-pro	Metasploit Pro	part	metasploit	Web GUI, phishing simulations, automated exploit chains and executive PDF reports	Full Metasploit exploit modules, payloads and post-exploitation CLI
+nessus	Nessus	yes	openvas	Faster zero-day Tenable plugin feeds, cleaner UI and commercial support	Network and credentialed host CVE vulnerability scanning
+orca-security	Orca Security	part	prowler	Agentless VM disk SideScanning, malware detection and attack-path visualization	Multi-cloud CSPM misconfiguration and compliance framework audits
+qualys	Qualys	part	openvas	Cloud endpoint agents, automated patching, global asset inventory and compliance reports	Network and host vulnerability scanning with CVE checks
+semgrep-pro	Semgrep Pro	part	semgrep	Cross-file interprocedural taint analysis, proprietary Pro rules and central triage UI	Fast single-file SAST pattern scanning in CI
+snyk	Snyk	part	trivy	Automated GitHub fix PRs, reachability analysis, Snyk Code SAST and dashboard	CI dependency, container, secret and IaC vulnerability scanning
+sonarqube-cloud	SonarQube Cloud	part	sonarqube	PR decoration, multi-branch analysis, taint rules and managed SaaS hosting	Self-hosted code quality, bug and security inspection
+stackhawk	StackHawk	part	owasp-zap	Hosted triage dashboard, automatic API discovery and turnkey CI/Jira workflows	Automated web and API DAST vulnerability scanning
+veracode	Veracode	part	semgrep	Binary bytecode scanning, deep dataflow analysis, DAST and compliance attestations	Source-code static security rule checks in CI
+wiz	Wiz	part	prowler	Agentless disk scanning, Security Graph attack paths and runtime eBPF sensors	Cloud configuration posture checks and compliance benchmarks
+xul-version-of-original-hackbar	XUL version of original Hackbar	yes	newhackbar	Legacy Firefox XUL toolbar layout and older HackBar keybindings	In-browser manual web payload encoding and parameter testing

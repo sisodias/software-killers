@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+acumatica	Acumatica	part	erpnext	Construction AIA billing, turnkey bank and tax feeds and partner SLA	Mid-market accounting, inventory, distribution, projects and manufacturing
+campfire-campfire-ai	Campfire	part	erpnext	Automated ASC 606 revenue recognition, live bank feeds and AI close	General ledger, invoicing, expenses and multi-company books
+epicor	Epicor	part	erpnext	Finite-capacity shop-floor MES, CAD/PLM connectors, turnkey EDI and vendor support	Accounting, bills of materials, work orders and purchasing
+ifs	IFS	no	-	Aerospace MRO compliance, heavy enterprise asset management and complex ETO scheduling	
+infor	Infor	part	erpnext	Deep vertical packs for aerospace, food and healthcare plus enterprise EDI	Core accounting, inventory control, purchasing and discrete manufacturing
+microsoft-dynamics-365-business-central	Microsoft Dynamics 365 Business Central	part	erpnext	Native Outlook, Excel and Power BI integration, certified localizations and AppSource	Accounting, inventory, purchasing, sales orders and light MRP
+microsoft-dynamics-365-finance-and-operations	Microsoft Dynamics 365 Finance and Operations	part	erpnext	Native Microsoft 365 and Power BI integration plus enterprise global localization	Core financials, supply chain, inventory and manufacturing
+odoo-enterprise	Odoo Enterprise	part	odoo	Official Accounting bank sync, Studio builder, Sign, Helpdesk, mobile app and upgrades	Odoo core, CRM, sales, inventory and OCA modules
+oracle-fusion-erp	Oracle Fusion ERP	no	-	Global multi-country statutory close, enterprise EPM, SOX controls and Fortune 500 scale	
+oracle-netsuite	Oracle NetSuite	part	erpnext	OneWorld consolidation, ASC 606 revenue recognition, SuiteTax and SOX SaaS compliance	Multi-company accounting, inventory, purchasing, sales and reporting
+sage-intacct	Sage Intacct	part	erpnext	Dimensional CFO reporting, ASC 606 revenue recognition, AP automation and audit trails	Multi-company double-entry accounting, cost centers and financial reports
+sap-business-one	SAP Business One	part	erpnext	Certified regional tax localizations, Crystal Reports ecosystem and SAP partner SLA	SME accounting, inventory, purchasing, sales and light manufacturing
+sap-erp	SAP ERP	part	erpnext	Enterprise multi-entity consolidation, deep country compliance and SAP partner ecosystem	Core accounting, inventory, purchasing, HR and manufacturing
+sap-s-4hana	SAP S/4HANA	no	-	Global 60-country statutory compliance, enterprise consolidation, supply chain and HANA scale	
+syspro	SYSPRO	part	erpnext	Mature shop-floor MES, turnkey EDI and food/machinery regulatory packs	Accounting, BOMs, batch and serial tracking and manufacturing
+unit4	Unit4	part	erpnext	Public-sector grant accounting, European statutory packs and PSA resource forecasting	Core general ledger, project time billing and procurement

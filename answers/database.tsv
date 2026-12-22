@@ -1,0 +1,28 @@
+id	product	answer	replacement	you lose	you keep
+amazon-aurora	Amazon Aurora	part	postgresql	Managed auto-scaling storage, fast cross-AZ failover, and Aurora Serverless	PostgreSQL queries, schemas, extensions, and ACID transactions
+amazon-dynamodb	Amazon DynamoDB	part	cassandra	DynamoDB API, serverless auto-scaling, Streams, and zero-ops AWS management	High-throughput distributed key-value storage and partitioning
+amazon-neptune	Amazon Neptune	part	neo4j	Managed AWS scaling, Gremlin and SPARQL queries, and IAM integration	Property graph storage and openCypher graph queries
+amazon-timestream	Amazon Timestream	yes	influxdb	Serverless memory-to-magnetic tiering and native AWS IoT pipeline integration	Time-series ingestion, downsampling, and metric queries
+aws-aurora	AWS Aurora	part	postgresql	AWS managed patching, instant read replicas, and decoupled cloud storage	PostgreSQL engine, SQL queries, and transactional workloads
+azure-data-explorer	Azure Data Explorer	part	clickhouse	KQL query language, managed Event Hubs ingestion, and Azure integration	Fast columnar ingestion and real-time log analytics
+cloud-spanner	Cloud Spanner	part	tidb	Atomic-clock global consistency, Spanner SQL dialect, and managed scaling	Distributed horizontal SQL scaling and ACID guarantees
+cockroachdb-cloud	CockroachDB Cloud	part	tidb	PostgreSQL wire compatibility, managed serverless cloud, and geo-partitioning ops	Distributed horizontally scalable SQL with strong consistency
+cosmos-db	Cosmos DB	part	cassandra	Turnkey multi-region writes, multi-model APIs, and managed Azure scaling	Horizontally scalable distributed NoSQL storage and replication
+couchbase	Couchbase	part	couchdb	Memory-first KV caching, SQL++ queries, and Couchbase Mobile SDKs	JSON document storage and multi-primary sync replication
+essbase	Essbase	no	-	Multidimensional OLAP cubes, financial calc scripts and Excel Smart View write-back	
+fauna	Fauna	part	postgresql	Serverless global replication, FQL queries, and built-in document ABAC	ACID relational storage, JSONB documents, and indexes
+google-cloud-bigtable	Google Cloud Bigtable	part	cassandra	HBase API compatibility, managed GCP auto-scaling, and storage separation	Wide-column distributed NoSQL storage for high-throughput workloads
+google-cloud-spanner	Google Cloud Spanner	part	tidb	TrueTime global strong consistency and zero-ops Google multi-region management	Horizontally scalable distributed SQL with ACID transactions
+ibm-db2	IBM Db2	part	postgresql	Mainframe z/OS and IBM i support, pureScale, and Db2 tooling	Relational SQL tables, ACID transactions, and stored procedures
+ibm-informix	IBM Informix	part	postgresql	Informix 4GL and ESQL/C compatibility plus IBM enterprise support	Relational OLTP storage, SQL queries, JSON and replication
+influxdb-enterprise	InfluxDB Enterprise	part	influxdb	Multi-node clustering, high-availability failover, and enterprise RBAC	Time-series ingestion, Flux/SQL queries, retention policies
+kdb-plus	Kdb+	part	clickhouse	Vectorized q language, microsecond tick ingestion, and quant feed adapters	High-speed columnar storage and historical time-series analytics
+microsoft-sql-server	Microsoft SQL Server	part	postgresql	T-SQL compatibility, SSIS and SSRS tooling, and Active Directory auth	Relational SQL storage, ACID transactions, and indexing
+mongodb-atlas	MongoDB Atlas	part	ferretdb	Managed multi-region clusters, Atlas Search, sharding, and full aggregation parity	MongoDB wire protocol and document CRUD queries
+neon	Neon	part	neon-open	Managed cloud console, zero-ops storage cluster, and automatic billing scaling	Serverless Postgres architecture and copy-on-write database branching
+oracle-database	Oracle Database	part	postgresql	PL/SQL packages, Oracle RAC clustering, and certified enterprise app support	Enterprise relational SQL, partitioning, and ACID transactions
+orms	ORMs	no	-	Object-relational mapping layer in application code	
+planetscale	PlanetScale	part	vitess	Managed Vitess hosting, deploy request UI, and query Insights	Horizontal MySQL sharding and non-blocking schema changes
+redis-enterprise	Redis Enterprise	part	valkey	Active-active geo-replication, Flash tiering, and commercial search modules	In-memory key-value caching, pub/sub, and Redis protocol
+sap-hana	SAP HANA	no	-	SAP S/4HANA compatibility, in-memory columnar engine, and SAP enterprise support	
+tigergraph	TigerGraph	part	neo4j	Distributed graph sharding, GSQL language, and parallel deep-link analytics	Property graph modeling and Cypher traversal queries

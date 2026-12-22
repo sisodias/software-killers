@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+brosix	Brosix	yes	rocket-chat	Built-in interactive co-browsing whiteboard and Brosix turnkey managed private network	Private team messaging, channels, file transfers and audio/video calls
+chanty	Chanty	yes	mattermost	Managed SaaS hosting, built-in Kanban task board and zero-ops setup	Team channels, direct messaging, search and voice calls
+chatwork	ChatWork	part	mattermost	Japanese cross-company ChatWork client directory, built-in tasks and managed hosting	Internal team group chats, direct messages, file sharing and search
+circle-communities	Circle Communities	no	-	Built-in Stripe paywalls, structured courses, live streams and branded mobile app	
+discord	Discord	part	revolt	Global Discord user network, existing public communities, Go Live and bots	Private group text channels, roles and voice rooms
+discord-discordapp	Discord	part	revolt	Existing public Discord communities, massive bot ecosystem and high-bitrate Nitro streaming	Private server channels, roles, voice chat and direct messages
+drovio	Drovio	no	-	Multi-cursor remote screen control and low-latency collaborative IDE pair programming	
+flock	Flock	yes	mattermost	Managed SaaS hosting, built-in shared to-dos and zero-ops team setup	Team channels, direct messages, file sharing and calls
+glip	Glip	part	mattermost	RingCentral cloud phone integration, built-in video conferencing, shared calendars and task lists	Team channels, direct messaging, file sharing and searchable history
+google-chat	Google Chat	part	mattermost	Gmail sidebar integration, instant Google Drive permissions and one-click Meet links	Organized team chat rooms, threads and direct messages
+guilded	Guilded	part	revolt	Built-in gaming tournament brackets, team calendars and managed community hosting	Community text channels, roles and voice chat rooms
+lark	Lark	part	huly	Cloud Sheets and Bitable, auto-translated video calls, email and HR approvals	Unified team chat, collaborative documents and project tracking
+mibbit	Mibbit	yes	the-lounge	Zero-hosting public Mibbit web gateway and legacy embeddable widget hosting	Browser-based IRC channel chatting, nick management and scrollback history
+microsoft-teams	Microsoft Teams	part	mattermost	Office 365 file co-authoring, Outlook meeting rooms, Teams Phone and federation	Self-hosted internal team chat, channels and basic calls
+pumble	Pumble	yes	mattermost	Managed cloud hosting, free guest accounts and turnkey group video calls	Team messaging channels, threaded replies and file sharing
+slack	Slack	part	mattermost	Slack Connect external channels, Huddles, 2,600+ turnkey apps and free SSO	Internal team channels, threads, search and webhook integrations
+twist	Twist	yes	zulip	Managed cloud hosting, ultra-minimal interface and Todoist native integration	Async topic-threaded team conversations without channel noise
+webex	Webex	part	jitsi-meet	Cisco conference room hardware, PSTN dial-in, webinars and persistent team chat	Browser-based team video meetings and screen sharing
+workplace	Workplace	yes	humhub	Native Meta live video streaming, managed cloud and polished mobile notifications	Private company social feed, groups, posts and polls

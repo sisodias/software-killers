@@ -1,0 +1,32 @@
+id	product	answer	replacement	you lose	you keep
+airmail	Airmail	part	mozilla-thunderbird	Native iOS app, iCloud preference sync and Mac app integrations	Unified multi-account macOS desktop email client
+aol-mail	aol mail	part	proton-mail	Unlimited legacy @aol.com storage and existing AOL email address	Hosted personal email account and mobile apps
+apple-mail	Apple Mail	yes	mozilla-thunderbird	iOS app, Apple Handoff and native Hide My Email integration	Multi-account desktop email, contacts and calendar
+canary-mail	Canary Mail	part	mozilla-thunderbird	Built-in AI email copilot, read receipts and native iOS app	Multi-account desktop email with built-in OpenPGP encryption
+demi-ai	Demi AI	part	inbox-zero	Hosted AI email assistant models and turnkey inbox setup	AI-assisted email sorting and automated replies
+em-client	eM Client	yes	mozilla-thunderbird	Built-in AI reply assistant, native mobile companion and sleeker UI	Windows and Mac email, calendar, contacts and tasks
+fastmail	Fastmail	part	stalwart	Managed mail deliverability, spam reputation and zero-ops server maintenance	Custom-domain JMAP, IMAP, calendars and contacts
+foxmail	Foxmail	yes	mozilla-thunderbird	Native QQ/WeCom enterprise mail quirks and Foxmail's lightweight Windows feel	Multi-account desktop email, calendars, contacts and local archiving
+fyxer	Fyxer	part	inbox-zero	AI meeting note-taker, hosted AI models and voice-matched auto-drafts	Automated inbox labeling, rules and AI reply drafting
+gmail	Gmail	part	proton-mail	Google Workspace apps, 15GB free storage and @gmail.com address	Private webmail, custom-domain email and mobile apps
+gyazmail	GyazMail	yes	mozilla-thunderbird	Native macOS Cocoa minimalism and legacy GyazMail mailbox format	Desktop IMAP/POP3 email, filtering rules and local archives
+hey	Hey	no	-	The Screener, Imbox, Feed, Paper Trail workflow and @hey.com address	
+icloud-mail	icloud mail	part	proton-mail	@icloud.com address, native Apple Hide My Email and iCloud+ storage	Hosted personal email account with encrypted inbox
+incredimail	IncrediMail	yes	mozilla-thunderbird	Animated email stationery, 3D notifier characters and whimsical sound effects	Desktop email reading, sending, contacts and local folders
+mail-q212211	Mail	part	mozilla-thunderbird	Native iOS/iPadOS/watchOS Mail apps, macOS Spotlight search and iCloud Hide My Email	Desktop multi-account IMAP/SMTP email, folders and calendars
+mailbird	Mailbird	yes	mozilla-thunderbird	Built-in WhatsApp and Slack sidebar apps and polished Windows UI	Unified multi-account desktop email, calendar and contacts
+microsoft-outlook	Microsoft Outlook	part	mozilla-thunderbird	Native Exchange shared calendars, Teams rooms, Purview DLP and iOS app	Desktop email, calendar, contacts and local mail archives
+newton-mail	Newton Mail	part	mailspring	iOS and Android apps and cloud-synced read receipt notifications	Desktop email with snooze, templates and read tracking
+open-xchange-app-suite	Open-Xchange App Suite	part	roundcube	Browser office document editing, cloud Drive storage and ISP multi-tenant groupware	Self-hosted browser IMAP webmail, contacts and folder management
+opera-mail	Opera Mail	yes	mozilla-thunderbird	Opera Mail's virtual label-only M2 view engine and tiny footprint	Desktop email accounts, RSS feeds, contacts and mailing lists
+outlook-express	Outlook Express	yes	mozilla-thunderbird	Direct import of legacy Outlook Express DBX mailbox archives	Desktop IMAP/POP3 email, contacts, folders and Usenet newsgroups
+scape	Scape	part	inbox-zero	Managed AI inbox intelligence and turnkey mobile experience	Automated email sorting and AI-assisted inbox cleanup
+serif	Serif	part	inbox-zero	Hosted tone-matched auto-drafts, calendar scheduling and managed AI credits	Automated inbox rules and AI-assisted reply drafting
+shortwave	Shortwave	part	zero	Gmail thread bundling, hosted AI archive search and mobile apps	Modern web interface for reading and sending email
+spark	Spark	part	mozilla-thunderbird	Smart Inbox grouping, iOS app, AI compose and team shared drafts	Multi-account desktop email with folders and filters
+spark-mail	Spark Mail	part	mozilla-thunderbird	Priority inbox gatekeeper, AI summaries, iOS app and team delegation	Desktop email management across IMAP and Exchange
+superhuman	Superhuman	part	zero	Instant local search, read receipts, AI auto-labels and mobile clients	Fast web inbox with keyboard shortcuts
+superhuman-mail	Superhuman Mail	part	zero	Sub-100ms offline speed, split inbox AI triage and native iOS app	Keyboard-driven email reading, replying and inbox management
+the-bat	The Bat!	yes	mozilla-thunderbird	The Bat's advanced scripting macros, encrypted local TBB vaults and power-user filters	Multi-account desktop email, OpenPGP encryption, rules and local storage
+windows-live-mail	Windows Live Mail	yes	mozilla-thunderbird	Legacy Windows Live Hotmail delta-sync protocol and old EML store layout	Desktop email, built-in calendar, address book and RSS/newsgroups
+yahoo-mail	Yahoo Mail	part	proton-mail	1TB free storage, @yahoo.com address and shopping receipt views	Personal webmail and mobile inbox with encryption

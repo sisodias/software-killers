@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+archie	Archie	part	seatsurfing	Coworking membership billing, smart door access control, invoicing, and member directory	Visual office floorplan booking for desks, rooms
+condeco	Condeco	part	seatsurfing	Native Outlook and Teams add-ins, door screen hardware, and catering requests	Visual floorplan hot-desk reservations, room booking, occupancy
+deskbird	deskbird	part	seatsurfing	Teams and Slack weekly presence planner, polished mobile app, HRIS sync	Interactive office floorplans for desks, rooms, parking
+joan	Joan	part	seatsurfing	Physical cordless e-ink room display tablets, calendar auto-sync, and visitor check-in	Web-based office desk and meeting room reservation schedules
+my-ai-front-desk	My AI Front Desk	no	-	24/7 AI voice phone answering, telephony numbers and automated SMS booking	
+proxyclick	Proxyclick	no	-	Enterprise visitor pre-registration, security watchlists, turnstile QR access, and NDA kiosk	
+robin	Robin	part	seatsurfing	Conference-room iPad wall displays, visitor badge check-in, Slack sync and occupancy sensors	Interactive office floorplan hot-desk and meeting-room booking
+sign-in-app	Sign In App	no	-	iPad visitor sign-in kiosk, badge printing, safeguarding checks, and fire roll-calls	
+skedda	Skedda	part	librebooking	Interactive floorplan maps, built-in Stripe venue payments, and modern calendar sync	Space/room booking schedules, quotas, user permissions
+swipedon	SwipedOn	no	-	iPad lobby visitor sign-in kiosk, NDA capture, badge printing, and host alerts	
+visitus-reception	VisitUs Reception	no	-	iPad reception sign-in, visitor induction videos, photo badges, and evacuation lists	

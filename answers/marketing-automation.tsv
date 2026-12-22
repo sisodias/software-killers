@@ -1,0 +1,52 @@
+id	product	answer	replacement	you lose	you keep
+act-on	Act-On	part	mautic	Bundled email sending infrastructure, native CRM connectors and managed support	B2B nurturing, lead scoring, forms and landing pages
+actito	Actito	part	mautic	Managed European deliverability, multi-table relational CDP and bundled SMS	Email automation workflows, customer segments, forms and scoring
+adabra	Adabra	part	dittofeed	On-site AI product recommendations, Italian ecommerce plugins and managed delivery	Event-based customer segments and automated messaging campaigns
+airship	Airship	part	novu	Apple/Google Wallet passes, no-code mobile in-app scenes and marketing audience analytics	Programmatic push, email and SMS routing across providers
+attentive	Attentive	no	-	Managed SMS short codes, carrier compliance, two-tap opt-in and concierge	
+autoketing	Autoketing	no	-	Native Shopify conversion popups, upsell widgets and store notification bars	
+bitespeed	BiteSpeed	no	-	Native Shopify WhatsApp Business campaigns, COD confirmation and AI chat	
+blaze-withblaze	Blaze	no	-	Hosted AI brand-voice content generator, ad copy and social scheduling	
+blueshift	Blueshift	part	dittofeed	Predictive AI scoring, dynamic product recommendations and managed delivery	Event-based customer segments and multi-channel messaging journeys
+bownow	BowNow	part	mautic	Japanese company IP identification, business card sync and managed hosting	Website lead tracking, forms, segmentation and email campaigns
+braze	Braze	part	dittofeed	Native mobile in-app modals, Content Cards, predictive AI and managed enterprise scale	Event-triggered customer journeys across email, SMS and push
+bronto	Bronto	part	mautic	Managed high-volume email deliverability and native NetSuite commerce sync	Email automation campaigns, customer lists and segmentation
+byside	BySide	part	dittofeed	Real-time call-center lead routing, on-site personalization and click-to-call	Event-driven customer journeys and lifecycle messaging triggers
+carecart	CareCart	no	-	Native Shopify live cart capture, spin-wheel popups and zero-setup emails	
+carts-guru	Carts Guru	part	mautic	Turnkey store cart sync, bundled SMS/Messenger sending and managed delivery	Automated email sequences, audience segments and campaign tracking
+cartstack	CartStack	no	-	Real-time pre-submit cart capture, turnkey booking/store recovery and managed delivery	
+clevertap	CleverTap	part	dittofeed	Mobile behavioral cohort analytics, uninstall tracking, in-app modals and RenderMax push	Event-triggered lifecycle messaging across push, email and SMS
+clickdimensions	ClickDimensions	part	mautic	Native inside-Dynamics 365 UI, built-in CRM sync and managed delivery	Email campaigns, web forms, scoring and drip automation
+connectif	Connectif	part	dittofeed	Real-time on-site product recommendations, dynamic popups and managed delivery	Event-based customer segmentation and automated messaging journeys
+customer-io	Customer.io	part	dittofeed	Bundled managed email delivery, native mobile in-app messaging and turnkey visual polish	Event-driven user segments, visual journeys and lifecycle messaging
+dotdigital	Dotdigital	part	mautic	Managed email/SMS delivery, AI product recommendations and turnkey ecommerce sync	Contact segmentation, email journeys, forms and campaign reporting
+e-goi	E-goi	part	mautic	Bundled email, SMS and voice broadcast delivery with local carrier routes	Email automation, subscriber segments, forms and landing pages
+eloqua	Eloqua	part	mautic	Enterprise Oracle/Salesforce CRM scale, complex custom objects and managed enterprise compliance	Visual B2B campaign canvas, lead scoring and nurturing
+esputnik	eSputnik	part	dittofeed	Built-in AI product recommendations, Viber/SMS delivery and managed hosting	Event-driven customer segments and multi-channel messaging journeys
+growsurf	GrowSurf	no	-	Unique referral link tracking, fraud detection and automated reward payouts	
+iterable	Iterable	part	dittofeed	Managed high-volume email deliverability, AI Brand Affinity scoring and marketer-grade UX	Data-driven lifecycle journeys, user segmentation and multi-channel triggers
+keptify	Keptify	no	-	On-site cart-abandonment overlays, exit-intent offers and turnkey store capture	
+marketo	Marketo	part	mautic	Deep enterprise Salesforce sync, Bizible revenue attribution and managed deliverability support	Lead scoring, drip campaigns, forms, landing pages, segmentation
+marketo-marketo	Marketo	part	mautic	Enterprise Salesforce/Adobe sync, revenue attribution, ABM and managed deliverability	Email drip campaigns, lead scoring, segments and forms
+mindbox	Mindbox	part	dittofeed	Built-in loyalty points engine, POS promo rules and managed Russian delivery	Customer event segmentation and automated omnichannel messaging flows
+moengage	MoEngage	part	dittofeed	Built-in funnel/cohort analytics, Sherpa AI optimization and onsite web/app personalization	Event-triggered omnichannel user segments and automated messaging journeys
+netdeal	Netdeal	part	mautic	Managed hosting, turnkey delivery and vendor integrations	Email marketing automation, contact lists and segmentation
+notificationapi	NotificationAPI	yes	novu	Zero-ops managed delivery, bundled SMS/email credits and turnkey cloud hosting	Unified notification API, in-app inbox and user preferences
+omnisend-omnisend-sjv	Omnisend	part	mautic	Turnkey Shopify catalog sync, bundled email/SMS sending and signup popups	Contact lists, automated email workflows and basic segmentation
+onesignal	OneSignal	part	novu	Turnkey web/mobile push SDKs, marketer campaign builder and mobile in-app messages	Multi-channel workflows across push, email, SMS and in-app
+optimonk	OptiMonk	no	-	Visual ecommerce popups, spin wheels, smart product recs and A/B tests	
+ortto	Ortto	part	mautic	Turnkey Stripe/Shopify CDP connectors, live attribution dashboards and managed email delivery	Automated email/SMS customer journeys, segmentation and forms
+ortto-autopilotapp	Ortto	part	dittofeed	Built-in BI dashboards, turnkey SaaS/CRM data sync and managed email delivery	Event-triggered customer journeys, segments and lifecycle messaging
+pardot	Pardot	part	mautic	Native Salesforce Sales Cloud data sync, Lightning builder and managed deliverability	B2B lead scoring, email drips, landing pages, forms
+pardot-pardot	Pardot	part	mautic	Native Salesforce CRM bi-directional sync, B2B analytics and managed hosting	B2B lead nurturing, scoring rules, forms and campaigns
+recapture	Recapture	part	mautic	One-click live cart capture, store sync and managed email/SMS delivery	Automated recovery email sequences and subscriber segmentation
+sailthru	Sailthru	part	dittofeed	Predictive LTV/churn models, managed high-volume delivery and dynamic content recs	Event-driven segments, lifecycle workflows and email/push triggers
+salesforce-marketing-cloud-account-engagement	Salesforce Marketing Cloud Account Engagement	part	mautic	Native bi-directional Salesforce CRM sync, Einstein scoring and managed hosting	B2B drip campaigns, lead scoring, forms and segments
+shanon	Shanon	part	mautic	Japanese seminar/event registration workflows, local SFA sync and managed hosting	B2B lead scoring, email nurturing, forms and segmentation
+shinystat	ShinyStat	part	mautic	Italian web traffic analytics, audience profiling and managed SaaS reporting	Website visitor tracking, segmentation and email campaigns
+shopimind	ShopiMind	part	mautic	Turnkey PrestaShop/Shopify cart sync, on-site recommendations and managed delivery	Email automation, subscriber segmentation and drip workflows
+tidio-tidiochat	Tidio	no	-	Website live chat widget, Lyro AI support agent and team inbox	
+triggerbee	Triggerbee	no	-	Visual website popups, gamified widgets and on-site personalization campaigns	
+upsellit	UpSellit	no	-	Pay-for-performance managed abandonment recovery service and on-site lead capture	
+webengage	WebEngage	part	dittofeed	In-app mobile banners, managed WhatsApp/SMS delivery and retention analytics	Event-triggered user segments and multi-channel journey orchestration
+wigzo	Wigzo	part	dittofeed	Turnkey WhatsApp commerce templates, Shiprocket checkout sync and managed delivery	Event-based customer segments and automated lifecycle triggers

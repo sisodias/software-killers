@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+autodesk-construction-cloud	Autodesk Construction Cloud	part	openproject	Native Revit/AutoCAD CDE sync, BIM clash detection, field drawings, RFIs and submittals	IFC BIM viewing, project Gantt schedules and issues
+buildertrend	Buildertrend	no	-	Homeowner selection portals, change-order signatures, residential estimating, payments and QuickBooks sync	
+coconstruct	CoConstruct	no	-	Custom-home client selections, spec sheets, bid proposals and QuickBooks job-cost sync	
+contractor-foreman	Contractor Foreman	no	-	Field daily logs, GPS timecards, safety inspections, change orders and QuickBooks sync	
+fieldwire	Fieldwire	no	-	Offline mobile blueprint sheets, plan-pinned punch lists, inspection forms and field markups	
+houzz-pro	Houzz Pro	no	-	Houzz homeowner lead marketplace, 3D floor plans, client selections, estimates and payments	
+oracle-primavera-p6	Oracle Primavera P6	part	openproject	Contract-mandated .xer interchange, 100k-activity CPM resource leveling and DCMA earned value	Gantt project timelines, dependencies, baselines and milestone tracking
+plangrid	PlanGrid	no	-	Offline iPad blueprint versioning, pinned plan markups, field photos and punch lists	
+procore	Procore	no	-	Field drawing revisions, RFIs, submittals, subcontractor bidding, AIA billing and mobile app	
+raken	Raken	no	-	Mobile superintendent daily logs, safety toolbox talks, crew timecards and weather reports	
+sage-300-construction	Sage 300 Construction	no	-	AIA progress billing, retainage, lien waivers, union payroll and job costing	

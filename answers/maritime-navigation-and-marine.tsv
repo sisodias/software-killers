@@ -1,0 +1,5 @@
+id	product	answer	replacement	you lose	you keep
+garmin-activecaptain	Garmin ActiveCaptain	no	-	Garmin chartplotter sync, wireless firmware updates, Quickdraw sonar and marina reviews	
+navionics	Navionics	part	opencpn	Global curated charts, SonarChart bathymetry, auto-routing and iOS tablet app	Chartplotting, GPS routing, AIS and free NOAA charts
+savvy-navvy	savvy navvy	part	opencpn	Bundled global charts, one-tap tide-aware routing, live weather and iOS app	Desktop and Android chartplotting, tracks and anchor alarms
+timezero	TimeZero	part	opencpn	Furuno radar and sonar integration, 3D bathymetry, MapMedia charts and pro support	Marine chartplotting, AIS tracking and basic weather routing

@@ -1,0 +1,29 @@
+id	product	answer	replacement	you lose	you keep
+adobe-after-effects	Adobe After Effects	part	natron	Layer-based motion graphics, Premiere MoGRTs, JS expressions and AE plugin ecosystem	Node-based VFX compositing, keying, rotoscoping and tracking
+adobe-premiere-pro	Adobe Premiere Pro	part	kdenlive	After Effects Dynamic Link, Team Projects, .prproj handoffs and pro plugin ecosystem	Multi-track desktop timeline editing, keyframing and color grading
+autopod	AutoPod	yes	multitrack-switcher	One-click social clip reframing and commercial Premiere support updates	Automatic speaker-based multicam podcast switching in Premiere
+avid-media-composer	Avid Media Composer	no	-	Avid NEXIS multi-editor bin locking, ScriptSync and Hollywood broadcast delivery pipelines	
+aviutl	AviUtl	part	iva	Decades of Japanese AviUtl community plugins, scripts and .aup project files	Lightweight timeline compositing and keyframe video editing
+camtasia	Camtasia	part	shotcut	Built-in screen recording, cursor smoothing, interactive callouts and SCORM quiz exports	Desktop timeline editing, annotations and tutorial video export
+capcut	CapCut	part	opencut	Mobile app, TikTok trending effects, one-click auto-captions and stock audio	Simple browser-based timeline cutting for short-form videos
+clipchamp	Clipchamp	part	opencut	Stock video/audio library, AI text-to-speech, auto-captions and Microsoft 365 sync	Browser-based multitrack timeline trimming and social video exports
+clips-apple	Clips	no	-	iPhone/iPad camera Memoji overlays, real-time Live Titles and Apple AR stickers	
+davinci-resolve	DaVinci Resolve	part	kdenlive	Hollywood node-based color grading, Fusion VFX, Fairlight audio and Magic Mask	Multi-track non-linear video editing, transitions and basic grading
+descript	Descript	part	kdenlive	Text-based transcript editing, Studio Sound cleanup, Overdub cloning and cloud collaboration	Multitrack video/audio timeline editing, captions and local rendering
+final-cut-pro	Final Cut Pro	part	kdenlive	Magnetic Timeline, Apple Silicon render speed, ProRes RAW and FCP plugins	Multi-track desktop video editing, color and audio mixing
+final-cut-pro-x	Final Cut Pro X	part	kdenlive	Magnetic Timeline, Apple Silicon ProRes acceleration, FxPlug plugins and Motion integration	Multi-track pro video editing, proxies, color grading and audio mixing
+gling	Gling	part	badwords	Cloud AI bad-take selection, auto-framing zooms and polished web review UI	Automatic silence and filler-word removal exporting to editors
+imovie	iMovie	yes	shotcut	iOS/iPad app, Apple Photos library sync and one-click movie trailer themes	Easy desktop timeline editing, transitions, titles and exports
+inshot	InShot	part	opencut	Native iOS/Android touch editing, sticker packs and licensed music tracks	Quick social-ratio video cutting, filters and text overlays
+kapwing	Kapwing	part	opencut	Real-time team collaboration, AI Smart Cut, auto-subtitles and cloud rendering	In-browser video timeline editing and social resizing
+kinemaster	KineMaster	no	-	Native iOS/Android touch timeline editing and built-in Asset Store effects and music	
+movavi-video-editor	Movavi Video Editor	yes	kdenlive	Movavi Effects Store sticker/title packs, AI background removal and beginner wizard UI	Desktop timeline cutting, transitions, titles, filters and video export
+opus-clip	Opus Clip	part	autoclip-desktop	Cloud GPU rendering, auto B-roll, social scheduler, and bundled LLM credits	AI highlight clipping, vertical reframing, transcripts, animated captions
+sony-vegas-pro	sony vegas pro	yes	kdenlive	Vegas timeline shortcuts, bundled audio plugins and .veg project compatibility	Multi-track desktop video editing, transitions and audio mixing
+veed	VEED	part	opencut	AI auto-subtitles, video dubbing, AI avatars and shareable review links	Browser-based video trimming, text overlays and quick exports
+vegas-pro	Vegas Pro	yes	kdenlive	Sound Forge audio integration, Vegas keyboard workflow and .veg project files	Multi-track video editing, audio mixing and keyframed effects
+vsco	VSCO	no	-	Mobile iOS/Android film-emulation presets, RAW mobile photo editing and VSCO community	
+vsdc-free-video-editor	VSDC Free Video Editor	yes	kdenlive	Existing VSDC project files and built-in Windows screen capture tool	Multi-track desktop video editing, color grading, masks and effects
+wevideo	WeVideo	part	opencut	Cloud team collaboration, school admin controls, licensed stock library and cloud export	Browser-based multi-track video trimming, text and timeline editing
+windows-live-movie-maker	Windows Live Movie Maker	yes	openshot	Legacy WLMP project files and one-click Movie Maker AutoMovie themes	Simple desktop clip trimming, slideshows, titles, transitions and music
+wondershare-filmora	Wondershare Filmora	yes	shotcut	Drag-and-drop effects marketplace, stock assets and built-in AI caption tools	Watermark-free desktop timeline editing, filters and transitions

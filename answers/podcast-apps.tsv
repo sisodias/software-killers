@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+castbox	Castbox	part	antennapod	iOS/web sync, in-audio transcript search, listener comment sections and algorithmic discovery	Ad-free Android podcast subscriptions, auto-downloads, chapters, controls
+castro	Castro	part	podverse	Signature Inbox-to-Queue triage UX, Enhance Voices, sideloading and native iOS polish	iOS podcast subscriptions, chapters, clips and playback sync
+google-podcasts	Google Podcasts	yes	antennapod	iOS and web browser listening plus zero-setup cross-device Google account sync	Ad-free Android podcast subscriptions, OPML, queues and downloads
+overcast	Overcast	part	podverse	Smart Speed silence shortening, Voice Boost leveling, Apple Watch app and polish	Ad-free iOS podcast subscriptions, chapters, clips and OPML
+player-fm	Player FM	part	antennapod	iOS and web apps, cross-device cloud sync and curated discovery catalogs	Ad-free Android podcast subscriptions, offline downloads and queues
+podbean	Podbean	yes	castopod	Managed media CDN hosting, Podbean ad marketplace and live audio shows	Podcast RSS hosting, directory distribution, chapters and analytics
+podcast-addict	Podcast Addict	yes	antennapod	Per-podcast custom playlist rules, RSS news/radio feeds and Google Drive backup	Ad-free Android podcast subscriptions, downloads, queues and timer
+podimo	Podimo	no	-	Podimo's exclusive paywalled original podcasts and licensed European audiobook subscription catalog	

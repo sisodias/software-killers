@@ -1,0 +1,19 @@
+id	product	answer	replacement	you lose	you keep
+appveyor	Appveyor	part	jenkins	Zero-setup managed ephemeral Windows/Visual Studio cloud build VMs	Automated Windows/Linux builds, tests and artifacts on runners
+aws-codepipeline	AWS CodePipeline	yes	jenkins	Serverless zero-ops orchestration and native IAM/EventBridge AWS service wiring	Automated build, test and AWS deployment delivery pipelines
+bamboo	Bamboo	yes	jenkins	Native out-of-the-box Jira/Bitbucket UI wiring and Atlassian Data Center support	Self-hosted build agents, deployment projects and CI pipelines
+bitrise	Bitrise	part	fastlane	Hosted Apple Silicon macOS build VMs, cloud triggers and step builder	Automated iOS/Android builds, signing and store uploads
+buildkite	Buildkite	yes	woodpecker-ci	Managed SaaS control plane, dynamic pipeline generation and Test Engine analytics	Containerized CI pipelines running on your own infrastructure
+circleci	CircleCI	part	woodpecker-ci	Hosted macOS/Windows runners, Orbs marketplace, managed caching and zero-ops infrastructure	Git-triggered containerized build and test pipelines self-hosted
+cloudbees	CloudBees	part	jenkins	Multi-controller Operations Center, enterprise RBAC/audit compliance and commercial SLA support	Core Jenkins pipelines, plugins, agents and Groovy jobs
+codefresh	Codefresh	yes	argo-cd	Managed multi-cluster control plane, hosted CI pipelines and enterprise DORA dashboards	Declarative GitOps deployments and sync for Kubernetes clusters
+github-actions	GitHub Actions	part	woodpecker-ci	GitHub Actions Marketplace, hosted macOS/Windows runners and native PR/OIDC integration	YAML-based automated build and test pipelines on commits
+github-actions-github-co-jp	GitHub Actions	part	woodpecker-ci	Managed GitHub cloud Linux/macOS/Windows runners, 20,000+ Actions Marketplace and native PR UI	Self-hosted YAML CI/CD pipelines on Git pushes/PRs
+github-actions-runners	GitHub Actions Runners	part	runson	Zero-setup GitHub-managed macOS/Windows runners and single-bill GitHub hosting	Fast ephemeral Linux GitHub Actions runners on AWS
+harness	Harness	part	gitness	AI deployment verification, feature flags, cloud cost optimization and chaos testing	Self-hosted Git repositories, CI pipelines and container delivery
+octopus-deploy	Octopus Deploy	part	gocd	Windows Tentacle agents, IIS/VM deployment templates and multi-tenant release matrices	Multi-stage release promotion pipelines and environment deployment approvals
+semaphore-ci	Semaphore CI	yes	semaphore	Managed cloud Linux/macOS build fleets and zero-ops hosted SaaS	Identical Semaphore YAML pipelines, promotions and monorepo workflows
+teamcity	TeamCity	yes	jenkins	Kotlin DSL build chains, native IntelliJ/Rider test integration and polished UI	Self-hosted build agents, artifact pipelines and CI plugins
+testerarmy	TesterArmy	no	-	Managed QA testing platform or crowd-testing service	
+travis-ci	Travis CI	yes	woodpecker-ci	Managed cloud build VMs and turnkey macOS/Windows build images	YAML-configured automated CI builds and tests on commits
+tricentis	Tricentis	no	-	Codeless SAP/enterprise UI test automation, qTest management and risk-based QA	

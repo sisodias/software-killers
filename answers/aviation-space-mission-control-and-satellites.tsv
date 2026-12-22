@@ -1,0 +1,5 @@
+id	product	answer	replacement	you lose	you keep
+agi-stk	AGI STK	part	gmat	RF link analysis, radar and EO/IR sensor modeling, and defense simulations	Spacecraft orbit modeling, trajectory optimization, visibility windows
+freeflyer	FreeFlyer	part	gmat	Operational flight-dynamics automation, constellation analysis tools, and commercial mission support	Orbit propagation, trajectory design, maneuver optimization, 3D plots
+kayhan	Kayhan	no	-	Live space-catalog tracking feeds, automated conjunction screening, and operator coordination	
+kratos	Kratos	part	yamcs	Virtualized RF modems, ground-station hardware integration, and defense-certified TT&C suites	CCSDS telemetry ingestion, telecommanding, mission archives, alarm monitoring

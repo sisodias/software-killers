@@ -1,0 +1,39 @@
+name: Form to change
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency: fix-${{ github.event.issue.number }}
+jobs:
+  fix:
+    if: contains(github.event.issue.labels.*.name, 'fix') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      N: ${{ github.event.issue.number }}
+      WHO: ${{ github.event.issue.user.login }}
+      WHO_ID: ${{ github.event.issue.user.id }}
+    steps:
+      - uses: actions/checkout@v4
+      # The issue is read from the event file, never put into a command.
+      - name: Change the line
+        run: |
+          if ! node list.mjs apply "$GITHUB_EVENT_PATH" > did.txt 2> why.txt || ! node list.mjs check 2>> why.txt; then
+            { echo "I could not use this yet:"; echo; sed 's/^/> /' why.txt; echo; echo "Edit the issue and I will try again."; } > say.md
+            gh issue comment "$N" --body-file say.md
+            exit 0
+          fi
+          rm -f why.txt
+          git diff --quiet -- answers && [ -z "$(git status --porcelain answers)" ] && { gh issue comment "$N" --body "The list already says this."; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "fix-$N"
+          git add answers
+          git commit -m "Fix $(cut -d' ' -f2 did.txt)" -m "Co-authored-by: $WHO <$WHO_ID+$WHO@users.noreply.github.com>"
+          git push --force origin "fix-$N" # this robot's own branch: an edited form replaces what it said before
+          gh pr view "fix-$N" --json number > /dev/null 2>&1 || gh pr create --head "fix-$N" --title "Fix $(cut -d' ' -f2 did.txt)" --body "From #$N. Closes #$N."

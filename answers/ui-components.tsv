@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+ag-grid-enterprise	AG Grid Enterprise	part	ag-grid	Row grouping, pivoting, server-side row model, integrated charts, and Excel export	Core AG Grid API, virtual scrolling, sorting
+amcharts	amCharts	yes	apache-echarts	amCharts bundled vector world maps and commercial support SLA	Interactive JS charts, maps, animations, and large datasets
+antv-g2	AntV G2	yes	apache-echarts	AntV's declarative Grammar-of-Graphics API syntax and Ant Design ecosystem defaults	Interactive Canvas/SVG statistical charts, tooltips and animations
+async-withasync	Async	no	-	Async team messaging, status updates, and hosted workspace collaboration	
+ckeditor	CKEditor	part	tiptap	Turnkey track changes, DOCX or PDF export, and commercial vendor support	Extensible rich-text WYSIWYG editing, tables, and Yjs collaboration
+code-v	Code V	no	-	Optical ray-tracing simulation, lens optimization, and tolerancing analysis	
+devexpress	DevExpress	no	-	.NET WinForms, WPF, and Blazor grids, Reporting, and BI dashboards	
+froala	Froala	yes	tiptap	Pre-styled drop-in toolbar themes and commercial support SLA	Lightweight WYSIWYG HTML editing, inline toolbars, and plugins
+fusioncharts	FusionCharts	yes	apache-echarts	Commercial vendor support and legacy FusionCharts XML or framework wrappers	Interactive JS charts, gauges, heatmaps, and dashboard visualizations
+handsontable	Handsontable	part	ag-grid	Built-in spreadsheet formula engine, range copy-paste, and cell merging	Fast JS data grid, inline editing, filtering
+highcharts	Highcharts	yes	apache-echarts	Commercial enterprise SLA, native Gantt module, and Highcharts accessibility docs	Interactive JS charts, financial candlesticks, maps, and exports
+kendo-ui	Kendo UI	part	mui	Angular and jQuery suites, enterprise Scheduler, Gantt, and PDF export	React UI components, forms, dialogs, and accessible theming
+syncfusion	Syncfusion	part	mui	Blazor, .NET MAUI, WPF suites, Gantt schedulers, and PDF or Excel libraries	React UI components, forms, dialogs, and theming
+telerik	Telerik	no	-	.NET Blazor, WPF, WinForms, and MAUI grids plus Telerik Reporting	
+tinymce	TinyMCE	yes	tiptap	PowerPaste Word cleanup, hosted cloud plugins, and commercial SLA	Rich-text WYSIWYG HTML editor, toolbars, and custom extensions
+uilabel	UILabel	yes	tttattributedlabel	Apple first-party UIKit maintenance and modern SwiftUI text updates	iOS label rendering, attributed text, link detection

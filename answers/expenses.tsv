@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+airbase	Airbase	no	-	Issued virtual/physical corporate cards, automated ACH/wire AP payouts and NetSuite amortization	
+brex	Brex	no	-	Corporate credit cards, business treasury accounts, global reimbursements and automated bill pay	
+dext	Dext	part	taxhacker	Direct Xero/QuickBooks/Sage publishing, accountant multi-client portal and mobile fetch rules	AI-assisted receipt OCR, categorization and expense ledger tracking
+expensify	Expensify	part	frappe-hr	SmartScan mobile OCR, live card feeds, next-day ACH and QBO/Xero sync	Employee expense claims, policy checks and manager approvals
+navan	Navan	no	-	Live flight/hotel booking inventory, 24/7 travel agents and auto-reconciled corporate cards	
+payhawk	Payhawk	no	-	Multi-currency corporate Visa cards, live card controls, SEPA/SWIFT payouts and ERP sync	
+pleo	Pleo	no	-	Issued smart company Mastercards, instant tap-to-receipt prompts and real-time card limits	
+ramp	Ramp	no	-	Corporate credit cards, real-time card controls, automated bill pay and ERP sync	
+rydoo	Rydoo	part	frappe-hr	Real-time mobile receipt OCR, live corporate card feeds and statutory international per-diems	Employee expense claims, policy rules and manager approvals
+sap-concur	SAP Concur	no	-	GDS flight/hotel travel booking, global corporate card feeds and statutory per-diem/VAT rules	
+spendesk	Spendesk	no	-	Virtual/physical corporate cards, pre-approved spend controls and automated SEPA invoice payouts	
+zoho-expense	Zoho Expense	part	frappe-hr	Autoscan mobile OCR, GPS mileage, corporate card feeds and Zoho sync	Employee expense claims, approval hierarchies and policy tracking

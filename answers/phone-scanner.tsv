@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+adobe-scan	Adobe Scan	yes	oss-document-scanner	Adobe Document Cloud sync, business-card contact extraction, and Acrobat editing handoff	Mobile camera scanning, perspective crop, OCR, PDFs
+camscanner	CamScanner	yes	oss-document-scanner	Managed cloud sync, ID or book curve-flattening AI, and PDF-to-Word conversion	Camera edge detection, perspective crop, OCR, PDFs
+genius-scan	Genius Scan	yes	oss-document-scanner	Automatic cloud folder routing to Expensify or OneDrive and smart auto-naming	Offline camera scanning, edge cropping, OCR, PDFs
+iscanner	iScanner	part	oss-document-scanner	AI PDF text editing, math/object counter, e-signatures and managed cloud sync	Offline mobile edge scanning, multi-page PDFs and OCR
+scanner-app	Scanner App	yes	oss-document-scanner	Genius Cloud automatic cross-device backup and polished enterprise SDK integrations	Phone edge detection, filters, offline OCR and PDFs
+scanner-pro	Scanner Pro	yes	oss-document-scanner	Native iCloud sync, one-tap automated export workflows, and Readdle iOS polish	Mobile camera scanning, perspective correction, OCR, PDFs
+superscan	Superscan	yes	oss-document-scanner	Bundled cloud sync and vendor-managed mobile app presets	Phone edge detection, perspective crop, PDFs and OCR
+swiftscan	SwiftScan	yes	oss-document-scanner	Built-in mobile fax sending, automated cloud folder rules, and PDF annotations	Mobile camera scanning, perspective crop, OCR, PDFs
+turboscan	TurboScan	yes	oss-document-scanner	SureScan triple-exposure sharpening mode and TurboScan iCloud auto-sync	Fast mobile document scanning, edge detection, PDFs
+vuescan	VueScan	part	naps2	Reverse-engineered drivers for unsupported legacy or film scanners and infrared dust removal	Desktop flatbed/ADF scanning to searchable PDFs

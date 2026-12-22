@@ -1,0 +1,64 @@
+id	product	answer	replacement	you lose	you keep
+acquia-site-studio	Acquia Site Studio	part	drupal	Acquia low-code visual component builder and enterprise layout studio	Drupal CMS, content modeling, layout builder and workflows
+adobe-muse	Adobe Muse	part	webstudio	Offline Adobe desktop workflow, Illustrator/Creative Cloud sync and free-form canvas	Visual responsive web design with code-level CSS control
+amazon-ec2	Amazon EC2	no	-	On-demand cloud virtual servers, autoscaling compute and AWS networking	
+beaver-builder	Beaver Builder	part	wordpress	Beaver Builder frontend drag-and-drop modules and agency theme templates	WordPress CMS, block editor and reusable page patterns
+brizy	Brizy	part	webstudio	Managed Brizy Cloud hosting, popups and agency white-label builder	Visual drag-and-drop page design and custom responsive layouts
+carrd	Carrd	part	wordpress	Five-minute zero-hosting simplicity and turnkey low-cost hosting for multiple one-pagers	Responsive single-page profile, portfolio and landing websites
+convertri	Convertri	part	webstudio	Managed accelerated CDN, built-in funnel checkout and one-click upsells	Free-form visual landing pages and responsive design
+craftum	Craftum	yes	wordpress	Managed Russian hosting, AI site generator and turnkey templates	Business websites, landing pages and contact forms
+create-app-mech	Create	yes	wordpress	Managed UK hosting, phone support and turnkey page templates	Small business pages, blog, galleries and contact forms
+creatium	Creatium	part	webstudio	Managed Russian hosting, local payment/CRM widgets and pre-made blocks	Visual responsive landing pages and custom CSS layouts
+divi	Divi	part	wordpress	Divi visual drag-and-drop layout builder, split testing and theme library	WordPress CMS, block-based page editing and site themes
+dotcms	DotCMS	part	drupal	Java/Spring headless runtime, enterprise visual edit mode and vendor SLA	Enterprise multi-site CMS, roles, APIs and content workflows
+doteasy-website-builder	Doteasy Website Builder	yes	wordpress	Bundled Doteasy hosting and simplified drag-and-drop site setup	Small business website, pages and contact forms
+duda	Duda	part	wordpress	White-label agency client portals, zero-maintenance AWS hosting and centralized multi-site SaaS	Custom client websites, reusable templates, SEO and blogs
+durable	Durable	part	wordpress	30-second AI site generation, turnkey hosting, built-in CRM and simple invoicing	Small-business website hosting, service pages and contact forms
+elementor	Elementor	part	webstudio	Native WordPress/WooCommerce plugin widgets, popup builder and Elementor template kits	Visual drag-and-drop responsive web design without hand-coding CSS
+flazio	Flazio	part	wordpress	Managed Italian hosting, built-in hotel/booking widgets and zero-ops setup	Business website, blog, galleries and contact forms
+flexbe	Flexbe	part	wordpress	Turnkey quiz-funnel builder, built-in lead CRM and zero-ops hosted simplicity	Customizable marketing websites, landing pages and lead forms
+framer	Framer	part	webstudio	Freeform Figma-like canvas, built-in spring animations and instant Framer hosting	Visual responsive website design, CSS and clean exports
+gempages	GemPages	no	-	Native Shopify storefront page builder, CRO templates and cart integration	
+godaddy-website-builder	GoDaddy Website Builder	yes	wordpress	One-click domain/hosting bundle, guided beginner setup and built-in appointment booking	Small-business website, blog, forms and full design control
+greatpages	GreatPages	part	webstudio	Managed Brazilian CDN hosting, Hotmart/pixel presets and visual templates	Visual landing pages, custom layouts and lead forms
+homestead	Homestead	yes	wordpress	Bundled Homestead hosting, domain billing and legacy visual editor	Small business website, pages and contact forms
+hypervisual-page-builder	Hypervisual Page Builder	no	-	Native Shopify product description builder and embedded add-to-cart blocks	
+instapage	Instapage	part	webstudio	AdMap Google Ads syncing, built-in heatmaps, server-side A/B testing and global CDN	Visual pixel-precise landing page design and HTML publishing
+iweb	iWeb	yes	publii	Apple iLife photo/movie integration and Mac-native template drag-and-drop	Offline desktop website creation and static HTML publishing
+jimdo	Jimdo	yes	wordpress	Turnkey managed hosting, guided beginner setup and bundled German legal-text tools	Business websites, blogs, contact forms and small shops
+jouwweb	JouwWeb	yes	wordpress	Managed Dutch hosting, iDEAL mini-shop presets and one-click editor	SMB website, blog, photo albums and contact forms
+klickpages	KlickPages	part	wordpress	Managed Brazilian hosting, Hotmart funnel templates and built-in split tests	Landing pages, lead forms and marketing site content
+kotisivukone	Kotisivukone	yes	wordpress	Managed Finnish hosting, local phone support and simple page editor	SMB website, news blog, galleries and contact forms
+leadpages	Leadpages	part	webstudio	Built-in A/B split testing, conversion coaching, Stripe checkouts, popups and managed hosting	Visual no-code landing page design and static publishing
+lumar	Lumar	no	-	Enterprise multi-million-URL SEO crawls, hreflang audits and automated architecture alerts	
+microsoft-webmatrix	Microsoft WebMatrix	no	-	Local Windows IIS Express IDE, code editor and ASP.NET/PHP tooling	
+mixo	Mixo	no	-	Hosted AI copy/site generator from one prompt with instant hosting	
+mobirise	Mobirise	part	publii	Free-form drag-and-drop Bootstrap block editor and AI block generator	Offline desktop static site builder and HTML export
+mywebsite	MyWebsite	yes	wordpress	Bundled IONOS hosting, domain management and turnkey SMB templates	Small business website, pages, blog and contact forms
+mywebsite-creator	MyWebsite Creator	yes	wordpress	Managed IONOS hosting and guided industry page wizard	Business website, photo galleries and contact forms
+mywebsite-now	MyWebsite Now	yes	wordpress	Zero-setup IONOS hosting and instant industry template starter	Business website, text blocks, galleries and forms
+nuvemshop	Nuvemshop	no	-	Turnkey LatAm online store, Pix/MercadoPago checkout and Correios shipping	
+onuniverse	OnUniverse	no	-	iOS mobile-first grid builder, Apple Pay shop and hosted domain	
+pagecloud	Pagecloud	part	wordpress	Free-form drag-and-drop canvas positioning and turnkey managed website hosting	Visual page building, CMS blogs, forms, custom domains
+pagefly	PageFly	no	-	Native Shopify product/landing page editor synced to Shopify cart	
+promobuilding	PromoBuilding	part	wordpress	Managed campaign templates and subscription promotional hosting	Promotional landing pages, lead forms and web content
+relume	Relume	no	-	AI sitemap-to-wireframe builder and 1,000+ Webflow/Figma/React components	
+shogun-page-builder	Shogun Page Builder	no	-	Native Shopify and BigCommerce storefront visual page editing and sync	
+simvoly	Simvoly	part	wordpress	White-label agency reseller platform, built-in funnels and integrated CRM	Business websites, landing pages, blog and basic forms
+smach	SMACH	yes	ros2-ros-bt-py	Classic SMACH hierarchical state-machine API and ROS 1 legacy scripts	Python robotics task execution and behavior in ROS
+squarespace	Squarespace	yes	wordpress	Zero-maintenance all-in-one hosting, curated template polish and bundled Acuity scheduling	Portfolio/business websites, blogs, SEO and online store capabilities
+super-builder	Super Builder	no	-	Automatic live publishing from Notion workspaces with custom domains	
+thrive-architect	Thrive Architect	part	wordpress	Conversion landing-page templates, visual funnel widgets and split testing	WordPress CMS, Gutenberg block layouts and custom pages
+umso	Umso	yes	wordpress	Zero-ops hosting, built-in privacy analytics and startup section blocks	Startup landing pages, pricing sections, blog and forms
+unbounce	Unbounce	part	webstudio	Smart Traffic AI routing, A/B testing, dynamic text and cloud hosting	Drag-and-drop marketing landing pages with clean CSS
+unicorn-platform	Unicorn Platform	yes	wordpress	Instant managed hosting, AI page generation and startup template presets	Landing pages, pricing tables, blog and contact forms
+voog	Voog	yes	wordpress	Managed hosting and turnkey built-in multi-language inline editing	Multilingual business website, blog and customizable templates
+webflow	Webflow	part	webstudio	Built-in Webflow CMS, visual interaction timelines, client billing and managed CDN	Visual CSS layout, responsive design and clean HTML
+webnode	Webnode	yes	wordpress	Zero-ops bundled hosting and simplified one-screen drag-and-drop editor	Multi-page website, blog, forms and multilingual pages
+weebly	Weebly	part	webstudio	Turnkey hosting, Square POS ecommerce integration and beginner drag-and-drop simplicity	Visual responsive website creation and custom domain publishing
+wegic	Wegic	part	wordpress	Conversational AI website generation, automatic design edits and turnkey hosting	Custom responsive websites, pages and content publishing
+wix	Wix	yes	wordpress	Zero-ops hosting, freeform drag-and-drop editor and native Wix Bookings/Events apps	Business websites, blogs, online stores and plugin ecosystem
+xcloud	xCloud	no	-	Managed cloud server provisioning, backups and WordPress hosting panel	
+yola	Yola	yes	wordpress	Bundled hosting, domain setup and simplified visual block editor	Small business website, pages, blog and contact forms
+zipify-pages	Zipify Pages	no	-	Native Shopify product/funnel page editor, split tests and cart sync	
+zoho-cliq	Zoho Cliq	yes	mattermost	Native Zoho CRM-Desk-Mail sidebar integrations and zero-ops managed SaaS hosting	Team chat channels, DMs, threads and calls

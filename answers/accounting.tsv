@@ -1,0 +1,30 @@
+id	product	answer	replacement	you lose	you keep
+bench	Bench	no	-	Dedicated human bookkeepers, automated bank reconciliation, and tax-ready prep	
+booke-ai	Booke AI	no	-	AI transaction categorization, receipt OCR and client-query portal for QBO/Xero	
+brightmanager-brightsg	BrightManager	no	-	UK AML compliance checks, Companies House deadline tracking and CPA practice billing	
+canopy-canopytax	Canopy	no	-	Automated IRS transcript pulls, CPA client portal and tax-practice workflows	
+cinesync	cineSync	no	-	Cinema box-office ticketing, reserved seat maps, showtimes and concession POS	
+datev	DATEV	no	-	GoBD certification, German Steuerberater network, ELSTER filings, and Lohn payroll	
+exact	Exact	part	erpnext	Direct Benelux VAT filing, automated Dutch bank feeds, and accountant portal	Double-entry accounting, invoicing, inventory, and ERP financial reports
+freeagent	FreeAgent	part	bigcapital	Direct HMRC MTD VAT, Self Assessment filing, UK payroll, bank feeds	Invoicing, expense logging, and double-entry financial statements
+freshbooks	FreshBooks	part	invoice-ninja	Automated bank feeds, double-entry tax accounting, and automatic mileage tracking	Client invoicing, time tracking, expenses, payment links
+gofileroom	GoFileRoom	no	-	CPA tax-workpaper DMS, UltraTax CS integration and client tax-filing workflows	
+ignition-ignitionapp	Ignition	no	-	Client engagement proposals, auto-billing ACH/card collection and Xero/QBO sync	
+kashoo	Kashoo	part	bigcapital	Automatic bank feed sync, mobile receipt OCR, and zero-setup hosting	Small-business double-entry bookkeeping, invoicing, and expense reports
+mercury	Mercury	no	-	Regulated FDIC-insured business bank accounts, corporate cards, ACH and wires	
+money-money-cz	Money	part	erpnext	Czech statutory VAT control reports, local payroll laws and Czech bank formats	Double-entry ledger, invoicing, inventory and financial statements
+myob	MYOB	part	bigcapital	ATO Single Touch Payroll, direct BAS lodgement, super clearing, and bank feeds	Double-entry ledger, invoicing, bills, and financial statements
+netsuite	NetSuite	part	erpnext	Multi-subsidiary tax compliance, ASC 606 revenue recognition, SOX controls and SuiteApps	Core ERP accounting, inventory, purchasing, manufacturing and CRM
+pilot	Pilot	no	-	Dedicated human bookkeepers, accrual cleanup, tax filings, and CFO advisory	
+puzzle	Puzzle	part	bigcapital	Live Stripe, Mercury, and Gusto feeds plus automated accrual and runway metrics	Double-entry general ledger, invoicing, and financial statements
+quickbooks	QuickBooks	part	bigcapital	Automatic bank feeds, built-in US payroll, tax filing, and CPA access	Double-entry ledger, invoicing, expense tracking, and financial reports
+sage	Sage	part	erpnext	Automated bank feeds, regulated local payroll, and statutory tax e-filing	Multi-entity double-entry accounting, AR/AP, inventory, reports
+sage-accounting	Sage Accounting	part	akaunting	Automated live bank feeds, HMRC MTD/VAT e-filing and bundled payroll	Double-entry bookkeeping, invoicing, expense tracking and reports
+sage-intacct-sage	Sage Intacct	part	erpnext	Automated bank feeds, turnkey ASC 606 revenue recognition and managed CPA compliance	Multi-entity general ledger, AP/AR, budgeting and financial statements
+socket-usesocket	Socket	no	-	Accounting fee calculators, Letters of Engagement, AML checks and Xero/QuickBooks sync	
+synder	Synder	no	-	Automated Stripe/Shopify/Amazon payout reconciliation synced into QuickBooks and Xero	
+tally-prime	Tally Prime	part	erpnext	Keyboard-first offline desktop speed and universal Indian CA Tally compatibility	Double-entry accounting, inventory, invoicing, and Indian GST modules
+wave-waveapps	Wave	part	bigcapital	Built-in card and ACH payments, automatic bank feeds, and payroll	Free double-entry bookkeeping, invoices, bills, and P&L reports
+xero	Xero	part	bigcapital	Live bank reconciliation feeds, statutory MTD or BAS filing, and payroll	Double-entry bookkeeping, invoices, bills, and financial reports
+xero-xero5440-partnerlinks	Xero	part	bigcapital	Direct live bank feeds, one-click reconciliation, tax e-filing and CPA app ecosystem	Double-entry general ledger, invoicing, bills and financial statements
+zoho-books	Zoho Books	part	bigcapital	Live bank feeds, automated regional GST or VAT filing, and Zoho sync	Double-entry accounting, customer invoicing, bills, and financial reports

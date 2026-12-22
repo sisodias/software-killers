@@ -1,0 +1,19 @@
+id	product	answer	replacement	you lose	you keep
+almanac	Almanac	part	affine	Git-style doc branching, formal review approvals, and managed hosting	Collaborative team handbooks, nested docs, and inline comments
+coda	Coda	part	appflowy	Coda Packs integrations, programmable formula actions, buttons, and doc automations	Collaborative documents, structured tables, and team workspace pages
+confluence	Confluence	part	docmost	Deep native Jira sync, Atlassian Marketplace macros, and enterprise hosting	Team wiki spaces, collaborative docs, permissions, diagrams
+craft	Craft	part	appflowy	Native Swift Apple polish, visual card layouts, and styled share pages	Local-first documents, structured blocks, and cross-device notes
+dropbox-paper	Dropbox Paper	part	hedgedoc	WYSIWYG block editing, inline comment threads, and Dropbox file sync	Real-time collaborative markdown docs and quick link sharing
+google-docs	Google Docs	yes	onlyoffice	Google Drive ecosystem sharing, zero-setup hosting, and Workspace integration	Real-time collaborative word processing, comments, and DOCX editing
+libreoffice-online	libreoffice online	yes	collabora-online	Direct upstream packaging without Collabora branding or enterprise builds	Browser-based LibreOffice Writer, Calc, Impress, and ODF compatibility
+microsoft-loop	Microsoft Loop	part	affine	Live synced blocks embedded inside Microsoft Teams, Outlook, and M365	Collaborative team workspaces, modular pages, and real-time editing
+microsoft-sharepoint	Microsoft SharePoint	part	nextcloud	Native Microsoft Teams integration, SharePoint Lists, Power Automate and Purview compliance	Self-hosted team document libraries, permissions and intranet workspaces
+moinmoin	MoinMoin	no	-	Low-latency live voice chat and real-time screen sharing	
+notion	Notion	part	affine	Complex relational formulas, third-party API integrations, Notion AI, and mobile polish	Block-based docs, basic databases, kanban views, and whiteboards
+nuclino	Nuclino	yes	docmost	Interactive node graph view and zero-setup managed SaaS hosting	Fast team wiki, live editing, diagrams, search
+quip	Quip	part	affine	Live Salesforce CRM record sync, embedded spreadsheets, and chat threads	Collaborative team documents, checklists, and shared workspaces
+securedocs	SecureDocs	part	papermark	Virtual data room watermarking, NDA gating, and M&A audit logs	Shared data rooms with page by page viewing figures
+slab	Slab	yes	outline	Unified external search across Jira and Drive plus managed hosting	Company wiki, nested topics, live editing, Slack
+slite	Slite	yes	docmost	Automated doc verification reminders, hosted Ask AI, and managed SaaS	Team knowledge base, live wiki, nested spaces
+superhuman-docs	Superhuman Docs	part	affine	Managed team cloud sync and Superhuman-specific email integrations	Desktop and web collaborative team documents
+tettra	Tettra	part	outline	Slack Q&A ticket routing, expert verification reminders, and hosted AI answers	Internal company wiki, collections, and Slack search integration

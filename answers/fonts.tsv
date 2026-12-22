@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+adobe-capture	Adobe Capture	no	-	Camera-based font identification, 3D PBR material capture, vectorizing and Creative Cloud sync	
+adobe-fonts	Adobe Fonts	part	google-fonts	Commercial foundry catalog and automatic font activation inside Adobe Creative Cloud	Open-source web/desktop typefaces for free commercial use
+capcut-apps-apple	CapCut	no	-	Full mobile/desktop video editor, viral templates, auto-captions, keyframes and visual effects	
+custom-fonts	Custom Fonts°	no	-	iOS custom keyboard with Unicode font styles, kaomojis and paste keys	
+font-awesome	Font Awesome	part	lucide	Drop-in fa-* class compatibility, duotone or sharp styles, and Pro icons	Free open-source UI icons, webfont/SVG delivery
+fontbase	FontBase	no	-	Desktop font library organizer, live previews, and automatic app font activation	
+fontcreator	FontCreator	yes	fontforge	Polished Windows/Mac GUI, visual OpenType hinting wizard and commercial font support	TrueType/OpenType glyph drawing, kerning and font export
+fontlab	FontLab	part	fontforge	Modern variable-font interpolation UX, Power Brush tools, and polished macOS UI	Glyph outline editing, kerning, OpenType, OTF/TTF export
+glyphs	Glyphs	part	fontforge	Native macOS design polish, variable-font masters workflow, and Glyphs plugins	Glyph vector editing, kerning tables, Python scripting
+myfonts	MyFonts	part	google-fonts	Proprietary retail foundry typefaces like Helvetica, Avenir, and client-mandated brand fonts	Free open-source web/desktop typefaces, commercial usage rights
+rightfont	RightFont	no	-	Native macOS font manager, team cloud font sync, and Adobe auto-activation	
+typekit	Typekit	part	google-fonts	Licensed commercial webfont families and Adobe Creative Cloud kit sync	Fast hosted open-source web fonts, unlimited pageviews
+uialertcontroller	UIAlertController	part	dyalertcontroller	First-party Apple iOS styling updates, SwiftUI support, and modern UIKit maintenance	Customizable iOS alert dialogs with icons, controls

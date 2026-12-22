@@ -1,0 +1,41 @@
+name: Fix an answer
+description: Tell us what really replaces a paid product, and what you lose.
+title: "Fix: "
+labels: [fix]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Paid product
+      description: The last part of its address on software.sisolabs.space, like "slack".
+    validations: { required: true }
+  - type: dropdown
+    id: answer
+    attributes:
+      label: Can people leave it for something open?
+      options:
+        - Yes, a typical customer could move
+        - Partly, it covers a real piece of the work
+        - No, nothing open does this
+    validations: { required: true }
+  - type: input
+    id: best
+    attributes:
+      label: What replaces it
+      description: The id of the open project, like "mattermost". Leave it empty if the answer is no.
+  - type: input
+    id: lose
+    attributes:
+      label: What would they lose?
+      placeholder: Shared channels with other companies, huddles
+  - type: input
+    id: keep
+    attributes:
+      label: What carries over?
+      placeholder: Channels, threads and search
+  - type: textarea
+    id: why
+    attributes:
+      label: How do you know?
+      description: You moved, you use both, or a link that shows it.
+    validations: { required: true }

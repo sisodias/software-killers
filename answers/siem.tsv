@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+arctic-wolf	Arctic Wolf	no	-	24/7 human Concierge SOC analysts, managed incident response and turnkey security operations	
+blumira	Blumira	part	wazuh	Zero-ops cloud hosting, pre-tuned SMB alert rules and guided incident response support	Centralized security log collection, threat alerts and compliance
+exabeam	Exabeam	part	wazuh	Automated behavioral Smart Timelines, ML entity risk scoring and turnkey enterprise connectors	Self-hosted SIEM monitoring, correlation rules and security alerts
+huntress	Huntress	no	-	24/7 human SOC threat hunters, hands-on malware remediation and MSP multi-tenant MDR	
+ibm-qradar	IBM QRadar	part	wazuh	Deep QFlow network analytics, hundreds of enterprise DSM parsers and Offense chaining	SIEM log ingestion, threat correlation, vulnerabilities and compliance
+logrhythm	LogRhythm	part	wazuh	Turnkey UEBA analytics, NetMon packet inspection, enterprise SOAR and vendor support	Centralized SIEM log collection, alerts, FIM and compliance
+microsoft-sentinel	Microsoft Sentinel	part	wazuh	Serverless Azure KQL analytics, native M365/Defender connectors and Logic Apps SOAR playbooks	Self-hosted SIEM alerting, log correlation, FIM and compliance
+panther	Panther	part	wazuh	Serverless Snowflake/S3 security data lake, Python detections-as-code and massive cloud log ingestion	Security log aggregation, custom alert rules and monitoring
+securonix	Securonix	part	wazuh	Machine-learning UEBA insider-threat scoring, cloud-scale data lake and enterprise SOAR	SIEM log correlation, endpoint XDR telemetry and compliance

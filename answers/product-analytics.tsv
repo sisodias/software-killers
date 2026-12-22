@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+amplitude	Amplitude	yes	posthog	Zero-ops petabyte cloud scale, predictive enterprise cohorts and free governance RBAC	Behavioral analytics, funnels, cohorts, replays and A/B tests
+contentsquare	Contentsquare	part	openreplay	Revenue-attributed zone heatmaps, ecommerce merchandising impact, AI insights and zero-ops scale	Self-hosted session replays, click heatmaps and UX funnels
+crazy-egg	Crazy Egg	part	posthog	Zero-ops one-snippet setup, confetti/overlay heatmap visuals and non-technical marketer simplicity	Self-hosted click/scroll heatmaps, session recordings and A/B experimentation
+fullstory	FullStory	part	posthog	Zero-ops enterprise scale, native mobile replay polish and managed warehouse pipelines	Autocaptured analytics, retroactive funnels, heatmaps and session replay
+heap	Heap	yes	posthog	Managed enterprise cloud scaling, Heap Illuminate AI insights and turnkey data governance	Codeless event autocapture, funnels, cohorts and session replays
+hotjar	Hotjar	part	posthog	Hotjar Engage user-interview panel recruiting, feedback widgets and zero-ops marketer setup	Self-hosted click/scroll heatmaps, session recordings and surveys
+june	June	yes	posthog	Zero-config prebuilt B2B SaaS metric templates and lightweight Slack milestone digests	Company-level B2B analytics, activation funnels and retention cohorts
+logrocket	LogRocket	yes	openreplay	Zero-ops cloud hosting, Galileo AI issue triage and native mobile SDK polish	Session replay with console, network and Redux devtools
+logsnag	LogSnag	yes	operational	Zero-ops managed SaaS hosting and polished native iOS push notification app	Real-time product event timeline, channels and alert feeds
+loops-getloops-ai	Loops	part	posthog	Automated causal-inference KPI driver detection directly over existing cloud data warehouses	Self-hosted product analytics, funnels, retention and A/B tests
+microsoft-clarity	Microsoft Clarity	yes	openreplay	Free zero-ops Microsoft hosting, Copilot AI session summaries and one-click GA4 sync	Unlimited self-hosted session recordings, heatmaps and rage-click diagnostics
+mixpanel	Mixpanel	yes	posthog	Managed zero-ops scaling, Warehouse Connectors polish and fast queries without ClickHouse tuning	Self-serve event analytics, funnels, retention and user profiles
+mouseflow	Mouseflow	part	openreplay	Field-level form drop-off analytics, friction scoring, six heatmap views and managed hosting	Self-hosted web session replays, heatmaps and conversion funnels
+pendo	Pendo	part	posthog	Visual no-code in-app onboarding walkthrough guides, tooltips and product roadmap portal	Product analytics, session replays, funnels and user surveys
+seline	Seline	yes	posthog	Zero-ops managed hosting, ultra-lightweight single script and minimal cookieless simplicity	Website and product event analytics, funnels and journeys
+smartlook	Smartlook	part	openreplay	Zero-ops cloud hosting, turnkey Flutter/Unity SDK polish and automated mobile anomaly alerts	Self-hosted web/mobile session replays, heatmaps and funnels

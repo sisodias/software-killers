@@ -1,0 +1,28 @@
+id	product	answer	replacement	you lose	you keep
+activeloop-activeloop-ai	Activeloop	yes	activeloopai-deeplake	Managed cloud hosting, visual dataset explorer UI and enterprise team controls	Multimodal tensor and vector storage for AI
+addsearch	Addsearch	part	meilisearch	Managed web crawler, drop-in search widgets, PDF indexing and search analytics	Fast full-text website search, synonyms and typo handling
+algolia	Algolia	yes	meilisearch	Global multi-region CDN replicas, visual ecommerce merchandising rules and zero-ops SLA	Instant typo-tolerant faceted search API and hybrid ranking
+amazon-kendra	Amazon Kendra	part	onyx	Serverless AWS IAM integration and bundled managed LLM and embedding hosting	Enterprise search across Confluence, Slack, SharePoint and S3
+aws-kendra	AWS Kendra	part	onyx	Zero-ops AWS managed scaling, native IAM security and bundled inference	Unified workplace RAG search across company document sources
+aws-sagemaker	AWS SageMaker	no	-	Rented AWS GPU training clusters, Studio notebooks, data labeling and serverless endpoints	
+azure-ai-search	Azure AI Search	part	opensearch	Serverless Azure scaling, built-in OCR skillsets and native Entra ID trimming	Hybrid full-text and vector similarity document search
+bloomreach-discovery	Bloomreach Discovery	no	-	AI revenue-optimized ranking, enterprise merchandising studio, product recommendations and SEO tools	
+boost-commerce	Boost Commerce	part	meilisearch	Native Shopify collection filter widgets, AI recommendations and visual merchandising UI	Fast typo-tolerant product search and attribute filtering
+constructor	Constructor	part	meilisearch	Clickstream-trained revenue-optimizing ranking AI, visual merchandising and automated A/B tests	Fast typo-tolerant ecommerce catalog search and faceted filtering
+coveo	Coveo	part	opensearch	Turnkey Salesforce and ServiceNow connectors, automated ML ranking and merchandising UI	Scalable self-hosted enterprise search indexing and hybrid relevance
+doofinder	Doofinder	part	meilisearch	Turnkey Shopify/Magento plugins, visual search, merchandising banners and search analytics	Fast typo-tolerant product search and faceted filtering
+elastic-cloud	Elastic Cloud	yes	opensearch	Managed cloud upgrades, Elastic proprietary SIEM detections and official Elastic support	Distributed full-text search, log analytics and visualization dashboards
+expertrec	ExpertRec	part	meilisearch	Automated site crawling, zero-code embeddable search UI and hosted indexing	Fast typo-tolerant website search and custom ranking
+findify	Findify	part	meilisearch	AI-personalized ranking, smart collection merchandising, recommendations and Shopify widgets	Fast catalog search and multi-attribute product filters
+kapa-ai	kapa.ai	part	maxkb	Automatic GitHub-Discord-Zendesk doc connectors, bundled LLM credits and developer-docs analytics	Self-hosted AI docs Q&A chatbot widget
+klevu	Klevu	part	meilisearch	Self-learning AI ranking, smart category merchandising, recommendations and store connectors	Fast typo-tolerant catalog search and faceted filters
+loop54	Loop54	part	meilisearch	Behavioral AI auto-ranking, automated related-product navigation and managed e-commerce onboarding	Typo-tolerant product search and faceted catalog filtering
+lucidworks	Lucidworks	part	opensearch	Prebuilt enterprise connectors, click-signal relevance tuning and commerce merchandising studio	Distributed high-scale search indexing and custom query pipelines
+pinecone	Pinecone	yes	qdrant	Serverless pay-per-query auto-scaling and zero-ops managed cloud hosting	High-speed filtered vector similarity search for AI applications
+searchanise	Searchanise	part	meilisearch	Zero-code Shopify/BigCommerce sync, storefront widgets and visual merchandising rules	Instant typo-tolerant catalog search and product filtering
+searchspring	Searchspring	part	meilisearch	Visual drag-and-drop merchandising, product badges, recommendations and e-commerce connectors	Typo-tolerant product search and custom faceted filtering
+site-search-360	Site Search 360	part	meilisearch	Automated website crawling, no-code search widgets and hosted indexing	Fast full-text site search, typo tolerance and synonyms
+swiftype	Swiftype	part	meilisearch	Zero-code hosted web crawler, drop-in widget and visual result-pinning UI	Fast typo-tolerant site search API after indexing
+syte	Syte	no	-	Camera/photo visual similarity search, automated fashion tagging and shop-the-look AI	
+unbxd	Unbxd	part	meilisearch	AI behavioral ranking, visual merchandising console, product recommendations and store plugins	Fast catalog search, typo tolerance and faceted filters
+yext	Yext	no	-	Multi-directory listing sync (Google/Apple Maps, Yelp), review management and Knowledge Graph	

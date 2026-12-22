@@ -1,0 +1,67 @@
+id	product	answer	replacement	you lose	you keep
+agentforce	Agentforce	no	-	Native Salesforce CRM data, Flow triggers and permission model	
+agentik	Agentik	no	-	Managed agent platform and built-in integrations	
+ai-agents	AI Agents	no	-	Turnkey recruiting workflows, ATS integrations, hosted AI models and non-technical UI	
+alice	Alice	no	-	3D educational block programming environment and curricula	
+amazon-bedrock-agentcore	Amazon Bedrock AgentCore	no	-	Managed AWS microVM sandboxes, IAM, observability and Bedrock models	
+antigravity	Antigravity	no	-	Hosted Gemini models, integrated IDE and browser control	
+bee-apps-apple	Bee	no	-	Always-on wearable hardware, ambient listening and iOS memory app	
+blaxel	Blaxel	no	-	Managed global microVM sandboxes and serverless agent hosting	
+claude-duet	Claude Duet	no	-	Hosted Claude models and Anthropic desktop app integration	
+claude-managed-agents	Claude Managed Agents	no	-	Hosted Claude models, managed sandboxes and Anthropic runtime	
+claude-tag	Claude Tag	no	-	Hosted Claude models and managed Anthropic features	
+clearbit	Clearbit	no	-	Proprietary B2B company and contact enrichment dataset	
+copilot-studio	Copilot Studio	no	-	Teams publishing, SharePoint permissions, Entra SSO and Power Platform connectors	
+crewai-enterprise	CrewAI Enterprise	part	crewai	Managed cloud hosting, visual builder, tracing and team RBAC	Multi-agent Python orchestration and crew workflows
+customgpt-ai	CustomGPT.ai	part	dify	Bundled hosted LLM tokens, managed cloud hosting and turnkey citation guardrails	Visual RAG ingestion, custom chatbots and web widget
+decodo	Decodo	no	-	Global residential/mobile proxy IP pool and managed anti-bot web scraping API	
+diligent-godiligent-ai	Diligent	no	-	Pre-built fintech KYB/AML compliance workflows, regulatory data feeds and audit logs	
+explee	Explee	no	-	B2B buyer database, outreach sequencing and reply tracking	
+fulcrum-fulcrumresearch-ai	Fulcrum	no	-	Automated failure-mode debugging, trace root-cause analysis and evaluation for AI systems	
+gemini-spark	Gemini Spark	no	-	Hosted Gemini models and Google platform integration	
+google-cloud-agent-runtime	Google Cloud Agent Runtime	no	-	Managed GCP scaling, IAM security, VPC isolation and Vertex models	
+google-play	Google Play	no	-	Android app marketplace, global audience and billing rails	
+grok-bot	Grok Bot	no	-	Hosted AI models and turnkey third-party app connectors	
+higgsfield	Higgsfield	no	-	Hosted GPU video models and large-scale model training	
+hyperbrowser	Hyperbrowser	no	-	Scalable managed headless browser fleet, stealth proxies and cloud CAPTCHA infrastructure	
+instinct	Instinct	no	-	Brokerage execution, live market feeds and trading signals	
+langgraph-platform	LangGraph Platform	part	langgraph	Managed deployment, hosted API server, queues and Studio UI	Stateful agent graphs, checkpoints and tool flows
+langsmith-agent-server	LangSmith Agent Server	part	langgraph	Turnkey agent API server, background job queue and Studio	Core agent graph runtime and state logic
+langsmith-managed-agents	LangSmith Managed Agents	part	langgraph	Managed cloud runtime, tracing UI and automated evaluations	Stateful agent graphs and tool orchestration
+locus-pro	Locus Pro	no	-	Hosted agent environment and built-in tool integrations	
+lyzr	Lyzr	part	langflow	Prebuilt enterprise agents, compliance guardrails and managed hosting	Visual RAG pipelines and custom agent flows
+make-integromat	Make (Integromat)	part	activepieces	1000+ managed SaaS OAuth connectors, triggers and data routers	Visual automations between your apps, run on your own server
+manus	Manus	part	openmanus	Managed cloud browser sandboxes, hosted frontier LLM billing, and turnkey web UI	Multi-step tool-calling agent loop and browser automation workflows
+manus-cue	Manus Cue	no	-	Hosted cloud sandbox, bundled models and turnkey execution	
+mcp-ads	MCP Ads	no	-	Hosted advertising network and monetization infrastructure for AI agents	
+meta-muse	Meta Muse	no	-	Hosted creative models and marketing strategy templates	
+microsoft-foundry-agent-service	Microsoft Foundry Agent Service	no	-	Managed Azure hosting, Azure OpenAI models and Entra governance	
+monid	Monid	no	-	Hosted service and product-specific agent workflows	
+morelogin	MoreLogin	no	-	Cloud Android phones, browser fingerprint isolation and proxy profiles	
+msty-claw	Msty Claw	part	openclaw	Msty desktop UI integration and local model manager	Self-hosted autonomous assistant and tool execution
+openai-agent-builder	OpenAI Agent Builder	part	langflow	OpenAI hosted execution, native models and built-in evals	Visual agent flow design and tool chaining
+openai-agents-api	OpenAI Agents API	no	-	OpenAI hosted models and managed tool execution sandboxes	
+openai-agents-sdk	OpenAI Agents SDK	yes	langgraph	Built-in OpenAI tracing dashboard and first-party defaults	Multi-agent handoffs, tool calling and guardrails
+openai-dots	OpenAI Dots	no	-	OpenAI hosted models and managed service	
+openai-skydive	OpenAI Skydive	part	freefall	OpenAI hosted voice and screen models with zero-config setup	Voice-driven desktop clicking and screen control
+personal-computer	Personal Computer	no	-	Hosted personal agent desktop and bundled AI runtime	
+pocus	Pocus	no	-	Product-usage scoring, CRM account workspace and sales playbooks	
+polygraph	Polygraph	no	-	Hosted platform and product-specific agent features	
+porter-portermetrics	Porter	no	-	Managed Meta/Google/TikTok ad connectors synced live into Looker Studio and Sheets	
+relevance-ai	Relevance AI	part	dify	Managed hosting, one-click CRM integrations and workforce templates	Visual AI agent flows and custom tools
+rube	Rube	part	executor	Composio's 600+ pre-approved managed OAuth SaaS connectors and zero-config hosted MCP	Self-hosted MCP server wiring agents into external accounts
+sauna	Sauna	no	-	Hosted agent platform and managed reliability controls	
+serper	Serper	part	searxng	Managed Google SERP data feed and anti-block scraping	Search results from many engines as data
+squad	Squad	no	-	Consumer community video rooms and shared live sessions	
+stackai	StackAI	part	dify	Managed SOC2/HIPAA hosting, enterprise SaaS connectors and SSO	Visual AI workflows, RAG and deployable chat apps
+tasklet	Tasklet	part	langflow	Managed agent hosting, OAuth connectors and turnkey scheduling	Custom multi-step agent workflows
+test-driver	Test driver	no	-	Autonomous vision-based E2E UI test runner executing natural-language QA in CI	
+toolrouter	ToolRouter	no	-	Hosted tool routing gateway and managed connectors	
+turnstone	Turnstone	part	zeroclaw	Managed hosting and zero-setup team workspace	Model-agnostic agents across messaging channels
+typesafe-jev	TypeSafe Jev	no	-	Calibrated text-classification models and hosted scoring API	
+vellum	Vellum	part	book-formatter	Visual Mac GUI, live e-reader previews, ornamental chapter styles and docx import	Command-line EPUB and print PDF book formatting
+viktor	Viktor	no	-	Managed platform and domain-specific workflow hosting	
+voiceflow	Voiceflow	part	rasa	Visual collaborative canvas, hosted telephony and non-technical editing	Conversational flows and custom chat or voice bots
+watermelon	Watermelon	no	-	WhatsApp and social inbox, human handoff and turnkey setup	
+zapier-ai	Zapier AI	part	sim	6,000+ maintained zero-setup SaaS OAuth connectors, managed cloud triggers and hosted LLMs	Visual AI workflow canvas, webhooks and agent orchestration
+zo-computer	Zo Computer	no	-	Managed cloud computer and preconfigured AI workspace	

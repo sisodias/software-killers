@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+bluestone-pim	Bluestone PIM	part	pimcore	Managed MACH cloud hosting, turnkey marketplace syndication and AI enrichment	Product catalog modeling, digital assets and API distribution
+contentserv	Contentserv	part	pimcore	Managed enterprise cloud, turnkey retailer syndication, and out-of-box InDesign print links	Unified PIM/DAM/MDM data modeling, workflows, multi-channel APIs
+inriver	inriver	part	pimcore	Digital-shelf retail analytics, managed SaaS cloud, and pre-built SAP or Dynamics connectors	Structured B2B product models, localization, DAM assets
+overledger	Overledger	no	-	Interoperable multi-chain blockchain APIs and enterprise DLT gateway	
+parttrap-one	Parttrap ONE	part	pimcore	Pre-built Epicor/ERP connectors and turnkey hosted B2B storefront	Product catalog management, CMS pages and digital assets
+pimberly	Pimberly	part	pimcore	Managed cloud scaling, turnkey supplier portals, and pre-built marketplace feed connectors	Product information database, DAM, enrichment rules, APIs
+plytix	Plytix	part	pimcore	Non-technical SaaS simplicity, one-click Brand Portals, and turnkey Shopify feed sync	Centralized SKU attributes, media assets, translations, exports
+sales-layer	Sales Layer	part	pimcore	Zero-code SaaS setup, turnkey Amazon or Shopify connectors, and managed hosting	Centralized product catalog, attributes, multi-language data, DAM
+salsify	Salsify	part	pimcore	Certified GDSN data pool and turnkey Walmart, Target, or Amazon syndication feeds	Product catalog modeling, DAM, workflows, custom exports
+syndigo	Syndigo	part	pimcore	Certified GS1 GDSN retail data pool, nutrition verification, and grocery chain feeds	Internal product catalog, attribute schemas, assets, exports

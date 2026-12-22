@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+accuweather	AccuWeather	part	breezy-weather	iOS app, proprietary MinuteCast precipitation timing and RealFeel index	Ad-free Android weather forecasts from 50+ sources
+carrot-weather	CARROT Weather	no	-	iOS, macOS and Watch apps, snarky weather personality and customizable Apple widgets	
+carrot-weather-apps-apple	CARROT Weather	part	oss-weather	Snarky AI personality, Apple Watch/CarPlay widgets, live radar and commercial weather feeds	Privacy-focused iOS/Android weather forecasts, charts and alerts
+dynamic-island	Dynamic Island	no	-	Native iOS Dynamic Island hardware integration and iPhone widget personalization	
+myradar	MyRadar	part	breezy-weather	Fast animated HD radar maps, aviation METAR charts and iOS mobile app	Android daily forecasts, alerts and basic precipitation radar
+radarscope	RadarScope	no	-	NEXRAD Level 2 super-resolution Doppler radar, velocity, debris balls and lightning	
+skai	SKAI	no	-	Personalized daily planning and mobile productivity features	
+stardock-fences	Stardock Fences	yes	pecofence	Multi-page desktop roll-ups, folder portals and mature Stardock commercial polish	Translucent grouped desktop icon fences on Windows
+the-weather-channel	The Weather Channel	part	breezy-weather	iOS app, live Weather Channel video coverage and proprietary IBM radar layers	Android forecasts, precipitation graphs and severe weather warnings
+tide-tide-co	Tide	no	-	Regulated UK business bank accounts, debit cards, Faster Payments and FSCS protection	
+tomorrow-io	Tomorrow.io	part	open-meteo	Proprietary satellite radar sounders, hyper-local nowcasting and enterprise risk alerting dashboards	Open-data global weather forecast and historical APIs
+weather-apps-apple	Weather	part	oss-weather	Native iOS lock-screen/Watch integration, Apple WeatherKit hyperlocal radar and OS bundling	Ad-free iOS/Android forecasts, air quality and open data
+weather-underground	Weather Underground	part	breezy-weather	250,000+ hyper-local personal weather station network and iOS mobile app	Android multi-provider weather forecasts, charts and air quality
+weatherbug	WeatherBug	part	breezy-weather	iOS app, Spark real-time lightning alerts and proprietary WeatherBug sensor network	Multi-source Android daily and hourly weather forecasts
+windy	Windy	part	earth	Mobile apps, multi-model ECMWF comparisons, surf forecasts, aviation planning and webcams	Interactive global animated wind and ocean weather maps

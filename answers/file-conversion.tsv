@@ -1,0 +1,18 @@
+id	product	answer	replacement	you lose	you keep
+any-video-converter	any video converter	yes	handbrake	Built-in web video downloader, clip merging, and DVD burning tools	GUI batch video transcoding, device presets, subtitle muxing
+avs-video-converter	AVS Video Converter	yes	handbrake	DVD menu authoring, visual overlay effects and AVS suite integration	GUI batch video format conversion, device presets, cropping and subtitles
+cloudconvert	CloudConvert	part	convertx	Serverless high-volume REST conversion API, webhooks, Zapier and direct S3 pipelines	Self-hosted file conversion across over 1,000 formats
+convertio	Convertio	yes	convertx	Zero-setup public website, built-in cloud OCR and Google Drive picker	Self-hosted browser conversion across 1,000+ file formats
+eac3to	Eac3to	yes	ffmpeg	Blu-ray seamless-branching audio gap fixes and legacy proprietary DTS decoder hooks	CLI multi-channel audio demuxing, downmixing and lossless/lossy format conversion
+formatfactory	FormatFactory	part	ffmpeg	Point-and-click Windows GUI, format presets, DVD ripping and document conversion	Fast local batch video, audio and image conversion
+freeconvert	FreeConvert	yes	convertx	Zero-host public website and one-click cloud drive file imports	Unlimited self-hosted video, image, audio and PDF conversion
+freemake-video-converter	Freemake Video Converter	yes	handbrake	DVD menu authoring, audio-only format output, and built-in clip joining	Visual video format conversion, batch queues, device presets
+mathpix	Mathpix	part	pix2text	Mathpix Snip desktop-mobile apps, chemistry SMILES OCR and frontier handwriting accuracy	Local PDF-image math OCR to LaTeX and Markdown
+mediahuman-audio-converter	MediaHuman Audio Converter	part	vert	Native desktop folder-structure batching, CUE-sheet splitting and automatic Apple Music import	Local drag-and-drop conversion between MP3, FLAC, WAV and AAC
+movavi-video-converter	Movavi Video Converter	part	handbrake	Audio and image format conversion, quick visual clip trimming and AI upscaling	Simple desktop GUI video conversion with device presets
+online-convert	Online-Convert	yes	convertx	Public zero-hosting web convenience without deploying your own server	Browser conversion across docs, images, ebooks and media
+permute	Permute	yes	vert	Native macOS menu-bar integration, Downie handoff and batch AppleScript actions	Local drag-and-drop video, audio, image and document conversion
+roxio-toast	Roxio Toast	no	-	Physical CD/DVD/Blu-ray disc burning, interactive DVD menu authoring and macOS disc copying	
+wondershare-uniconverter	Wondershare UniConverter	part	handbrake	Screen recorder, DVD burning, image-audio batch conversion and AI video tools	Cross-platform desktop GUI video transcoding and compression presets
+xmedia-recode	XMedia Recode	part	handbrake	Lossless stream-copy remuxing without re-encoding and audio-only format output	Desktop GUI batch video conversion, presets, chapters and subtitle burning
+zamzar	Zamzar	part	convertx	Managed high-volume conversion API, email conversion and rare legacy CAD formats	Self-hosted web conversion across hundreds of formats

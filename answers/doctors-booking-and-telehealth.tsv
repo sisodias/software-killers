@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+cliniko	Cliniko	part	openemr	Modern SaaS interface, Xero accounting sync, Australian Medicare billing and managed hosting	Clinic appointment scheduling, patient records and treatment charting
+doctolib	Doctolib	no	-	European patient booking marketplace driving new patients and integrated public health directories	
+doxy-me	Doxy.me	part	jitsi-meet	Signed HIPAA Business Associate Agreement, virtual waiting-room check-in queue and managed hosting	Encrypted browser-based patient video consultations without app downloads
+halodoc	Halodoc	no	-	On-demand Indonesian licensed doctor chat network, lab bookings and express pharmacy delivery	
+jane-app	Jane App	part	openemr	Polished online booking UX, allied-health body charts, insurer billing and zero-IT SaaS	EHR charting, patient records, clinical scheduling and billing
+practo	Practo	no	-	Indian patient doctor-discovery marketplace, clinic listings, online pharmacy and verified patient reviews	
+simplepractice	SimplePractice	part	openemr	Turnkey HIPAA telehealth, Wiley therapy planners, automated clearinghouse claims and simple UX	Self-hosted patient charts, clinical notes, scheduling and billing
+teladoc	Teladoc	no	-	Network of licensed doctors, therapists, medical diagnoses and pharmacy prescription fulfillment	
+zocdoc	Zocdoc	no	-	Consumer patient-doctor discovery marketplace, real-time insurance filtering and verified patient reviews	

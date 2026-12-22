@@ -1,0 +1,40 @@
+id	product	answer	replacement	you lose	you keep
+actblue	ActBlue	no	-	ActBlue Express one-click donor network, PAC conduit processing and FEC compliance	
+blackbaud-crm	Blackbaud CRM	no	-	Enterprise prospect wealth screening, fund accounting, direct-mail pipelines and vendor SLA	
+blackbaud-raiser-s-edge	Blackbaud Raiser's Edge	part	civicrm	Wealth-screening data appends, managed cloud SLA and Financial Edge accounting sync	Nonprofit donor records, pledges, events, memberships and mailings
+bloomerang	Bloomerang	part	civicrm	Zero-ops SaaS simplicity, automated NCOA address updates and donor retention scoring	Donor profiles, tax receipts, mailings and fundraising reports
+classy	Classy	part	givewp	Enterprise peer-to-peer microsites, native Salesforce NPSP sync and live event auctions	Branded WordPress donation forms and basic campaign pages
+click-and-pledge	Click & Pledge	no	-	Integrated nonprofit merchant processing, native Salesforce sync and physical card kiosks	
+donorbox	Donorbox	part	civicrm	Hosted embeddable checkout forms, text-to-give, Apple Pay and zero-ops setup	Online donations, recurring gifts, tax receipts and donor records
+donorperfect	DonorPerfect	part	civicrm	Managed cloud hosting, auction add-ons and turnkey payment gateway support	Nonprofit donor CRM, recurring gifts and fundraising analytics
+everyaction	EveryAction	part	civicrm	Legislative target lookup, voter-file syncing, advocacy petitions and managed SaaS	Donor CRM, contribution tracking, email blasts and event signups
+fundraise-up	Fundraise Up	no	-	AI dynamic ask optimization, high-conversion checkout overlay, DAF giving and Salesforce sync	
+funraise	Funraise	part	civicrm	Hosted fundraising site builder, peer-to-peer portals, Apple Pay and wealth insights	Donor CRM, recurring contributions, event signups and email updates
+givebutter	Givebutter	part	givewp	Silent auctions, text-to-give, Venmo checkout, free peer-to-peer and built-in CRM	Customizable online donation forms on your WordPress site
+givecampus	GiveCampus	no	-	Alumni giving-day leaderboards, peer-to-peer challenges, school SIS sync and Venmo checkout	
+givesmart	GiveSmart	no	-	Real-time mobile silent auction bidding, outbid SMS alerts and gala paddle raises	
+givingfuel	GivingFuel	part	givewp	Hosted drag-and-drop donation page builder, text-to-give and zero-server SaaS	Customizable donation forms, recurring giving and donor receipts
+gofundme	GoFundMe	no	-	Consumer brand trust, personal emergency payouts and viral donor discovery	
+handbid	Handbid	no	-	Native mobile auction bidding app, live outbid push alerts and gala checkout	
+harness-goharness	Harness	no	-	Card round-up micro-donations, automated recurring-donor SMS nudges and hosted checkout	
+harness-harnessgiving	Harness	no	-	Bank-card round-up spare-change donations, text-to-give and managed donor concierge	
+justgiving	JustGiving	no	-	Automatic UK Gift Aid tax claims, charity verification and JustGiving network	
+kickstarter	Kickstarter	no	-	Kickstarter's global backer audience, discovery traffic and all-or-nothing escrow	
+kindful	Kindful	part	civicrm	Turnkey QuickBooks/Mailchimp sync, modern cloud UI and zero-IT managed hosting	Donor database, gift history, recurring donations and tax receipts
+little-green-light	Little Green Light	part	civicrm	Easy non-technical SaaS onboarding and plug-and-play QuickBooks and payment sync	Donor tracking, pledges, mail merges and gift receipts
+neon-crm	Neon CRM	part	civicrm	Managed cloud hosting, turnkey peer-to-peer pages and built-in merchant onboarding	Constituent database, online donations, events and membership tracking
+network-for-good	Network for Good	part	civicrm	Built-in fundraising coaching, turnkey SaaS setup, peer-to-peer and DAF disbursement	Donor tracking, online donation pages, email campaigns and event lists
+onecause	OneCause	no	-	Charity gala mobile bidding, live auction scoreboards, event check-in and ticketing	
+overflow	Overflow	no	-	Interactive UI/UX user-flow diagrams synced with Figma and Sketch screens	
+phet-interactive-simulations	PhET Interactive Simulations	no	-	Interactive physics, chemistry, biology and math classroom HTML5 simulations	
+planning-center-planning-center	Planning Center	no	-	Worship service planning, kids check-in security kiosks, volunteer rosters and Church Center app	
+qgiv	Qgiv	part	civicrm	Mobile auction bidding, text-to-give keywords, peer-to-peer microsites and hosted forms	Donation pages, recurring gifts, event registrations and donor database
+raisedonors	RaiseDonors	part	givewp	Hosted donor self-service portal, A/B-tested giving pages and Salesforce/Virtuous sync	Online donation forms, recurring gifts and automated tax receipts
+raisely	Raisely	part	civicrm	No-code peer-to-peer fundraising sites, participant leaderboards and hosted campaign themes	Donation collection, recurring gifts and supporter contact records
+revv	Revv	no	-	Saved-card political donor network, FEC compliance rules and one-click upsell pages	
+sharethemeal	ShareTheMeal	no	-	Direct UN World Food Programme meal delivery and consumer charity app	
+vanco-payment-solutions	Vanco Payment Solutions	no	-	Regulated ACH/card merchant processing, church giving app and school cafeteria billing	
+virtuous	Virtuous	part	civicrm	Donor wealth/social signals, visual marketing automation workflows and managed cloud CRM	Donor records, pledge tracking, gift histories and constituent segmentation
+volunteerhub	VolunteerHub	part	civicrm	Dedicated shift check-in kiosks, automated background checks and corporate portals	Volunteer profiles, event shift signups and participation tracking
+wild-apricot	Wild Apricot	part	civicrm	Turnkey hosted website builder, mobile admin app and zero-IT maintenance	Membership tiers, dues renewals, directories and event signups
+yapla	Yapla	part	civicrm	Built-in nonprofit accounting, integrated card processing, website builder and SaaS hosting	Member directory, dues renewals, donations, events and email newsletters

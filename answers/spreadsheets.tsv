@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+coefficient	Coefficient	no	-	Scheduled live Salesforce, HubSpot, Snowflake and Stripe data sync inside Google Sheets	
+equals	Equals	no	-	Live Snowflake, Postgres and Stripe SQL connectors, multiplayer collaboration and scheduled dashboards	
+gmass	GMass	part	getmyemail	GMass inbox warmup, email list verification, A/B testing and Chrome toolbar polish	Sending personalized Gmail mail-merge campaigns from Google Sheets
+google-sheets	Google Sheets	part	onlyoffice	Instant Google account sharing, Apps Script automations, Forms sync and zero-ops cloud	Browser collaborative spreadsheets with formulas and pivot tables
+stackby	Stackby	part	teable	Prebuilt no-code API column connectors for marketing tools and managed SaaS	Collaborative spreadsheet-databases, Kanban and form views and formulas
+supercalc	SuperCalc	yes	libreoffice	Native support for legacy DOS SuperCalc binary .cal files	Desktop spreadsheets, formulas, tables, charts and printing
+tencent-docs	Tencent Docs	part	onlyoffice	Native WeChat, QQ and WeCom sharing plus zero-ops cloud hosting	Browser-based real-time collaborative docs, spreadsheets and presentations
+zapier-woocommerce-integration	Zapier-WooCommerce integration	part	woocommerce-to-google-sheets	No-code visual Zap builder connecting WooCommerce to thousands of other SaaS apps	Logging WooCommerce orders into Sheets via Apps Script
+zoho-sheet	Zoho Sheet	yes	onlyoffice	Zero-ops cloud SaaS hosting, Zoho CRM integrations and AI Zia data cleaning	Real-time browser spreadsheets with Excel formula compatibility

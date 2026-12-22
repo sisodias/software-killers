@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+axcrypt	AxCrypt	yes	cryptomator	Right-click single-file .axx encryption, key-sharing with contacts and password manager	Zero-knowledge AES-256 file and folder encryption across devices
+bestcrypt	BestCrypt	yes	veracrypt	Centralized enterprise key recovery, policy console and commercial vendor support	Encrypted virtual drives, full-disk encryption and hidden volumes
+bitlocker	BitLocker	part	veracrypt	Automatic TPM pre-boot unlock, Windows Hello and Intune/Active Directory key escrow	Full-disk AES-256 Windows encryption and pre-boot password protection
+boxcryptor	Boxcryptor	yes	cryptomator	Enterprise central team key management, AD/SSO policies and Whisply link sharing	Zero-knowledge virtual-drive encryption on Dropbox, Drive and OneDrive
+folder-lock	Folder Lock	yes	veracrypt	One-click Windows folder hiding, mobile photo vault app and digital wallet cards	AES-256 encrypted local file containers and hidden volumes
+ghostbin	ghostbin	yes	privatebin	The public site, so you need your own server	Encrypted pastes with syntax highlighting and an end date
+hastebin	hastebin	yes	privatebin	Instant raw text addresses, a public server to paste to	Encrypted pastes with syntax highlighting and an end date
+justpaste-it	justpaste.it	part	skysend	Rich-text article publishing, embedded image galleries, public hosting and view counts	Self-hosted shareable note and file links
+nordlocker	NordLocker	part	cryptomator	Bundled managed cloud storage space and browser-based vault access	Zero-knowledge client-side file encryption across desktop and mobile
+pretty-good-privacy	Pretty Good Privacy	no	-	OpenPGP email encryption, public-key signing and keyserver compatibility	
+rubberhose	Rubberhose	yes	veracrypt	Arbitrary multi-aspect deniable layers beyond a single hidden volume	Plausibly deniable encrypted volumes and strong disk encryption
+virtru	Virtru	no	-	Native Gmail/Outlook email encryption, post-send revocation, forwarding blocks and HIPAA/ITAR	

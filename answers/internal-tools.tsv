@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+adalo	Adalo	no	-	Modern consumer mobile components, cloud database, Stripe checkout and iOS publishing	
+airplane	Airplane	yes	windmill	Managed SaaS execution without self-hosting worker infrastructure	Code-first internal scripts, approvals, schedules and generated UIs
+appsheet	AppSheet	part	appsmith	Native offline mobile field apps, barcode capture and turnkey Google Sheets sync	Web forms and dashboards backed by Google Sheets
+bubble	Bubble	no	-	Public SaaS frontend builder, built-in database, SEO pages and plugin marketplace	
+fastgen-fastgen	Fastgen	part	windmill	Zero-code drag-and-drop API flow canvas and managed Postgres hosting	Self-hosted API endpoints, background jobs and backend workflows
+flutterflow	FlutterFlow	no	-	Visual drag-and-drop Flutter UI builder, no-code Firebase bindings and one-click store deploys	
+forest-admin	Forest Admin	part	appsmith	Instant auto-generated ORM admin panels, approval workflows and zero-UI scaffolding	Database CRUD admin screens, roles and custom actions
+interval	Interval	part	windmill	Inline backend code I/O prompts without defining separate UI layouts	Code-first internal scripts with auto-generated parameter forms
+mendix	Mendix	no	-	Native mobile apps, deep SAP and Siemens integrations and enterprise governance	
+outsystems	OutSystems	no	-	Native iOS and Android app compilation, enterprise lifecycle governance and scale	
+power-apps	Power Apps	part	appsmith	Native Dataverse, SharePoint, Teams embedding, offline mobile and M365 licensing	Internal business web apps over databases and APIs
+retool	Retool	yes	appsmith	Retool Mobile, Retool Workflows, managed cloud and free SAML SSO	Drag-and-drop internal dashboards, SQL queries and CRUD tools
+softr	Softr	part	appsmith	Turnkey external client-portal templates, native Airtable sync and Stripe paywalls	Web apps and forms over databases and APIs
+superblocks	Superblocks	part	appsmith	Built-in multi-step Python backend workflows and scheduled cron automation	Visual internal dashboards over SQL databases and APIs
+ui-bakery	UI Bakery	yes	appsmith	Managed SaaS hosting, AI app generator and turnkey enterprise SSO	Low-code internal tables, forms and SQL/API dashboards

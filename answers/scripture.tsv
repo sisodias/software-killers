@@ -1,0 +1,15 @@
+id	product	answer	replacement	you lose	you keep
+accordance	Accordance	part	andbible	macOS/Windows/iOS apps, academic Hebrew/Greek syntactic search and licensed scholarly modules	Offline Android Bible study, Strong's and Sword dictionaries
+bible	Bible	part	andbible	Copyrighted NIV/NLT translations, streaming audio Bibles, iOS app and social reading plans	Offline Bible reading, verse search, highlights, bookmarks and study notes
+blue-letter-bible	Blue Letter Bible	part	andbible	iOS and web apps, copyrighted modern translations and audio/video study sermons	Offline Android Bible reading, Strong's lexicons and commentaries
+hallow	Hallow	no	-	Guided Catholic audio prayers, narrated Rosary sessions, meditations and sleep stories	
+islam-360	Islam 360	part	quran-for-android	Searchable Hadith databases, Urdu/English tafsir search, Qibla/prayer tools and iOS app	Offline Quran reading, translations, bookmarks and audio recitations
+jw-library	JW Library	part	jwapi	Official iOS/Android/Windows apps, full JW media library and interactive study sync	Open-source access to JW Bible and publication content
+logos	Logos	part	andbible	Desktop Mac/Windows software, licensed scholarly commentaries, lexicons and Factbook search	Offline Android Bible study, Strong's and Sword modules
+muslim-pro	Muslim Pro	part	quran-for-android	iOS app, GPS Azan prayer-time alerts, Qibla compass and Hijri calendar	Ad-free offline Android Quran, translations and audio recitations
+olive-tree	Olive Tree	part	andbible	iOS/macOS/Windows apps, purchased NIV/ESV study Bibles and synced cloud library	Offline Android split-screen Bible, Strong's and free commentaries
+online-bible	Online Bible	part	andbible	Windows/macOS/iOS apps and commercially licensed Online Bible commentary/translation packs	Offline study Bibles, Strong's lexicons, commentaries and cross-references
+pray-com	Pray.com	no	-	Produced audio Bible stories, guided prayer podcasts, celebrity narrations and church giving	
+retro-engine	Retro Engine	no	-	2D Sonic-style platformer game engine, pixel-physics runtime and console publishing tools	
+salamweb	SalamWeb	no	-	Filtered Chromium web browser, halal content blocking, Qibla compass and prayer alerts	
+youversion	YouVersion	part	andbible	iOS app, licensed modern translations (NIV/NLT), audio Bibles and social reading plans	Offline Android Bible reading, bookmarks, notes, free translations

@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+3dprinteros	3DPrinterOS	part	octoprint	University multi-user print queues, student payment quotas, SSO and cloud fleet	Web-based single-printer control, webcam monitoring and G-code management
+astroprint	AstroPrint	yes	octoprint	Zero-config cloud remote access without VPN and built-in browser cloud slicing	Local Raspberry Pi printer control, webcams and plugins
+bambu-handy	Bambu Handy	no	-	iOS/Android remote control, MakerWorld one-tap printing and Bambu Cloud push alerts	
+materialise-magics	Materialise Magics	no	-	Industrial metal/SLS/SLA build prep, automated 3D nesting and CAD mesh repair	
+simplify3d	Simplify3D	yes	orcaslicer	Legacy Simplify3D .factory project files and familiar manual support UI	Advanced FDM slicing, tree supports, profiles and previews
+simplyprint	SimplyPrint	part	octoprint	Multi-printer farm queues, filament spool inventory, fleet analytics and cloud access	Per-printer remote control, webcams, temp graphs and plugins

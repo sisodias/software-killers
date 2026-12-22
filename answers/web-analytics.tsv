@@ -1,0 +1,21 @@
+id	product	answer	replacement	you lose	you keep
+adobe-analytics	Adobe Analytics	part	matomo	Analysis Workspace ad-hoc speed and Experience Cloud cross-channel personalization	Detailed web traffic, segmentation, funnels and marketing attribution
+adobe-dtm	Adobe DTM	part	matomo	Native Adobe Analytics, Target and Experience Cloud tag deployment ecosystem	Self-hosted tag management, rule triggers and script deployment
+chartbeat	Chartbeat	part	matomo	Live headline A/B testing, engaged-time editorial scores and newsroom TV displays	Real-time website visitor counts and article pageview tracking
+clicky	Clicky	yes	matomo	Free built-in heatmaps, uptime checks and zero-hosting script snippet	Real-time visitor activity logs, traffic sources and goals
+cloudflare-analytics	Cloudflare Analytics	part	matomo	Zero-JS edge CDN cache metrics, WAF threat charts and bot analytics	Website pageviews, referrers and visitor performance reporting
+commanders-act-tagcommander	Commanders Act TagCommander	part	matomo	Enterprise server-side tagging CDN, certified TCF 2.2 consent platform and CDP	Self-hosted client-side tag manager, triggers and web analytics
+datafast	DataFast	part	plausible	Out-of-the-box Stripe revenue-per-visitor attribution and customer journey timelines	Clean privacy-first traffic sources, referrers and conversion goals
+fathom	Fathom	yes	plausible	Managed EU-isolation hosting, zero server ops and instant uptime alerts	Simple cookieless single-page traffic, referrer and goal dashboard
+fathom-analytics	Fathom Analytics	yes	plausible	Managed global CDN collector, custom-domain proxy and zero maintenance	Privacy-friendly cookieless web analytics, goals and UTM tracking
+google-analytics	Google Analytics	part	matomo	Free managed scale, native Google Ads audiences, Firebase and BigQuery export	Website traffic, conversion funnels, campaigns and custom reports
+google-tag-manager	Google Tag Manager	part	matomo	Huge vendor tag gallery, server-side GTM containers, Consent Mode and Google CDN	Self-hosted tag containers, triggers, variables and preview debugging
+highseat	Highseat	part	matomo	Managed cloud analytics hosting and turnkey product integrations	Self-hosted website traffic, referrer and conversion tracking
+humblytics	Humblytics	yes	posthog	Zero-ops SaaS hosting and one-click Webflow-native visual split testing	No-code event autocapture, conversion funnels and A/B experiments
+matomo-analytics	Matomo Analytics	yes	matomo	Managed UK sovereign hosting, vendor SLA and paid Matomo premium plugins	Exact same Matomo analytics, Tag Manager and goals
+piwik-pro	Piwik PRO	part	matomo	Enterprise CDP, built-in GDPR consent manager and dedicated HIPAA cloud SLA	Privacy-focused web analytics, custom reports and Tag Manager
+simple-analytics	Simple Analytics	yes	plausible	Zero-ops managed SaaS hosting, tweet annotations and built-in AI query chat	Minimalist cookieless pageviews, referrers, UTM campaigns and events
+snoobi	Snoobi	part	matomo	Proprietary B2B company IP-to-organization identification database and sales lead alerts	Self-hosted GDPR web analytics, sources, goals and logs
+statcounter	Statcounter	yes	matomo	Paid-ad click-fraud alerts and zero-hosting paste-a-snippet simplicity	Live visitor logs, traffic sources and pageview statistics
+w3counter	W3Counter	yes	umami	Zero-ops hosted counter embed and bundled W3Counter cloud storage	Real-time traffic counts, referrers, locations and pageview charts
+woopra	Woopra	part	matomo	Real-time person-level SaaS triggers, turnkey Salesforce/Zendesk sync and customer-journey automation	Website visitor profiles, funnels, retention and event tracking

@@ -1,0 +1,6 @@
+id	product	answer	replacement	you lose	you keep
+dexcom-clarity	Dexcom Clarity	part	nightscout	Zero-setup Dexcom cloud sync and direct endocrinologist clinic portal sharing	CGM trend charts, time-in-range analytics, printable reports
+glooko	Glooko	no	-	Multi-patient clinic dashboards, 200+ meter uploaders, and hospital EHR integration	
+glucose-buddy	Glucose Buddy	part	nightscout	Built-in food nutrition database, meal coaching, and turnkey mobile logging	Blood glucose history, carb logs, insulin records
+libreview	LibreView	part	nightscout	Official Abbott clinic sharing, direct LibreLink sync, and zero-server setup	Web CGM graphs, time-in-range stats, shareable reports
+mysugr	mySugr	part	nightscout	Certified bolus calculator, Accu-Chek Bluetooth meter sync, and turnkey phone app	Glucose logs, insulin entries, carb tracking, trend reports

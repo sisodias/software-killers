@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+aspentech-infoplus-21	AspenTech InfoPlus.21	part	tdengine	Refinery Aspen APC process-control links, legacy DCS interfaces and commercial support	High-throughput plant time-series storage, compression and SQL analytics
+aveva-pi-system	AVEVA PI System	part	tdengine	PI Asset Framework, PI Vision dashboards, 450+ proprietary interfaces and SLA	High-frequency industrial sensor time-series ingestion and historical storage
+aveva-system-platform	AVEVA System Platform	part	fuxa	Multi-site redundant Galaxy architecture, object templates, MES modules and industrial certification	Browser-based plant visualization, alarms and PLC tag monitoring
+codesys	CODESYS	part	openplc	Certified real-time EtherCAT and PROFINET fieldbuses, SIL safety and 500+ OEM targets	IEC 61131-3 ladder and ST PLC logic
+ge-ifix	GE iFIX	part	fuxa	Hot-standby SCADA failover, FDA 21 CFR Part 11 e-signatures and GE support	Lightweight browser HMI visualization, alarms and sensor trending
+ge-proficy-historian	GE Proficy Historian	part	tdengine	GE iFIX collectors, Excel add-ins, FDA Part 11 compliance and SLA	High-speed industrial time-series data compression and historical queries
+ignition	Ignition	part	fuxa	Enterprise redundancy, Perspective mobile clients, alarm pipelines and commercial industrial support	Web SCADA and HMI dashboards over OPC-UA/Modbus
+osisoft-pi	OSIsoft PI	part	apache-iotdb	Asset Framework hierarchy, PI DataLink Excel add-in and certified OT collectors	Edge-to-cloud industrial time-series storage and high-compression queries
+rockwell-factorytalk	Rockwell FactoryTalk	part	fuxa	Native Allen-Bradley Studio 5000 tag browsing, PanelView hardware and Rockwell support	Web-based industrial HMI dashboards and basic alarm monitoring
+siemens-tia-portal	Siemens TIA Portal	no	-	Programming Siemens S7-1200/1500 PLCs, PROFINET hardware commissioning and SINAMICS drives	
+siemens-wincc	Siemens WinCC	part	fuxa	Native TIA Portal tag engineering, Siemens HMI hardware panels and plant support	Browser-based HMI dashboards connected via S7 and OPC-UA
+wonderware	Wonderware	part	fuxa	Legacy proprietary PLC drivers, hot-standby redundancy and certified industrial plant support	Web factory-floor HMI screens, trending and alarms

@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+bouncer	Bouncer	part	reacher	Managed non-blocked verification IPs, toxicity scoring and bulk SaaS dashboards	Self-hosted SMTP, MX, syntax and disposable email checking
+email-on-acid	Email on Acid	no	-	Real client screenshots across 100+ Outlook, Apple Mail and mobile devices	
+emailable	Emailable	part	reacher	Managed clean-IP reputation pools, catch-all scoring, and one-click ESP list sync	Self-hosted MX, SMTP, syntax, and disposable email checks
+glockapps	GlockApps	no	-	Proprietary Gmail/Outlook/Yahoo seed-mailbox network for live inbox vs spam placement	
+hunter-verifier	Hunter Verifier	part	reacher	Managed proxy pools, Hunter's web-source sightings and high-volume catch-all accuracy	Syntax, MX, disposable-domain and low-volume SMTP verification API
+kickbox	Kickbox	part	reacher	Managed IP rotation, Sendex scoring, spam-trap databases and ESP list integrations	Self-hosted MX, disposable-domain and SMTP mailbox existence checks
+litmus	Litmus	no	-	Live screenshots across 100+ real Outlook, iOS, Android and webmail clients	
+mailtrap	Mailtrap	yes	mailpit	Hosted cloud team sandboxes and Mailtrap's separate production email sending service	Self-hosted fake SMTP inbox, HTML inspection and API
+millionverifier	MillionVerifier	part	reacher	High-volume multi-IP verification fleet, catch-all checks and one-click ESP cleaning	Self-hosted MX, disposable-domain and low-volume SMTP verification API
+neverbounce	NeverBounce	part	reacher	Managed anti-block verification servers, bulk throughput and 80+ CRM/ESP integrations	Self-hosted SMTP, MX, syntax and disposable email checks
+zerobounce	ZeroBounce	part	reacher	Proprietary spam-trap databases, catch-all activity scoring and managed proxy IPs	Self-hosted syntax, MX, disposable and SMTP reachability verification

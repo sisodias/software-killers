@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+archbee	Archbee	part	docusaurus	Browser WYSIWYG block editor, hosted AI answers widget, and managed cloud hosting	Technical product docs, Markdown/MDX pages, versioned builds
+document360	Document360	yes	bookstack	Embeddable in-app help widget, hosted AI search, and support deflection analytics	WYSIWYG knowledge base, shelves/books, roles, versioning
+gitbook	GitBook	part	docusaurus	Browser WYSIWYG editor with two-way Git sync, change requests, and hosted AI	Git-backed Markdown documentation sites, sidebars, versioning, and search
+guru	Guru	part	bookstack	Browser extension card overlays, automated SME verification alerts, and enterprise AI search	Centralized internal company knowledge articles, categories, permissions
+helpdocs	HelpDocs	part	bookstack	Embeddable Lighthouse in-app help widget, search-gap analytics and managed SaaS hosting	WYSIWYG customer help center, categories, permissions and search
+helpjuice	Helpjuice	yes	bookstack	Hosted AI search, deep reader deflection analytics, and Zendesk or Salesforce sync	Knowledge base, WYSIWYG editing, revision history, permissions
+intercom-articles	Intercom Articles	part	bookstack	Native Intercom Messenger widget, Fin AI article answers and ticket-deflection analytics	Visual WYSIWYG help articles, categories and public search
+knowledgeowl	KnowledgeOwl	yes	bookstack	Managed cloud hosting, embeddable help widget, and built-in search analytics	Structured knowledge base, WYSIWYG editor, version history
+mintlify	Mintlify	yes	docusaurus	Managed hosting, built-in hosted AI search chat, and turnkey OpenAPI styling	Git-backed MDX developer docs, versioning, static builds
+obsidian-publish-obsidian-md	Obsidian Publish	part	quartz-jackyzha0	Publishing with one click from inside the app	Wikilinks, backlinks, graph view and search on your own site
+readme	ReadMe	part	scalar	Personalized customer API key injection, live API usage logs, and hosted CMS	Interactive OpenAPI reference docs, browser request testing
+stonly	Stonly	no	-	Interactive branching troubleshooting trees, in-app tooltips, and Zendesk agent assist	
+support-hero	Support Hero	part	bookstack	Contextual in-app help widget, ticket-deflection contact forms and failed-search tracking	Self-hosted help articles, categories and searchable knowledge base

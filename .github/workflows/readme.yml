@@ -1,0 +1,20 @@
+name: Read me
+on:
+  push:
+    branches: [main]
+    paths: ['answers/**', 'list.mjs']
+permissions:
+  contents: write
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node list.mjs readme
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the read me"
+          git push

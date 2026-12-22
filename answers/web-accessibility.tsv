@@ -1,0 +1,18 @@
+id	product	answer	replacement	you lose	you keep
+accessibe	accessiBe	no	-	Drop-in frontend accessibility widget, automatic site-wide DOM patching and litigation support	
+accessible360	Accessible360	no	-	Manual audits by disabled screen-reader testers, VPAT certification and ADA remediation consulting	
+accessibly	Accessibly	no	-	Drop-in Shopify/WordPress visitor accessibility toolbar for text size, contrast and speech	
+allyable	Allyable	part	axe-core	Hosted enterprise compliance dashboard, AI remediation overlay and legal risk monitoring	Automated WCAG issue detection in web pages and CI
+audioeye	AudioEye	no	-	Continuous live JavaScript fixes, human expert testing and legal compliance monitoring	
+deque	Deque	part	axe-core	Intelligent Guided Tests, whole-site axe Monitor dashboards, Jira sync and expert audits	Automated WCAG accessibility engine for browsers and CI
+equalweb	EqualWeb	no	-	One-line frontend accessibility toolbar, managed human remediation and compliance warranty	
+essential-accessibility	eSSENTIAL Accessibility	no	-	Manual disabled-user audits, formal VPAT reports, legal guidance and enterprise governance	
+level-access	Level Access	no	-	Manual human WCAG audits, VPAT legal certification, developer training and enterprise governance	
+magixite	Magixite	no	-	Turnkey website accessibility overlay widget and hosted WCAG compliance monitoring	
+marshal	Marshal	part	google-lighthouse	Continuous multi-page compliance monitoring, remediation tracking and formal audit documentation	Single-page automated WCAG accessibility checks in Chrome
+nagich	Nagich	no	-	Drop-in visitor accessibility toolbar overlay and Israeli Standard 5568 compliance widget	
+silktide	Silktide	part	pa11y	Scheduled whole-site cloud crawling, visual page overlays, spelling QA and executive scores	Automated WCAG accessibility checks across URLs in CI
+siteimprove	Siteimprove	part	pa11y	Enterprise multi-site QA dashboard, broken-link checks, SEO, analytics and CMS plugins	Automated command-line WCAG accessibility audits for web pages
+usablenet	UsableNet	no	-	Human expert WCAG audits, ADA legal compliance support and managed site remediation	
+user-accessibility	User Accessibility	part	pa11y	Hosted site-wide monitoring dashboard, automated overlay fixes and compliance reports	Automated WCAG accessibility checks across web pages
+userway	UserWay	no	-	Installable visitor accessibility widget, continuous site scanning and managed ADA documentation	

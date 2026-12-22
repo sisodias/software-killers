@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+cloze	Cloze	part	monica	Automatic email and call logging, AI follow-up prompts, and native mobile apps	Personal relationship CRM, notes, life events, reminders
+contacts-plus	Contacts+	part	radicale	Automated contact enrichment data, business-card scanning, and multi-cloud deduplication	Self-hosted cross-device contact storage and standard CardDAV syncing
+google-contacts	Google Contacts	yes	radicale	Gmail auto-complete sync, Google Workspace directory, and zero-setup cloud hosting	Cross-device cloud address book sync via CardDAV
+hiya	Hiya	no	-	Live carrier-backed spam reputation database, branded caller ID, and iOS support	
+nomorobo	Nomorobo	no	-	Live honeypot robocaller threat feed, VoIP landline blocking, and iOS support	
+robokiller	RoboKiller	no	-	Live robocall database, audio spam fingerprinting, AI Answer Bots, and iOS app	
+trapcall	TrapCall	no	-	Telecom toll-free ANI unmasking of blocked No-Caller-ID numbers and call recording	
+truecaller	Truecaller	no	-	Crowdsourced global caller-ID phonebook, live scam number database, and iOS support	
+whoscall	Whoscall	no	-	Global real-time caller ID database, crowdsourced scam lookup and iOS support	

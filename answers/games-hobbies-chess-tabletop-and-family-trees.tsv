@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+ahnenblatt	Ahnenblatt	yes	gramps	Ahnenblatt's simpler Windows-only interface and prebuilt decorative German family posters	Desktop family trees, GEDCOM import/export, citations and descendant charts
+ancestry	Ancestry	no	-	50+ billion digitized historical records, DNA relative matching and automated hints	
+ancestry-ancestry-nethar-cz	Ancestry	yes	gramps	Native Czech Ancestry ROD project files and lightweight Windows-only interface	Family trees, GEDCOM import/export, ancestor charts and genealogy reports
+blizzard	Blizzard	no	-	Blizzard Entertainment games, Battle.net multiplayer servers and ongoing content updates	
+boardgamearena	BoardGameArena	no	-	900+ officially licensed commercial board games and global matchmaking player pool	
+chess-com	Chess.com	yes	lichess	Chess.com video lessons, celebrity bots, Coach explanations and friends ratings	Live online chess, puzzles, studies and Stockfish analysis
+chessbase	ChessBase	part	en-croissant	Curated Mega Database annotations, Let's Check cloud engines and CBH format	Desktop chess databases, opening repertoires and engine analysis
+d-and-d-beyond	D&D Beyond	no	-	Official licensed Wizards of the Coast 5e books and character builder	
+familysearch	FamilySearch	no	-	Billions of digitized global historical records and shared world family tree	
+foundry-vtt	Foundry VTT	part	maptool	Browser-based player access, massive community module ecosystem and official publisher packs	Self-hosted tabletop maps, vision blocking and macros
+komodo-komodochess	Komodo	yes	stockfish	Komodo Dragon's MCTS human-personality modes and commercial Chess.com integration	Top-strength UCI chess engine analysis and multi-CPU evaluation
+myheritage	MyHeritage	no	-	Billions of historical records, DNA kit matching and Smart Match network	
+personal-ancestral-file	Personal Ancestral File	yes	gramps	Direct PAF binary files without GEDCOM export and built-in LDS temple fields	Offline desktop family trees, GEDCOM records, notes and printed charts
+pixinsight	PixInsight	yes	siril	Commercial BlurXTerminator plugins and deep modular astrophotography process pipelines	Astrophotography calibration, stacking, stretching and photometric color calibration
+reunion	Reunion	part	gramps	Native macOS UI polish and ReunionTouch iPhone/iPad Dropbox syncing	Family tree database, GEDCOM import/export, sources and pedigree charts
+roll20	Roll20	part	maptool	Zero-install browser play, built-in voice-video and licensed Roll20 Marketplace rulebooks	Online tabletop battlemaps, fog of war and macros
+rpg	RPG	no	-	Commercial RPG game engine, asset library and visual event editor	
+rybka	Rybka	yes	stockfish	Rybka's historical playing style and commercial Aquarium GUI bundle	UCI chess engine analysis, position evaluation and game play
+shiny-getshiny	Shiny	no	-	Live TCG/Pokemon market price feeds, camera card scanning and portfolio valuation	

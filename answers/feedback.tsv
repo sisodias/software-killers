@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+aha	Aha!	no	-	Product strategy OKRs, Gantt release roadmaps, capacity planning, and scorecards	
+beamer	Beamer	part	shipshipship	Segmented in-app notification bell widget, push alerts, and NPS surveys	Public changelog posts, release notes, and product roadmap
+canny	Canny	part	fider	CRM revenue-weighted prioritization, changelog, and Jira or Intercom sync	Public feedback portal, upvoting, and status notifications
+cycle	Cycle	no	-	Multi-channel feedback capture, AI call quote extraction, and Linear loop closure	
+dakboard	DAKboard	part	tesserae	Pre-built wall display hardware, turnkey photo sync, and hosted templates	Browser-composed LCD and e-ink wall screen dashboards
+enterpret	Enterpret	no	-	Hosted custom ML taxonomies, turnkey CRM connectors, and revenue-weighted dashboards	
+featurebase	Featurebase	part	fider	Public roadmap, changelog widget, help center, and revenue-weighted voting	Customer feedback board, feature voting, and status updates
+featureos	FeatureOS	part	fider	Public roadmap boards, changelog widget, knowledge base, and Jira sync	Customer feedback portal, upvoting, and status updates
+frill	Frill	part	fider	Embeddable announcement widget, public roadmap board, and managed hosting	Customer idea board, voting, and status tracking
+jules	Jules	no	-	Bundled Google Gemini models and managed cloud VM sandboxes	
+mopinion	Mopinion	part	formbricks	Enterprise text sentiment analytics, visual screenshot capture and managed compliance	In-app and web NPS, CSAT surveys and targeting
+nolt	Nolt	yes	fider	Managed hosting, built-in roadmap columns, and native Jira or Trello sync	Feature request board, user voting, comments, and SSO
+productboard	Productboard	no	-	Insight triage inbox, prioritization matrices, executive roadmaps, and Jira sync	
+productlane	Productlane	no	-	Deep Linear issue sync, call transcript highlighting, and support inbox triage	
+sleekplan	Sleekplan	part	fider	Embeddable in-app feedback widget, built-in changelog, roadmap views and satisfaction surveys	Public feature voting boards, comments and status updates
+unwrap	Unwrap	no	-	Interactive iPhone Swift lessons, quizzes, and coding challenges	
+userback	Userback	no	-	Annotated screenshot widget, session replay, video capture, and browser console logs	
+userjot	UserJot	part	fider	Built-in public roadmap view, changelog page, and managed hosting	Public feedback board, user voting, and status tags
+uservoice	UserVoice	part	fider	Salesforce account revenue weighting, internal CS capture, and enterprise analytics	Public customer idea forum, voting, and status updates

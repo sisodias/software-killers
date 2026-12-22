@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+algomo	Algomo	no	-	Hosted multilingual AI chatbots, automatic ticket resolution and knowledge-base training	
+autotask	Autotask	part	glpi	MSP recurring contract billing, Datto RMM sync, hardware procurement and QuickBooks/Xero invoicing	IT service desk ticketing, SLAs, inventory and CMDB
+connectwise	ConnectWise	part	glpi	MSP contract billing, RMM remote patching/control, client quoting and QuickBooks/Xero sync	IT helpdesk ticketing, SLAs, asset inventory and CMDB
+haloitsm	HaloITSM	yes	glpi	Modern drag-and-drop workflow builder, turnkey Intune/Teams integrations and polished SaaS UI	ITIL ticketing, asset inventory, CMDB, changes and SLAs
+power-framework-risk	Power Framework RISK	part	ciso-assistant	Native Microsoft 365, Power Platform, SharePoint, and Power BI integration	Risk registers, impact scoring, mitigation tracking, compliance audits
+topdesk	TOPdesk	yes	glpi	Polished ESM HR/facilities templates, zero-ops cloud SaaS and turnkey Microsoft 365 UX	ITIL incident/change ticketing, CMDB, SLAs and self-service portal

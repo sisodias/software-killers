@@ -1,0 +1,31 @@
+id	product	answer	replacement	you lose	you keep
+albato	Albato	yes	activepieces	Managed cloud hosting, zero-setup OAuth apps and some niche regional connectors	Visual no-code workflow builder, webhooks and SaaS app automations
+apideck	Apideck	no	-	Unified accounting, CRM and HRIS APIs with OAuth Vault	
+azure-logic-apps	Azure Logic Apps	part	activepieces	Azure VNet, Managed Identity, EDI/AS2 connectors and serverless scaling	Visual cloud workflows, triggers and SaaS connectors
+boomi	Boomi	part	apache-camel	Low-code mapper, Master Data Hub, EDI portal and managed runtime	Enterprise data routing and multi-protocol system integration
+bubbletea	BubbleTea	no	-	Unknown paid BubbleTea workflow and team collaboration features	
+cakewalk	Cakewalk	no	-	Hosted AI team workspace, curated enterprise AI models and managed adoption tools	
+celigo	Celigo	no	-	Prebuilt NetSuite, Shopify and ERP integration apps and ops dashboard	
+gumloop	Gumloop	part	activepieces	Multiplayer canvas, bundled AI credits, web scrapers and managed hosting	Visual no-code SaaS and AI workflow automation
+ifttt	IFTTT	no	-	Consumer mobile app and 800+ smart-home and cloud OAuth applets	
+lindy	Lindy	part	activepieces	Bundled AI models, phone call agents and no-setup inbox automation	Automated email, calendar and app trigger flows
+make	Make	part	n8n	Managed cloud hosting and 1500+ pre-authenticated OAuth connectors	Branching visual workflows, data transforms and webhook triggers
+microsoft-power-automate	Microsoft Power Automate	part	activepieces	Windows Desktop RPA, Dataverse, Entra DLP and deep M365 triggers	Cloud app automations, schedules and webhook workflows
+mindstudio	MindStudio	part	dify	Bundled multi-model billing, managed hosting and zero-ops app sharing	Visual AI app builder, prompt chains, web UI
+mulesoft	MuleSoft	part	apache-camel	Visual Anypoint Studio, DataWeave, API gateway portal and CloudHub hosting	Enterprise integration routing and 350+ protocol connectors
+paragon-useparagon	Paragon	part	nango	Visual no-code integration builder, turnkey customer Connect Portal UI and managed SLA	Embedded SaaS OAuth management, 500+ API connectors and data syncs
+pipedream	Pipedream	part	n8n	2000+ managed OAuth apps, serverless scaling and multi-language steps	API workflows combining triggers, connectors and custom code
+pipedream-connect	Pipedream Connect	part	nango	2500 ready made actions	Sign-in and tokens for hundreds of services
+pipedream-workflows	Pipedream Workflows	part	n8n	2000+ managed OAuth integrations, serverless scaling and Python/Go runtimes	Event-triggered workflows with inline code and API connectors
+pyrus	Pyrus	no	-	Human approval forms, team task inbox, real-time chat and mobile business-process tracking	
+relay-app	Relay.app	part	activepieces	Managed hosting, bundled AI models and built-in human approval inbox	Automated triggers and actions across common SaaS tools
+salesforce-agentforce	Salesforce Agentforce	no	-	Native Salesforce CRM data, Flow triggers and permission governance	
+stackone	StackOne	no	-	Unified HRIS, ATS and CRM APIs with customer OAuth	
+talkie-talkie-se	Talkie	no	-	Embeddable AI support/lead chat widget, hosted LLMs and zero-code customer inbox	
+tines	Tines	part	tracecat	Mature Tines enterprise SLA, huge security template library and polished Workbench AI	Self-hosted SOAR security workflows, enrichment and case triage
+together-sandbox	Together Sandbox	no	-	Managed isolated code execution sandboxes and fast cold starts	
+tray-io	Tray.io	part	activepieces	Enterprise RevOps connectors, embedded customer flows and managed SLA scale	Visual multi-step SaaS automations and webhook triggers
+wave-thatswave	wave	part	activepieces	Hosted cloud execution, managed OAuth app connections and Wave-specific prebuilt templates	Visual no-code triggers, actions and multi-app workflow automation
+workato	Workato	part	activepieces	SAP, Workday and NetSuite connectors, on-prem agents and enterprise RBAC	Visual SaaS workflow recipes and webhook automations
+zapier	Zapier	part	activepieces	7000+ managed OAuth app integrations and zero-ops cloud hosting	Linear trigger-and-action workflows for popular SaaS apps
+zoho-flow	Zoho Flow	part	activepieces	Deep native Zoho suite triggers, Deluge scripting and managed hosting	Visual webhook and multi-app workflow automations

@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+appian	Appian	part	camunda	Full enterprise low-code UI builder, data fabric, case management and certified SLA	BPMN workflow orchestration, decision tables and monitoring
+bizagi	Bizagi	part	camunda	Business-analyst no-code Studio form builder, turnkey connectors and managed cloud	Standards-based BPMN 2.0 workflow modeling and execution
+ibm-bpm	IBM BPM	part	camunda	Legacy WebSphere and FileNet integrations, enterprise IBM tooling and vendor support	Enterprise BPMN 2.0 orchestration, human tasks and rules
+kissflow	Kissflow	part	nocobase	Zero-IT SaaS workspace, prebuilt procurement and HR templates and instant cloud setup	No-code approval forms, tables and workflow automation
+nintex	Nintex	part	camunda	Native SharePoint and Salesforce form builders, automated DocGen and RPA bots	BPMN business process orchestration, routing and task approvals
+pega	Pega	part	camunda	Enterprise AI customer decisioning, industry CRM modules and full low-code case suite	Scalable BPMN process automation, rules and audit trails
+pipefy	Pipefy	part	nocobase	Managed SaaS onboarding, prebuilt ops Kanban templates and turnkey email intake	No-code Kanban process boards, forms and approvals
+process-street	Process Street	part	nocobase	Turnkey no-code SOP checklist templates, conditional step assignments and zero-IT SaaS	Self-hosted recurring workflow checklists, forms and team approvals
+tallyfy	Tallyfy	part	nocobase	Zero-setup SaaS SOP runner, client-facing guest tasks and turnkey simplicity	Self-hosted repeatable business workflows, forms and task approvals

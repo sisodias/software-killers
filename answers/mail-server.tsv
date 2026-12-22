@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+google-workspace-gmail	Google Workspace Gmail	part	mailcow	Gmail web and mobile UX, effortless inbox deliverability, Drive, and Google Meet	Self-hosted domain email, SOGo webmail, calendars, ActiveSync
+icewarp	IceWarp	part	mailcow	Built-in TeamChat, collaborative online documents, and integrated video meetings	Self-hosted email server, SOGo webmail, calendars, ActiveSync
+kerio-connect	Kerio Connect	yes	mailcow	Kerio Outlook MAPI plugin and commercial GFI vendor support	Self-hosted mail server, SOGo webmail, calendars, ActiveSync
+mdaemon	MDaemon	yes	mailcow	Native Windows Server install, MDaemon Outlook Connector, and commercial phone support	Self-hosted domain email, webmail, calendars, spam filtering
+microsoft-exchange	Microsoft Exchange	part	stalwart	Outlook MAPI protocol, Active Directory policies, Purview eDiscovery, managed IP reputation	Self-hosted SMTP/IMAP/JMAP email, CalDAV calendars, CardDAV contacts
+rackspace-email	Rackspace Email	part	mailcow	Managed cloud uptime, clean shared outbound IP reputation, and 24/7 support	Business domain email, IMAP/SMTP hosting, webmail, anti-spam
+zimbra	Zimbra	yes	mailcow	Zimbra Outlook Connector, Zimlet extensions, and commercial vendor SLA	Self-hosted groupware email, webmail, calendars, contacts, ActiveSync
+zoho-mail	Zoho Mail	part	stalwart	Managed deliverability, Zoho mobile and web apps, and Zoho CRM integration	Custom-domain email, calendars, contacts, and built-in spam filtering

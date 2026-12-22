@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+amazon-redshift	Amazon Redshift	part	clickhouse	Managed AWS Serverless ops, native IAM/Glue integration and Postgres SQL compatibility	Columnar SQL analytics, compression and BI dashboard queries
+azure-synapse	Azure Synapse	part	clickhouse	Managed Spark pools, built-in ETL pipelines, Entra ID and native Power BI	Self-hosted columnar SQL analytics and BI dashboard queries
+bigquery	BigQuery	part	clickhouse	True zero-ops serverless scaling, GA4/GCP native feeds and BigQuery ML	Columnar SQL analytics, streaming ingestion and BI reporting
+databricks	Databricks	part	apache-spark	Unity Catalog governance, Photon engine, managed autoscaling clusters and hosted notebooks	Distributed PySpark, Scala and SQL on Delta Lake
+dremio	Dremio	part	trino	Automated Reflections query acceleration, semantic layer UI and managed cloud	Federated SQL queries over Apache Iceberg and storage
+firebolt	Firebolt	yes	clickhouse	Managed serverless scale-to-zero engines and decoupled S3 compute scaling	Sub-second columnar OLAP, sparse indexes and high concurrency
+greenplum-database	Greenplum Database	yes	apache-cloudberry	Broadcom commercial enterprise support, Greenplum Command Center and certified patches	PostgreSQL-based MPP warehouse architecture, SQL dialect and extensions
+motherduck	MotherDuck	part	duckdb	Multi-user cloud database sharing, persistent managed storage and hybrid execution	Same fast DuckDB SQL engine for local Parquet
+singlestore	SingleStore	part	clickhouse	ACID OLTP rowstore transactions, MySQL wire compatibility and unified HTAP queries	Real-time columnar analytics, fast ingestion and vector search
+snowflake	Snowflake	part	clickhouse	Zero-ops separated compute clusters, zero-copy clones, Time Travel and Data Marketplace	Columnar analytical SQL, high compression and BI querying
+teradata	Teradata	part	apache-cloudberry	Teradata SQL/BTEQ dialect compatibility, TASM workload manager and enterprise SLA	Distributed MPP SQL warehouse, joins and ACID tables
+vertica	Vertica	part	clickhouse	Vertica ANSI join optimizer, Eon decoupled storage, in-DB ML and enterprise SLA	High-speed columnar OLAP queries, compression and real-time ingestion

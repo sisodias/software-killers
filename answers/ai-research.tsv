@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+alfred-alfredsearch	Alfred	part	perplexica	Hosted frontier AI model credits and zero-setup cloud search service	Self-hosted AI web search, cited answers and models
+anara	Anara	part	agentset	Hosted frontier models, interactive side-by-side PDF reader and collaborative writing editor	Document ingestion, RAG search and cited own-LLM answers
+anything	Anything	no	-	Hosted application features and managed cloud service	
+appflow	Appflow	part	capgo	Managed iOS and Android cloud native builds and automated store publishing	Over-the-air web bundle updates for Capacitor apps
+capawesome	Capawesome	part	capgo	Capawesome commercial native plugins, managed cloud builds and enterprise SLA	Self-hosted over-the-air live updates for Capacitor mobile apps
+consensus	Consensus	no	-	Curated 200M+ peer-reviewed paper index, Consensus Meter scoring and hosted AI models	
+dreamlab	DreamLab	no	-	Volunteer smartphone distributed-computing grid processing university medical and climate research	
+gemini-advanced	Gemini Advanced	no	-	Google's proprietary frontier Gemini model, native Gmail/Docs integration and 2TB storage	
+gemini-deep-research	Gemini Deep Research	no	-	Hosted Google Gemini reasoning models, Google Search grounding and Docs export	
+genspark	Genspark	no	-	Hosted frontier AI models, interactive Sparkpage synthesis and cloud super-agent compute	
+glean-glean	Glean	no	-	100+ native workplace SaaS connectors with real-time employee permission-aware enterprise search	
+notebooklm-notebooklm-google	NotebookLM	part	agentset	Hosted Gemini 1M-context model, AI Audio Overview podcasts and Drive sync	Multi-document upload, grounded RAG Q&A and inline citations
+perplexity-ai	Perplexity AI	no	-	Bundled frontier LLMs, real-time managed search index, Deep Research and mobile apps	
+scispace	SciSpace	no	-	280M+ academic paper catalog, side-by-side PDF Copilot UI and hosted AI credits	
+scispace-typeset	Scispace	part	local-deep-research	Curated 280M-paper citation database, side-by-side PDF copilot and hosted LLM credits	Automated arXiv/PubMed search, PDF Q&A and cited synthesis

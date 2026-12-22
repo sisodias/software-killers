@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+flightaware	FlightAware	no	-	Global flight data feed, FAA/ATC flight plans, predictive ETAs and AeroAPI	
+flightradar24	Flightradar24	no	-	Global receiver network, satellite oceanic tracking, flight schedules and history	
+flighty	Flighty	no	-	Live FAA delay predictions, real-time gate alerts, and inbound aircraft tracking	
+marinetraffic	MarineTraffic	no	-	Global satellite and coastal AIS network, vessel histories and port data	
+plane-finder	Plane Finder	no	-	Worldwide crowdsourced ADS-B receiver network, MLAT coverage, and global airline schedules	
+vesselfinder	VesselFinder	no	-	Global terrestrial and satellite AIS ship feeds, voyage history, and port calls	

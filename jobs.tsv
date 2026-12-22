@@ -1,0 +1,345 @@
+id	job
+2d-animation	2D animation and pixel art
+3d-animation	3D, VFX and animation
+3d-printing-slicers-and-print-farms	Slicers and print farms
+ab-testing	Feature flags and A/B tests
+accountants-tax-returns	Tax returns
+accounting	Accounting
+ad-blocking	Ad blocking
+ads	Ads and attribution
+agencies-agency-management-and-client-portals	Agency management and client portals
+agency-suite	Agency all-in-one
+agriculture-farm-management	Farm management
+ai-agents	AI agent platforms
+ai-app-builder	AI app builder
+ai-avatars	Talking avatars
+ai-chat	AI assistant
+ai-code-review	Code review and quality
+ai-coding	AI coding
+ai-companions	AI characters
+ai-data-analyst	Ask your data
+ai-detection	AI and copy detection
+ai-gateway	AI gateway
+ai-image-video	AI images and video
+ai-models	AI models and hosting
+ai-music	AI music
+ai-research	AI research and answers
+ai-video	AI video
+ai-writing	AI writing
+api-client	API testing and docs
+api-gateway	API gateway and management
+app-store-tools	App store tools
+appsec	App security testing
+ar-vr-tours	Virtual tours, AR and VR
+archives	Zip and unzip
+asset-management	IT asset management
+astronomy	Stars and sky
+audio	Audio and music production
+auth	Login and identity
+auto-repair-tuning-and-driver-assistance	Tuning and driver assistance
+auto-repair-workshop-management	Workshop management
+automation	Automation
+aviation-space-flight-planning-and-drones	Flight planning and drones
+aviation-space-mission-control-and-satellites	Mission control and satellites
+backend	Backend as a service
+background-jobs	Queues and background jobs
+background-removal	Background removal
+backup	Backup
+banks-lending-core-banking-and-lending	Core banking and lending
+banks-lending-fraud-and-identity-checks	Fraud and identity checks
+bars-breweries-brewery-and-bar-management	Brewery and bar management
+bi	Dashboards and BI
+biotech-pharma-clinical-trials	Clinical trials
+biotech-pharma-genomics-pipelines	Genomics pipelines
+biotech-pharma-molecule-and-protein-design	Molecule and protein design
+board-meetings	Board meetings
+bot-protection	Bot protection and firewalls
+bpm	Process and approvals
+brand-monitoring	Brand and page monitoring
+browser	Web browsers
+browser-agents	Browser agents
+cad	CAD and engineering design
+calculators	Calculators and maths help
+calendar-booking	Calendar and booking
+call-center	Phone system and call centre
+caller-id	Phone, contacts and call blocking
+calories	Food and calories
+cannabis-dispensary-till-menu-and-traceability	Dispensary till, menu and traceability
+car-care	Car care
+carbon	Carbon accounting
+cctv	Cameras and video security
+cdp	Customer data platform
+certificates	Certificates
+charities-donors-and-memberships	Donors and memberships
+chat-with-docs	Chat with your documents
+churches-church-management	Church management
+ci-cd	CI and delivery
+cloud	Cloud and virtual machines
+cms	Content management
+code-editor	Code editors
+code-hosting	Code hosting
+compliance	Compliance and privacy
+construction-bim-and-architecture	BIM and architecture
+construction-construction-management	Construction management
+construction-estimating-and-takeoff	Estimating and takeoff
+containers	Containers and Kubernetes
+coworking-storage-space-management	Space management
+crm	CRM
+crypto-wallets	Crypto wallets
+cv	CVs and job hunting
+cycle-tracking	Period and fertility
+dam	Media library (DAM)
+data-catalog	Data catalogue and quality
+data-labelling	Data labelling
+data-recovery	Data recovery and disks
+data-warehouse	Data warehouse
+database	Databases
+dating-family-dating-apps	Dating apps
+dating-family-family-safety-and-baby-tracking	Family safety and baby tracking
+db-tools	Database clients
+dental-dental-practice-management	Dental practice management
+design	Interface design
+desktop-utilities	Desktop utilities
+diabetes	Diabetes and glucose
+diagrams	Diagrams
+dictation	Dictation
+digital-painting	Digital painting
+digital-products	Digital products and memberships
+digital-signage-signage	Signage
+dj	DJ software
+dns	Domains and DNS
+docs-wiki	Docs and wiki
+doctors-ai-medical-scribe	AI medical scribe
+doctors-booking-and-telehealth	Booking and telehealth
+doctors-electronic-health-records	Electronic health records
+document-ai	Reading documents (OCR)
+document-management	Document management
+downloaders	Downloaders
+e-signature	E-signature
+ebooks	Ebooks and comics
+ecommerce	Online store
+email-client	Email and inbox
+email-marketing	Email marketing
+email-security	Email security
+email-signatures	Email signatures
+email-verification	Email checking
+emergency-dispatch-and-disaster-response	Dispatch and disaster response
+endpoint-security	Endpoint and network security
+energy-energy-management-and-solar	Energy management and solar
+energy-ev-charging-networks	EV charging networks
+erp	ERP
+error-tracking	Error tracking
+etl	Data pipelines
+events	Events and ticketing
+expenses	Expenses and cards
+fashion-pattern-making-and-3d-garments	Pattern making and 3D garments
+fax	Fax
+feedback	Feedback and roadmap
+field-service	Field service
+file-conversion	File conversion
+file-encryption	File encryption
+file-managers	File managers and cleaners
+file-storage	Files and sync
+file-transfer	Send big files
+film-tv-production-and-pipeline	Production and pipeline
+fleet-delivery	Fleet and delivery
+flight-ship-tracking	Flight and ship tracking
+focus-screen-time	Focus and screen time
+fonts	Fonts
+food-manufacturing-food-production	Food production
+forum-community	Community and forums
+fpa	Budgets and forecasts
+funeral-security-guard-funeral-homes	Funeral homes
+funeral-security-guard-tattoo-photo-and-creative-studios	Tattoo, photo and creative studios
+game-engine	Game engines
+games-hobbies-chess-tabletop-and-family-trees	Chess, tabletop and family trees
+games-hobbies-game-libraries-servers-and-mods	Game libraries, servers and mods
+gis	GIS and remote sensing
+git-client	Git clients
+government-citizen-services-and-open-data	Citizen services and open data
+government-elections-and-voting	Elections and voting
+grammar	Grammar and spelling
+graphic-design	Quick graphics
+gyms-gym-management	Gym management
+habits-journal	Habits and journals
+health-fitness	Health and fitness tracking
+heatmaps	Heatmaps and session replay
+helpdesk	Help desk
+home-services-home-services	Home services
+hospitals-hospital-management	Hospital management
+hospitals-medical-imaging-pacs	Medical imaging (PACS)
+hosting-paas	Hosting and deploys
+hosting-panels	Hosting control panels
+hotels-property-management-and-booking-engine	Property management and booking engine
+image-upscaling	Upscaling and restoring
+incident	On call and incidents
+infra-as-code	Infrastructure as code
+inspections-forms	Inspections and field forms
+insurance-policy-and-claims	Policy and claims
+intelligence-forensics-and-reverse-engineering	Forensics and reverse engineering
+intelligence-osint-and-threat-intelligence	OSINT and threat intelligence
+internal-tools	Internal tools
+intranet	Intranet
+inventory	Inventory and warehouse
+investing-portfolio-and-fund-management	Portfolio and fund management
+invoicing	Invoicing
+iot-platforms	IoT platforms
+it-service-desk	IT service desk
+keyboards	Keyboards and snippets
+knowledge-base	Help centre and docs site
+labs-research-lab-management-lims-and-notebooks	Lab management (LIMS) and notebooks
+labs-research-microscopy-and-image-analysis	Microscopy and image analysis
+landing-pages	Landing pages and pop-ups
+language-learning-learn-a-language	Learn a language
+learn-to-code	Learning to code
+learning	Courses and training
+legal-contracts-and-legal-ai	Contracts and legal AI
+legal-practice-management	Practice management
+link-in-bio	Link in bio
+link-shortener	Short links and QR
+live-chat	Live chat and AI support
+live-events-av-show-control	Show control
+llm-ops	LLM observability and evals
+logistics-freight-and-transport-management	Freight and transport management
+logistics-shipping-labels-and-tracking	Shipping labels and tracking
+mail-server	Mail server
+maintenance	Maintenance (CMMS)
+manufacturing-cnc-and-cam	CNC and CAM
+manufacturing-factory-control-scada-plc	Factory control (SCADA, PLC)
+manufacturing-production-mes-mrp	Production (MES, MRP)
+maps	Maps and navigation
+maritime-navigation-and-marine	Navigation and marine
+marketing-automation	Marketing automation
+mdm	Device management
+media-streaming	Films, TV and music
+meditation-sleep	Meditation and sleep
+meeting-notes	Meeting notes and transcription
+mental-health-care-care-management	Care management
+messaging	Private messaging
+mind-maps	Mind maps
+mobile-app-builder	Mobile app builders
+monitoring	Monitoring and logs
+museums-collections-management	Collections management
+nature-id	Plants, birds and nature
+network-management	Network management
+news-publishing-newsrooms-and-books	Newsrooms and books
+no-code-database	No-code database
+notes	Notes
+object-storage	Object storage and CDN
+office-suite	Office suite
+oil-mining-reservoirs-geology-and-process	Reservoirs, geology and process
+onboarding-tours	Product tours
+operating-system	Operating systems
+other	Everything else
+outdoors	Running, riding and hiking
+password-manager	Password managers
+pay-later	Buy now, pay later
+payments	Payments
+payroll-hr	HR and payroll
+pdf	PDF tools
+performance-engagement	Performance and engagement
+personal-finance	Personal finance
+pharmacy-pharmacy-management	Pharmacy management
+phone-mirroring	Phone mirroring and casting
+phone-scanner	Phone document scanner
+photo-editing	Photo editing
+photos	Photo library
+pim	Product information (PIM)
+podcast-apps	Podcast apps
+pos	Point of sale
+presentations	Presentations
+print-on-demand	Print on demand
+privileged-access	Privileged access
+procurement	Procurement
+product-analytics	Product analytics
+project-management	Project management
+proofing	Proofing and approvals
+push-notifications	Push notifications
+qr-barcodes	QR and barcodes
+quotes-proposals	Quotes and proposals
+radio-podcasts-stations-and-podcast-hosting	Stations and podcast hosting
+reading-rss	Read later and RSS
+real-estate-agent-crm-and-listings	Agent CRM and listings
+real-estate-floor-plans-and-home-design	Floor plans and home design
+real-estate-property-management	Property management
+realtime-apis	Voice, video and chat APIs
+recipes-household	Recipes and household
+recording-studio	Recording and streaming studio
+recruiting	Recruiting
+reference-manager	References and research papers
+remote-desktop	Remote desktop
+restaurants-back-of-house-and-recipes	Back of house and recipes
+restaurants-online-ordering-and-delivery	Online ordering and delivery
+restaurants-reservations-and-tables	Reservations and tables
+restaurants-restaurant-till-and-kitchen	Restaurant till and kitchen
+retail-retail-management	Retail management
+reviews-loyalty	Reviews, loyalty and referrals
+robotics-robot-software	Robot software
+rooms-desks	Rooms, desks and visitors
+rpa	RPA
+sales-engagement	Outreach and prospecting
+salons-salon-booking	Salon booking
+schools-quizzes-and-classroom-tools	Quizzes and classroom tools
+schools-school-management-sis	School management (SIS)
+screen-recording	Screen recording and streaming
+scripture	Scripture apps
+secrets	Secrets management
+security-training	Phishing tests
+seo	SEO
+sheet-music	Sheet music and practice
+shift-scheduling	Shifts and time tracking
+siem	Threat detection (SIEM)
+simulation	Simulation and maths
+smart-home	Smart home and IoT
+sms-messaging	SMS and messaging APIs
+social-media	Social media scheduling
+social-network	Social networks
+song-finder	Name that song
+sports-clubs-teams-leagues-and-match-analysis	Teams, leagues and match analysis
+spreadsheets	Spreadsheets
+statistics	Statistics
+stem-separation	Vocal and stem removal
+stock-assets	Stock photos and icons
+story-writing	Novels and scripts
+study	Flashcards and study help
+subscription-billing	Subscription and usage billing
+subtitles-dubbing	Subtitles, transcripts and dubbing
+summaries	Summaries
+surveys-forms	Forms and surveys
+taxis-mobility-rides-rentals-and-timetables	Rides, rentals and timetables
+team-chat	Team chat
+telecoms-networks-radio-and-billing	Networks, radio and billing
+terminal	Terminals and SSH
+testing	Software testing
+todo	To-do lists
+trading	Trading and charts
+transactional-email	Transactional email
+translation	Translation and localisation
+travel-agencies-tours-and-trip-planning	Agencies, tours and trip planning
+tunnels-webhooks	Tunnels and webhooks
+ui-components	Interface parts for developers
+universities-library-systems	Library systems
+universities-student-administration	Student administration
+uptime-status	Uptime and status pages
+vacation-rentals-rental-management	Rental management
+vector-illustration	Vector and page layout
+vector-search	Search and vector search
+vets-veterinary-practice	Veterinary practice
+video-editing	Video editing
+video-hosting	Video hosting
+video-meetings	Video meetings
+virtual-machines	Run another system
+voice-ai	Voice AI
+voice-recorder	Voice recorders
+vpn-network	VPN and private network
+wallpapers	Wallpapers and themes
+weather	Weather
+web-accessibility	Website accessibility
+web-analytics	Web analytics
+web-scraping	Web scraping
+web-search	Web search
+webinars	Webinars
+website-builder	Website builder
+whiteboard	Whiteboard
+wholesale-order-management-and-b2b-portals	Order management and B2B portals
+workouts	Workouts

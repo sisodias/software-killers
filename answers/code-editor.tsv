@@ -1,0 +1,46 @@
+id	product	answer	replacement	you lose	you keep
+010-editor	010 Editor	part	vs-code	Binary Templates structured-file parser library, binary diffing and 50GB file speed	Text editing, basic hex extension and scripting plugins
+adobe-golive	Adobe GoLive	part	vs-code	Visual WYSIWYG drag-and-drop HTML layout editor and site-map designer	HTML/CSS/JS code editing, FTP extensions and live preview
+amazon-codecatalyst	Amazon CodeCatalyst	part	gitea	Managed cloud dev environments, AWS blueprints and IAM deploys	Git repos, issues, pull requests and CI pipelines
+applescript-editor	AppleScript Editor	part	vs-code	Built-in macOS Scripting Dictionary browser, action recorder and .app droplet export	AppleScript/JXA syntax editing and command-line osascript execution
+bbedit	BBEdit	yes	vs-code	Native macOS speed, Text Factories and AppleScript automation	Code, HTML, regex search and file diffing
+borland-pascal	Borland Pascal	no	-	Bundled MS-DOS Pascal compiler, Turbo Vision library and 16-bit DOS debugger	
+clion	CLion	part	vs-code	Turnkey JetBrains C++ refactorings, integrated profiler UI and zero-config CMake	C/C++ editing, clangd IntelliSense, CMake and GDB/LLDB debugging
+codesandbox	CodeSandbox	part	code-server	Instant public sandbox URLs, live previews and microVM forks	Browser-based VS Code editing and remote terminals
+codespaces	Codespaces	yes	coder	One-click GitHub integration, prebuilds and managed cloud billing	Cloud dev containers accessed from browser or editor
+crisp-crispeditor	CRiSP	yes	vs-code	Legacy Brief/WordStar native emulation and specialized mainframe file modes	Cross-platform code editing, macros, highlighting and plugins
+cygnused	CygnusEd	no	-	Native AmigaOS binary compatibility on retro Amiga hardware	
+delphi	Delphi	no	-	Object Pascal compiler, VCL and FMX visual form designer	
+editplus	EditPlus	yes	notepad-plus-plus	Built-in browser preview pane and native FTP/SFTP upload panel	Fast native Windows code editing, regex and macros
+emeditor	EmEditor	part	bigtext	CSV cell editing, fast multi-GB sorting, macros and encodings	Opening and searching huge log and text files
+github-codespaces	GitHub Codespaces	yes	coder	GitHub one-click launch, prebuild caches and managed cloud VMs	Devcontainer cloud workspaces accessible via browser or SSH
+gitpod	Gitpod	yes	coder	Managed SaaS hosting, prebuilds caching and zero-ops maintenance	On-demand cloud workspaces provisioned from code
+gosling-emacs	Gosling Emacs	yes	emacs	Legacy Mocklisp extension dialect from 1980s Unix workstations	Emacs keybindings, extensible Lisp and full code editing
+hiew	Hiew	no	-	Inline x86/x64/ARM binary disassembler, executable opcode patching and PE/ELF headers	
+intellij-idea-ultimate	IntelliJ IDEA Ultimate	part	intellij-community	Spring and Jakarta EE tools, database client, profiler and web support	Java and Kotlin editing, refactoring, Gradle and debugging
+jetbrains	JetBrains	part	vs-code	Deep language refactorings, profilers, database IDE and TeamCity CI	Multi-language code editing, extensions and debugging
+kiro	kiro	part	vs-code	Spec-driven agent workflows, hooks and bundled hosted AI models	VS Code editor, extensions and terminal workflows
+microsoft-dev-box	Microsoft Dev Box	part	coder	Managed Windows 365 cloud desktops, Intune compliance and Azure billing	Self-hosted cloud dev environments defined as code
+microsoft-expression-web	Microsoft Expression Web	part	vs-code	Visual WYSIWYG split-view HTML/CSS page designer and ASP.NET visual controls	HTML, CSS, JS and ASP.NET editing with preview
+microsoft-notepad	Microsoft Notepad	yes	notepad-plus-plus	Built-in Windows default pairing and Copilot rewrite button	Fast Windows plain-text editing, tabs and autosave
+notepad-q274098	Notepad	yes	notepad-plus-plus	Pre-installed zero-download Windows OS bundling	Fast lightweight plain-text editing, tabs and shell integration
+nova	Nova	part	zed	Built-in remote server publishing and bundled AI coding tools	Fast native macOS code editing and syntax highlighting
+openshift-dev-spaces	OpenShift Dev Spaces	yes	eclipse-che	Native OpenShift console integration and Red Hat enterprise support	Kubernetes-hosted developer workspaces provisioned from templates
+phpstorm	PhpStorm	part	vs-code	Deep PHP refactoring, framework intelligence and built-in database tools	PHP editing, syntax checking, Git and Xdebug
+pycharm-professional	PyCharm Professional	part	intellij-community	Django and FastAPI tooling, Jupyter notebooks, remote interpreters and database tools	Python editing, refactoring, virtualenv support and debugging
+reindeer	Reindeer	part	dbeaver	Built-in database browser, schema-aware SQL generation and AI fixing	Browsing and querying any database
+rider	Rider	part	vs-code	ReSharper refactoring, built-in profilers, Unity tooling and DB client	C# editing, debugging, terminal and Git workflows
+rj-texted	RJ TextEd	yes	notepad-plus-plus	Built-in CSS/HTML preview, SFTP client and dual-pane file explorer	Fast native Windows code editing, highlighting and regex
+rubymine	RubyMine	part	vs-code	Deep Rails-aware refactorings, integrated database explorer and turnkey RSpec UI	Ruby/Rails editing, Ruby LSP navigation, Git and terminal
+stackblitz	StackBlitz	part	code-server	Instant zero-server WebContainers, shareable demo URLs and live embeds	Browser-based VS Code editing and terminal runtime
+sublime-text	Sublime Text	yes	zed	Package Control Python plugins and decades of mature syntax grammars	Fast native editing, multi-cursor and instant file search
+ted-notepad	TED Notepad	yes	notepad-plus-plus	Tiny single-kilobyte footprint and quirky built-in text-sorting menu shortcuts	Fast portable Windows text editing, macros and regex
+trae	Trae	part	vs-code	Bundled hosted AI models, agent mode and tab autocomplete	VS Code editor, extensions, terminal and Git
+turbo-c-plus-plus	Turbo C++	part	vs-code	Bundled 16-bit MS-DOS Borland compiler and legacy graphics.h/conio.h headers	C++ code editing, modern compilers and interactive debugging
+ultraedit	UltraEdit	part	notepad-plus-plus	macOS and Linux support, multi-gigabyte files and built-in SFTP	Windows text editing, regex search and column mode
+visual-studio	Visual Studio	part	vs-code	MSVC toolchain, WinForms and WPF designers, profilers and .NET Framework	Modern .NET and web code editing and Git
+webstorm	WebStorm	yes	vs-code	Out-of-the-box refactoring, local history and built-in database tools	JavaScript, TypeScript, debugging, linting and Git workflows
+winedt	WinEdt	yes	vs-code	Native Windows TeX toolbar buttons and built-in MiKTeX shell menus	LaTeX editing, BibTeX completion, SyncTeX and build automation
+xcode	Xcode	no	-	Apple SDKs, iOS Simulator, SwiftUI previews and App Store signing	
+xmlmind-xml-editor	XMLmind XML Editor	part	vs-code	Schema-enforced WYSIWYG DITA/DocBook authoring view and one-click PDF/WebHelp publishing	Raw XML text editing and DTD/XSD schema validation
+xmlspy	XMLSpy	part	vs-code	Graphical XSD schema designer, XSLT/XQuery debugger and enterprise XBRL validation	XML syntax editing, schema validation and text transforms

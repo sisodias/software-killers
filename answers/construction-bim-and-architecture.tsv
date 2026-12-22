@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+archicad	ArchiCAD	part	freecad	Teamwork multi-user BIM server, BIMx presentations, and automated construction sheets	Parametric 3D building modeling, IFC, technical drafting
+autodesk-revit	Autodesk Revit	part	freecad	Native .rvt deliverables, team worksharing, MEP systems, and automated permit sheets	Parametric 3D architectural modeling, IFC, 2D drawings
+bentley-microstation	Bentley MicroStation	part	freecad	Native .dgn civil files, huge geospatial point clouds, and ProjectWise workflows	Parametric 3D CAD, STEP/DXF exchange, technical drawings
+chief-architect	Chief Architect	no	-	Automated structural framing, roof engineering, material lists, and permit blueprints	
+enscape	Enscape	part	blender	Live embedded Revit or SketchUp viewport plugin and one-click client VR exports	High-quality 3D architectural rendering, lighting, materials, and animations
+lumion	Lumion	part	blender	Bundled 10,000+ archviz asset library, one-click weather presets, and live CAD sync	Architectural rendering, real-time Eevee previews, walkthrough videos
+navisworks	Navisworks	part	speckle	Automated 3D clash detection, 4D schedule simulation, quantification, and .nwd files	Federated 3D BIM web viewer, comments, diffs
+solibri	Solibri	no	-	Automated building-code rule checking, accessibility auditing, and clash rulesets	
+trimble-tekla	Trimble Tekla	no	-	Automated steel connection detailing, rebar schedules, shop drawings, and CNC exports	
+vectorworks	Vectorworks	part	freecad	Landscape and stage-lighting Spotlight modules, .vwx libraries, and polished 2D drafting	Parametric 3D modeling, BIM geometry, 2D drawings

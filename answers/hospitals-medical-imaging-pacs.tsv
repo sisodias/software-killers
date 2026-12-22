@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+ambra-health	Ambra Health	part	orthanc	Pre-connected national hospital exchange network, patient upload portals and zero-ops HIPAA cloud	Self-hosted DICOM storage, web sharing and image routing
+ge-centricity	GE Centricity	no	-	FDA-cleared clinical PACS, diagnostic hanging protocols, RIS/dictation integration and hospital SLAs	
+horos	Horos	yes	weasis	Native macOS Horos UI polish, 3D surface presets and Horos Cloud hosting	Cross-platform DICOM viewing, MPR, measurements and PACS queries
+materialise-mimics	Materialise Mimics	part	3d-slicer	FDA/ISO-13485 clinical clearance for surgical guides, 3-matic CAD meshing and medical support	CT/MRI medical segmentation, 3D modeling and STL export
+osirix-md	OsiriX MD	no	-	FDA 510(k) and CE Class IIa medical-device clearance for primary clinical diagnosis	
+osirix-osirix-viewer	OsiriX	part	weasis	FDA 510(k) and CE medical-device diagnostic clearance and native macOS OsiriX plugins	Multi-platform DICOM viewing, MPR/3D visualization and PACS links
+philips-intellispace	Philips IntelliSpace	no	-	FDA/CE diagnostic clearance, radiology workstations, Epic/RIS integration and 24/7 hospital SLAs	
+sectra-pacs	Sectra PACS	no	-	FDA/CE clinical clearance, unified radiology/pathology diagnostic workstations and hospital EHR integration	
+x-ray-engine	X-Ray Engine	no	-	3D PC game rendering engine, A-Life simulation and S.T.A.L.K.E.R. game SDK	

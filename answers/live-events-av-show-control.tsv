@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+chamsys-magicq	ChamSys MagicQ	part	qlc-plus	High-universe concert scaling, 3D MagicVis pre-vis, live busking tools and ChamSys desks	DMX and Art-Net lighting control, scenes and chasers
+etc-eos	ETC Eos	part	qlc-plus	Theatrical command-line tracking syntax, Augment3d 3D pre-vis and ETC desk hardware	DMX, Art-Net and sACN lighting control and cues
+grandma3-onpc	grandMA3 onPC	part	qlc-plus	Multi-user MA networking, Phasers, 3D pre-vis, MA hardware and festival rider files	Basic DMX and sACN lighting control and cues
+madmapper	MadMapper	part	mapmap	DMX LED pixel mapping, laser ILDA output, NDI/Syphon inputs and multi-projector blending	Open-source video projection mapping, surface warping and masking
+mitti	Mitti	part	casparcg	macOS drag-and-drop cue UI, instant scrubbing and simple theater operator setup	Reliable SDI and NDI live-event video cue playout
+propresenter	ProPresenter	yes	freeshow	Native CCLI SongSelect/Planning Center sync, SDI alpha key hardware and ProPresenter polish	Multi-screen lyrics, Bible slides, stage displays and NDI
+qlab	QLab	part	linux-show-player	macOS support, multi-surface video projection cues, DMX lighting and .qlab theater files	Multi-channel stage audio cues, fades and MIDI/OSC triggers
+resolume	Resolume	no	-	Real-time GPU clip grid, DXV codec, audio-reactive FX and projector edge blending	
+touchdesigner	TouchDesigner	part	ossia-score	Real-time GPU TOP/SOP node graph, GLSL shader pipeline and interactive sensor ecosystem	Timeline sequencing, OSC/MIDI routing and multimedia show automation
+vizrt	Vizrt	part	casparcg	3D AR virtual sets, camera tracking, newsroom MOS plugins and broadcast SLA	SDI/NDI broadcast playout and live HTML5 lower-third graphics

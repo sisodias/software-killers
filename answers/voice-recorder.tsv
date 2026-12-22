@@ -1,0 +1,5 @@
+id	product	answer	replacement	you lose	you keep
+audioshare	AudioShare	no	-	iOS/iPadOS AudioCopy and Inter-App Audio routing between mobile DAWs and synth apps	
+easy-voice-recorder	Easy Voice Recorder	part	fossify-voice-recorder	iOS support, automatic Google Drive/Dropbox cloud upload and Bluetooth stereo mic modes	Ad-free offline Android voice recording, widgets and M4A/MP3
+just-press-record	Just Press Record	no	-	One-tap Apple Watch and iPhone recording, automatic on-device transcription and iCloud sync	
+smart-voice-recorder	Smart Voice Recorder	yes	fossify-voice-recorder	Automatic silence-skipping during long recordings and live mic gain slider	Ad-free offline Android voice recording and local files

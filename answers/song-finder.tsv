@@ -1,0 +1,6 @@
+id	product	answer	replacement	you lose	you keep
+genius	Genius	part	lrclib	Crowdsourced lyric annotations, verified artist explanations, song credits and music articles	Synced and plain song lyrics lookup
+musixmatch	Musixmatch	part	lrclib	Licensed lyrics rights, official translations, mobile apps and streaming platform distribution	Free open-source plain and time-synced song lyrics
+shazam	Shazam	no	-	Built-in audio fingerprint database, iOS integration, Apple Music sync and reliability	
+soundhound	SoundHound	no	-	Hum-to-search audio engine and enterprise voice AI for cars and restaurants	
+trackid	TrackID	no	-	Built-in music fingerprint database without relying on Shazam or paid APIs	

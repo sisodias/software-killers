@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+abb-robotstudio	ABB RobotStudio	part	moveit	Exact virtual ABB OmniCore controller firmware, native RAPID generation and SafeMove commissioning	Collision-aware robot arm kinematics and ROS motion planning
+coppeliasim	CoppeliaSim	yes	gazebo	Self-contained point-and-click scene editor, built-in inverse-kinematics GUI and Lua scripting	3D robot physics simulation, sensors and ROS integration
+fanuc-roboguide	FANUC ROBOGUIDE	part	moveit	Virtual FANUC R-30iB Teach Pendant, verified cycle times and TP-KAREL program export	3D robot manipulator path planning and collision avoidance
+formant	Formant	no	-	Cloud robot fleet management, low-latency WebRTC teleoperation, alerts and OTA updates	
+foxglove	Foxglove	part	lichtblick	Foxglove Cloud petabyte MCAP data platform, shared team links and enterprise RBAC	Desktop and web ROS-MCAP robotics visualization and debugging
+kuka-sim	KUKA.Sim	part	moveit	Native KRL code generation, virtual KUKA OfficeLite controller accuracy and certified libraries	3D manipulator motion planning and collision-checking simulation
+nvidia-isaac-sim	NVIDIA Isaac Sim	part	gazebo	RTX ray-traced photorealistic camera sensors, Omniverse USD and GPU-parallel RL training	Open-source multi-robot physics simulation and ROS 2 sensors
+robodk	RoboDK	part	moveit	50+ industrial brand post-processors, CNC milling toolpath CAM import and Windows GUI	Robot kinematics and collision-free ROS trajectory planning

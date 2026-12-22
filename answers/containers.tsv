@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+amazon-ecr	Amazon ECR	yes	harbor	Native AWS IAM authentication, serverless S3 scaling and VPC pull speeds	Private OCI container registry, signing and vulnerability scanning
+amazon-eks	Amazon EKS	part	kubernetes	Managed AWS control plane SLA, Fargate nodes and native IAM integration	Self-managed Kubernetes cluster orchestration and container scheduling
+apple-silicon-macs	Apple Silicon Macs	no	-	Physical Apple Silicon Mac computer hardware and macOS	
+azure-kubernetes-service	Azure Kubernetes Service	part	kubernetes	Managed Azure control plane, Entra ID auth and turnkey node pools	Self-hosted Kubernetes cluster APIs and container orchestration
+docker-desktop	Docker Desktop	yes	podman	Docker Scout, Extensions marketplace and seamless default Docker Compose compatibility	Local OCI container builds, runs and Compose workflows
+docker-hub	Docker Hub	part	harbor	Public Official Images community catalog, Docker Scout and cloud builds	Private container image hosting, replication and proxy caching
+google-kubernetes-engine	Google Kubernetes Engine	part	kubernetes	Managed HA control plane, GKE Autopilot nodes and native GCP IAM	Standard Kubernetes workloads, deployments and cluster APIs
+jfrog-artifactory	JFrog Artifactory	part	astrum-repository	30+ package registry formats, Xray vulnerability scanning and enterprise geo-replication	Self-hosted proxy and private package artifact storage
+kubernetes-pod-security-policy	Kubernetes Pod Security Policy	yes	kubernetes	Legacy mutating PSP defaults without adding Kyverno or OPA Gatekeeper	Built-in Kubernetes Pod Security Admission enforcement levels
+lens	Lens	yes	k9s	Point-and-click desktop GUI, charts and Lens Desktop team spaces	Real-time Kubernetes cluster inspection, logs, exec and editing
+mirantis	Mirantis	part	okd	Docker Swarm mode support, FIPS-certified packages and commercial enterprise support	Enterprise Kubernetes distribution, container security and management
+orbstack	OrbStack	yes	colima	Sub-second Mac startup, native macOS GUI and automatic .orb.local domains	Lightweight macOS Docker container runtime and Linux VMs
+red-hat-openshift	Red Hat OpenShift	yes	okd	Red Hat enterprise support SLA, FIPS-certified RHEL CoreOS and certified operators	OpenShift Kubernetes platform, web console and workflows
+virtuozzo	Virtuozzo	part	cozystack	OpenVZ system container density, WHMCS hosting billing plugins and commercial SLA	Bare-metal multi-tenant Kubernetes and VM cloud infrastructure
+vmware-tanzu	VMware Tanzu	part	okd	Native vSphere integration, Tanzu Spring application tooling and VMware support	Enterprise multi-cluster Kubernetes platform and developer workflows

@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+agriwebb	AgriWebb	part	farmos	Offline ranch mobile app, Bluetooth EID scale sync and rotational grazing analytics	Livestock records, pasture maps, medical logs and inventory
+climate-fieldview	Climate FieldView	no	-	FieldView Drive tractor hardware, live combine yield maps and satellite imagery	
+conservis	Conservis	part	farmos	Grain marketing contracts, per-acre financial accounting, ERP sync and machine feeds	Field records, input logs, harvest tracking, farm maps
+cropio	Cropio	no	-	Satellite NDVI vegetation feeds, localized agronomy weather models and tractor telematics	
+cropx	CropX	no	-	Proprietary cellular soil-moisture probe hardware, irrigation algorithms and satellite feeds	
+farmlogs	FarmLogs	part	farmos	Automated field rainfall feeds, satellite crop imagery and grain marketing profitability	Field maps, planting/harvest logs, inputs and farm records
+granular	Granular	part	farmos	Per-acre financial accounting, grain contracts, satellite scouting and OEM machine sync	Field mapping, crop logs, inputs and harvest records
+herdwatch	Herdwatch	part	farmos	Official government calf/movement registration sync, Bluetooth EID readers and mobile offline UX	Herd inventory, animal health, pasture maps and records
+john-deere-operations-center	John Deere Operations Center	no	-	JDLink tractor cellular telemetry, StarFire RTK guidance sync and wireless cab prescriptions	
+trimble-ag	Trimble Ag	part	agopengps	Turnkey Trimble cab displays, RTX satellite corrections, certified hardware and dealer support	Tractor RTK autosteer, field boundaries and section control

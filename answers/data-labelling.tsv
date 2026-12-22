@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+dataloop	Dataloop	part	label-studio	Automated cloud data pipelines, serverless FaaS nodes, and multi-stage QA review	Multimodal image, video, text annotation, API webhooks
+encord	Encord	part	cvat	Native medical DICOM workflows, Encord Active QA analytics, and managed cloud pipelines	Video frame interpolation, bounding boxes, polygons, 3D
+labelbox	Labelbox	part	label-studio	Labelbox Boost human workforce, Catalog vector search, QA consensus, and enterprise RBAC	Multimodal labeling UIs, ML pre-labeling, dataset exports
+markup-getmarkup	Markup	yes	label-studio	Hosted SaaS setup, prebuilt clinical ontologies and zero-config AI auto-labeling	Self-hosted NLP text annotation, NER and review workflows
+prodigy	Prodigy	part	label-studio	Native spaCy CLI active-learning recipes and lightweight Python-scripted keyboard UX	Local self-hosted NER, text, LLM preference labeling
+roboflow	Roboflow	part	cvat	One-click cloud GPU model training, Roboflow Universe datasets and managed inference APIs	Self-hosted image/video bounding-box, polygon and assisted labeling
+scale-ai	Scale AI	no	-	Managed global human labeling and PhD RLHF workforce with accuracy SLAs	
+superannotate	SuperAnnotate	part	label-studio	Managed labeling workforce marketplace, enterprise QA review analytics, and LiDAR polish	Self-hosted image, text, audio, video, LLM labeling
+v7	V7	part	label-studio	Cloud Auto-Annotate segmentation, medical DICOM viewer, V7 Go agents, and QA reviews	Image/document bounding-box/polygon annotation, JSON/COCO exports

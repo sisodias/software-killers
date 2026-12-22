@@ -1,0 +1,33 @@
+id	product	answer	replacement	you lose	you keep
+acdsee	ACDSee	yes	digikam	Full layered Edit mode, proprietary AI sky/face tools and Windows speed polish	Fast local photo cataloging, tagging and RAW viewing
+adobe-lightroom	Adobe Lightroom	yes	darktable	Adobe cloud mobile sync, one-click AI masking/denoise and Lightroom presets	Non-destructive RAW editing, tethered shooting and photo cataloging
+adobe-photoshop	Adobe Photoshop	part	gimp	Firefly Generative Fill, non-destructive Smart Objects, native CMYK and PSD agency parity	Layered photo editing, masking, brushes and color grading
+adobe-photoshop-lightroom	Adobe Photoshop Lightroom	part	darktable	Creative Cloud mobile sync, AI generative remove/denoise and Adobe camera profiles	Non-destructive RAW editing, photo catalog, color grading and presets
+affinity-photo	Affinity Photo	part	gimp	Live non-destructive filter layers, iPad version, smooth CMYK and Affinity StudioLink	Layered desktop photo editing, masks and RAW plugins
+artweaver	Artweaver	yes	krita	Artweaver collaborative team-painting sessions and native AWD project files	Natural-media brushes, pen-tablet painting, layers and canvas blending
+capture-one	Capture One	part	darktable	Capture One Live review, tailored camera profiles and studio tethering speed	Tethered RAW shooting, color grading and session catalogs
+compositor-compositor-digital	Compositor	no	-	Hosted interactive web widget for embedding user-generated photo composites	
+corel-paintshop-pro	Corel PaintShop Pro	yes	gimp	Built-in AI background/upscale tools and Corel proprietary .pspimage files	Layered raster editing, retouching, masks and color tools
+corel-photo-paint	Corel Photo-Paint	part	gimp	Native CorelDRAW/CPT file integration, CMYK print workflows and commercial plugins	Layered photo editing, masks, retouching brushes and image filters
+deluxe-paint	Deluxe Paint	yes	pixieditor	Retro Amiga/DOS color-cycling animation tricks and native IFF/LBM file format	Pixel art drawing, custom palettes, layers and sprite animation
+dxo-photolab	DxO PhotoLab	yes	darktable	DeepPRIME AI denoising, lab-measured optical modules and U-Point local masks	Non-destructive RAW processing, color grading and lens corrections
+faceapp	FaceApp	no	-	One-tap hosted neural portrait filters for aging, hairstyles and facial expressions	
+facetune	Facetune	no	-	One-tap mobile AI selfie retouching, face reshaping and portrait video smoothing	
+imagekit	ImageKit	part	imgproxy	Global delivery network and media library	Resizing and converting pictures on the fly from a web address
+luminar	Luminar	part	darktable	One-click AI sky replacement, Relight AI, portrait retouching and iPad/iPhone apps	Non-destructive RAW development, color grading and photo organization
+luminar-neo	Luminar Neo	part	darktable	One-click AI sky replacement, Portrait Bokeh, Relight AI and generative erase	Non-destructive RAW developing, color grading, masking and corrections
+microsoft-expression-design	Microsoft Expression Design	no	-	Vector illustration tools, native XAML/WPF export and Expression Suite integration	
+microsoft-paint	Microsoft Paint	yes	gimp	Instant lightweight simplicity and Windows built-in Copilot AI image tools	Cropping, resizing, drawing, text overlays and basic image edits
+on1	ON1	no	-	Automatic machine-learning face detection, skin smoothing and one-click portrait retouching	
+on1-photo-raw	ON1 Photo RAW	part	darktable	NoNoise AI, Tack Sharp AI, sky swap and built-in portrait presets	Non-destructive RAW editing, local photo browsing and masking
+paint-shop-pro	Paint Shop Pro	yes	gimp	Corel .pspimage compatibility, guided templates and built-in AI filters	Layered raster editing, brushes, masks and color correction
+photopea	Photopea	part	minipaint	Full PSD smart objects, Sketch/Figma/AI file fidelity and pro retouching tools	No-install browser image editing with layers and filters
+picpick	PicPick	no	-	Hotkey scrolling screenshots, on-screen pixel ruler, magnifier and instant annotations	
+picsart	Picsart	no	-	Mobile-first social templates, licensed sticker library and one-tap cloud AI tools	
+pixelmator-pro	Pixelmator Pro	part	gimp	Native macOS GPU polish, ML auto-selection, super-resolution and vector-raster blend	Layered photo editing, masks, color grading and retouching
+pixlr	Pixlr	part	minipaint	One-click AI background removal, generative AI tools and social templates	In-browser photo cropping, layers, filters and quick edits
+prequel	Prequel	no	-	Automated B2B warehouse-to-customer data sync pipelines and connector monitoring	
+registax	Registax	no	-	Automated planetary video frame alignment, lucky-imaging stacking and astronomical wavelets	
+snapseed	Snapseed	part	image-toolbox	iOS support, U-Point selective edits, healing brush and non-destructive stacks	Offline Android photo filters, cropping, adjustments and exports
+timthumb	Timthumb	part	imgproxy	Drop-in PHP URL query resizing and automatic web caching endpoint	Automated server-side image cropping, resizing and format conversion
+youcam-makeup	YouCam Makeup	no	-	Real-time AR face-tracking virtual makeup try-on SDK for beauty stores	

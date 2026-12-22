@@ -1,0 +1,15 @@
+id	product	answer	replacement	you lose	you keep
+abaqus	Abaqus	part	elmer-fem	Abaqus/CAE GUI, explicit crash dynamics, complex nonlinear contact and UMAT routines	Open-source structural finite-element stress, thermal and modal analysis
+ansys	Ansys	part	elmer-fem	Ansys Workbench CAD GUI, HFSS/Fluent suite, nonlinear contact and industry certification	Open-source finite-element structural, thermal and electromagnetic simulations
+anylogic	AnyLogic	part	jaamsim	Agent-based modeling, system dynamics, GIS maps and pedestrian/rail libraries	3D discrete-event process, queue and resource simulation modeling
+arena	Arena	yes	jaamsim	OptQuest automated parameter optimization, legacy SIMAN models and Rockwell support	GUI discrete-event simulation, queues, resources and 3D animation
+comsol	COMSOL	part	elmer-fem	Unified COMSOL GUI, CAD LiveLink, automatic equation coupling and App Builder	Multiphysics FEA across structural, thermal, EM and acoustics
+fluka	FLUKA	no	-	Particle transport Monte Carlo physics models and nuclear interaction cross-sections	
+labview	LabVIEW	no	-	Graphical G programming, NI DAQ/PXI/FPGA hardware drivers and real-time test benches	
+maple	Maple	yes	sagemath	Polished interactive Maple worksheet UI, MapleSim and niche symbolic solvers	Symbolic calculus, algebra, differential equations, plotting and notebooks
+maplesim	MapleSim	part	openmodelica	Maple symbolic equation simplification, proprietary component libraries and vendor support	Multi-domain Modelica physical modeling and system simulation
+mathcad	Mathcad	part	sagemath	WYSIWYG printable engineering calculation sheets and automatic physical-unit tracking	Symbolic algebra, equation solving, plotting and math notebooks
+mathematica	Mathematica	part	sagemath	Wolfram curated knowledgebase, Manipulate UI widgets and top symbolic integral coverage	Symbolic algebra, calculus, numerical computing and math notebooks
+matlab	MATLAB	part	gnu-octave	Simulink, specialized domain Toolboxes, Live Scripts, App Designer and JIT speed	MATLAB-compatible matrix scripting, linear algebra and scientific plotting
+simulink	Simulink	part	scilab	Simscape/automotive blocksets, Stateflow, HIL hardware and certified C code generation	Block-diagram modeling and dynamic control simulation via Xcos
+star-ccm-plus	STAR-CCM+	part	openfoam	Integrated GUI, automated CAD-to-polyhedral meshing, coupled physics and vendor support	Finite-volume CFD solvers, turbulence models and parallel runs

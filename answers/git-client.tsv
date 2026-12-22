@@ -1,0 +1,15 @@
+id	product	answer	replacement	you lose	you keep
+beyond-compare	Beyond Compare	part	meld	Hex/CSV table diffs, image comparison, remote FTP or S3 sync	Two-way/three-way text diffs, merges, folder compare
+broadon-s-ios	BroadOn's IOS	part	mini-fail0verflow	Official retail Wii game and system channel IOS compatibility	Low-level ARM hardware control for Nintendo Wii homebrew
+fork	Fork	yes	sourcegit	Native macOS AppKit UI feel and Fork's built-in visual merge resolver	Fast Git GUI, commit graph, interactive rebase
+gitkraken	GitKraken	yes	sourcegit	Jira and GitHub issue panels, multi-repo Workspaces, and GitKraken AI	Visual Git commit graph, drag-and-drop branching, rebase
+kaleidoscope	Kaleidoscope	part	meld	Native macOS polish, image onion-skin diffs, PDF compare, and Xcode integration	Two-way/three-way text diffs, merges, folder comparison
+nintendo	Nintendo	no	-	Nintendo game consoles, first-party games, and online gaming ecosystem	
+pierre	Pierre	part	gitea	Hosted for you, stacked pull requests	Git hosting, pull requests and code review
+smartgit	SmartGit	yes	sourcegit	Built-in Git-SVN bridge, in-app PR review workflow, and commercial support	Cross-platform Git GUI, commit graph, interactive rebase
+smartgit-smartgit	SmartGit	yes	sourcegit	Built-in Git-SVN bridge, inline GitHub/Bitbucket PR review UI and commercial support	Cross-platform graphical Git client, graph, rebase and diffs
+sourcetree	Sourcetree	yes	sourcegit	Mercurial repository support and native Bitbucket or Jira links	Visual Git commit graph, branching, interactive rebase
+spa-frameworks	SPA frameworks	no	-	Frontend single-page application framework category, not a Git client	
+sublime-merge	Sublime Merge	yes	sourcegit	Sublime C++ monorepo speed and tight Sublime Text editor integration	Fast Git GUI, hunk staging, blame, graph
+thin-telework-system	Thin Telework System	no	-	Managed secure remote desktop gateway and zero-config Windows telework client	
+tower	Tower	yes	sourcegit	One-click Cmd+Z Git undo, built-in PR reviews, and native macOS polish	Visual Git client, commit graph, rebase, submodules

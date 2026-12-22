@@ -1,0 +1,21 @@
+id	product	answer	replacement	you lose	you keep
+cacoo	Cacoo	yes	draw-io	Built-in hosted real-time multiplayer presence, commenting and Nulab Backlog sync	Flowcharts, cloud architecture diagrams, wireframes and icon libraries
+code-to-flowchart	Code to Flowchart	no	-	Automated source-code parsing generating interactive control-flow diagrams from code	
+creately	Creately	part	draw-io	Real-time multiplayer cloud canvas, database-linked shapes and team comment threads	Business diagrams, flowcharts, UML, org charts and templates
+dbdiagram-io	dbdiagram.io	yes	drawdb	Live side-by-side DBML code editing, hosted dbdocs portals and team cloud	Database ERD diagrams with DBML and DDL export
+dependency-walker	Dependency Walker	no	-	Windows PE binary DLL import/export tree inspection and missing-module diagnostics	
+diptrace	DipTrace	no	-	Electronic schematic capture, multi-layer PCB autorouting, DRC checks and Gerber output	
+drawsql	DrawSQL	yes	drawdb	Hosted team collaboration links, version history and 200+ framework schema templates	Visual SQL ERD modeling and DDL import/export scripts
+enterprise-architect	Enterprise Architect	no	-	Semantic UML/SysML/ArchiMate model repository, requirements traceability, simulation and code generation	
+flowgorithm	Flowgorithm	no	-	Executable flowchart runtime, step-by-step variable debugger and code export	
+gliffy	Gliffy	yes	draw-io	Turnkey paid Confluence Cloud marketplace plugin and managed SaaS storage	HTML5 flowcharts, UML, AWS/network icons and Gliffy import
+lucidchart	Lucidchart	part	draw-io	Real-time multiplayer cloud canvas, live AWS/Azure auto-import and data-linked shapes	Flowcharts, UML, cloud architecture, ERD and Visio
+microsoft-visio	Microsoft Visio	yes	draw-io	Live Excel/SQL data-linked shapes, CAD DWG floor plans and M365 integration	Flowcharts, BPMN, network diagrams, org charts, .vsdx
+mindmeister	MindMeister	part	freeplane	Real-time browser multiplayer co-editing, team comments, voting and cloud hosting	Hierarchical mind maps, icons, folding branches and exports
+mindnode	MindNode	part	freeplane	Native iOS-iPadOS apps, iCloud sync, Apple Pencil support and sleek Apple design	Desktop hierarchical mind-mapping, node styling and outline exports
+omnigraffle	OmniGraffle	yes	draw-io	Native macOS/iPadOS Apple Pencil polish, precision vector artboards and Omni scripting	Flowcharts, technical diagrams, wireframes, stencils and SVG/PDF export
+puzzle-puzzleapp	Puzzle	part	draw-io	Managed SaaS team workspace, linked SOP step metadata and process owner views	Visual process flowcharts, swimlanes, templates and SVG/PNG exports
+smartdraw	SmartDraw	part	draw-io	Scaled architectural floor plans, auto-layout engines and specialized legal/CAD templates	Flowcharts, org charts, network diagrams, UML, Visio
+vertabelo	Vertabelo	part	drawdb	Automated version-to-version SQL migration diffs, logical modeling and team versioning	Visual SQL table design, ERDs and DDL generation
+xmind	XMind	part	freeplane	Pitch presentation mode, modern visual diagram themes, mobile apps and cloud sync	Cross-platform desktop mind mapping, notes and outline views
+yed	yEd	part	draw-io	Automatic hierarchical/organic graph layout algorithms and GraphML/Excel data-driven diagrams	Desktop/web diagramming, flowcharts, UML and SVG/PDF exports

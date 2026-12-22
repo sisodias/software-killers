@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+aqua-voice	Aqua Voice	part	handy	Hosted low-latency AI models, voice editing commands, and screen context	System-wide speech-to-text typing into any desktop app
+dragon	Dragon	part	handy	Certified medical and legal dictionaries, EHR integration, and hands-free OS commands	Offline desktop speech-to-text dictation into documents and apps
+exemplary-ai	Exemplary AI	part	vibe	Cloud AI clip generation, show-notes writer, web editor and cloud GPUs	Offline multilingual audio/video transcription, speakers and subtitles
+gladia	Gladia	part	whisper-cpp	Managed GPU API scaling, sub-second streaming diarization, and enterprise SLAs	Self-hosted local Whisper transcription and batch speech-to-text inference
+macwhisper	MacWhisper	yes	vibe	Native Swift macOS polish, live meeting capture, and paid Pro cloud models	Local Whisper audio/video transcription, subtitles, exports
+monologue	Monologue	part	handy	Hosted AI style adaptation, screen-aware formatting, and managed cloud models	Local offline voice-to-text dictation into any desktop app
+superwhisper	Superwhisper	yes	voiceink	Official iOS companion keyboard app and bundled cloud Pro models	Local macOS Whisper dictation, vocabulary, text cleanup
+typeless	Typeless	part	handy	Bundled cloud AI text polishing, tone rewriting, and mobile app sync	Offline desktop voice dictation into any app
+voibe	Voibe	part	handy	Voibe-specific cloud sync or custom AI formatting presets	Local offline speech-to-text dictation into desktop apps
+willow-onewillow	Willow	no	-	Wearable cordless breast pump hardware, suction control, and milk volume tracking	
+willow-voice	Willow Voice	part	handy	Bundled cloud AI writing cleanup, iOS app, and hosted low-latency models	Offline desktop voice-to-text dictation into any text box
+wispr-flow	Wispr Flow	part	voiceink	Windows and iOS apps, bundled cloud AI editing, and per-app tone matching	Local macOS voice-to-text dictation, custom dictionary, and auto-pasting
+wispr-flow-flowvoice-ai	Wispr Flow	part	openwhispr	iOS voice keyboard, app-aware cloud AI tone rewriting and cross-device dictionary sync	Local desktop push-to-talk Whisper/Parakeet dictation into apps

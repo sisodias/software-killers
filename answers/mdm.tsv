@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+addigy	Addigy	part	fleet	Multi-tenant MSP client hierarchy, built-in LiveDesktop remote control and turnkey app catalog	Apple MDM profiles, osquery telemetry, scripts and checks
+data-studio	Data Studio	no	-	Master data cleansing, entity matching, address enrichment and data quality pipelines	
+hexnode	Hexnode	part	fleet	Kiosk and signage lockdown UI, Fire OS support, geofencing and remote view	Cross-platform MDM profiles, osquery inventory and remote lock
+jamf	Jamf	part	fleet	Jamf Protect EDR, Jamf Connect, Self Service catalog and Apple SLA	macOS/iOS MDM profiles, FileVault policies and osquery
+kandji	Kandji	part	fleet	200+ turnkey auto-patched Mac apps, Liftoff onboarding UI, Passport login and SaaS	GitOps Apple MDM profiles, osquery checks and commands
+microsoft-intune	Microsoft Intune	part	fleet	Entra ID Conditional Access, Windows Autopilot ease, M365 MAM and Defender sync	Windows, Mac and mobile MDM profiles and inventory
+miradore	Miradore	part	fleet	Simple non-technical cloud UI, Android kiosk polish and managed SaaS hosting	Cross-platform MDM profiles, inventory, remote lock and wipe
+mosyle	Mosyle	part	fleet	macOS antivirus, IdP Mac login, easy school UI and zero-ops VPP apps	Apple MDM enrollment, configuration profiles, scripts and osquery
+vmware-workspace-one	VMware Workspace ONE	part	fleet	Rugged Zebra Android management, Per-App VPN tunnel, Intelligent Hub SSO and SLA	Laptop and mobile MDM profiles, scripts and osquery

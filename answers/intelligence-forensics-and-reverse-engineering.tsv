@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+basemark-gpu	Basemark GPU	no	-	Cross-platform Vulkan, Metal and DirectX 3D GPU performance benchmarks	
+binary-ninja	Binary Ninja	yes	ghidra	Fast native C++ UI speed, clean HLIL-MLIL IR APIs and commercial support	Multi-architecture binary disassembly, C decompilation and scripting automation
+cellebrite	Cellebrite	no	-	Locked iPhone and Android physical extraction exploits, hardware cables and decryption	
+encase	EnCase	part	autopsy	Remote enterprise network collection agents, commercial artifact parsers and courtroom certification	Disk image analysis, file recovery, timelines and search
+ftk	FTK	part	autopsy	Distributed multi-node case indexing, PRTK password cracking and enterprise scale	Workstation disk parsing, file carving and timelines
+hopper	Hopper	yes	ghidra	Lightweight native macOS interface speed and Objective-C selector convenience	Binary disassembly, control-flow graphs and pseudo-C decompilation
+ida-pro	IDA Pro	yes	ghidra	Hex-Rays decompiler edge-case accuracy, native UI speed, FLIRT signatures and IDA plugins	Multi-arch disassembly, decompilation, Python scripting and team servers
+jeb	JEB	part	jadx	Native ARM and x86 JNI binary decompilation, interactive debugger and refactoring	Fast Android APK-DEX decompilation to readable Java
+magnet-axiom	Magnet AXIOM	part	autopsy	Cloud iCloud and M365 acquisition, mobile physical extraction and chat correlation	Computer disk triage, artifact parsing and timelines
+x-ways	X-Ways	part	autopsy	Ultra-fast multi-terabyte raw speed, low-level hex editing and portable Windows footprint	Forensic disk imaging analysis, recovery and artifact modules

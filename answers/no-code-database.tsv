@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+airtable	Airtable	part	baserow	Airtable Extensions, advanced automations, and Baserow's paid Kanban or RBAC features	Spreadsheet relational tables, linked fields, formulas, REST APIs
+fibery	Fibery	part	baserow	Linked rich-text wiki docs, whiteboards, and native Intercom or Jira sync	Custom relational tables, linked records, Kanban, workflows
+filemaker	FileMaker	part	nocobase	Native macOS/Windows apps, FileMaker Go iPad offline app, .fmp12 scripts	Custom relational database apps, forms, role permissions
+glide	Glide	part	budibase	Live two-way Google Sheets sync, polished mobile-first PWA templates and zero-ops SaaS	No-code responsive web apps backed by databases
+jetadmin	Jetadmin	yes	budibase	Managed SaaS hosting and some turnkey SaaS connectors like HubSpot/Salesforce	No-code internal admin panels, SQL/REST views and workflows
+knack	Knack	part	baserow	Turnkey cloud hosting, built-in payment collection forms, and zero-ops client portals	Relational no-code database, views, forms, web apps
+microsoft-access	Microsoft Access	part	nocobase	Offline single-file .accdb desktop databases, VBA macros, and native Office links	Relational tables, data entry forms, internal apps
+microsoft-lists	Microsoft Lists	yes	baserow	Native Microsoft Teams embedding, SharePoint permissions, and Power Automate triggers	Structured team lists, custom fields, filters, forms
+oracle-application-express	Oracle Application Express	part	budibase	Native inside-Oracle Database PL/SQL execution, Oracle ERP integration and enterprise support	Low-code internal web apps, forms, tables and RBAC
+pickaxe-pickaxe-co	Pickaxe	no	-	No-code monetized AI prompt apps, hosted LLM credits and built-in Stripe paywalls	
+quickbase	Quickbase	part	baserow	Enterprise Pipelines integrations, granular IT governance, and managed HIPAA cloud	Custom relational databases, intake forms, formulas, tables
+smartsuite	SmartSuite	part	baserow	Built-in executive dashboards, no-code automations, mobile apps, and managed cloud	Relational tables, linked records, custom fields, forms
+stacker	Stacker	part	budibase	Turnkey two-way Airtable and Salesforce portal sync and zero-ops SaaS hosting	Custom web portals, database views, forms, RBAC

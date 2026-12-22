@@ -1,0 +1,6 @@
+id	product	answer	replacement	you lose	you keep
+howdy	Howdy	yes	ryface	Mature distro packages, broad IR camera quirks handling and community troubleshooting	Linux PAM face authentication using your webcam
+one-identity	One Identity	part	jumpserver	Identity governance, Active Directory lifecycle management, hardware appliances and enterprise compliance	Privileged bastion access, session recording and access approvals
+strongdm	StrongDM	part	teleport	Enterprise SAML/OIDC SSO, approval workflows, managed control plane and SaaS connectors	Zero-trust proxy and audit logs for servers, databases
+wallix	WALLIX	part	jumpserver	Endpoint privilege elevation, certified compliance packages and commercial enterprise support	Bastion proxy, SSH/RDP session recording and credential vaulting
+windows-hello	Windows Hello	no	-	TPM hardware security, IR anti-spoofing, fingerprint login, FIDO2 passkeys and Entra ID	

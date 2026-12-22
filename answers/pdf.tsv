@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+adobe-acrobat	Adobe Acrobat	part	stirling-pdf	Inline PDF text editing, interactive form design, Adobe Sign, and prepress	PDF merging, splitting, OCR, compression, and batch conversions
+adobe-acrobat-reader	Adobe Acrobat Reader	yes	okular	Complex Adobe XFA dynamic forms, Adobe Cloud sync and mobile Reader apps	Desktop PDF viewing, printing, text search, comments and form filling
+adobe-reader	Adobe Reader	yes	okular	Proprietary XFA dynamic forms, Adobe Cloud sync, and mobile reader app	Fast desktop PDF viewing, annotations, form filling
+bluebeam	Bluebeam	no	-	Bluebeam Studio live sessions, certified AEC takeoff tools, and CAD workflows	
+finereader-pdf	FineReader PDF	part	stirling-pdf	ABBYY's layout-preserving Word/Excel OCR accuracy, visual proofreader and document comparison	Scanned PDF OCR text layers, merging, splitting and basic conversion
+foxit	Foxit	part	stirling-pdf	Desktop inline text editing, legal eSign audit trails, and Office plugins	PDF merging, splitting, OCR, compression, and format conversion
+foxit-pdf-editor	Foxit PDF Editor	part	stirling-pdf	Desktop inline paragraph editing, interactive form builder, and cloud reviews	PDF merge, split, OCR, redaction, and Office conversions
+ilovepdf	iLovePDF	yes	stirling-pdf	Zero-setup cloud web access and iLovePDF mobile or desktop apps	PDF merge, split, compress, OCR, format conversion
+nitro-pdf	Nitro PDF	part	stirling-pdf	Desktop inline PDF editing, Office ribbon plugins, and Nitro Sign e-signatures	PDF conversion, merging, splitting, OCR, and batch processing
+pdf-expert	PDF Expert	part	okular	Native macOS and iPadOS apps, Apple Pencil sync, and inline text editing	Desktop PDF reading, highlighting, annotations, and form filling
+pdf-xchange-editor	PDF-XChange Editor	part	okular	Direct inline PDF text editing, custom stamps, and advanced form design	Fast desktop PDF viewing, highlights, form filling
+pdfelement	PDFelement	part	stirling-pdf	Desktop WYSIWYG text editing, fillable form builder, and mobile app sync	PDF OCR, format conversion, merge, split, and compression
+pdfgear	PDFgear	part	stirling-pdf	Native desktop/mobile PDF reading, direct inline text editing and AI document chat	PDF merging, splitting, compression, OCR, watermarking and format conversion
+printfriendly	PrintFriendly	part	stirling-pdf	One-click browser extension and interactive click-to-delete paragraph/image page cleanup	Converting web pages and HTML documents into clean PDF files
+sejda	Sejda	yes	stirling-pdf	Browser inline text editing and zero-setup hosted web access	PDF merge, split, compress, OCR, crop, conversion
+smallpdf	Smallpdf	yes	stirling-pdf	Zero-setup cloud hosting, mobile scanner app, and bundled AI summaries	PDF compression, conversion, merge, split, OCR, and signing
+soda-pdf	Soda PDF	part	stirling-pdf	Desktop reader app, inline PDF text editing, and interactive form design	PDF merge, split, compress, OCR, and format conversions
+tinywow	Tinywow	part	snapotter	Hosted AI writing generators and zero-setup browser utility website	Browser PDF, image, audio, and video conversion tools
+wordstar	Wordstar	part	wordstar-rs	Native legacy .ws binary file support and classic DOS printer drivers	WordStar 7 keybindings and distraction-free keyboard word processing

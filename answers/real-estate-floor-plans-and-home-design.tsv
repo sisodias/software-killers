@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+arch-appnation-co	Arch	no	-	Consumer iOS photo-redesign app, hosted AI diffusion models and instant room styles	
+floorplanner	Floorplanner	part	sweet-home-3d	Browser collaboration, 260,000+ cloud furniture models and real-estate brokerage portals	Offline 2D and 3D residential floor plans
+homestyler	Homestyler	part	sweet-home-3d	Cloud photorealistic GPU rendering, browser sharing and real-brand furniture model catalogs	Local 2D floor planning and 3D interior modeling
+live-home-3d	Live Home 3D	part	sweet-home-3d	iOS/iPad LiDAR room scanning, photorealistic exterior terrain/roofing and rich commercial furniture catalog	2D floor-plan drawing, 3D interior walkthroughs and furniture
+magicplan	magicplan	part	pascal-editor	Native iPhone LiDAR camera room scanning, Xactimate sketching and contractor cost estimates	Browser-based building floor-plan drawing and interactive layout editing
+planner-5d	Planner 5D	part	sweet-home-3d	iOS and Android apps, AI blueprint scanning and photorealistic cloud snapshots	Desktop 2D floor planning and 3D home layouts
+rayon-rayon-design	Rayon	part	pascal-editor	Figma-like multiplayer 2D CAD blocks, DWG architectural layers and presentation sheets	Browser-based architectural floor-plan sketching and building layout editing
+roomgpt	RoomGPT	part	roomgpt-using-next-js	Managed hosting, bundled Replicate GPU inference credits and newer commercial style presets	Self-hosted AI room restyling with your API keys
+roomsketcher	RoomSketcher	part	sweet-home-3d	Cloud team sharing, interactive 360 tours and paid human blueprint-redrafting services	Desktop 2D floor plans, measurements and 3D renders

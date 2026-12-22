@@ -1,0 +1,18 @@
+id	product	answer	replacement	you lose	you keep
+beehiiv-rss-feed	Beehiiv RSS feed	no	-	Hosted email newsletter sending, subscriber growth tools and built-in Beehiiv monetization	
+feedly	Feedly	yes	freshrss	Feedly Leo AI deduplication, team shared boards and zero-ops cloud hosting	Organizing, reading and filtering RSS feeds across devices
+flipboard	Flipboard	part	freshrss	Algorithmic topic curation, publisher magazine layouts and social discovery feed	News and blogs collected in one RSS feed
+glasp	Glasp	part	omnivore	In-page live browser/YouTube highlighting extension and public social highlight discovery	Article saving, passage highlights, notes and knowledge-base export
+google-chrome-sync	google chrome sync	part	floccus	Synced Chrome extensions, passwords, tab groups, history and autofill	Encrypted bookmark syncing across Chrome, Firefox and mobile
+inoreader	Inoreader	part	freshrss	Built-in newsletter-to-RSS inbox, webpage change monitoring and social feed ingestion	High-volume RSS reading, filter rules and mobile sync
+instapaper	Instapaper	yes	wallabag	Managed SaaS sync, speed-reading mode and ultra-minimal native iOS polish	Offline read-later articles, highlights and Kindle delivery
+matter	Matter	part	wallabag	Neural text-to-speech audio queue, newsletter email inbox and polished iOS sync	Clean distraction-free article saving, reading and text highlights
+microsoft-edge-sync	microsoft edge sync	part	floccus	Synced extensions, passwords, open tabs, Edge Collections and autofill	Private cross-device native browser bookmark synchronization
+opera-sync	opera sync	part	floccus	Synced passwords, open tabs, browsing history and Opera Speed Dial	Private cross-browser bookmark synchronization using your own storage
+pinboard	Pinboard	yes	linkding	Zero-ops hosted uptime and Pinboard's legacy full-text cloud archive	Fast, minimal tag-based bookmarking, notes and Wayback archival
+pocket	Pocket	yes	wallabag	Managed cloud hosting, built-in article audio listen mode and recommendation feed	Offline article saving, tagging, highlights and Kobo sync
+raindrop-io	Raindrop.io	yes	karakeep	Managed cloud sync, nested folder hierarchy polish and cloud PDF highlighting	Visual bookmark manager, tagging, archives and extensions
+readwise-reader	Readwise Reader	part	wallabag	PDF, EPUB and YouTube transcripts, Ghostreader AI and spaced-repetition review	Saving, tagging and highlighting articles for offline reading
+rss-com	RSS.com	no	-	Podcast audio hosting, Apple/Spotify directory distribution, IAB analytics and dynamic ad insertion	
+swym-wishlist-plus	Swym Wishlist Plus	no	-	Shopify storefront customer wishlists, save-for-later carts and automated back-in-stock alerts	
+xmarks	Xmarks	part	karakeep	Automatic two-way native browser bookmark-bar and open-tab synchronization	Cross-device bookmark saving, tagging, search and web access

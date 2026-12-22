@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+cisco-packet-tracer	Cisco Packet Tracer	part	gns3	Bundled legal Cisco IOS images, NetAcad .pkt labs and lightweight student setup	Visual multi-vendor network topology simulation and routing labs
+ericsson-core	Ericsson Core	part	open5gs	Nationwide carrier five-nines reliability, lawful intercept, global roaming and Ericsson 24/7 SLAs	3GPP 5G SA and 4G LTE private core
+solarwinds-npm	SolarWinds NPM	yes	librenms	NetPath hop-by-hop path visualization, Orion Windows UI polish and commercial vendor SLAs	SNMP network discovery, device health, bandwidth and alerting
+sonar	Sonar	no	-	ISP recurring card/ACH billing, subscriber CRM, field-tech dispatch, provisioning and FCC mapping	
+splynx	Splynx	part	daloradius	Recurring ISP payment billing, subscriber CRM, TR-069 router provisioning and field-tech ticketing	RADIUS subscriber auth, bandwidth quotas and hotspot management
+uisp	UISP	part	librenms	Ubiquiti radio configuration, bulk firmware updates, RF link planning and WISP billing	SNMP uptime monitoring, traffic graphs, alerts and inventory

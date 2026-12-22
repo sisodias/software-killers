@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+acquia-dam	Acquia DAM	part	resourcespace	Enterprise Drupal and PIM connectors, global CDN transforms and managed cloud SLA	Self-hosted digital asset management, collections, metadata and permissions
+adobe-dynamic-media-classic	Adobe Dynamic Media Classic	part	imgproxy	Global Akamai CDN delivery, 360 spin-sets, video streaming and AEM DAM sync	On-the-fly image resizing, cropping, watermarking and WebP/AVIF conversion
+air	Air	no	-	Encrypted messaging platform and mobile chat client	
+aprimo	Aprimo	part	pimcore	Marketing budget/spend MRM, regulated creative proofing and managed SaaS cloud	Centralized brand DAM, metadata tagging and asset portals
+brandfolder	Brandfolder	part	resourcespace	Smartsheet integration, CDN dynamic resizing, brand analytics and polished external portals	Self-hosted brand asset library, collections and access controls
+bynder	Bynder	part	resourcespace	Dynamic brand templates, Creative Workflow approvals, Adobe connectors and managed cloud	Self-hosted DAM for organizing, tagging and sharing assets
+canto	Canto	part	resourcespace	Managed SaaS simplicity, AI facial recognition, Adobe plugins and branded media portals	Organized digital asset library with metadata and permissions
+celum	Celum	part	pimcore	Creative Workrooms proofing, native Adobe InDesign/CC plugins and managed SLA	Enterprise asset repository, taxonomy, permissions and automated renditions
+censhare	Censhare	part	pimcore	Automated print/InDesign catalog publishing, semantic graph engine and vendor SLA	Enterprise DAM, PIM, content workflows and multi-channel delivery
+coremedia-content-cloud	CoreMedia Content Cloud	part	pimcore	Turnkey SAP/Salesforce commerce storefront overlays, live shoppable preview and SLA	Enterprise CMS, digital asset management, localization and APIs
+filecamp	Filecamp	yes	resourcespace	Zero-ops SaaS hosting, lightweight visual proofing UI and instant client onboarding	Branded online asset library with folders and sharing
+frontify	Frontify	part	resourcespace	Interactive online brand guidelines, Figma design tokens and templated creative publishing	Centralized brand asset repository, tagging and controlled sharing
+image-relay	Image Relay	part	pimcore	Zero-ops SaaS hosting, turnkey Adobe CC plugin and polished brand portals	Centralized asset library, specs, metadata and sharing links
+magic-patterns	Magic Patterns	no	-	AI UI prototyping, design-system component generation and Figma-to-React export	
+mediavalet	MediaValet	part	resourcespace	Managed Azure scaling, AI video transcription, Adobe plugins and enterprise SLA	Self-hosted digital asset library, metadata, permissions and sharing
+optimizely-content-management	Optimizely Content Management	part	pimcore	Built-in Optimizely experimentation, AI personalization and managed enterprise cloud	Multi-channel CMS, digital asset management, workflows and APIs
+photoshelter-for-brands	PhotoShelter for Brands	part	pimcore	Live stadium camera FTP ingest, sports sponsor/face AI tagging and mobile app	Brand photo/video library, permissions, metadata and share portals
+thron	THRON	part	pimcore	Managed global CDN, built-in visitor content-affinity analytics and AI tagging	Unified digital asset management, product data and APIs
+zmags-creator	Zmags Creator	no	-	No-code interactive shoppable lookbooks, hotspot overlays and instant ecommerce embeds	

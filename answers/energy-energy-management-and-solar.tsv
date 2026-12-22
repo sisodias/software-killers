@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+aurora-solar	Aurora Solar	part	sam	Aerial LiDAR 3D roof modeling, permit CAD sets and homeowner proposals	Solar PV and battery yield-cashflow simulation
+daisy	Daisy	part	openems	Managed utility-tariff M&T analytics, AI bill anomaly alerts and ESG reports	Self-hosted real-time energy metering, solar monitoring and control
+energy-toolbase	Energy Toolbase	part	sam	Updated commercial utility tariff rate database and client-ready sales proposal PDFs	Detailed solar and battery energy-financial modeling
+enphase	Enphase	no	-	Enphase solar microinverter hardware, IQ Battery ecosystem and warranty Enlighten portal	
+helioscope	HelioScope	part	sam	Browser aerial CAD roof layout, string design and single-line electrical diagrams	Commercial PV energy production modeling and loss calculations
+homer-ul	HOMER	part	sam	Multi-source diesel, wind and hydrogen microgrid least-cost dispatch optimization	Solar PV and battery technical-economic modeling
+opensolar	OpenSolar	part	sam	Aerial 3D roof design, interactive homeowner proposals and integrated solar loan quotes	Solar PV system performance and financial return modeling
+pvsyst	PVsyst	yes	sam	3D near-shading CAD scene builder, manufacturer PAN library and bankable PVsyst format	Hourly solar PV, bifacial and battery yield simulations
+schneider-ecostruxure	Schneider EcoStruxure	part	openems	Certified Schneider electrical switchgear, breaker, UPS and BMS hardware ecosystem	Modular open-source battery, inverter and microgrid EMS
+solaredge	SolarEdge	no	-	SolarEdge DC-optimized inverter hardware, panel optimizers and SetApp warranty diagnostics	
+tesla-autobidder	Tesla Autobidder	no	-	Automated wholesale electricity-market trading, ISO bidding integration and Megapack fleet control	

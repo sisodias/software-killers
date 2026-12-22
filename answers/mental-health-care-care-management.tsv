@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+alayacare	AlayaCare	no	-	Caregiver mobile app, GPS EVV verification, visit rostering and Medicaid billing	
+birdie	Birdie	no	-	UK home-care carer app, GPS visit verification, rostering, eMAR and billing	
+nourish-care	Nourish Care	no	-	UK residential social-care planning, CQC regulatory compliance, mobile carer logging and eMAR	
+person-centred-software	Person Centred Software	no	-	UK care-home icon logging, CQC evidence, eMAR charts and GP Connect	
+pointclickcare	PointClickCare	no	-	CMS MDS 3.0 nursing compliance, SNF eMAR interfaces and hospital networks	
+theranest	TheraNest	part	openemr	Mental-health therapy note templates, group notes, integrated telehealth and turnkey clearinghouse billing	Clinical progress notes, scheduling, demographics and insurance claims
+therapynotes	TherapyNotes	part	openemr	Behavioral-health DAP/Wiley templates, integrated HIPAA telehealth, automated clearinghouse and client portal	HIPAA-capable clinical charting, scheduling, billing and patient records
+wellsky	WellSky	no	-	CMS OASIS home-health/hospice assessments, GPS Electronic Visit Verification and mobile clinician routing	

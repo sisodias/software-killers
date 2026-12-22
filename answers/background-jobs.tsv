@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+activebatch	ActiveBatch	part	kestra	Legacy mainframe, SAP and AS400 adapters plus enterprise Windows batch agents	Declarative scheduled batch workflows and dependency orchestration
+amazon-kinesis	Amazon Kinesis	yes	apache-kafka	Serverless AWS auto-scaling, IAM integration and zero broker operations	Real-time partitioned data streaming and consumer pipelines
+amazon-sqs	Amazon SQS	yes	rabbitmq	Managed AWS queue infrastructure, IAM policies and pay-per-message pricing	Reliable background job queues and retry handling
+aws-sqs	AWS SQS	yes	rabbitmq	Serverless zero-ops scaling, per-request billing and native AWS Lambda triggers	Decoupled message queuing, visibility timeouts and dead-letter queues
+aws-step-functions	AWS Step Functions	yes	temporal	Serverless zero-ops hosting, visual workflow designer and native AWS IAM triggers	Durable multi-step stateful workflow execution and retries
+azure-durable-functions	Azure Durable Functions	yes	temporal	Serverless scale-to-zero Azure hosting and native Functions bindings	Code-first durable stateful orchestrations, timers and fan-out
+azure-service-bus	Azure Service Bus	yes	rabbitmq	Serverless Azure hosting, Managed Identity auth and turnkey geo-disaster recovery	Reliable AMQP message queues, topics and dead-lettering
+confluent	Confluent	yes	apache-kafka	Managed cloud brokers, proprietary connectors, governance UI and enterprise SLA	High-throughput distributed event streaming and log retention
+google-pub-sub	Google Pub/Sub	yes	rabbitmq	Global serverless auto-scaling, BigQuery native sinks and zero-ops maintenance	Asynchronous pub-sub messaging topics and subscriber queues
+hookdeck	Hookdeck	yes	convoy	Managed serverless scale, Hookdeck local tunnel CLI and turnkey cloud transformations	Inbound and outbound webhook queuing, rate-limiting and replay
+ibm-mq	IBM MQ	part	rabbitmq	Mainframe z/OS support, native MQI protocol, XA transactions and IBM SLA	Durable enterprise message queuing and pub-sub routing
+inngest-cloud	Inngest Cloud	yes	inngest	Managed multi-region cloud durability, enterprise SSO and zero-ops scaling	Event-driven background workflows using the Inngest SDK
+pagerduty-runbook-automation	PagerDuty Runbook Automation	part	rundeck	Native PagerDuty incident triggers, enterprise node plugins and managed HA	Scheduled and event-driven operations runbooks with RBAC
+solace	Solace	part	rabbitmq	Hardware broker appliances, deterministic microsecond latency and Event Portal governance	Multi-protocol pub-sub messaging and topic routing
+temporal-cloud	Temporal Cloud	yes	temporal	Managed multi-region HA operations, namespace scaling and 24/7 enterprise support	Exact same Temporal durable workflow engine and SDKs
+tibco	TIBCO	part	rabbitmq	BusinessWorks ESB adapters, SAP and EDI connectors and enterprise middleware suite	Reliable asynchronous message queuing and pub-sub delivery

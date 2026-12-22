@@ -1,0 +1,23 @@
+id	product	answer	replacement	you lose	you keep
+ableton-live	Ableton Live	part	ardour	Real-time audio warping, Max for Live, Push hardware and stock instruments	Multi-track audio and MIDI recording, cues and VST3
+adobe-audition	Adobe Audition	part	audacity	Spectral Frequency visual noise painting, Premiere Pro round-trip and Essential Sound	Multitrack voice editing, cutting, noise reduction and export
+bitwig-studio	Bitwig Studio	part	ardour	The Grid modular environment, per-device modulators, audio warping and stock synths	Cross-platform Linux/Mac/Win multi-track audio, MIDI and VST3 mixing
+cubase	Cubase	part	ardour	VariAudio pitch editing, orchestral MIDI expression maps, score editor and stock instruments	Multi-track audio recording, mixing, MIDI and VST3 plugins
+dorico	Dorico	part	musescore	Multi-flow score layouts, automatic orchestral condensing, and DAW-grade VST expression maps	Score notation, part extraction, MusicXML exchange, realistic playback
+finale	Finale	yes	musescore	Native Finale .musx file opening and legacy JW/TGTools engraving plugins	Full music notation, part extraction, orchestral playback, PDFs
+fl-studio	FL Studio	part	lmms	Live audio recording, stock synths and FX, Piano Roll polish and VST3	Pattern-based beat sequencing, MIDI piano roll and synths
+garageband	GarageBand	part	ardour	iPad/iPhone apps, virtual Drummer, Apple Loops library and beginner-friendly UI	Multi-track vocal, guitar and MIDI recording with plugins
+goldwave	GoldWave	yes	audacity	GoldWave's expression-evaluator generator and saved GoldWave batch preset files	Audio recording, waveform editing, noise reduction, effects and format conversion
+hindenburg	Hindenburg	part	audacity	Transcript-based audio editing, auto voice EQ profiler, clipboards and broadcast LUFS	Podcast recording, waveform cutting, noise reduction and export
+izotope-rx	iZotope RX	part	ultimate-vocal-remover	Spectral repair editor, de-click/de-clip/de-reverb tools and DAW VST/ARA plugins	AI vocal isolation, stem separation and basic de-echo
+logic-pro	Logic Pro	part	ardour	70GB stock instruments, Session Players, Flex Pitch, Stem Splitter and iPad app	Multi-track macOS recording, MIDI, mixing and AU plugins
+mp3directcut	mp3DirectCut	part	audacity	Lossless MP3/AAC frame cutting without re-encoding quality loss and tiny instant startup	Trimming, splitting, fading and normalizing MP3 audio files
+niaoniao-virtual-singer	NIAONiao Virtual Singer	no	-	Singing voice piano-roll synthesis engine and Chinese NIAONiao vocal voicebanks	
+pro-tools	Pro Tools	part	ardour	AAX plugin ecosystem, Avid HDX DSP hardware, Dolby Atmos and .ptx interchange	Multi-track studio audio recording, non-destructive editing and automation
+reaper	Reaper	yes	ardour	ReaScript customization ecosystem, ultra-lightweight footprint and Windows stability polish	Multi-track audio recording, MIDI editing, mixing and VST3
+reason	Reason	part	lmms	Patchable virtual CV/audio hardware rack, iconic stock synths and audio recording	Software synthesizers, drum patterns and MIDI beat sequencing
+rebirth-rb-338	ReBirth RB-338	part	lmms	Authentic Roland TR-808/909/TB-303 panel workflow and legacy RBS pattern mods	Acid bassline synthesis, step-sequenced drum patterns and electronic track export
+record	Record	part	ardour	Propellerhead Reason rack instruments, Line 6 amp models and RNS/RCRD project files	Multitrack audio recording, mixing console, automation and MIDI sequencing
+sibelius	Sibelius	yes	musescore	Native .sib compatibility, ManuScript engraving plugins, and iPad score editing	Professional score engraving, parts, MIDI input, orchestral sounds
+soundtrap	Soundtrap	part	lmms	Browser zero-install DAW, real-time cloud collaboration, Chromebook support and loop library	Multi-track MIDI/audio songwriting, virtual instruments and track mixing
+studio-one	Studio One	part	ardour	Melodyne ARA pitch correction, integrated Mastering Page, Chord Track and stock sounds	Multi-track audio recording, MIDI sequencing, mixing and VST3

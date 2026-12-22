@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+biovia-discovery-studio	BIOVIA Discovery Studio	part	openmm	Integrated Windows modeling GUI, ADMET prediction models, pharmacophores, and Pipeline Pilot	GPU-accelerated molecular dynamics engine and scripted biomolecular simulations
+chemdraw	ChemDraw	part	ketcher	Live Word and PowerPoint embedding, NMR shift prediction, stoichiometry, and .cdx files	2D chemical structure drawing, reactions, SMILES/SDF export
+cresset-flare	Cresset Flare	part	openmm	XED 3D electrostatic field alignment, integrated GUI, ligand-based screening, and Flare FEP	Programmable GPU molecular dynamics simulations and free-energy scripting
+geneious	Geneious	part	ugene	Polished NGS assembly workflows, commercial CRISPR or antibody plugins, and team database	Sequence alignment, Sanger traces, PCR design, phylogenetics
+moe	MOE	part	openmm	Integrated desktop GUI workbench, antibody modeling, pharmacophores, QSAR, and SVL scripts	GPU molecular dynamics simulations, Python force-field scripts
+schrodinger-maestro	Schrodinger Maestro	part	openmm	Maestro GUI, commercial Glide docking, validated FEP+ affinity, OPLS4 force fields	High-performance GPU molecular dynamics, Python simulation workflows
+snapgene	SnapGene	part	ugene	One-click Gibson and Golden Gate cloning simulations, history tracking, and SnapGene UX	Desktop DNA viewer, plasmid annotations, restriction maps

@@ -1,0 +1,5 @@
+id	product	answer	replacement	you lose	you keep
+castor-edc	Castor EDC	part	libreclinica	Patient eConsent, decentralized ePRO mobile diaries, modern drag-and-drop UX and validated SaaS	Electronic case report forms, validation and clinical exports
+medidata-rave	Medidata Rave	part	libreclinica	Validated FDA cloud, RTSM drug randomization, eCOA apps and CRO ecosystem	Structured clinical-trial eCRF data capture and audit trails
+oracle-clinical-one	Oracle Clinical One	part	libreclinica	Integrated trial-supply randomization RTSM, pharmacovigilance safety modules and validated enterprise GxP cloud	Self-hosted clinical eCRF design, validation and audit logs
+redcap	REDCap	yes	libreclinica	Rapid drag-and-drop surveys, public forms, mobile app and academic consortium library	Clinical-trial electronic data capture, longitudinal forms and audits

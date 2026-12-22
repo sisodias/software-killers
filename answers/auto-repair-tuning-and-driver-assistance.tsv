@@ -1,0 +1,5 @@
+id	product	answer	replacement	you lose	you keep
+cobb-accessport	COBB Accessport	no	-	Handheld OBD2 flasher/gauge hardware, vetted off-the-shelf maps and modern encrypted ECU support	
+ecutek	EcuTek	no	-	Modern encrypted ECU unlocks, RaceROM flex-fuel/map switching and commercial pro-tuner network	
+hp-tuners	HP Tuners	no	-	MPVI3 hardware interface and tuning across modern GM, Ford, Dodge, Toyota ECUs	
+tesla-autopilot	Tesla Autopilot	part	openpilot	Factory built-in 8-camera hardware, city-street FSD navigation, Autopark and Summon	Hands-free highway lane centering and cruise on comma

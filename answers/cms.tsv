@@ -1,0 +1,55 @@
+id	product	answer	replacement	you lose	you keep
+adobe-experience-manager	Adobe Experience Manager	part	drupal	Enterprise DAM, Dynamic Media, Adaptive Forms, and Adobe Cloud sync	Enterprise website CMS, multisite management, and editorial workflows
+amiro-cms	Amiro.CMS	yes	wordpress	Legacy Russian payment/1C integrations and Amiro commercial templates	Website pages, catalog publishing, forms and admin editor
+amplience	Amplience	part	strapi	Dynamic Media image/video CDN, visual retail campaign previews and enterprise SLA	Headless content modeling, localization and REST/GraphQL APIs
+apostrophecms	ApostropheCMS	part	payload	In-context click-to-edit page overlays and Assembly multisite enterprise hosting	Node.js custom content blocks, admin UI and page publishing
+azko-cms	Azko CMS	part	wordpress	French bar-compliant legal templates, turnkey law-firm hosting and Septeo agency care	Law-firm marketing pages, lawyer bios, news and contact forms
+brownie	Brownie	no	-	Integrated ERP inventory, accounting and omnichannel e-commerce operations	
+butter-cms	Butter CMS	yes	strapi	Managed SaaS hosting and turnkey marketing page SDKs	Headless blog engine, custom page schemas, and APIs
+cloudcannon	CloudCannon	part	tinacms	Managed static hosting, Hugo/Jekyll visual editing and turnkey agency site deploys	Git-backed content storage and visual on-page editing
+cloudrexx	Cloudrexx	part	wordpress	Swiss managed hosting, turnkey support and bundled CRM/newsletter modules	Website pages, multilingual content, forms and visual templates
+contensis	Contensis	part	strapi	Integrated frontend deployment hosting, visual canvas blocks and managed UK SLA	Headless content models, editorial roles and delivery APIs
+contentful	Contentful	yes	strapi	Managed global CDN, SaaS environment branching, and App Marketplace	Headless content types, REST/GraphQL APIs, roles
+contentstack	Contentstack	part	strapi	Managed global edge CDN, Launch hosting, visual automations, and enterprise SLAs	Headless content modeling, APIs, localization, and editorial roles
+cosmic	Cosmic	yes	strapi	Managed CDN hosting, built-in AI copy tools and zero-ops scaling	Headless content models, media library and REST/GraphQL APIs
+crownpeak	CrownPeak	part	drupal	Automated DQM accessibility/privacy scanning, managed SaaS hosting and enterprise SLA	Enterprise multisite content management, workflows and headless APIs
+crystal-crystalknows	Crystal	no	-	LinkedIn DISC personality profiles and sales email coaching	
+datocms	DatoCMS	yes	strapi	Managed global GraphQL CDN and bundled Imgix or Mux media pipeline	Headless CMS schemas, editorial UI, GraphQL, and localization
+dropinblog	DropInBlog	part	ghost	Zero-hosting script-tag embed inside Shopify/Webflow and built-in SEO grader	Blog authoring, categories, SEO metadata and article publishing
+elcom	Elcom	part	umbraco	Built-in intranet staff directory, LMS training modules and Australian vendor support	ASP.NET website pages, forms, permissions and editorial workflows
+gumlet	Gumlet	no	-	Video transcoding, DRM piracy protection, adaptive streaming player and global CDN	
+hubspot-cms-hub	HubSpot CMS Hub	part	wordpress	Native HubSpot CRM smart content, built-in attribution and managed hosting	Marketing pages, blog publishing, SEO and visual page building
+hygraph	Hygraph	yes	strapi	Remote API content federation and managed global GraphQL edge cache	Headless content models, GraphQL API, and editorial UI
+ibexa-dxp	Ibexa DXP	part	drupal	Built-in B2B commerce suite, customer data platform and commercial Symfony SLA	Enterprise PHP/Symfony content modeling, multisite and editorial workflows
+imperia-cms	imperia CMS	part	typo3	German vendor SLA, custom print-to-web editorial pipelines and static-push connectors	Enterprise multi-stage editorial approvals, German localization and web publishing
+kentico	Kentico	part	drupal	Native .NET stack, built-in email campaigns, and visitor personalization	Enterprise website CMS, forms, and multi-site publishing
+kentico-cms	Kentico CMS	part	umbraco	Built-in DXP marketing automation, personalization, e-commerce and commercial SLA	ASP.NET content management, page templates and editorial workflows
+kontent-ai	Kontent.ai	part	strapi	Global edge CDN delivery, visual Spotlight preview, enterprise SSO and SaaS SLA	Structured content models, editorial UI and REST/GraphQL APIs
+medium	Medium	part	ghost	Medium's built-in reader network, algorithmic discovery, and Partner Program payouts	Clean writing editor, publications, and paid reader subscriptions
+microcms	microCMS	yes	strapi	Managed global CDN hosting, Japanese-first UI and zero-ops serverless scaling	Custom content schemas, editor dashboard and headless APIs
+milestone-cms	Milestone CMS	part	wordpress	Automated multi-location schema engine, local-listing sync and managed hospitality hosting	Website content editing, landing pages and basic SEO controls
+moguta-cms	Moguta.CMS	part	wordpress	Built-in Russian shipping/1C sync and native e-commerce without extra plugins	Self-hosted PHP storefront management, product pages and templates
+mura-cms	Mura CMS	part	drupal	ColdFusion/Lucee module compatibility, built-in audience personalization and vendor support	Enterprise website management, structured content and API delivery
+nicepage	Nicepage	part	wordpress	Offline desktop drag-and-drop designer and multi-CMS HTML/Joomla theme export	Visual web page layouts, templates and website publishing
+omni-cms	Omni CMS	part	drupal	Built-in WCAG accessibility checker, campus calendar/catalog modules and higher-ed support	Multi-department university web pages, permissions and publishing workflows
+onpublix	onpublix	part	wordpress	Commercial vendor templates, managed hosting and specialized German business modules	Website pages, templates, navigation and editorial publishing
+optimizely-cms	Optimizely CMS	part	drupal	Native A/B experimentation engine, managed DXP cloud, and .NET editor	Enterprise multi-site CMS, workflows, and permissions
+overblog	Overblog	yes	ghost	Free hosted French blog portal, built-in ad sharing and zero server setup	Blog post writing, themes, tags and public article publishing
+paragraph	Paragraph	part	ghost	On-chain post minting, crypto wallet gating, and Farcaster distribution	Blog publishing, email newsletters, and reader memberships
+posthaven	Posthaven	yes	pagecord	Managed zero-maintenance hosting and private password-gated family blogs	Email-to-blog publishing and simple personal posts
+prismic	Prismic	yes	strapi	Slice Machine visual workflow, scheduled release previews, and managed CDN	Headless dynamic component zones, APIs, and editorial publishing
+progress-sitefinity	Progress Sitefinity	part	umbraco	Sitefinity Insight analytics, built-in personalization, CRM connectors and enterprise SLA	ASP.NET multisite content management, roles and editorial publishing
+publive	Publive	part	wordpress	Managed publisher CDN, built-in ad monetization ops, Web Stories and AI editor	Multi-author newsroom publishing, article pages and SEO plugins
+quintype	Quintype	part	wordpress	Managed high-traffic newsroom CDN, integrated ad monetization and story-card workflows	Multi-author newsroom publishing, article management and reader subscriptions
+react-bricks	React Bricks	part	tinacms	Hosted SaaS image CDN, no-Git non-technical workspace and prebuilt React Bricks UI	Visual inline editing of custom React page components
+sanity	Sanity	yes	strapi	Hosted Content Lake, GROQ queries, and real-time multiplayer editing	Structured content schemas, custom admin UI, and APIs
+scrivito	Scrivito	part	strapi	Inline WYSIWYG React page editing, serverless cloud hosting and enterprise SLA	Headless content modeling, editorial UI and React API delivery
+sitecore	Sitecore	part	drupal	Built-in CDP personalization, enterprise marketing automation, and .NET XM Cloud	Enterprise multisite CMS, editorial workflows, and structured content
+siteglide	Siteglide	part	drupal	Hosted PlatformOS infrastructure, agency billing console and turnkey CRM/portal modules	Custom client websites, user portals, forms and content types
+sitevision-cms	Sitevision CMS	part	drupal	Turnkey Nordic municipal modules, BankID integrations, cloud intranet and vendor SLA	Multisite web publishing, role permissions and editorial governance
+storyblok	Storyblok	part	strapi	Live click-to-edit visual preview, managed CDN, and visual block composer	Headless component schemas, APIs, and multi-language content
+telegraph-telegra-ph	Telegraph	yes	nonograph	Free public telegra.ph hosting and native Telegram Instant View cards	Minimalist anonymous web article publishing without accounts
+typepad	Typepad	yes	wordpress	Zero-setup managed hosting and legacy Typepad theme templates	Blogging, comments, categories, and Typepad post imports
+umi-cms	UMI.CMS	yes	wordpress	Russian 1C accounting sync, native local payment modules and UMI templates	Website pages, visual editing, forms and content management
+wordpress-vip	WordPress VIP	part	wordpress	Managed enterprise cloud, security code audits, Parse.ly analytics, and SLAs	WordPress core CMS, Gutenberg editor, themes, and plugins
+writizzy	Writizzy	no	-	Unverified product workflow beyond headless CMS content storage	

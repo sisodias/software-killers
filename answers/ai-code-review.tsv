@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+codacy	Codacy	part	sonarqube	Turnkey inline PR review comments on OSS tier and zero-ops cloud hosting	Multi-language static code quality, security and coverage
+code-climate	Code Climate	yes	sonarqube	Code Climate Velocity engineering-productivity analytics, managed SaaS and free PR decoration	Static maintainability, complexity, duplication and test-coverage gates
+codescene	CodeScene	part	sonarqube	Git-history behavioral hotspot mining, developer knowledge-silo tracking and temporal coupling metrics	Static code maintainability, complexity, duplication and technical-debt metrics
+crucible-atlassian	Crucible	no	-	Human peer code-review threads for SVN/Perforce/Git repositories integrated natively with Jira	
+deepsource	DeepSource	part	sonarqube	One-click Autofix PR patches, OSS PR decoration and managed SaaS	Continuous static code analysis, bugs and issue dashboards
+korbit	Korbit	part	pr-agent	Bundled hosted LLM usage, interactive AI developer coaching and managed SaaS analytics	Automated AI pull-request reviews, bug catches and suggestions
+qodo	Qodo	part	pr-agent	Qodo Gen IDE unit-test generation, hosted AI credits and commercial review models	Automated AI pull-request summaries and code review comments
+upsource	upsource	part	gitlab	JetBrains IntelliJ server-side semantic code inspections and IDE navigation inside web reviews	Self-hosted Git code reviews, inline diffs and analytics

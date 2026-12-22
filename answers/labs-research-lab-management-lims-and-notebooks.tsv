@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+benchling	Benchling	part	elabftw	Interactive DNA plasmid and CRISPR design, molecular cloning tools, and bioregistry	Electronic lab notebook, experiment templates, timestamps, inventory
+labarchives	LabArchives	yes	elabftw	Managed cloud hosting, classroom grading tools, and university LMS integrations	Electronic lab notebook, timestamped experiments, protocols, inventory
+labguru	Labguru	part	elabftw	Built-in molecular biology tools, automated barcode workflows, and managed GxP hosting	Electronic lab notebook, protocols, timestamps, lab inventory
+labvantage	LabVantage	part	senaite	Vendor-validated GxP compliance packs, enterprise instrument drivers, and SAP integration	Sample tracking, batch analysis workflows, COA, LIMS
+labware	LabWare	part	senaite	Pre-validated pharma GxP modules, deep lab instrument interfaces, and enterprise SLAs	Sample lifecycle tracking, test workflows, QC, COA
+quartzy	Quartzy	part	elabftw	Life-science vendor supply marketplace, consolidated purchasing, and reagent catalog pricing	Lab reagent inventory tracking, locations, resource lists
+scinote-premium	SciNote Premium	part	scinote	FDA 21 CFR Part 11 e-signatures, managed cloud hosting, and premium support	SciNote electronic lab notebook, workflows, tasks, inventory
+starlims	STARLIMS	part	senaite	Integrated SDMS archival, clinical HL7 or forensics modules, and regulatory validation	Sample tracking, lab analysis workflows, worksheets, COAs
+thermo-samplemanager	Thermo SampleManager	part	senaite	Native Thermo Fisher instrument integration, validated pharma LES, and enterprise support	Sample registration, test results, QC limits, reporting

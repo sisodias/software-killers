@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+brainscape	Brainscape	yes	anki	Curated certified exam decks and a free native iOS app	Spaced-repetition flashcards, custom decks, multimedia cards, sync
+chegg	Chegg	no	-	Step-by-step textbook homework solution library, expert Q&A answers, and math solver	
+course-hero	Course Hero	no	-	Crowdsourced university exam and note library, textbook solutions, and 24/7 tutors	
+gauth-gauthmath	Gauth	no	-	Photo homework solver, hosted multimodal AI models and live human tutors	
+knowt	Knowt	part	anki	Hosted AI note-to-flashcard conversion, interactive quiz games, and AI lecture summaries	Spaced-repetition flashcards, custom decks, and long-term memory scheduling
+phantom-chatgpt-phantom	Phantom	no	-	Hosted AI tutoring models and integrated lofi study sessions	
+quizlet	Quizlet	part	anki	Ready-made textbook decks, AI study modes, Quizlet Live and free iOS app	Spaced-repetition flashcards, custom decks and AnkiWeb sync
+remnote	RemNote	part	anki	Bi-directional outliner note-taking, inline PDF highlighting, and automatic bullet-to-card creation	FSRS spaced-repetition flashcards, cloze, image occlusion, sync
+studysmarter	StudySmarter	part	anki	Hosted AI lecture-to-card generation, shared university class notes, and practice quiz modes	Spaced-repetition flashcards, shared decks, cross-device study sync
+supermemo	SuperMemo	part	anki	Native Incremental Reading article extraction queue and SuperMemo priority scheduling	Modern FSRS spaced-repetition flashcards, cloze, cross-platform sync

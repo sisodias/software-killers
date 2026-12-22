@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+disk-drill	Disk Drill	part	testdisk-and-photorec	Polished macOS APFS directory recovery, live file previews and iOS/Android recovery	Partition table repair and raw file drive carving
+easeus	EaseUS	part	testdisk-and-photorec	Beginner GUI previews, original filenames on deep scans and partition resizing	Lost partition recovery and raw deleted-file drive extraction
+minitool	MiniTool	part	testdisk-and-photorec	Graphical Windows partition resizing, OS-to-SSD migration and previewable filename recovery	Lost partition repair and raw deleted-file media carving
+paragon	Paragon	no	-	Fast native macOS NTFS and Windows APFS/Linux read-write kernel filesystem drivers	
+r-studio	R-Studio	part	testdisk-and-photorec	Virtual RAID reconstruction, intact APFS/NTFS directory recovery, hex editor and network recovery	Lost partition restoration and signature-based deleted file carving
+recuva	Recuva	part	testdisk-and-photorec	Simple Windows point-and-click GUI, visual previews and intact filenames during deep carving	NTFS/FAT undeletion and raw lost photo/document carving
+stellar-stellarinfo	Stellar	part	testdisk-and-photorec	Corrupt PST/SQL/video file repair, friendly GUI previews and intact directory trees	Partition restoration and raw deleted-file recovery across disks
+wondershare-recoverit	Wondershare Recoverit	part	testdisk-and-photorec	Friendly GUI file previews, original folder/filename recovery on carving and video repair	Free partition recovery and raw deleted-file drive carving

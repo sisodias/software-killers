@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+avimark	AVImark	part	openvpms	Direct IDEXX or Antech lab bridges, Covetrus pharmacy sync, and imaging plugins	On-premise vet charts, appointment calendars, billing, inventory
+digitail	Digitail	part	openvpms	Pet-parent mobile app, IDEXX/Antech lab links, AI SOAP notes, cloud ops	Vet patient records, scheduling, prescriptions, inventory, invoicing
+ezyvet	ezyVet	part	openvpms	IDEXX lab analyzer sync, DICOM imaging, hospital treatment boards, cloud scale	Vet medical records, appointments, clinic inventory, invoicing
+gingr	Gingr	no	-	Kennel capacity tracking, vaccine expiration blocks, pet report cards, and card deposits	
+idexx-cornerstone	IDEXX Cornerstone	part	openvpms	Native IDEXX VetConnect diagnostics, in-house analyzer sync, and imaging links	Vet medical records, scheduling, billing, pharmacy inventory
+moego	MoeGo	no	-	Mobile van route optimization, pet grooming histories, SMS alerts, and card checkout	
+provet-cloud	Provet Cloud	part	openvpms	Automated diagnostic lab interfaces, online client booking, SMS reminders, and cloud ops	Veterinary medical records, clinic scheduling, prescriptions, and invoicing
+time-to-pet	Time To Pet	no	-	GPS walk tracking, pet photo report cards, sitter payroll, card autopay	

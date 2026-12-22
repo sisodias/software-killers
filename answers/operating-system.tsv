@@ -1,0 +1,98 @@
+id	product	answer	replacement	you lose	you keep
+a-ux	A/UX	no	-	Classic 68k Macintosh hardware support and Mac Toolbox compatibility	
+amigados	AmigaDOS	no	-	AmigaOS filesystem commands, 68k Amiga binaries and Workbench integration	
+amigaos-4	AmigaOS 4	no	-	AmigaOS 4 Workbench, PowerPC Amiga binaries and custom hardware support	
+android-12	Android 12	part	lineageos	Google Play Services, certified banking apps and locked-phone installs	Android apps, core phone UI and device settings
+bada	Bada	no	-	Samsung Wave hardware support and native Bada apps	
+bartpe	BartPE	no	-	Bootable Windows PE recovery image and Win32 repair utilities	
+beos	BeOS	yes	haiku	Original proprietary BeOS hardware drivers and unported commercial apps	BeOS desktop interface, APIs and x86 binary compatibility
+blackberry-10	BlackBerry 10	no	-	BlackBerry Hub, physical keyboard hardware support and BES management	
+blackberry-os	BlackBerry OS	no	-	BlackBerry phone hardware support and enterprise BES infrastructure	
+bridgeos	bridgeOS	no	-	Apple T2 chip firmware, Touch Bar and Secure Enclave control	
+centos	centos	yes	rocky-linux	CentOS Stream early previews of upcoming RHEL packages	RHEL-compatible RPM packages, tooling, and server workloads
+chromeos	ChromeOS	part	linux	Google Admin device management, Android apps, and verified boot	Web browser workflows and lightweight laptop use
+cloud-os	Cloud OS	no	-	Browser-hosted virtual desktop environment and cloud file workspace	
+cloudron	Cloudron	part	casaos	Built-in mail server, managed app updates, and automated server backups	Web dashboard and one-click Docker app hosting
+commsor	Commsor	part	crowd-dev	Warm-intro network graph and managed enterprise GTM workflows	Cross-channel community member tracking and activity analytics
+cp-m-86	CP/M-86	no	-	16-bit CP/M-86 program execution and legacy BDOS system calls	
+dryos	DRYOS	no	-	Canon camera DIGIC firmware, autofocus control and image pipeline	
+ecomstation	eComStation	no	-	OS/2 Warp binary compatibility, Workplace Shell and industrial OS/2 apps	
+elastix	Elastix	no	-	Turnkey VoIP PBX telephony, SIP trunks and call-center web admin	
+emui	EMUI	no	-	Locked Huawei bootloader support, HMS services and OEM camera tuning	
+eyeos	eyeOS	no	-	Browser-hosted virtual desktop workspace and multi-user web sessions	
+fedora	fedora	yes	linux	Fedora's DNF package repos and curated desktop releases	Open-source Linux kernel and standard Linux workloads
+freespire	Freespire	yes	linux	Pre-bundled proprietary codecs and Freespire default desktop theme	Linux desktop apps, APT packages and daily PC workflows
+general-comprehensive-operating-system	General Comprehensive Operating System	no	-	GCOS mainframe hardware, legacy COBOL/JCL workloads and Bull support	
+geos-q572117	GEOS	no	-	8-bit Commodore 64 and Apple II hardware and geoWrite apps	
+gos	gOS	yes	linux	Preconfigured Google web-app dock shortcuts from the old distro	Linux desktop apps, web browsing and Ubuntu base
+hockeystack	HockeyStack	no	-	B2B marketing attribution, CRM pipeline analytics and revenue reporting	
+hp-ux	HP-UX	part	rocky-linux	PA-RISC/Itanium binaries, Serviceguard clustering and HP-UX vendor support	POSIX server workloads, shell scripts and enterprise databases
+ibm-aix	IBM AIX	no	-	AIX binary compatibility, PowerVM tooling, and IBM enterprise support	
+ibm-i	IBM i	no	-	RPG/COBOL runtime, integrated Db2 storage and Power hardware support	
+ibm-pc-dos	IBM PC DOS	no	-	Native 16-bit DOS real-mode execution and legacy DOS programs	
+ios	iOS	no	-	iPhone hardware support, iOS App Store, iMessage, and Apple Pay	
+javaos	JavaOS	no	-	Bare-metal JVM thin-client environment and JavaStation hardware support	
+lan-manager	LAN Manager	no	-	OS/2 server networking, legacy NetBIOS/SMB domains and Windows clients	
+mac-os-8	Mac OS 8	no	-	Classic 68k and PowerPC Mac applications and system extensions	
+mac-os-9	Mac OS 9	no	-	Classic PowerPC Mac apps, Toolbox APIs and legacy hardware	
+macos	macOS	part	linux	Xcode, Apple ecosystem continuity, Adobe apps, and Apple Silicon drivers	Web browsing, coding tools, and general desktop work
+macos-big-sur	macOS Big Sur	part	linux	Xcode, macOS apps, iCloud/AirDrop and full Apple Silicon drivers	Web browsing, coding tools and standard desktop workflows
+macos-monterey	macOS Monterey	part	linux	Native Mac apps, Apple ecosystem continuity and Silicon GPU drivers	Web apps, software development and daily desktop tasks
+menuetos	MenuetOS	no	-	Single-floppy assembly architecture and native MenuetOS applications	
+microsoft-deployment-toolkit	Microsoft Deployment Toolkit	no	-	Windows WIM task sequences, driver injection and zero-touch OS imaging	
+microsoft-windows	Microsoft Windows	part	linux	Native Windows apps, Adobe suite, anti-cheat games, and Intune	General desktop computing, browsing, and development
+milight	Milight	no	-	Smart LED hardware, RF bridge control, and mobile lighting app	
+mp-m	MP/M	no	-	Multi-user CP/M terminal environment and 8-bit/16-bit CP/M programs	
+mvs	MVS	no	-	IBM mainframe JCL, CICS/IMS workloads, VSAM datasets and EBCDIC	
+nextstep	NeXTSTEP	no	-	NeXTSTEP Display PostScript, AppKit APIs and NeXT hardware support	
+nintendo-switch-system-software	Nintendo Switch system software	no	-	Nintendo Switch game playback, eShop access and Nintendo Online	
+openvms	OpenVMS	no	-	OpenVMS clustering, RMS indexed files and DCL/legacy binaries	
+oracle-developer-studio	Oracle Developer Studio	no	-	Oracle C/C++/Fortran optimizing compilers, SPARC tuning and performance analyzer	
+oracle-solaris	Oracle Solaris	no	-	Solaris binary compatibility, SPARC hardware support, and Oracle SLAs	
+os-360	OS/360	no	-	IBM S/360 mainframe batch JCL, COBOL/PL1 jobs and hardware	
+palm-os	Palm OS	no	-	Palm PDA hardware support, HotSync and PRC apps	
+program-manager	Program Manager	no	-	Windows 3.x program groups and legacy 16-bit Windows shell	
+pts-dos	PTS-DOS	no	-	Native 16-bit DOS binary compatibility and real-mode hardware access	
+qnap-qts	QNAP QTS	part	truenas	QNAP app ecosystem, myQNAPcloud, QVR Pro, and ARM NAS support	NAS file shares, ZFS storage, and container hosting
+red-hat	red hat	part	rocky-linux	Commercial support SLAs, vendor certifications, and Red Hat Insights	RHEL-compatible enterprise Linux binaries and server workloads
+red-hat-enterprise-linux	Red Hat Enterprise Linux	yes	rocky-linux	Commercial Red Hat support SLA, FIPS certifications, and Insights	Binary-compatible RHEL enterprise Linux servers
+rt-11	RT-11	no	-	DEC PDP-11 real-time hardware execution and RT-11 lab software	
+sinclair-qdos	Sinclair QDOS	no	-	Sinclair QL 68008 hardware support, SuperBASIC and QDOS software	
+skylight-app	Skylight App	part	beacon-asachs01	Dedicated wall frame hardware, mobile app, and Magic Import	Wall tablet family calendar, chores, and lists
+skyos	SkyOS	no	-	Native SkyOS GUI binaries and original SkyGI application environment	
+spotlight-developer-apple	Spotlight	no	-	Native macOS file indexing, Siri suggestions, and quick app launch	
+sunos	SunOS	part	freebsd	SPARC binary compatibility, Sun hardware support and legacy Solaris apps	Unix server workloads, ZFS/DTrace tooling and POSIX scripts
+suse	suse	part	rocky-linux	Commercial SUSE support, YaST tooling, and SAP certification	Enterprise Linux server hosting and RPM packaging
+suse-linux-enterprise	SUSE Linux Enterprise	part	rocky-linux	Commercial SUSE SLA, SAP certification, live patching, and YaST	Enterprise Linux server OS and RPM package ecosystem
+symbian	Symbian	no	-	Nokia Symbian phone hardware support and native SIS apps	
+synology-dsm	Synology DSM	part	truenas	Synology hardware support, SHR mixed-drive RAID, QuickConnect, and Photos	NAS file shares, ZFS snapshots, and self-hosted apps
+system-1	System 1	no	-	1984 68k Macintosh hardware support and original MacPaint/MacWrite apps	
+system-6	System 6	no	-	Classic 68k Macintosh hardware and vintage Mac app compatibility	
+system-7	System 7	no	-	Classic 68k/PowerPC Mac apps, System 7 UI and legacy hardware	
+tenex	TENEX	no	-	PDP-10 36-bit hardware execution and legacy TENEX timesharing programs	
+tops-20	TOPS-20	no	-	36-bit PDP-10 hardware execution, EXEC commands and TOPS-20 programs	
+tru64-unix	Tru64 UNIX	part	rocky-linux	Alpha binary compatibility, AdvFS filesystems and TruCluster failover	POSIX server workloads, shell scripts and Unix services
+ultrix	Ultrix	part	freebsd	VAX/MIPS binary compatibility, DECnet networking and legacy Ultrix software	BSD Unix environment, POSIX tooling and server workloads
+unixware	UnixWare	part	rocky-linux	SVR4 binary compatibility and legacy SCO/UnixWare vertical applications	x86 POSIX server workloads, shell scripts and databases
+unraid	Unraid	part	truenas	Mixed-size drive array expansion and Unraid Community Apps	Home NAS storage, Docker containers, and virtual machines
+vectorshift	VectorShift	part	dify	Hosted models, running it for you	Visual AI workflows, chat apps and document search
+watchos	watchOS	no	-	Apple Watch hardware support, iPhone sync, Apple Pay, and Health	
+windows-10	Windows 10	part	linux	Native Windows software, Microsoft Office desktop, and anti-cheat games	Web browsing, everyday files, and developer tools
+windows-3-1x	Windows 3.1x	no	-	16-bit Windows and MS-DOS legacy programs and hardware support	
+windows-7	Windows 7	part	linux	Native Win32 apps, legacy drivers, and Microsoft Office desktop	Web browsing, basic office files, and desktop use
+windows-8	Windows 8	part	linux	Native Microsoft Office, Windows desktop apps and vendor drivers	Web browsing, email, media and general desktop work
+windows-95	Windows 95	no	-	Legacy 16-bit and 32-bit Windows 95 software and old drivers	
+windows-embedded-compact	Windows Embedded Compact	no	-	Windows CE BSP drivers, real-time APIs and Compact Framework apps	
+windows-embedded-compact-7	Windows Embedded Compact 7	no	-	WinCE 7 BSP drivers, Silverlight Embedded UI and Win32 CE apps	
+windows-home-server-2011	Windows Home Server 2011	part	openmediavault	WHS Connector bare-metal Windows client backups and Remote Web Access	Home file sharing, media server and web storage admin
+windows-mobile	Windows Mobile	no	-	Windows Mobile hardware drivers, ActiveSync and native WinCE apps	
+windows-nt-3-1	Windows NT 3.1	no	-	Legacy early-NT Win32/OS2 binaries and vintage workstation drivers	
+windows-nt-3-5	Windows NT 3.5	no	-	Legacy Windows NT 3.5 executables and specialized hardware drivers	
+windows-nt-3-51	Windows NT 3.51	no	-	Legacy NT 3.51 binaries, Win32s apps and old drivers	
+windows-nt-4-0	Windows NT 4.0	no	-	Legacy Win32 industrial binaries, NT drivers and domain compatibility	
+windows-server	Windows Server	part	linux	Active Directory, Group Policy, IIS legacy apps, and RDS	Web servers, file sharing, databases, and container hosting
+windows-server-2003	Windows Server 2003	part	rocky-linux	Active Directory, IIS/.NET Framework apps and legacy Windows binaries	Web, file, DNS and database server hosting
+windows-server-2008	Windows Server 2008	part	rocky-linux	Active Directory domains, IIS/.NET apps and Windows Server roles	Web, file, container and database server workloads
+windows-server-2012-r2	Windows Server 2012 R2	part	rocky-linux	Active Directory, Group Policy, Hyper-V and .NET Framework apps	Web, file, database and containerized server hosting
+windows-xp-professional-x64-edition	Windows XP Professional x64 Edition	part	linux	Native Windows applications, legacy x64 drivers and Microsoft Office	Web browsing, documents and general desktop PC use
+yubi-keys	Yubi keys	no	-	Physical FIDO2 USB and NFC hardware security key	

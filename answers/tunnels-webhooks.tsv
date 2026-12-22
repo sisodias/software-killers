@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+beeceptor	Beeceptor	no	-	No-code cloud API mocking rules, latency/chaos simulation and live browser request inspector	
+cloudflare-tunnel	Cloudflare Tunnel	part	pangolin	Cloudflare's 300-city Anycast edge CDN, free DDoS protection and zero-VPS setup	Identity-authenticated private service tunnels over WireGuard
+emblue	emBlue	no	-	Email and SMS marketing campaigns, audience automation and omnichannel analytics	
+localxpose	LocalXpose	yes	frp	Zero-VPS managed cloud PoPs, built-in GUI desktop app and instant wildcard subdomains	Self-hosted HTTP, TLS, TCP and UDP localhost tunnels
+pagekite	Pagekite	yes	frp	Zero-VPS managed cloud relay servers and turnkey hosted custom-subdomain billing	Fast HTTP, HTTPS and TCP NAT localhost tunneling
+pinggy	Pinggy	yes	sish	Zero-VPS instant hosted SSH endpoints and Pinggy's managed cloud request debugger	Zero-client SSH HTTP/TCP localhost tunnels with custom domains
+requestbin	RequestBin	no	-	Instant zero-server public webhook URLs, browser payload inspector and Pipedream workflow replay	
+ui-bakery-uibakery	UI Bakery	no	-	Visual low-code UI builder, database CRUD connectors and hosted internal portals	

@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+arbor-arbor-eco	Arbor	part	openlca	Bundled Ecoinvent emission-factor databases, automated BOM matching and audit-ready compliance SaaS	ISO-aligned product LCA modeling and carbon calculations
+greenly	Greenly	no	-	Automated accounting-linked carbon footprints, climate expert coaching, and EcoVadis prep	
+normative	Normative	no	-	Automated ERP transaction-based Scope 3 calculations, emissions databases, and climate advisors	
+panasonic-air-condition-wifi-adapters	Panasonic air condition wifi adapters	part	esphome-panasonic-ac	Plug-and-play official hardware dongle, Panasonic Comfort Cloud app, and warranty support	Local Panasonic AC WiFi control via ESPHome/Home Assistant
+persefoni	Persefoni	no	-	Scope 1/2/3 corporate spend accounting, PCAF financed emissions, and CSRD audit reports	
+plan-a	Plan A	no	-	Certified European CSRD disclosures, automated Scope 1/2/3 factors, and SBTi planning	
+simapro	SimaPro	part	openlca	Bundled commercial ecoinvent data license, native SimaPro projects, and Share web portals	ISO Life Cycle Assessment modeling, impact methods, footprints
+sweep	Sweep	no	-	Multi-entity Scope 1/2/3 ESG data collection, supplier portals, and CSRD reporting	
+watershed	Watershed	no	-	CEDA emissions factor database, audit-grade Scope 1/2/3 reporting, and carbon credit marketplace	

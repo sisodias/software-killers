@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+baremetrics	Baremetrics	no	-	One-click Stripe MRR dashboards, automated dunning recovery, and cancellation surveys	
+chargebee	Chargebee	part	lago	Hosted drop-in checkout, Retention cancel flows, RevRec, and managed SaaS ops	Subscription plans, usage metering, invoicing, credits, webhooks
+chartmogul	ChartMogul	no	-	Turnkey Stripe and CRM MRR sync, cohort retention charts, and LTV forecasting	
+maxio	Maxio	part	lago	Automated GAAP revenue recognition, deferred revenue schedules, and ERP ledger sync	B2B subscription plans, usage billing, automated invoices
+metronome	Metronome	part	lago	Managed billion-event scale, complex enterprise commit true-ups, and NetSuite sync	Real-time usage metering, prepaid credits, pricing, invoicing
+orb	Orb	yes	lago	Managed cloud scaling, Orb SQL pricing editor, and native ASC 606 rev-rec	Real-time usage metering, hybrid subscriptions, prepaid credits
+paddle	Paddle	no	-	Legal Merchant of Record status, global VAT tax remittance, and card acquiring	
+profitwell	ProfitWell	no	-	Zero-setup Stripe MRR metrics, automated Retain churn recovery, and benchmarks	
+recurly	Recurly	part	lago	ML-optimized dunning recovery, ASC 606 revenue recognition, and hosted checkout pages	Subscription plans, usage billing, invoicing, gateway connectors
+revenuecat	RevenueCat	part	revenuedot	Managed uptime, remote visual paywall builder, A/B experiments, and mobile cohorts	Self-hosted Apple/Google receipt validation and entitlements
+stripe-billing	Stripe Billing	yes	lago	Zero-ops Stripe Customer Portal, ML Smart Retries, and native Stripe Tax	Recurring subscriptions, usage metering, proration, PDF invoices
+zuora	Zuora	part	lago	ASC 606 revenue recognition, enterprise CPQ quoting, and SAP or NetSuite sync	Subscription plans, usage metering, proration, and automated invoicing

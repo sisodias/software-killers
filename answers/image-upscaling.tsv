@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+glow-celestis-co	Glow	no	-	Hosted generative AI photo-to-video animation, portrait styles and mobile app	
+higgsfield-ai	Higgsfield AI	no	-	Proprietary cinematic camera-motion video models, one-click VFX presets, and cloud GPUs	
+hitpaw	HitPaw	part	upscayl	Bundled AI video upscaling, dedicated old-photo face restoration and object removal tools	Offline desktop AI photo upscaling and batch enlargement
+let-s-enhance	Let's Enhance	yes	upscayl	Cloud GPU batch processing without local hardware, color/tone presets and hosted API	Unlimited offline AI photo upscaling and folder batching
+magnific	Magnific	part	upscayl	Generative diffusion detail hallucination, Creativity/HDR sliders, Style Transfer and cloud GPUs	Fast local desktop 4x AI image enlargement offline
+remini	Remini	part	upscayl	Native iOS/Android app, generative blurry-face reconstruction and viral AI portrait filters	Local desktop AI photo enlargement and sharpening offline
+topaz-photo	Topaz Photo	part	upscayl	Lightroom/Photoshop RAW plugin workflow, camera-tuned denoising, motion deblurring and face recovery	Offline desktop AI upscaling with custom local models
+upscale-media	Upscale.media	yes	upscayl	Zero-install browser convenience on weak devices and hosted REST batch API	Unlimited offline 2x-4x AI upscaling and batch processing
+vanceai	VanceAI	part	upscayl	AI photo colorization, one-click background removal, portrait retouching and cloud API	Unlimited offline desktop AI upscaling and batch sharpening

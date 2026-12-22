@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+bolt	Bolt	no	-	Local driver network, e-scooter fleet, Bolt Food couriers, and card payments	
+grab	Grab	no	-	Southeast Asian driver and restaurant network, GrabPay wallet, and instant delivery	
+hq-rental	HQ Rental	part	bookcars	Digital rental contracts, damage check-in inspections, dynamic pricing, and fleet accounting	Online vehicle catalog, reservations, customer booking portal
+icabbi	iCabbi	no	-	Call-center IVR booking, automated taxi dispatch, taximeter sync, and corporate accounts	
+lyft	Lyft	no	-	Active local driver network, commercial ride insurance, safety checks, and payments	
+moovit	Moovit	no	-	Pre-hosted 3,500-city live transit feeds, crowdsourced alerts, and mobile fare tickets	
+optibus	Optibus	no	-	Transit timetable optimization, union driver rostering, and EV bus range scheduling	
+remix	Remix	no	-	Collaborative transit route sketching, operating cost estimates, and Census demographic overlays	
+rent-centric	Rent Centric	part	bookcars	Keyless vehicle telematics, license scanning, automated contracts, and fleet maintenance	Car rental listings, availability calendar, customer bookings
+trapeze	Trapeze	no	-	Live transit CAD/AVL bus dispatch, ADA paratransit scheduling, and crew operations	
+turo	Turo	no	-	Peer-to-peer car owner marketplace, rental liability insurance, and driver vetting	
+uber	Uber	no	-	Global driver network, commercial auto insurance, background checks, and instant dispatch	

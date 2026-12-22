@@ -1,0 +1,23 @@
+id	product	answer	replacement	you lose	you keep
+adobe-podcast-enhance	Adobe Podcast (Enhance)	no	-	Cloud AI speech restoration removing room echo/noise and text-based podcast editing	
+assemblyai	AssemblyAI	part	whisperx	Managed GPU API, real-time streaming, PII redaction and LeMUR audio intelligence	Self-hosted speech transcription with word timestamps and diarization
+bark-bark-ai	BARK	yes	bark	Hosted cloud GPU inference without setting up Python and local hardware	Multilingual expressive text-to-speech, sound effects and audio generation
+bland-ai	Bland AI	part	pipecat	Managed PSTN telephony, high-concurrency call infrastructure, hosted LLMs and call dashboard	Customizable real-time voice agent pipeline for developers
+cartesia	Cartesia	part	chatterbox	Ultra-low-latency streaming Sonic API, managed scaling and multilingual voices	Self-hosted expressive text-to-speech and voice cloning
+deepgram	Deepgram	part	whisperx	Sub-300ms real-time streaming WebSocket API, managed GPUs and custom Nova models	Self-hosted batch audio transcription and speaker diarization
+elevenlabs	ElevenLabs	part	chatterbox	Managed global API, 30+ languages, video dubbing, SFX and studio editor	Self-hosted expressive English TTS and voice cloning
+google-text-to-speech	Google Text-to-Speech	part	chatterbox	Managed serverless scaling, 50+ languages, SSML controls and zero GPU ops	Self-hosted neural English text-to-speech generation
+murf	Murf	no	-	Web voiceover studio, licensed voice actors, video timing sync and team review	
+murf-ai	Murf AI	part	voice-pro	120+ licensed studio voices, browser video-sync editor, team review and cloud rendering	AI text-to-speech voiceover generation and audio file export
+playht	PlayHT	part	chatterbox	142-language voice catalog, managed low-latency API and hosted audio studio	Self-hosted expressive voice synthesis and zero-shot cloning
+readaloud	ReadAloud	part	voice-pro	Zero-install browser extension, cloud processing and commercial hosted voice catalogs	Natural-sounding text-to-speech conversion and spoken audio export
+resemble-ai	Resemble AI	part	chatterbox	Hosted low-latency API, deepfake watermarking, localization and enterprise compliance	Self-hosted neural voice cloning and expressive speech synthesis
+retell	Retell	part	pipecat	Hosted voice orchestration dashboard, telephony billing, call analytics and turn-taking tuning	Programmable real-time AI voice agent pipeline
+retell-ai	Retell AI	part	pipecat	Contact center analytics dashboard, SIP routing, compliance and hosted model billing	Self-hosted real-time voice agent orchestration in Python
+rosie	Rosie	no	-	Turnkey non-technical setup, bundled phone number and managed AI call minutes	
+seven-seven	seven	no	-	Global telecom SMS carrier delivery, PSTN voice-call routing and HLR number lookups	
+siri	Siri	no	-	Native iPhone, CarPlay, Watch and AirPods wake-word and OS control	
+speechify	Speechify	no	-	iOS, Android and Chrome reader apps, PDF OCR and word highlighting	
+vapi	Vapi	part	pipecat	Managed voice API, visual squad builder, call logs and bundled phone routing	Developer framework for building custom voice AI agents
+voicevox	VOICEVOX	part	voice-pro	Official licensed Japanese character voicebanks (Zundamon) and mora pitch/intonation editor	Local neural text-to-speech synthesis and custom voice generation
+wellsaid	WellSaid	no	-	Browser studio, commercially licensed actor voices, pronunciation library and team workspaces	

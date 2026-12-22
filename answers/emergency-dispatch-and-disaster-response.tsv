@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+everbridge	Everbridge	no	-	High-throughput global SMS-voice mass-notification carrier network, IPAWS alerts and threat analysts	
+hexagon-cad	Hexagon CAD	no	-	Municipal 911 PSAP E911 telephony, NCIC criminal lookups and P25 radio dispatch	
+imagetrend	ImageTrend	no	-	NEMSIS-certified EMS electronic patient care charting, NFIRS reporting and ambulance billing	
+motorola-premierone	Motorola PremierOne	no	-	Mission-critical 911 police-fire CAD, Motorola APX P25 radios, bodycams and NCIC	
+veoci	Veoci	part	sahana-eden	No-code crisis workflow builder, FAA Part 139 airport templates and SaaS	Emergency incident logging, resource tracking and disaster coordination
+webeoc	WebEOC	part	sahana-eden	Turnkey FEMA ICS crisis boards, regional Juvare inter-agency sharing and government SLA	Self-hosted emergency operations, shelter and disaster resource tracking

@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+airmap	AirMap	no	-	Regulated FAA LAANC instant airspace authorizations and live airspace advisory feeds	
+dji-flighthub	DJI FlightHub	no	-	Proprietary DJI Enterprise drone and DJI Dock control, cloud livestreaming, and telemetry	
+dronedeploy	DroneDeploy	part	opendronemap-webodm	Automated drone flight app, 360 interior walkthroughs, cloud GPUs, and Procore sync	Aerial orthomosaic maps, 3D models, contours, volumes
+foreflight	ForeFlight	part	avare	iPad and iPhone apps, 3D synthetic vision, international charts, and flight-plan filing	Android FAA sectional/IFR charts, GPS map, ADS-B
+jeppesen	Jeppesen	no	-	Certified global IFR charts, panel avionics database updates, and iPad airline EFB	
+microsoft-flight-simulator	Microsoft Flight Simulator	part	flightgear	Photorealistic satellite Earth streaming, live Azure weather, and study-level add-on planes	Open-source desktop flight simulation, runways, cockpit instruments
+pix4d	Pix4D	yes	opendronemap-webodm	PIX4Dsurvey CAD vectorization, mobile RTK scan apps, and commercial vendor support	Drone photogrammetry orthomosaics, 3D point clouds, DSMs
+x-plane	X-Plane	part	flightgear	Blade-element flight physics fidelity, modern visual fidelity, and commercial add-on aircraft	Desktop flight simulation, cockpit instruments, airports, joysticks

@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+airbrake	Airbrake	yes	glitchtip	Zero-ops managed SaaS and drop-in Airbrake SDK without swapping to Sentry SDKs	Error aggregation, stack traces, deploy tracking and alerts
+bugsnag	Bugsnag	yes	glitchtip	Release stability score SLAs, deep native mobile symbolication and zero-ops cloud hosting	Exception grouping, stack traces, breadcrumbs and team alerts
+crashlytics	Crashlytics	part	sentry	Zero-ops free Firebase hosting, Play Console wiring and automatic SDK setup	Mobile crash reporting, dSYM/ProGuard symbolication and release health
+honeybadger	Honeybadger	yes	glitchtip	Zero-ops cloud SaaS, cron heartbeat check-ins and polished Ruby/Rails Insights querying	Application error tracking, stack traces, uptime and alerts
+instabug	Instabug	part	glitchtip	Mobile shake-to-report screenshot/video bug widget, in-app user surveys and mobile APM	Centralized error capture, stack traces and alert notifications
+raygun	Raygun	yes	glitchtip	Full browser RUM page-load waterfalls, zero-ops hosting and turnkey .NET APM polish	Crash tracking, stack trace grouping, alerts and metrics
+rollbar	Rollbar	yes	glitchtip	Zero-ops cloud hosting, ML-tuned error grouping and Rollbar's turnkey deployment integrations	Real-time error tracking, stack traces, releases and alerts
+trackjs	TrackJS	yes	glitchtip	Zero-ops hosted SaaS, browser noise-filtering presets and TrackJS telemetry timeline UI	Frontend JavaScript error capture, source maps and breadcrumbs

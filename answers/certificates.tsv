@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+digicert	DigiCert	part	certbot	EV/OV TLS, code-signing certs, Adobe/S/MIME trust, CertCentral CLM and warranty	Free automated 90-day publicly trusted DV HTTPS certificates
+entrust	Entrust	part	certbot	OV/EV identity validation, code-signing certs, S/MIME, document signing and enterprise CLM	Free automated 90-day publicly trusted DV HTTPS certificates
+globalsign	GlobalSign	part	certbot	Code signing, Adobe AATL PDF signing, S/MIME, OV/EV validation and IoT PKI	Automated free publicly trusted DV website HTTPS certificates
+keyfactor	Keyfactor	part	ejbca	Keyfactor Command network discovery, F5/IIS/ADCS auto-deployment connectors and enterprise SLA	Open-source enterprise X.509 PKI, private CA and ACME
+sectigo	Sectigo	part	certbot	OV/EV SSL, Windows/Mac code-signing certs, S/MIME email certs and CLM dashboard	Automated free publicly trusted DV website TLS certificates
+venafi	Venafi	part	smallstep	Agentless enterprise network cert discovery, F5/NetScaler/ADCS push connectors and compliance SLA	Automated private X.509 and SSH certificate issuance
+zerossl	ZeroSSL	yes	certbot	Managed web certificate dashboard, 1-year validity certs and commercial email support	Automated free 90-day ACME HTTPS certificates and renewal

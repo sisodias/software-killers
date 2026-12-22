@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+alteryx	Alteryx	yes	knime	Alteryx Server scheduling governance, spatial data packs, and native .yxmd files	Visual data prep, blending, analytics, ML workflows
+astronomer	Astronomer	yes	apache-airflow	Managed Astro cloud deployments, Astro observability dashboards, and enterprise SLA	Apache Airflow DAGs, providers, scheduling, and task execution
+aws-glue	AWS Glue	part	apache-hop	Serverless Spark clusters, Glue Data Catalog crawlers, and AWS IAM integration	Batch ETL pipelines, schema transforms, and multi-engine execution
+azure-data-factory	Azure Data Factory	part	apache-hop	Serverless Azure compute scaling, native Azure RBAC, and managed cloud ops	Visual ETL pipelines, transformations, scheduled job runs
+dbt-cloud	dbt Cloud	yes	dbt-core	Browser IDE, managed scheduler, dbt Explorer UI, and hosted Semantic Layer	SQL models, Jinja macros, tests, lineage compilation
+fivetran	Fivetran	part	airbyte	Zero-maintenance connector reliability, enterprise ERP or CDC SLAs, and managed ops	Pre-built SaaS/database ELT connectors to warehouses
+google-cloud-composer	Google Cloud Composer	yes	apache-airflow	Managed GKE cluster operations, automated upgrades, and turnkey GCP IAM	Apache Airflow Python DAGs, scheduling, web UI
+hevo	Hevo	part	airbyte	Zero-ops cloud hosting, real-time streaming pipelines, and managed support	Visual SaaS/database ELT connectors, scheduled syncs
+informatica	Informatica	part	apache-hop	Enterprise MDM, data governance catalog, real-time iPaaS, and vendor SLAs	Visual batch ETL workflows, transformations, and database loading
+matillion	Matillion	part	apache-hop	Snowflake and BigQuery visual pushdown SQL canvas and managed cloud hosting	Visual drag-and-drop ETL pipeline design and scheduled execution
+power-query	Power Query	part	openrefine	Native inside-Excel/Power BI live data refresh, M-language connectors and scheduled SharePoint pulls	Visual table cleaning, column transforms, joins and recipes
+prefect-cloud	Prefect Cloud	yes	prefect	Managed cloud control plane, enterprise SSO and RBAC, and push work pools	Python workflow orchestration, scheduling, retries, and self-hosted UI
+rivery	Rivery	part	airbyte	Managed cloud ops, reverse-ETL workflows, and visual SQL or Python logic	GUI-managed ELT pipelines across SaaS/database connectors
+stitch	Stitch	yes	airbyte	Zero-ops cloud hosting and managed Singer tap maintenance	Automated SaaS/database extraction into cloud warehouses
+supermetrics	Supermetrics	part	airbyte	Google Sheets and Excel add-ons, zero-ops hosting, and pre-built ad schemas	Automated ad and marketing API warehouse extraction
+talend	Talend	part	apache-hop	Enterprise data quality profiling, MDM governance, and commercial SAP connectors	Visual drag-and-drop ETL pipelines, transformations, and job orchestration

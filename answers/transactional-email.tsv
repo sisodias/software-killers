@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+amazon-ses	Amazon SES	part	postal	AWS managed IP reputation, port-25 infrastructure, deliverability tools and IAM integration	Self-hosted SMTP/HTTP transactional delivery, DKIM and bounce tracking
+aws-ses	AWS SES	part	postal	Managed clean IP pools, inbox deliverability reputation and zero-ops cloud scaling	SMTP/HTTP email sending, DKIM signing, queues and webhooks
+loops-loops-so	Loops	part	usesend	Visual lifecycle drip builder, Notion-like email editor and managed sending	SaaS transactional emails, contact audiences, campaigns and analytics
+mailersend	MailerSend	part	postal	Non-tech drag-and-drop template builder, SMS API, verification and managed deliverability	SMTP/HTTP transactional mail API, inbound parsing and webhooks
+mailgun	Mailgun	part	postal	Managed clean IP pools, email validation API and zero-ops cloud scaling	Developer SMTP/HTTP mail API, inbound routing and webhooks
+mailjet	Mailjet	part	postal	Managed IP deliverability, drag-and-drop newsletter builder, contact lists and A/B testing	Self-hosted SMTP/HTTP transactional sending, webhooks and bounce logs
+mandrill	Mandrill	part	postal	Mailchimp template sync, managed IP reputation and zero-ops inbox deliverability	Self-hosted transactional SMTP/HTTP sending, webhooks and bounce logs
+postmark	Postmark	part	postal	Postmark's curated clean IP pools, instant inbox placement and prebuilt templates	Transactional SMTP/HTTP API, inbound email parsing and logs
+resend	Resend	part	usesend	Bundled managed sending without configuring your own AWS SES account	Email API, React Email templates, contacts and analytics
+sendgrid	SendGrid	part	postal	Managed IP reputation, Marketing Campaigns visual builder and email validation	Self-hosted SMTP/HTTP transactional delivery, DKIM and event webhooks
+sparkpost	SparkPost	part	postal	Enterprise IP reputation, adaptive ISP throttling, seed-list analytics and massive scale	Self-hosted SMTP/HTTP mail server, DKIM and bounce webhooks

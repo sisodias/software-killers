@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+coupa	Coupa	part	erpnext	Coupa supplier network, Community.ai spend benchmarks, Coupa Pay and global e-invoicing	Internal purchase requests, budget approvals, POs and receiving
+gep	GEP	part	erpnext	Enterprise spend analytics, reverse sourcing auctions, CLM and global ERP integration	Purchase orders, supplier quotations, approvals and invoice matching
+hazel-hazelai	Hazel	no	-	Government RFP/bid feeds, federal compliance matrices and AI proposal drafting	
+ivalua	Ivalua	part	erpnext	Enterprise spend analytics, contract lifecycle management, ESG risk feeds and global e-invoicing	Purchase requisitions, supplier RFQs, POs and goods receipt
+jaggaer	Jaggaer	part	erpnext	Advanced e-sourcing auctions, enterprise punchout catalogs, CLM and supplier risk feeds	Supplier RFQs, purchase orders, receiving and invoice matching
+precoro	Precoro	part	erpnext	Direct QuickBooks/NetSuite sync, punchout catalogs, invoice OCR and lightweight standalone UX	Purchase requests, multi-level approvals, POs and three-way matching
+procurify	Procurify	part	erpnext	Issued virtual/physical spend cards, mobile approval polish and QuickBooks/NetSuite sync	Purchase requisitions, department budget controls, POs and receiving
+sap-ariba	SAP Ariba	part	erpnext	Global Ariba supplier network, cXML punchout catalogs, global e-invoicing and SAP sync	Purchase requisitions, supplier RFQs, POs and invoice matching
+tropic	Tropic	no	-	Proprietary SaaS price-benchmark data, managed vendor negotiations and contract savings guarantees	
+vendr	Vendr	no	-	Proprietary SaaS pricing benchmark dataset, AI/human negotiation agents and renewal playbooks	
+zip-ziphq	Zip	no	-	Cross-departmental Legal/InfoSec/IT intake orchestration, Slack/Jira workflows and NetSuite/Coupa sync	

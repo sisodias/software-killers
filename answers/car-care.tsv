@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+carfax-car-care	CARFAX Car Care	part	lubelogger	Automatic CARFAX dealership service imports, VIN recall alerts and native mobile app	Self-hosted vehicle service logs, fuel mileage and reminders
+carly	Carly	part	androbd	BMW/VW/Audi ECU coding, used-car odometer fraud checks, deep ABS/airbag modules and iOS	Standard OBD2 fault-code reading, clearing and live sensors
+drivvo	Drivvo	yes	lubelogger	Native iOS/Android mobile app polish, Uber/driver income logs and zero-ops cloud sync	Fuel economy, maintenance schedules, receipts and expense reports
+fixd	FIXD	part	androbd	iOS support, plain-English repair cost estimates, bundled Bluetooth dongle and maintenance alerts	Reading and clearing standard OBD2 codes on Android
+fuelly	Fuelly	yes	lubelogger	Crowdsourced real-world MPG database across car models and zero-setup cloud mobile app	Fuel-up tracking, MPG graphs, maintenance logs and reminders
+obd-fusion	OBD Fusion	part	androbd	iOS/CarPlay gauges plus enhanced OEM ABS, SRS and transmission PIDs	Standard OBD2 code scanning, readiness and sensor graphing
+torque-pro	Torque Pro	yes	androbd	Custom dashboard themes, 0-60/dyno plugins and polished gauge widget layouts	Android ELM327 OBD2 code scanning and live telemetry

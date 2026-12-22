@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+aws-codecommit	AWS CodeCommit	yes	gitea	Native AWS IAM credential helper and serverless zero-maintenance AWS hosting	Private Git repos, pull requests and CI workflows
+azure-devops	Azure DevOps	yes	gitlab	Native Entra ID Azure glue, Azure Boards customizations and managed hosting	Git repos, CI/CD pipelines, issues and registries
+bitbucket	Bitbucket	yes	gitea	Native Jira and Confluence deep linking, cloud hosting and Atlassian SSO	Git repository hosting, PR reviews and CI pipelines
+gerritforge	GerritForge	yes	gerrit	Commercial 24/7 GerritForge support SLA, multi-site enterprise plugins and managed hosting	Gerrit patchset code review, Git hosting and ACLs
+github	GitHub	part	gitea	Global open-source social network, GitHub Copilot, Marketplace apps and managed Actions	Self-hosted Git repos, pull requests, issues and Actions
+gitlab-ultimate	GitLab Ultimate	part	gitlab	Multi-level epics, security vulnerability management dashboards, compliance pipelines and enterprise SLA	Self-hosted Git repos, CI/CD runners, issues and registries
+graphite-code-review	Graphite code review	no	-	GitHub-native stacked PR merge queue, Graphite CLI syncing and Diamond AI reviews	
+perforce-helix-core	Perforce Helix Core	part	apache-subversion	Multi-terabyte Unreal binary asset speed, P4V streams and WAN edge performance	Centralized version control with exclusive binary file locking

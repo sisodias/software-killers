@@ -1,0 +1,24 @@
+id	product	answer	replacement	you lose	you keep
+appgate	Appgate	part	netbird	Single Packet Authorization, enterprise posture enforcement and SIEM/support SLA	Identity-based WireGuard zero-trust network access and ACLs
+cisco-anyconnect	Cisco AnyConnect	part	openvpn	Cisco ASA/ISE posture checks, Umbrella security modules and vendor SLA	Encrypted corporate remote-access VPN tunneling and split routing
+cisco-secure-access	Cisco Secure Access	no	-	Global Cisco security PoPs, cloud SWG, CASB, FWaaS and DNS threat intel	
+clash-clashapp-co	Clash	no	-	Short-form creator video app, social community feed and fan monetization	
+cloudflare-access	Cloudflare Access	yes	pangolin	Cloudflare global Anycast edge, DDoS protection and enterprise IdP integrations	Clientless identity-aware reverse proxy and SSO web gating
+cloudflare-zero-trust	Cloudflare Zero Trust	part	pangolin	Cloudflare global Anycast edge, DDoS absorption, DNS Gateway and browser isolation	Identity-aware tunneled reverse proxy and web access control
+cyberghost	CyberGhost	no	-	Global network of shared-IP servers in 100 countries and streaming unblock	
+expressvpn	ExpressVPN	no	-	Global exit server network in 105 countries and streaming unblocking	
+forticlient	FortiClient	part	tunnelkit	FortiClient EMS endpoint security, ZTNA posture tags and IPsec SAML	Connecting desktop machines to FortiGate SSL-VPN gateways
+hamachi	Hamachi	yes	zerotier	LogMeIn's zero-server hosted account portal and legacy Windows Hamachi UI	Virtual Layer-2 private LAN mesh without port forwarding
+hotspot-shield	hotspot shield	no	-	Global commercial VPN server network and streaming geo-unblocking	
+ngrok	ngrok	part	frp	Zero-VPS hosted edge network, HTTP traffic replay inspector, and edge OAuth	Secure TCP and HTTPS tunnels to local services
+nordvpn	NordVPN	no	-	6000+ global shared-IP exit servers and streaming geo-unblocking	
+palo-alto-globalprotect	Palo Alto GlobalProtect	part	openvpn	Palo Alto firewall integration, device posture checks and Prisma SASE inspection	Encrypted corporate remote-access VPN tunnels and site routing
+perimeter-81	Perimeter 81	part	netbird	Managed global cloud gateways, dedicated static IPs and web security filtering	WireGuard business mesh VPN, SSO and access rules
+private-internet-access	Private Internet Access	no	-	Global shared-IP exit servers in 90+ countries and geo-unblocking	
+purevpn	PureVPN	no	-	Global VPN server fleet across 65+ countries, streaming unblock and dedicated IPs	
+surfshark	Surfshark	no	-	Global shared-IP servers in 100 countries and streaming geo-unblocking	
+tailscale	Tailscale	yes	netbird	Tailscale managed DERP relays, Funnel, Taildrop and zero-ops control plane	WireGuard peer-to-peer mesh VPN, SSO, DNS and ACLs
+tunnelbear	TunnelBear	no	-	Global exit servers across 45+ countries for geo-unblocking and IP masking	
+twingate	Twingate	yes	netbird	Managed cloud relay network and turnkey SaaS control plane	Identity-based zero-trust private access, SSO and ACLs
+vpn-vpnsuper	VPN	no	-	Global commercial iOS/Mac proxy exit servers for instant one-tap IP masking	
+zscaler	Zscaler	no	-	Global cloud PoP proxy, inline TLS inspection, DLP, CASB and SWG	

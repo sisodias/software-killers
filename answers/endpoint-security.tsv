@@ -1,0 +1,20 @@
+id	product	answer	replacement	you lose	you keep
+avast-one	Avast One	no	-	Real-time consumer antivirus/ransomware shield, built-in VPN and identity breach alerts	
+bitdefender	Bitdefender	no	-	Real-time zero-day behavioral blocking, phishing shield and automatic ransomware remediation	
+comodo-firewall	Comodo Firewall	part	simplewall	Automatic unknown-app sandboxing container and behavioral HIPS malware protection	Lightweight Windows per-application firewall rules and connection blocking
+crowdstrike	CrowdStrike	part	wazuh	Lightweight kernel EDR prevention, global threat intelligence and OverWatch threat hunting	Endpoint log monitoring, FIM, vulnerability checks and SIEM
+darktrace	Darktrace	part	security-onion	Self-learning AI network baselines, Antigena autonomous blocking and turnkey appliances	Deep packet inspection, intrusion alerts and threat hunting
+eset	ESET	no	-	Real-time heuristic malware blocking, ransomware shield and centralized endpoint console	
+fortinet	Fortinet	part	opnsense	FortiGate ASIC hardware, FortiGuard threat feeds, SD-WAN and centralized FortiManager	Stateful firewalling, WireGuard/IPsec VPNs, VLANs and Suricata IDS
+gmer	GMER	no	-	Low-level Windows kernel rootkit, hidden-driver and SSDT hook detection and removal	
+kaspersky	Kaspersky	no	-	Real-time behavioral blocking, System Watcher ransomware rollback and banking protection	
+little-snitch	Little Snitch	yes	lulu	Interactive connection map, live traffic graphs and automatic network profiles	Per-application outbound firewall alerts and rules on macOS
+malwarebytes	Malwarebytes	no	-	Real-time behavioral ransomware shield, browser phishing guard and deep adware removal	
+mcafee	McAfee	no	-	Real-time behavioral antivirus, mobile security, bundled VPN and identity theft monitoring	
+microsoft-defender	Microsoft Defender	part	wazuh	Kernel behavioral EDR prevention, Microsoft threat intelligence and M365/Entra remediation	Cross-platform SIEM alerting, vulnerability checks and compliance auditing
+norton	Norton	no	-	Real-time desktop/mobile antivirus, LifeLock identity monitoring, VPN and cloud backup	
+rapid7	Rapid7	part	wazuh	24/7 managed human MDR SOC analysts, InsightVM prioritization and zero-ops cloud SIEM	Self-hosted SIEM logs, endpoint XDR and CVE detection
+sentinelone	SentinelOne	part	wazuh	Autonomous kernel EDR prevention, Storyline graphs and one-click ransomware rollback	Endpoint telemetry collection, SIEM alerts and compliance monitoring
+sophos	Sophos	part	wazuh	Kernel anti-ransomware CryptoGuard blocking, threat-intel feeds and 24/7 MDR	Endpoint log monitoring, FIM, vulnerability scans and SIEM
+splunk-enterprise-security	Splunk Enterprise Security	part	wazuh	SPL correlation ecosystem, enterprise SOAR playbooks and hundreds of vendor connectors	SIEM alert correlation, MITRE mapping and compliance dashboards
+trend-micro	Trend Micro	part	wazuh	Virtual patching, kernel behavioral EDR prevention and Zero Day Initiative intel	Server log SIEM, file integrity and vulnerability detection

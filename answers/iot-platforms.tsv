@@ -1,0 +1,4 @@
+id	product	answer	replacement	you lose	you keep
+datacake	Datacake	part	thingsboard	Prebuilt LoRaWAN sensor payload templates and managed multi-tenant SaaS hosting	IoT dashboards, MQTT telemetry, threshold alerts, device management
+losant	Losant	part	thingsboard	Managed enterprise SaaS, custom branded experience portals, and edge agent packaging	Visual rule workflows, device twins, telemetry dashboards, alarms
+thingworx	ThingWorx	part	thingsboard	Kepware industrial PLC drivers, PTC PLM integration, and enterprise IIoT support	Device registry, telemetry ingestion, rule engine, dashboards

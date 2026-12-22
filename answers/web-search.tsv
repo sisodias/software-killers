@@ -1,0 +1,17 @@
+id	product	answer	replacement	you lose	you keep
+bing	Bing	part	searxng	Proprietary Bing web index, Copilot AI answers and Visual Search	Private ad-free web, image, video and news metasearch
+duckduckgo	DuckDuckGo	yes	searxng	Zero-ops hosted uptime, Duck.ai chat and DuckDuckGo browser/email privacy suite	Private ad-free web, image and news metasearch
+duckduckgo-duck-ai	DuckDuckGo	part	searxng	Zero-setup hosted search, built-in Duck.ai hosted chat models and mobile browser apps	Private ad-free web search without tracking search history
+ecosia	Ecosia	part	searxng	Ad-funded tree-planting program, zero-setup hosted search and Ecosia mobile browser	General web, image and news searching across major indexes
+exa	Exa	no	-	Proprietary multi-billion-page neural embeddings web index and semantic similarity search	
+google	Google	part	searxng	Google mobile app, Lens visual search, Maps local packs, Discover and rate-limit-free access	General web search queries, news, images and instant results
+google-search	Google Search	part	searxng	Google's native index, Local Maps/Shopping/Flights packs and CAPTCHA-free reliability	Private ad-free web, image and news searches
+google-videos	Google Videos	part	searxng	Google's full web video index, transcript matching and key-moment timestamp previews	Private video search across YouTube, Vimeo and PeerTube
+kagi	Kagi	part	searxng	Kagi's proprietary Teclis index, domain up/down-ranking, zero-CAPTCHA reliability and AI Assistant	Private ad-free metasearch with bangs and custom lenses
+mojeek	Mojeek	no	-	Independent general-web crawler index free from Google and Bing search results	
+serpapi	SerpApi	part	openserp	Managed residential proxies, CAPTCHA solving, 99.9% SLA and Maps/Shopping/Scholar parsers	Self-hosted JSON search API for Google and Bing
+sesam	Sesam	part	searxng	Nordic local business directories, regional map search and zero-setup consumer portal	General web, news and image search across search engines
+startpage	Startpage	yes	searxng	Licensed CAPTCHA-free Google syndication feed and hosted Anonymous View proxy	Private IP-stripped web search aggregating major engines
+tavily	Tavily	part	firecrawl	Managed low-latency search-and-extract API, anti-bot proxies and zero-ops scaling	Self-hosted web crawling and LLM-ready markdown extraction
+trip-database	TRIP Database	no	-	Curated clinical evidence-pyramid rankings, PICO medical search filters and vetted guidelines	
+yahoo-search	Yahoo Search	yes	searxng	Integrated Yahoo Finance, News and Sports portal cards and zero-ops hosting	Ad-free web, news and image metasearch across engines

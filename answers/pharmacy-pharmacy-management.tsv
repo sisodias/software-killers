@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+bestrx	BestRx	no	-	Live PBM insurance adjudication, Surescripts EPCS receiving, state PDMP sync, and IVR	
+liberty-software	Liberty Software	no	-	Live insurance PBM claims, Surescripts eRx, DSCSA track-and-trace, and barcode verification	
+long-chau	Long Chau	no	-	Physical retail pharmacy chain, consumer medicine delivery app, and licensed pharmacists	
+mckesson-pharmacy	McKesson Pharmacy	no	-	RelayHealth PBM insurance claims, McKesson wholesale EDI ordering, and Surescripts eRx	
+pioneerrx	PioneerRx	no	-	Real-time NCPDP claims adjudication, Surescripts EPCS, clinical MTM workflows, and POS	
+primerx	PrimeRx	no	-	Real-time US NCPDP insurance claims, Surescripts eRx, drug interaction databases, and POS	
+rx30	Rx30	no	-	Real-time NCPDP insurance claims, Surescripts EPCS, Medi-Span drug alerts, and POS	

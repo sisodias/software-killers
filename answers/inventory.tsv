@@ -1,0 +1,15 @@
+id	product	answer	replacement	you lose	you keep
+blue-yonder	Blue Yonder	no	-	AI supply-chain demand forecasting, transportation management and enterprise warehouse automation	
+brightpearl	Brightpearl	part	erpnext	Prebuilt Shopify and Amazon retail automation engine and turnkey 3PL sync	Retail inventory, POS, order processing and accounting
+cin7	Cin7	part	erpnext	Built-in retail EDI compliance, 3PL connectors and 700+ turnkey commerce integrations	Multi-warehouse stock, purchasing, sales orders and fulfillment
+fishbowl	Fishbowl	part	erpnext	Deep native QuickBooks sync, turnkey RF warehouse scanners and dedicated support	Manufacturing BOMs, work orders and multi-warehouse inventory
+inflow	inFlow	part	inventree	QuickBooks and Shopify sync, B2B showroom portal and turnkey mobile scanner	Stock tracking, BOMs, barcode labels and purchase orders
+katana-katanamrp	Katana	part	erpnext	Visual drag-and-drop production scheduling and turnkey Shopify and Xero sync	Manufacturing BOMs, shop-floor work orders and live stock
+korber	Körber	no	-	Tier-1 automated warehouse execution, voice picking, robotics control and labor tools	
+linnworks	Linnworks	part	erpnext	Bulk Amazon, eBay and Walmart listing sync and automated courier labels	Central stock tracking, order management and warehousing
+manhattan-associates	Manhattan Associates	no	-	High-throughput distribution center WMS, robotics orchestration, slotting and labor management	
+shipsy	Shipsy	part	fleetbase	Pre-integrated global shipping carriers, freight rate procurement and turnkey SaaS	Self-hosted last-mile delivery dispatch and fleet tracking
+skubana	Skubana	part	erpnext	Automated FBA and 3PL order splitting, rate shopping and marketplace sync	Centralized inventory counts, purchase orders and fulfillment tracking
+sortly	Sortly	part	homebox	Native mobile barcode scanner app, team permissions, low-stock alerts and POs	Photo-based item inventory with QR labels and locations
+unleashed	Unleashed	part	erpnext	Plug-and-play Xero and QuickBooks sync and zero-ops SaaS onboarding	Batch-serial tracking, BOM assembly and margin reports
+zoho-inventory	Zoho Inventory	part	erpnext	Native Amazon, eBay and Etsy sync plus automated carrier shipping labels	Warehouse stock control, sales orders and invoicing

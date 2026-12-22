@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+anylist	AnyList	yes	kitchenowl	Siri/Alexa voice list adding, Apple Watch app and zero-ops cloud sync	Shared grocery lists, aisle categories, recipes, meal plans
+bring	Bring!	yes	kitchenowl	Visual tile icons, local supermarket deals, Siri/Alexa sync and cloud hosting	Real-time shared family shopping lists and recipe ingredients
+cozi	Cozi	part	yuvomi	Polished native iOS/Android apps, daily agenda emails and zero-ops cloud hosting	Family calendar, household tasks, meal plans and lists
+homey-homeyapp	Homey	no	-	Kids chore checklists, automated allowance payouts, savings jars and parent approval app	
+mealime	Mealime	part	mealie	Curated chef-tested recipe library, one-tap Instacart/Walmart orders and native mobile app	Weekly meal planning, recipes and auto-generated shopping lists
+ourgroceries	OurGroceries	part	kitchenowl	Alexa/Google Home voice adding, Apple Watch app and zero-setup cloud sync	Shared family grocery lists, aisle sorting, mobile apps
+paprika	Paprika	yes	mealie	Native offline desktop/mobile apps, inline recipe timers and zero-ops sync	Web recipe import, scaling, meal planner, shopping lists
+plan-to-eat	Plan to Eat	yes	mealie	Native offline iOS/Android apps and zero-ops cloud hosting	Recipe clipping, drag-and-drop meal calendar and shopping lists
+recipero-intel	Recipero Intel	no	-	Global stolen-device IMEI/serial intelligence database and law-enforcement carrier feeds	
+whisk	Whisk	part	kitchenowl	Public recipe community, supermarket cart checkout, nutrition scores and Samsung sync	Saved recipes, meal planning and family grocery lists

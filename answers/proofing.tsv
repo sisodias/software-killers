@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+bugherd	BugHerd	part	bugpin	DOM-anchored live sticky notes, auto browser metadata, Kanban board and Jira sync	Self-hosted visual website bug reporting with annotated screenshots
+filestage	Filestage	part	clapshot	Multi-page PDF and live website proofing, multi-stage client approvals and SaaS links	Self-hosted collaborative video and image frame-accurate review comments
+frame-io	Frame.io	part	clapshot	Camera-to-Cloud ingest, native Premiere/Resolve panel sync and accelerated global transfers	Frame-accurate video comments, drawing annotations and version review
+govisually	GoVisually	part	clapshot	Multi-page PDF proofing, side-by-side version compare, Adobe plugins and client portals	Self-hosted visual annotations and review comments on media
+markup-io	MarkUp.io	part	bugpin	Live interactive website proxy, PDF and video proofing and frictionless client links	Self-hosted screenshot-based visual feedback and annotations
+pageproof	PageProof	no	-	PDF/CMYK print proofing, live web/HTML5 review, compliance checklists and Adobe plugins	
+pastel	Pastel	part	bugpin	Zero-install proxied live-URL commenting, responsive mobile toggles and client approval flows	Self-hosted visual website feedback with annotated screenshots
+reviewstudio	ReviewStudio	part	clapshot	PDF and live-website proofing, side-by-side version compare and agency approval routing	Self-hosted collaborative frame-accurate video and image review comments
+wipster	Wipster	part	clapshot	Adobe Premiere/After Effects panels, managed cloud streaming and polished client guest links	Frame-accurate video commenting, on-frame drawing annotations and review
+ziflow	Ziflow	no	-	Side-by-side PDF text/pixel comparison, automated approval stages, web proofing and PM sync	

@@ -1,0 +1,26 @@
+id	product	answer	replacement	you lose	you keep
+buildbox	Buildbox	yes	gdevelop	Turnkey hyper-casual 3D smart templates and Buildbox Adbox monetization presets	No-code visual 2D/3D game creation, mobile exports
+construct	Construct	yes	gdevelop	Construct 3's browser-native editor polish and existing .c3p project compatibility	Visual event-sheet 2D games, behaviors, HTML5/mobile exports
+cryengine	CryEngine	part	o3de	CryEngine SVOGI global illumination, official console SDKs, and legacy CryEngine assets	AAA C++ 3D game engine from CryEngine lineage
+decima	Decima	part	godot	PlayStation-optimized AAA open-world rendering, foliage and studio pipeline	3D level editing, PBR rendering, physics and scripting
+gamebryo	Gamebryo	part	godot	Legacy RPG cell streaming, console SDKs and Gamebryo C++ middleware	3D scene graph, animation, physics and cross-platform builds
+gamemaker	GameMaker	part	godot	Official Switch, PlayStation, and Xbox export modules plus GML script compatibility	Fast 2D indie editor, scripting, tilemaps, PC/mobile exports
+id-tech-5	id Tech 5	part	godot	MegaTexture virtual texturing pipeline and studio console FPS optimizations	3D FPS rendering, physics, scripting and cross-platform builds
+id-tech-7	id Tech 7	part	godot	Ultra-high-frame-rate AAA Vulkan renderer, destructible tech and console SDKs	Vulkan 3D rendering, FPS physics and PC builds
+iw	IW	part	godot	AAA 60fps multiplayer netcode, console SDKs and Call of Duty pipeline	3D FPS rendering, audio, physics and custom logic
+nscripter	NScripter	yes	ren-py	Legacy Japanese NScripter script syntax and existing Windows VN archives	Visual novel scripts, sprites, audio and cross-platform exports
+odyssey-engine	Odyssey Engine	part	godot	BioWare RPG dialogue/party systems and legacy console SDKs	3D world building, scripting, audio and PC exports
+redengine	REDengine	part	godot	AAA RPG quest/dialogue tooling, ray-traced open world and console SDKs	3D scene editing, scripting, shaders and cross-platform builds
+refractor-engine	Refractor Engine	part	godot	Large-scale vehicle/destruction multiplayer netcode and legacy Battlefield pipeline	3D terrain, physics, multiplayer networking and game scripting
+renderware	RenderWare	part	godot	Legacy PS2/Xbox/GameCube console SDKs and EA RenderWare middleware	3D rendering, physics, audio and cross-platform game tooling
+roblox-studio	Roblox Studio	no	-	Roblox's 80M+ daily player network, Robux payouts, and managed multiplayer hosting	
+rockstar-advanced-game-engine	Rockstar Advanced Game Engine	part	godot	AAA open-world streaming, Euphoria physics and certified console SDKs	3D scene editor, physics, scripting and PC/mobile builds
+rpg-maker	RPG Maker	part	gdevelop	Turnkey JRPG battle database, built-in map autotiling, and bundled RTP art packs	No-code 2D RPG event scripting, dialogues, web/PC exports
+source	Source	part	godot	Valve Steam Workshop modding pipelines, Hammer BSP maps, and Source 2 rendering	Standalone 3D game engine, physics, shaders, PC
+texture2d	Texture2D	no	-	Internal Unity engine API class rather than a standalone game engine	
+ubisoft-anvil	Ubisoft Anvil	part	godot	AAA crowd/parkour systems, Anvil world streaming and console certification	3D game authoring, shaders, animation and multi-platform exports
+unigine	Unigine	part	godot	Double-precision earth-scale geospatial simulation, defense IG SDKs and enterprise support	Real-time 3D rendering, C++/C# scripting, physics and VR
+unity	Unity	part	godot	Official console export SDKs, Unity Asset Store, and Unity Gaming Services	Cross-platform 2D/3D engine, C# scripting, mobile/PC exports
+unreal-engine	Unreal Engine	part	godot	Nanite geometry, Lumen lighting, MetaHumans, console SDKs, and Fab asset store	Open-source 3D engine, scene editor, multi-platform exports
+unreal-engine-4	Unreal Engine 4	part	godot	AAA photorealistic lighting, Marketplace assets, Blueprints ecosystem and console SDKs	Full 2D/3D editor, C#/GDScript, physics and desktop/mobile/web exports
+wolfenstein-3d-engine	Wolfenstein 3D engine	yes	godot	16-bit MS-DOS raycasting compatibility and original retro VSWAP toolchain	Retro 2.5D/3D FPS levels, sprites and cross-platform builds

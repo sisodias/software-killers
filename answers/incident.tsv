@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+firehydrant	FireHydrant	part	oneuptime	Service-catalog Runbooks automation, Slack war-room UX, bundled SMS/voice and mobile paging	Incident management, on-call schedules, alerting and status pages
+incident-io	incident.io	part	oneuptime	Polished Slack-native incident bot, AI triage, mobile Critical Alerts and turnkey paging	Incident workflows, on-call schedules, alerts and status pages
+opsgenie	Opsgenie	part	oneuptime	Native Jira Service Management integration, mobile Critical Alerts and bundled SMS/voice paging	On-call schedules, escalation policies, alert deduplication and dashboards
+pagerduty	PagerDuty	part	oneuptime	Off-network paging SLA, iOS Critical Alerts, bundled SMS/voice and 700+ integrations	On-call schedules, escalation policies, incidents and status pages
+rootly	Rootly	part	oneuptime	Slack war-room bots, AI postmortem drafting, Zoom/Linear sync and bundled paging	Incident tracking, on-call rotations, status pages and postmortems
+splunk-on-call	Splunk On-Call	part	oneuptime	Native mobile Critical Alert app, bundled voice/SMS paging and native Splunk/Observability sync	On-call shift rotations, escalation chains, routing and timelines
+squadcast	Squadcast	part	vdo-ninja	Managed progressive cloud backup, automatic track sync, green room and Descript workflow	Browser-based remote guest audio and video recording
+xmatters	xMatters	part	oneuptime	Global carrier voice/SMS redundancy, ServiceNow/enterprise Flow Designer and mass-notification SLA	On-call rotations, escalation rules, incident alerting and webhooks

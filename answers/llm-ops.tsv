@@ -1,0 +1,11 @@
+id	product	answer	replacement	you lose	you keep
+arize	Arize	part	langfuse	Traditional tabular and vision ML drift monitoring, enterprise RBAC and managed cloud	Self-hosted LLM tracing, prompt versioning and evaluation datasets
+arize-ax	Arize AX	yes	phoenix	Managed enterprise cloud hosting, team SSO and scalable production copilot workflows	OpenTelemetry LLM tracing, prompt experiments and eval datasets
+braintrust	Braintrust	yes	langfuse	Managed SaaS hosting, high-speed columnar eval UI and Braintrust AI proxy	LLM tracing, prompt playground, datasets and automated evals
+galileo	Galileo	no	-	Text-to-UI interface design generation and editable Figma component export	
+humanloop	Humanloop	yes	langfuse	Enterprise SOC2 managed SaaS, polished non-technical prompt collaboration and vendor support	Prompt versioning, annotation queues, LLM tracing and evals
+langsmith	LangSmith	yes	langfuse	One-flag native LangChain cloud integration, LangGraph Studio hosting and managed scaling	LLM trace debugging, prompt management, datasets and evals
+portkey	Portkey	part	portkey-gateway	Hosted observability UI, prompt management, managed guardrails and enterprise RBAC governance	Unified LLM routing, retries, fallbacks and load balancing
+prompthub	PromptHub	yes	langfuse	Managed SaaS hosting and PromptHub's dedicated non-technical copywriter prompt-diff UI	Prompt versioning, collaboration, LLM playground, evals and deployment
+promptlayer	PromptLayer	yes	langfuse	Zero-ops cloud hosting and non-technical visual prompt release workflows	Prompt registry versioning, request logs, costs and evals
+weights-and-biases	Weights & Biases	yes	mlflow	Collaborative SaaS reports, automated hyperparameter sweep UI and zero-ops cloud hosting	ML experiment tracking, artifacts, model registry and traces

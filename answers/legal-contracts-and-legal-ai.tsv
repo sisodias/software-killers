@@ -1,0 +1,16 @@
+id	product	answer	replacement	you lose	you keep
+cocounsel	CoCounsel	no	-	Westlaw and Practical Law grounding, hosted AI models and Word integration	
+contractpodai	ContractPodAi	no	-	End-to-end CLM intake, redlining, approval workflows, e-sign and Leah AI	
+everlaw	Everlaw	no	-	Collaborative review workspaces, predictive coding, Bates productions and Storybuilder prep	
+harvey	Harvey	no	-	Hosted legal-tuned AI models, Vault tabular review, Lexis grounding and SLA	
+icertis	Icertis	no	-	Enterprise CLM approvals, SAP/Salesforce sync, Word redlining and obligation tracking	
+ironclad	Ironclad	no	-	Contract intake workflows, DOCX redlining, approval routing, e-sign and Salesforce sync	
+juro	Juro	no	-	Browser contract editor, live negotiation redlining, approvals, e-sign and CRM sync	
+legora	Legora	part	mike	Hosted AI models, tabular review UI, Word add-in and legal databases	Self-hosted legal document search and customizable AI workflows
+lexisnexis	LexisNexis	part	courtlistener	Shepard's citator, Matthew Bender treatises, public records and Lexis+ AI	Searchable US court opinions, citations and RECAP dockets
+luminance	Luminance	no	-	Proprietary legal AI models, automated contract negotiation and M&A anomaly review	
+relativity	Relativity	no	-	Multi-reviewer coding panels, TAR 2.0, Bates redactions, legal holds and defensibility	
+robin-ai	Robin AI	no	-	Word AI redlining copilot, hosted models, playbooks and human legal review	
+robot-lawyer	Robot Lawyer	no	-	Lawyer-verified jurisdiction-specific legal contract templates, guided consumer Q&A and hosted AI	
+spellbook	Spellbook	no	-	Microsoft Word add-in, inline tracked-changes redlining, playbooks and hosted AI	
+westlaw	Westlaw	part	courtlistener	KeyCite citator, West Key Numbers, Practical Law guides and secondary treatises	Searchable US federal/state opinions and PACER dockets

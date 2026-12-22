@@ -1,0 +1,14 @@
+id	product	answer	replacement	you lose	you keep
+allscripts-veradigm	Allscripts Veradigm	part	openemr	Payer clinical network, integrated e-prescribing, enterprise RCM, and FollowMyHealth portal	Ambulatory charting, scheduling, clinical orders, and patient records
+athenahealth	athenahealth	part	openemr	Managed insurance RCM collections, live payer rules network, and bundled eRx	Outpatient charting, encounter notes, scheduling, and patient portal
+drchrono	DrChrono	part	openemr	Native iPad charting apps, bundled e-prescribing, lab links, and managed RCM	Web outpatient charting, scheduling, intake, patient portal
+eclinicalworks	eClinicalWorks	part	openemr	Bundled Surescripts e-prescribing, insurance clearinghouse RCM, healow app, and cloud hosting	Outpatient charting, scheduling, billing codes, patient portal
+elation	Elation	part	openemr	Streamlined clinical timeline UX, bundled e-prescribing, e-fax routing, and lab feeds	Primary care charting, demographics, scheduling, problem lists
+emis	EMIS	no	-	NHS Spine accreditation, EPS electronic prescribing, GP2GP transfers, and Patient Access	
+epic	Epic	no	-	Inpatient hospital modules, Care Everywhere HIE network, MyChart, and pharmacy systems	
+healthie	Healthie	part	openemr	Client mobile coaching app, meal journaling, built-in telehealth, and package billing	Patient charts, intake forms, clinical notes, scheduling
+nextgen	NextGen	part	openemr	Specialty clinical templates, managed RCM billing, e-prescribing, and population analytics	Outpatient clinical charts, appointment calendars, basic claims
+oracle-health-cerner	Oracle Health Cerner	no	-	Acute-care inpatient modules, hospital pharmacy, ED workflows, and enterprise HIE	
+practice-fusion	Practice Fusion	part	openemr	Built-in Surescripts e-prescribing, turnkey Quest or LabCorp links, and cloud hosting	Small-clinic charting, clinical templates, scheduling, and patient portal
+systmone	SystmOne	no	-	NHS Spine connection, EPS electronic prescriptions, GP2GP transfers, and NHS approval	
+tebra	Tebra	part	openemr	Managed insurance clearinghouse RCM, PatientPop marketing tools, and bundled e-prescribing	Clinical charting, scheduling, encounter notes, basic billing

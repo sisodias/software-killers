@@ -1,0 +1,27 @@
+id	product	answer	replacement	you lose	you keep
+7shifts	7shifts	no	-	POS sales-to-labor forecasting, tip pooling payouts and restaurant-specific mobile shift swaps	
+buddy-punch	Buddy Punch	part	kimai	GPS geofencing, webcam punch verification, overtime rules and payroll connectors	Web time clock, employee timesheets and approval workflows
+clockify	Clockify	yes	solidtime	Shared kiosk clock-in, PTO approvals, GPS tracking and browser extensions	Project timers, billable rates, client reports and teams
+code-time	Code Time	yes	wakapi	Hosted Software.com Flow Mode, calendar blocking and team leaderboards	Automatic per-project and per-language IDE coding stats
+connecteam	Connecteam	part	frappe-hr	Mobile frontline chat, GPS clock-in, field checklists and mobile training courses	Employee directory, shift schedules, attendance and leave
+deputy	Deputy	part	frappe-hr	Automated labor-law break compliance, demand forecasting, tablet kiosk and payroll sync	Shift rosters, attendance records and leave approvals
+desktime	DeskTime	part	ever-gauzy	Automatic productive-vs-unproductive URL scoring, shift planning and zero-setup cloud agent	Team time tracking, desktop activity logs and screenshots
+everhour	Everhour	part	kimai	Native timers and budget bars embedded inside Asana, ClickUp and Jira	Team time tracking, project budgets, rates and invoicing
+homebase	Homebase	part	frappe-hr	US payroll tax filing, tablet PIN time clock and shift swaps	Employee shift schedules, attendance logs and leave tracking
+hubstaff	Hubstaff	part	ever-gauzy	GPS geofenced mobile tracking, automated international payroll and turnkey desktop polish	Team time tracking, optional screenshots and client billing
+rescuetime	RescueTime	part	activitywatch	Built-in distraction blocking, cross-device cloud sync, iOS tracking, and focus coaching	Automatic window and browser time tracking with categories
+sling	Sling	part	frappe-hr	Toast POS sync, simple mobile shift messaging and live labor-cost budgets	Shift schedules, attendance tracking and leave requests
+tick	Tick	yes	kimai	Managed SaaS hosting, mobile companion app and native Basecamp sync	Project time tracking, live budget alerts and timesheets
+time-doctor	Time Doctor	part	ever-gauzy	Turnkey remote workforce analytics, distraction alerts and automated contractor payroll	Team desktop time tracking, screenshots and project billing
+timecamp	TimeCamp	part	kimai	Automatic desktop keyword tracking, idle detection and 100+ SaaS integrations	Project time tracking, budgets, approvals and client invoicing
+timely-by-memory	Timely by Memory	part	activitywatch	AI-drafted billable timesheets, team project budgets and client capacity planning	Automatic background desktop app and web time tracking
+timely-timely	Timely	part	activitywatch	AI-drafted billable timesheets, team capacity dashboards and managed cloud sync	Automatic local tracking of active apps and hours
+timely-timelyapp	Timely	part	activitywatch	AI automatic timesheet drafting, team project billing and cloud cross-device sync	Private automatic local tracking of apps and websites
+timetracker-timetracker-in	Timetracker	yes	kimai	Hosted zero-setup cloud workspace and vendor mobile apps	Team project time logs, task tracking and reports
+timing	Timing	part	trace	Polished macOS timeline rules, calendar call prompts and iOS screen-time sync	Automatic macOS app and window time recording
+tmetric	TMetric	yes	kimai	One-click browser extension timers inside Jira/Asana and managed SaaS hosting	Team time tracking, billable rates, budgets and invoices
+toggl	Toggl	yes	kimai	Browser extension timers, sleek mobile apps and 100+ SaaS integrations	Team project timers, billable rates, reports and exports
+toggl-track	Toggl Track	yes	solidtime	Browser extension button overlays, Jira/Asana native sync and polished mobile apps	Project timers, billable rates, team timesheets and reports
+tsheets	TSheets	part	kimai	GPS geofenced mobile clock-in, field crew tracking and QuickBooks Payroll sync	Employee timesheets, job codes, approvals and exports
+webwork-time-tracker	WebWork Time Tracker	part	ever-gauzy	Turnkey SaaS desktop tracker deployment, built-in payroll and managed cloud storage	Team time tracking, screenshots, activity and project billing
+when-i-work	When I Work	part	frappe-hr	Instant mobile shift swaps, open-shift bidding, team chat and simple setup	Employee shift schedules, attendance logs and time-off requests

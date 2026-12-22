@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+apicbase	Apicbase	part	erpnext	Automated nutrition/allergen databases, POS sales-mix variance, food-label printing and EDI ordering	Recipe BOM costing, multi-warehouse stock tracking and purchasing
+craftable	Craftable	part	erpnext	Bluetooth liquor-bottle scale weighing, distributor invoice OCR and live POS variance tracking	Manual food/beverage stock counts, BOMs and purchasing
+crunchtime	Crunchtime	no	-	Enterprise POS depletion, Sysco/US Foods EDI, multi-unit commissary and restaurant labor compliance	
+marginedge	MarginEdge	no	-	Human-verified invoice OCR, automated bill pay, daily POS P&L and QuickBooks sync	
+marketman	MarketMan	part	erpnext	Automated distributor invoice scanning, live Toast/Square POS depletion and supplier EDI portals	Manual recipe BOM costing, stock counts, purchase orders
+restaurant365	Restaurant365	part	erpnext	POS daily sales feeds, invoice OCR, restaurant shift scheduling and payroll	Double-entry restaurant accounting, recipe BOMs and inventory
+xtrachef	xtraCHEF	no	-	Sysco/US Foods invoice OCR, live Toast POS recipe depletion and QuickBooks sync	

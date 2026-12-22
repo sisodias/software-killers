@@ -1,0 +1,24 @@
+id	product	answer	replacement	you lose	you keep
+auth0	Auth0	yes	keycloak	Managed cloud uptime, JavaScript Actions marketplace, and bot Attack Protection	Login pages, OIDC/SAML SSO, MFA, organizations
+aws-cognito	AWS Cognito	part	keycloak	Native AWS IAM credential brokering, serverless scaling, and Amplify sync	User pools, OIDC/SAML login, MFA, social auth
+azure-ad	Azure AD	part	keycloak	Native Azure RBAC, Office 365 licensing, and Windows domain join	Enterprise SSO federation, directory sync, and multi-factor auth
+descope	Descope	part	keycloak	Drag-and-drop visual auth flow builder, managed cloud, and fraud connectors	User authentication, passkeys, SSO federation, and MFA flows
+duo	Duo	part	privacyidea	Endpoint device health checks, Duo Mobile push app, and managed cloud	Enterprise MFA tokens, RADIUS/SAML auth, policies
+duo-mobile	Duo Mobile	part	ente-auth	Proprietary Cisco Duo Push approvals required by corporate IT	Standard TOTP six-digit 2FA codes and encrypted backup
+frontegg	FrontEgg	part	keycloak	Embeddable B2B customer admin portal, self-serve SSO setup, and billing UI	Multi-tenant authentication, SSO, MFA, and role-based access
+fusionauth	FusionAuth	yes	keycloak	Commercial support plans, Threat Detection, and FusionAuth kickstart tooling	Self-hosted user auth, multi-tenant realms, custom themes
+getsocial	GetSocial	no	-	Website social share buttons, dark-social traffic analytics and social publishing tools	
+jumpcloud	JumpCloud	part	authentik	Cross-platform MDM device management, OS patching, and local machine logins	Cloud user directory, LDAP, SAML SSO, and MFA
+kinde	Kinde	part	keycloak	Built-in feature flags, SaaS billing entitlements, and managed hosting	User authentication, B2B organizations, SSO, and role permissions
+lastpass-authenticator	LastPass Authenticator	yes	ente-auth	One-tap LastPass vault push approvals and SMS fallback codes	Cross-platform TOTP 2FA codes and encrypted cloud backup
+loginradius	LoginRadius	part	keycloak	Managed global cloud SLA, built-in credential-stuffing protection and turnkey CMS plugins	Customer login, social OAuth, MFA, SAML/OIDC and user directory
+microsoft-entra-id	Microsoft Entra ID	part	keycloak	Windows device join, Intune MDM, Microsoft 365 sync, and Conditional Access	SAML/OIDC single sign-on, MFA, user directory
+okta	Okta	part	keycloak	7,000+ pre-built SaaS connectors, Okta Verify FastPass, and lifecycle workflows	Enterprise SAML/OIDC SSO, MFA, user management
+oneall	OneAll	part	keycloak	Turnkey WordPress/Shopify plugins, 40+ pre-wired social providers and zero-ops SaaS	OAuth/OIDC social login brokering and centralized user identity
+onelogin	OneLogin	part	authentik	Pre-built SaaS app connector catalog, managed uptime, and turnkey SCIM	Workforce SSO app portal, SAML/OIDC, MFA
+oxi-social-login	Oxi Social Login	no	-	One-click Shopify storefront social login app without building custom auth middleware	
+ping-identity	Ping Identity	part	keycloak	Adaptive fraud risk scoring, managed cloud directory, and enterprise SLAs	Enterprise SAML/OIDC federation, MFA, LDAP sync
+sailpoint	SailPoint	part	midpoint	Commercial ERP connector library, AI role mining, and managed SaaS ops	Identity governance, lifecycle provisioning, RBAC, and access certifications
+stytch	Stytch	part	keycloak	Device fingerprinting fraud detection, managed auth APIs, and lightweight SDKs	User login, passkeys, MFA, and multi-tenant organizations
+ulogin	uLogin	part	keycloak	Drop-in zero-server JS widget, pre-wired VK/OK/Yandex connectors and CMS plugins	Self-hosted OAuth social sign-in and user authentication
+workos	WorkOS	part	keycloak	Self-serve customer SAML portal, turnkey SCIM Directory Sync, and Radar	Enterprise SAML and OIDC single sign-on federation

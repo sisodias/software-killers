@@ -1,0 +1,23 @@
+id	product	answer	replacement	you lose	you keep
+adp	ADP	no	-	Regulated payroll disbursement, automatic tax filings, W-2s and benefits compliance	
+bamboohr	BambooHR	part	frappe-hr	Optional US payroll tax filing, e-signatures, benefits tracking and turnkey SaaS	Employee records, PTO, recruiting, onboarding and performance reviews
+dayforce	Dayforce	no	-	Automated multi-country payroll tax filing, direct deposit rails, benefits EDI and WFM compliance	
+factorial	Factorial	part	frappe-hr	Built-in document e-signing, expense cards, local payroll connectors and SaaS hosting	Employee directory, shifts, leave, attendance and expense claims
+gusto	Gusto	no	-	Automated ACH direct deposit, IRS/state tax filings and US benefits brokerage	
+hibob	HiBob	part	frappe-hr	Global Payroll Hub connectors, compensation cycles, surveys and modern employee UX	Employee directory, org charts, leave, onboarding and appraisals
+jibble	Jibble	part	frappe-hr	Facial-recognition clock-in kiosks, GPS geofencing, offline mobile apps and payroll exports	Employee attendance logs, shift schedules, timesheets and leave tracking
+litmos	Litmos	no	-	Corporate LMS course player, SCORM tracking, mobile learning app and compliance course library	
+oracle-hcm	Oracle HCM	no	-	Global multi-country payroll, enterprise benefits, compliance and Oracle ERP sync	
+paychex	Paychex	no	-	Regulated US payroll direct deposit, tax filings, 401(k) and insurance brokerage	
+paycom	Paycom	no	-	Automated US payroll processing, tax filings, benefits administration and compliance	
+paylocity	Paylocity	no	-	Automated US payroll disbursement, multi-state tax filings and benefits administration	
+personio	Personio	part	frappe-hr	Certified DATEV/EU payroll sync, job-board multiposting, e-sign and managed hosting	Employee records, leave, recruiting, onboarding and performance reviews
+rippling	Rippling	no	-	Regulated global payroll, tax filing, IT device MDM and app provisioning	
+sap-successfactors	SAP SuccessFactors	no	-	Multi-country SAP payroll, enterprise LMS, succession planning and S/4HANA sync	
+sapling-saplinghr	Sapling	part	frappe-hr	Turnkey ADP/Greenhouse/Okta connectors, digital offer e-signatures and hosted cloud UX	Employee directory, onboarding checklists, leave tracking and HR workflows
+spine	Spine	no	-	Regulated payroll tax filings, ACH payouts, health benefits brokerage and state compliance	
+ukg	UKG	no	-	Regulated payroll tax filing, Kronos time-clock hardware and union compliance scheduling	
+ukg-pro	UKG Pro	no	-	Regulated payroll processing, automated tax filing, benefits administration and enterprise HR compliance	
+workday	Workday	no	-	Enterprise global payroll, cloud financials, workforce planning and compliance audits	
+workramp	WorkRamp	no	-	Sales enablement coaching, interactive training guides, customer academies and Salesforce LMS sync	
+zoho-people	Zoho People	yes	frappe-hr	Native Zoho suite sync, built-in e-signatures and zero-ops SaaS hosting	Employee directory, leave, attendance, shifts, onboarding and appraisals

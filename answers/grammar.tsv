@@ -1,0 +1,10 @@
+id	product	answer	replacement	you lose	you keep
+ginger	Ginger	yes	languagetool	Hosted AI sentence rephraser, personal trainer, and built-in translation	Grammar, spelling, punctuation checks across browsers, documents
+hemingway-editor	Hemingway Editor	part	languagetool	Live readability grade scoring, color-coded sentence-density highlights, and AI rewrites	Grammar, spelling, passive-voice hints, and style suggestions
+paraphrase-tool	Paraphrase Tool	part	writing-tools	Hosted multilingual paraphrasing models, 100-language web presets and instant browser access	System-wide sentence rewording and proofreading with own LLM
+paraphraser-io	Paraphraser.io	part	writing-tools	Hosted AI paraphrasing modes, live web plagiarism scanner and zero-setup web UI	Desktop text rephrasing, rewriting and cleanup with LLM
+prowritingaid	ProWritingAid	part	languagetool	25+ manuscript pacing and dialogue reports, Scrivener integration, and AI Sparks rewrites	Grammar, spelling, punctuation, and basic style checking
+quillbot	QuillBot	part	languagetool	Hosted AI paraphraser modes, summarizer, plagiarism scanner, and citation generator	Browser grammar and spelling checks across multiple languages
+sapling	Sapling	part	languagetool	CRM real-time sentence autocomplete, shared support snippets, and team quality analytics	Browser grammar and spelling checks inside portals
+trinka	Trinka	part	languagetool	Academic journal style tuning, LaTeX citation checks, and publication-readiness AI audits	Self-hosted grammar, spelling, punctuation checks, 30+ languages
+whitesmoke	WhiteSmoke	yes	languagetool	Built-in 50-language translation module and bundled writing template library	Grammar, spelling, punctuation, style checks via plugins

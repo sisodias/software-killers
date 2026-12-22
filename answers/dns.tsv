@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+adguard-dns	AdGuard DNS	yes	adguard-home	Managed global Anycast servers and zero-setup cellular roaming DNS filtering	Network-wide ad blocking, custom blocklists, query logs
+amazon-route-53	Amazon Route 53	no	-	Global Anycast DNS network, AWS Alias integration, health checks, and registrar	
+cloudflare	CloudFlare	no	-	300-city Anycast DNS network, global CDN, WAF, DDoS protection, and registrar	
+dns-made-easy	DNS Made Easy	no	-	Global Anycast PoP network, DDoS mitigation, and 100% managed uptime SLA	
+dnsimple	DNSimple	no	-	ICANN domain registration, managed Anycast DNS network, and one-click SSL renewals	
+dyn	Dyn	no	-	Global Anycast edge network, automated geo-traffic steering, and DDoS absorption	
+easydns	easyDNS	no	-	ICANN domain registration, managed Anycast failover network, and human support	
+ns1	NS1	no	-	Global Anycast network, real-time RUM traffic steering, and multi-CDN failover	
+oh-dear	Oh Dear	part	uptime-kuma	Broken-link site crawler, mixed-content scans, multi-region probes and managed hosting	Uptime, SSL expiry, DNS checks and status pages
+ultradns	UltraDNS	no	-	Global enterprise Anycast network, DDoS absorption, and 100% uptime SLA	
+unbound-getunbound-ai	Unbound	no	-	AI prompt data-loss prevention, shadow-AI discovery, and enterprise LLM guardrails	

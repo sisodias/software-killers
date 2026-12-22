@@ -1,0 +1,9 @@
+id	product	answer	replacement	you lose	you keep
+emaint	eMaint	part	atlas-cmms	Fluke vibration/thermal IoT sensor integration, multi-site compliance and enterprise SLA	Work orders, preventive schedules, asset hierarchy and parts
+fiix	Fiix	part	atlas-cmms	Rockwell PLC/SCADA sensor triggers, ERP procurement connectors and offline mobile polish	Work orders, preventive maintenance schedules, assets and parts
+hippo-cmms	Hippo CMMS	yes	atlas-cmms	Interactive clickable facility floor-plan maps and zero-ops SaaS cloud hosting	Work orders, preventive calendar, assets and request portal
+ibm-maximo	IBM Maximo	no	-	Regulated utility/aviation compliance, GIS linear assets, predictive AI and SAP/ERP integration	
+infor-eam	Infor EAM	no	-	Linear-asset GIS mapping, utility/regulatory compliance, SAP/ERP procurement and enterprise SLA	
+limble	Limble	part	atlas-cmms	Polished offline mobile app, vendor purchase-order portals, ERP sync and zero-ops cloud	Preventive schedules, work orders, parts and asset logs
+maintainx	MaintainX	part	atlas-cmms	Offline frontline mobile app, work-order team chat, IoT sensors and ERP sync	Work orders, preventive checklists, assets and spare parts
+upkeep	UpKeep	part	atlas-cmms	UpKeep Edge IoT sensors, offline mobile barcode UX and managed SaaS hosting	Preventive maintenance schedules, work requests, assets and inventory

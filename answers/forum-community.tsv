@@ -1,0 +1,23 @@
+id	product	answer	replacement	you lose	you keep
+bettermode	Bettermode	yes	discourse	Visual drag-and-drop block layout builder and managed SaaS hosting	Customer community spaces, Q&A, embeds, SSO and moderation
+circle	Circle	part	discourse	Built-in courses, native live streams, Stripe paywalls and branded mobile app	Community discussion spaces, group chat and moderation
+digg	Digg	no	-	Digg's public audience, curated front page and social network	
+disqus	Disqus	yes	remark42	Managed SaaS hosting, global Disqus user accounts and ad monetization	Embeddable threaded comments, moderation, voting and Disqus import
+facebook-groups	Facebook Groups	no	-	Facebook's existing social graph, built-in user accounts and feed reach	
+geneva	Geneva	no	-	Mobile-first club chat app, live audio/video rooms and RSVP events	
+hacker-news	Hacker News	no	-	The Hacker News tech audience, YC network and daily discussions	
+invision-community	Invision Community	part	discourse	Built-in Commerce store, Downloads manager, photo Gallery and Pages CMS	Scalable forums, member groups, clubs, moderation and SSO
+kajabi-communities	Kajabi Communities	part	discourse	Native Kajabi course, checkout and email-funnel integration plus live rooms	Member discussion spaces, group chat and private communities
+khoros	Khoros	part	discourse	Khoros social-media care suite, native enterprise CRM escalation and managed SLA	Brand support forums, trust levels, Q&A and SSO
+mighty-networks	Mighty Networks	part	discourse	Paid membership billing, online courses, live events and branded mobile apps	Private community forums, member groups, messaging and moderation
+peerboard	PeerBoard	part	discourse	Zero-hosting WordPress/Shopify inline embed and managed cloud SaaS setup	Community forum topics, member profiles, notifications and moderation
+reddit	Reddit	no	-	Reddit's massive existing audience, niche subreddits and network reach	
+remind	Remind	no	-	Two-way teacher-parent SMS without sharing numbers, 90-language translation and school rostering	
+stack-overflow-for-teams	Stack Overflow for Teams	yes	apache-answer	Managed SaaS hosting, native Slack/Teams bots and Article Collections	Private Q&A, accepted answers, voting, tags and search
+tapatalk	Tapatalk	no	-	Shared cross-forum mobile discovery app and drop-in mobile wrapper for existing forums	
+tribe-tribe-de	Tribe	part	discourse	Built-in course hosting, Stripe membership paywalls, live events and branded app	Threaded community discussions, member profiles, groups and moderation
+vanilla-forums	Vanilla Forums	yes	discourse	Managed Higher Logic hosting, built-in KB CMS and turnkey Salesforce sync	Brand forums, Q&A, ideation voting, gamification and SSO
+vbulletin	vBulletin	yes	discourse	Classic flat page-numbered board layout and legacy vBulletin plugins	Self-hosted forums, categories, user roles and vBulletin import
+woltlab-burning-board	WoltLab Burning Board	yes	discourse	WoltLab PHP plugin store, shared-hosting install and bundled Suite gallery/calendar modules	Forum categories, discussions, user ranks, moderation and notifications
+xenforo	XenForo	yes	discourse	XenForo PHP add-on marketplace, shared-hosting install and classic BBCode forum layout	Threaded discussions, categories, moderation, user badges and search
+xrumer	XRumer	no	-	Automated forum/blog account creation, proxy rotation and mass SEO link posting	

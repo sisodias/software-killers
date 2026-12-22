@@ -1,0 +1,8 @@
+id	product	answer	replacement	you lose	you keep
+carveco	Carveco	part	freecad	Artistic 3D relief sculpting, photo-to-relief carving, V-bit signmaking and texture tools	Basic 2.5D CNC pocket, profile and contour toolpaths
+hsmworks	HSMWorks	part	freecad	Native SOLIDWORKS embedding, 5-axis simultaneous milling, Adaptive Clearing and certified posts	Parametric 3D CAD and basic 2.5D/3-axis G-code CAM
+lightburn	LightBurn	part	meerk40t	Ruida/Trocen CO2 DSP control, camera alignment, vector design tools and UI polish	Cross-platform GRBL, K40 and Galvo fiber laser control
+mach3	Mach3	yes	linuxcnc	Windows OS compatibility and proprietary Mach3 USB/Ethernet motion controller boards	Real-time CNC mill, router and lathe G-code control
+mastercam	Mastercam	part	freecad	Dynamic Motion roughing, 5-axis simultaneous/mill-turn, collision simulation and certified posts	Basic 2.5D and 3-axis milling toolpaths and post-processors
+solidcam	SolidCAM	part	freecad	SOLIDWORKS integration, patented iMachining roughing, Swiss mill-turn and certified 5-axis posts	Open parametric CAD and basic 2.5D/3-axis milling G-code
+vectric-aspire	Vectric Aspire	part	freecad	Artistic 3D relief sculpting, V-Carve inlay toolpaths, clipart library and beginner UX	Basic 2.5D CNC routing profiles, pocketing and G-code

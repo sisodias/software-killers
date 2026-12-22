@@ -1,0 +1,21 @@
+id	product	answer	replacement	you lose	you keep
+bolddesk	BoldDesk	yes	zammad	Managed SaaS hosting, built-in AI ticket copilot and turnkey marketplace integrations	Email ticketing, SLA rules, customer portal and KB
+deskpro	Deskpro	yes	zammad	Built-in Twilio cloud voice console, visual multi-brand portal builder and commercial SLA	Self-hosted ticketing, live chat, KB, SLAs and CTI
+dixa	Dixa	part	chatwoot	Native cloud voice telephony, IVR phone queues and real-time voice routing	Web chat, email, WhatsApp, Messenger and team inbox
+freshdesk	Freshdesk	part	chatwoot	Built-in Freshcaller phone, SLA escalation rules and marketplace apps	Email, live chat, social inbox and knowledge base
+front	Front	part	chatwoot	Collaborative draft editing, email-client workflow, native SMS and CRM sidebars	Shared multi-channel inbox, team routing and internal comments
+gorgias	Gorgias	part	chatwoot	Native Shopify order editing and refunds, ad-comment moderation and revenue tracking	Omnichannel email, live chat and social inbox
+groove	Groove	yes	chatwoot	Turnkey Shopify order sidebar and zero-ops SaaS hosting	Shared email inbox, live chat widget and docs
+happyfox	HappyFox	yes	zammad	Managed cloud hosting, built-in BI reports and turnkey integrations	Multi-channel ticketing, SLAs, automation rules and knowledge base
+help-scout	Help Scout	yes	freescout	Built-in SaaS Beacon widget polish, AI drafts and managed hosting	Email-first shared mailboxes, collision detection and customer history
+hiver	Hiver	part	chatwoot	Native Gmail interface integration and zero-migration Chrome extension	Shared support inbox, ticket assignments, notes and templates
+kayako	Kayako	yes	zammad	Managed cloud hosting and unified customer journey event timeline	Multi-channel email, chat and social ticketing with SLAs
+kustomer	Kustomer	part	chatwoot	Native voice and SMS, custom order timelines and enterprise routing	Omnichannel live chat, email, social and customer profiles
+missive	Missive	part	chatwoot	Live collaborative email co-drafting, personal inbox mode and calendar sidebar	Shared team email inbox, internal notes and channels
+plain	Plain	part	chatwoot	Slack Connect and Teams threads, live API customer cards and Linear sync	Email, web chat inbox, webhooks and team assignment
+pylon	Pylon	part	chatwoot	Slack Connect and MS Teams customer channel ticketing and B2B account views	Email, in-app live chat, docs and ticket assignments
+salesforce-service-cloud	Salesforce Service Cloud	no	-	Native Salesforce CRM records, entitlements, Field Service and enterprise routing	
+solarwinds-service-desk-samanage	SolarWinds Service Desk	part	zammad	Automated IT asset discovery CMDB, software license tracking and ITIL change management	IT service desk ticketing, SLAs, KB and LDAP/SSO
+weav	Weav	no	-	Unified commerce API across Shopify, Amazon and payment platforms	
+zendesk	Zendesk	part	chatwoot	Cloud telephony IVR, deep SLA workflows, Explore BI and 1500+ apps	Omnichannel email, live chat, social inbox and docs
+zoho-desk	Zoho Desk	part	zammad	Native Zoho CRM sync, Blueprints process rules and managed hosting	Multi-channel ticketing, SLAs, triggers, CTI and docs

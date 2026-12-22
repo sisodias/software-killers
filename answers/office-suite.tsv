@@ -1,0 +1,21 @@
+id	product	answer	replacement	you lose	you keep
+apple-iwork	Apple iWork	yes	libreoffice	Keynote animation polish, native iOS/iPad apps and seamless iCloud live collaboration	Desktop documents, spreadsheets, slides and Office file compatibility
+atariwriter	AtariWriter	yes	libreoffice	Native Atari 8-bit home computer cartridge hardware compatibility	Word processing, formatting, spellcheck, printing and document storage
+framework-framework	Framework	yes	libreoffice	Legacy MS-DOS integrated frame-outliner workspace and FRED macro language	Integrated word processor, spreadsheets, database tables and charts
+google-workspace	Google Workspace	part	nextcloud	Managed Gmail hosting and deliverability, Google Meet reliability and instant Docs/Sheets polish	Self-hosted drive, shared calendars, contacts, calls and docs
+hancom-office	Hancom Office	part	libreoffice	Fidelity with Korean government .hwp/.hwpx Hangul documents and Korean layout conventions	Desktop writer, spreadsheets, slides and standard DOCX/XLSX/PDF files
+lexicon-ars-ru	Lexicon	yes	libreoffice	Legacy MS-DOS Cyrillic Lexicon .lex formatting and retro keyboard modes	Russian/Cyrillic word processing, spellcheck, styling and PDF/DOCX export
+macwrite	MacWrite	yes	libreoffice	Classic 68k Macintosh OS compatibility and native legacy MacWrite binary format	WYSIWYG word processing, styling, printing and modern exports
+microsoft-365	Microsoft 365	part	nextcloud	Managed Exchange email hosting, Microsoft Teams calling, Excel VBA and Entra ID	Self-hosted file sync, calendars, contacts, chat and docs
+microsoft-excel	Microsoft Excel	part	libreoffice	VBA macros, Power Query, Power Pivot and seamless real-time cloud co-authoring	Spreadsheets, formulas, pivot tables, charts and XLSX files
+microsoft-infopath	Microsoft InfoPath	no	-	SharePoint-integrated XML .xsn form publishing, rules engine and enterprise approval workflows	
+microsoft-office-2003	Microsoft Office 2003	yes	libreoffice	Complex VBA macro fidelity, legacy Outlook Exchange client and exact DOCX pagination	Desktop writer, spreadsheets, presentations, database and Office formats
+microsoft-office-365	Microsoft Office 365	part	libreoffice	Real-time cloud co-authoring, Exchange email, Teams, OneDrive and complex Excel macros	Offline desktop documents, spreadsheets and slide decks
+microsoft-office-for-mac-2011	Microsoft Office for Mac 2011	yes	libreoffice	Legacy Outlook desktop email client and complex Excel VBA macro compatibility	Modern offline macOS word processing, spreadsheets and slides
+microsoft-powerpoint	Microsoft PowerPoint	yes	libreoffice	Morph transitions, Designer AI layouts, real-time OneDrive co-authoring and pixel-perfect .pptx parity	Desktop slide creation, animations, masters and .pptx export
+microsoft-word	Microsoft Word	yes	libreoffice	Pixel-exact complex .docx corporate templates, Copilot AI and real-time OneDrive co-authoring	Desktop word processing, Track Changes and .docx/PDF export
+office-online	Office Online	yes	onlyoffice	Native OneDrive/SharePoint cloud storage, Copilot AI and zero-ops Microsoft hosting	Real-time browser co-editing of Word, Excel, PowerPoint files
+polaris-office	Polaris Office	yes	libreoffice	Native iOS/Android mobile apps, bundled cloud sync and AI writing assistant	Local desktop editing of Word, Excel, PowerPoint, PDF
+rows	Rows	part	grist	Built-in live SaaS connectors (GA4, Stripe, HubSpot) and scheduled data syncs	Structured spreadsheets, formulas, dashboards and web data views
+wps-office	WPS Office	yes	libreoffice	Native mobile apps, tabbed all-in-one UI polish and WPS cloud sync	Ad-free desktop editing of Word, Excel, PowerPoint, PDF
+zoho-workplace	Zoho Workplace	part	nextcloud	Managed Zoho Mail email hosting, turnkey deliverability and native Zoho CRM wiring	Self-hosted files, calendars, chat, calls and online documents

@@ -1,0 +1,32 @@
+id	product	answer	replacement	you lose	you keep
+aiprm	AIPRM	part	marciai	AIPRM community prompt marketplace, verified SEO prompts and team libraries	Reusable ChatGPT prompt templates inside the browser
+alma-alma-now	Alma	no	-	Hosted cloud AI models and turnkey zero-API-key mobile/web chat experience	
+boltai	BoltAI	part	cherry-studio	Native macOS inline commands inside any Mac app and Spotlight bar	Desktop multi-model BYOK and local Ollama chat
+character-ai	Character.AI	no	-	Hosted roleplay models, millions of community characters, voice calls and apps	
+chatgpt	ChatGPT	no	-	Hosted OpenAI GPT models, Advanced Voice, Deep Research and mobile app	
+chatgpt-agent	ChatGPT agent	no	-	Hosted OpenAI agent models, managed cloud browser and ChatGPT integration	
+chatgpt-enterprise	ChatGPT Enterprise	no	-	Hosted OpenAI frontier models, enterprise SLA and bundled token usage	
+chatgpt-openai	ChatGPT	no	-	Hosted OpenAI frontier models, real-time voice mode and managed mobile app	
+chatgpt-openai-chat-openai	ChatGPT (OpenAI)	no	-	Proprietary hosted OpenAI models, Deep Research, image tools and managed cloud	
+chatgpt-work	ChatGPT Work	no	-	Hosted OpenAI models, managed enterprise compliance and turnkey team rollout	
+claude	Claude	no	-	Hosted Anthropic Claude models, Artifacts, Projects and managed mobile apps	
+claude-agent-sdk	Claude Agent SDK	no	-	Embeddable Anthropic agent runtime library and native Claude tool-use loop	
+gemini	Gemini	no	-	Hosted Google Gemini models, Search grounding and Google Workspace integration	
+gep-somebay	Gep	no	-	Hosted cloud LLM inference without configuring your own API keys or servers	
+glean	Glean	part	onyx	Bundled enterprise LLM hosting, 100+ turnkey connectors, activity-graph ranking and zero-ops SaaS	Self-hosted enterprise RAG search with permission controls
+grok	Grok	no	-	Hosted xAI Grok models and real-time X social post search	
+grok-spacexsi	Grok	no	-	Hosted xAI Grok frontier model and real-time X/Twitter post access	
+intercom-fin-intercom	Intercom Fin	no	-	Hosted frontier LLM support agent deeply wired into Intercom tickets, billing and handoffs	
+jace	Jace	part	openclaw	Hosted AI model credits, managed browser sandbox and turnkey Gmail assistant	Self-hosted autonomous AI assistant executing multi-step tasks
+meta-ai	Meta AI	no	-	Hosted Llama models built directly into WhatsApp, Instagram and Messenger	
+microsoft-copilot	Microsoft Copilot	no	-	Hosted frontier models and deep Word, Excel, Teams and M365 integration	
+microsoft-copilot-for-microsoft-365	Microsoft Copilot for Microsoft 365	no	-	Native AI inside Word/Excel/Teams/Outlook with Microsoft Graph permissions and hosted models	
+msty-studio	Msty Studio	yes	cherry-studio	Split-chat branching UI and built-in local knowledge stack presets	Desktop chat combining local Ollama and cloud APIs
+notebooklm	NotebookLM	part	open-notebook	Free hosted Gemini long-context models and lifelike multi-speaker Audio Overview podcasts	Private source-grounded document notebooks, citations and AI podcasts
+perplexity	Perplexity	no	-	Hosted frontier models, managed search index, Pro Deep Research and apps	
+pi	Pi	yes	goose	Minimal extensible TypeScript terminal harness and lightweight custom tool extensions	Open-source local AI coding agent in your terminal
+poe	Poe	no	-	Single subscription bundling Claude, GPT, Gemini and image generation models	
+streamdown	Streamdown	no	-	Drop-in React Markdown component for incremental LLM token streaming	
+t3-chat	T3 Chat	no	-	Bundled $8 monthly multi-model API quota and managed high-speed hosting	
+typingmind	TypingMind	yes	librechat	Zero-server browser-only setup and polished one-click Mac app wrapper	Multi-provider BYOK AI chat, prompts and agents
+you-com	You.com	no	-	Bundled multi-model frontier LLM subscription, managed web search index and zero-ops hosting	

@@ -1,0 +1,23 @@
+id	product	answer	replacement	you lose	you keep
+3cx	3CX	part	fusionpbx	Polished iOS and Android push softphones, web video meetings and CRM plugins	Self-hosted IP PBX, queues, IVR and SIP trunks
+3cx-phone-system	3CX Phone System	part	fusionpbx	Official 3CX mobile push softphones, built-in video conferencing and turnkey setup	VoIP PBX call routing, IVR menus, SIP trunks and voicemail
+8x8	8x8	no	-	Global PSTN calling, E911 compliance, team video meetings and CPaaS SMS	
+aircall	Aircall	no	-	Instant global phone numbers, Salesforce and HubSpot sync and agent desktop app	
+amazon-connect	Amazon Connect	no	-	Serverless global PSTN numbers, AWS Lex AI bots and contact-center analytics	
+avanser	AVANSER	no	-	APAC dynamic tracking numbers, website keyword attribution and CRM call analytics	
+callrail	CallRail	no	-	Rented dynamic tracking phone numbers, JS number swapping and Google Ads call attribution	
+calltrackingmetrics	CallTrackingMetrics	no	-	Rented dynamic tracking numbers, ad-campaign call attribution and Google/Meta conversion sync	
+cloudtalk	CloudTalk	no	-	Global virtual phone numbers, CRM power dialers, AI transcripts and agent UI	
+dialpad	Dialpad	no	-	Live AI call transcription, bundled phone numbers, SMS and native apps	
+five9	Five9	no	-	Cloud outbound predictive dialer, omnichannel contact center, WFM and carrier minutes	
+genesys	Genesys	no	-	Omnichannel voice-chat-email contact center, workforce planning and carrier telephony	
+genesys-cloud	Genesys Cloud	no	-	Enterprise omnichannel CCaaS, workforce scheduling, AI routing, compliance and cloud telecom	
+grasshopper	Grasshopper	no	-	Turnkey toll-free numbers, business texting and consumer-simple mobile app	
+justcall	JustCall	no	-	Bundled SMS campaigns, sales auto-dialer, CRM logging and cloud phone numbers	
+nice-cxone	NICE CXone	no	-	Enterprise omnichannel routing, workforce management, AI QA and cloud PSTN	
+openphone	OpenPhone	no	-	Shared team SMS inbox, US/Canada numbers, AI summaries and mobile apps	
+ringcentral	RingCentral	no	-	Bundled phone numbers, E911, SMS, video meetings and zero-ops mobile apps	
+talkdesk	Talkdesk	no	-	AI contact center desktop, omnichannel routing, compliance and managed telephony	
+teamspeak	TeamSpeak	part	mumble	Mature TeamSpeak server permissions, plugin ecosystem and wide gamer adoption	Self-hosted encrypted low-latency voice chat channels
+vonage	Vonage	no	-	Global carrier SMS, RCS, WhatsApp Business routes, and PSTN phone numbers	
+wildjar	WildJar	no	-	Australian dynamic tracking phone numbers, ad-source attribution and AI call summaries	

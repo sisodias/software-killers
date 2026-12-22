@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+asset-panda	Asset Panda	part	snipe-it	Native iOS and Android barcode apps and custom non-IT asset workflows	Asset check-in/out, barcode labels, depreciation, maintenance logs
+bmc-helix	BMC Helix	part	glpi	Enterprise AIOps multi-cloud discovery, HelixGPT automation, and Fortune 500 SLAs	ITIL incident/problem/change tickets, hardware/software CMDB
+device42	Device42	part	netbox	Agentless network auto-discovery, application dependency mapping, and software license tracking	Data center racks, IPAM, cabling, hardware inventory
+freshservice	Freshservice	yes	glpi	Zero-ops cloud hosting, modern SaaS UX, SaaS spend tracking, and Freddy AI	ITIL ticketing, SLAs, asset inventory, change portal
+ivanti	Ivanti	part	glpi	Automated endpoint patch deployment, UEM device management, and commercial enterprise SLAs	ITIL helpdesk ticketing, CMDB inventory, change portal
+jira-service-management	Jira Service Management	part	glpi	Native Jira Software dev links, Opsgenie on-call paging, and Confluence sync	ITIL service desk tickets, portal, SLAs, inventory
+jira-software	Jira Software	part	plane	Atlassian Marketplace apps, deep JQL queries, and enterprise permission schemes	Scrum boards, Kanban sprints, issue tracking, roadmaps
+lansweeper	Lansweeper	part	ocs-inventory	Agentless Windows WMI discovery, cloud asset scanning, and vulnerability lifecycle feeds	Agent-based hardware inventory, installed software lists, SNMP scans
+manageengine-servicedesk-plus	ManageEngine ServiceDesk Plus	yes	glpi	Native Endpoint Central remote-control patching, polished UI, and commercial support	ITIL incident/change management, asset CMDB, SLAs
+servicenow	ServiceNow	part	glpi	Cross-department ITOM and HR workflows, low-code App Engine, and enterprise connectors	ITIL incident/change management, asset inventory, self-service portal
+solarwinds-service-desk	SolarWinds Service Desk	yes	glpi	Managed SaaS hosting, AI ticket triage, and polished modern UI	ITSM ticketing, change management, asset inventory, service catalog
+sysaid	SysAid	yes	glpi	Built-in remote desktop support, self-service AD password reset, and AI copilot	ITIL tickets, hardware/software inventory, SLAs, knowledge base

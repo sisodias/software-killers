@@ -1,0 +1,13 @@
+id	product	answer	replacement	you lose	you keep
+bringg	Bringg	part	fleetbase	250+ pre-connected third-party courier networks, retail WMS integrations and SLA	Modular own-fleet dispatch, order routing and tracking APIs
+circuit	Circuit	no	-	Mobile driver app, address scanning, live traffic navigation and proof of delivery	
+fleetio	Fleetio	part	lubelogger	Mobile driver DVIR inspections, automatic fuel-card feeds and repair-shop billing network	Vehicle maintenance logs, reminders, fuel and repair costs
+geotab	Geotab	no	-	GO telematics hardware, cellular plans, certified ELD compliance and engine diagnostics	
+motive	Motive	no	-	FMCSA ELD hardware, AI safety dashcams, fleet fuel cards and IFTA filing	
+onfleet	Onfleet	part	fleetbase	Turnkey SaaS hosting, polished mobile driver apps, ID scanning and automated SMS	Self-hosted dispatch console, route tracking and logistics APIs
+optimoroute	OptimoRoute	part	vroom	Web dispatch UI, driver mobile app, live ETAs and proof of delivery	Time-window and capacity-constrained vehicle route optimization engine
+route4me	Route4Me	part	vroom	Dispatch web UI, driver mobile app, proof of delivery and live traffic	Multi-stop vehicle route optimization solver engine via API
+samsara	Samsara	no	-	Proprietary GPS/IoT hardware, AI safety dashcams, FMCSA ELD compliance and SIM data	
+tookan	Tookan	part	fleetbase	Turnkey SaaS hosting, ready-made driver apps and prebuilt e-commerce plugins	Self-hosted dispatch console, tracking APIs and driver workflows
+verizon-connect	Verizon Connect	no	-	Cellular GPS and dashcam hardware, FMCSA ELD compliance and managed fleet support	
+webfleet	Webfleet	no	-	LINK telematics hardware, EU digital tachograph downloads, truck nav and SIM plans	

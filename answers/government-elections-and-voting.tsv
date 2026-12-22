@@ -1,0 +1,7 @@
+id	product	answer	replacement	you lose	you keep
+dominion-voting	Dominion Voting	no	-	EAC/state-certified physical optical ballot scanners, touchscreen terminals and county election support	
+electionbuddy	ElectionBuddy	part	helios	SMS and postal paper-ballot hybrids, weighted HOA voting and turnkey hosted administration	Cryptographically verifiable online ballot voting for member organizations
+es-and-s	ES&S	no	-	State-certified physical tabulators, ExpressVote hardware, electronic pollbooks and ballot printing services	
+opavote	OpaVote	part	helios	Built-in STV, Condorcet and ranked-choice counting methods plus zero-ops hosted elections	Cryptographically verifiable online member elections and auditable tallies
+simply-voting	Simply Voting	part	helios	Telephone/mail ballots, managed election-day support, turnkey university SSO and ranked-choice polish	Self-hosted cryptographically verifiable web elections and audit trails
+smartmatic	Smartmatic	no	-	Certified physical voting hardware, biometric voter terminals and nationwide election-day logistics	

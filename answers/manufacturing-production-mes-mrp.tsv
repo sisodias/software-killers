@@ -1,0 +1,12 @@
+id	product	answer	replacement	you lose	you keep
+critical-manufacturing	Critical Manufacturing	no	-	SECS/GEM semiconductor/SMT automation, FDA 21 CFR Part 11 and wafer genealogy	
+dassault-apriso	Dassault Apriso	no	-	Multi-plant MOM/MES execution, PLC/SCADA machine integration, 3DEXPERIENCE and aerospace traceability	
+delmiaworks	DELMIAworks	no	-	Real-time PLC press and cavity monitoring, mold tooling tracking and automotive EDI	
+fulcrum-fulcrumpro	Fulcrum	part	carbon	Fulcrum automated finite scheduling, QuickBooks/Xero sync and turnkey SaaS hosting	Job-shop quoting, BOMs, MRP, inventory and shop-floor tracking
+jobboss	JobBOSS	part	erpnext	QuickBooks accounting sync, turnkey machine-shop barcoding and commercial shop support	Job-shop quoting, work orders, routings, inventory and accounting
+mrpeasy	MRPeasy	yes	erpnext	Zero-ops SaaS hosting, turnkey QuickBooks/Xero sync and simpler onboarding UX	Small-factory MRP, BOMs, production planning and purchasing
+paperless-parts	Paperless Parts	no	-	Automated 3D CAD geometry interrogation, manufacturability checks, cycle-time pricing and ITAR portal	
+proshop	ProShop	part	carbon	AS9100/ITAR/CMMC compliance workflows, CNC tool-crib setup sheets and AS9102 FAI reports	Job quoting, shop-floor MES, inventory and QMS
+rockwell-plex	Rockwell Plex	no	-	PLC machine integration, automotive IATF 16949 compliance, AIAG EDI and plant MES	
+siemens-opcenter	Siemens Opcenter	no	-	PLC/SCADA machine integration, Teamcenter PLM sync, pharma/automotive compliance and APS	
+tulip	Tulip	no	-	No-code tablet work-instruction builder, Edge IoT device drivers and computer vision	
