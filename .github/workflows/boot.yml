@@ -47,6 +47,7 @@ jobs:
     permissions: { contents: write }
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main } # not the commit it was asked on: another run may have written since
       - uses: actions/download-artifact@v5
         with: { path: /tmp/got, pattern: boot-* }
       - run: |
