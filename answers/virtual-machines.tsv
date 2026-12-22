@@ -1,7 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 bluestacks	BlueStacks	no	-	Windows and macOS support, game keymapping macros, and bundled Play Store	
 crossover	CrossOver	part	wine	One-click app installers, macOS Apple Silicon graphics patches, and paid support	Running Windows applications directly without a Windows license
-momentic	Momentic	no	-	AI-driven browser test authoring, self-healing assertions, and cloud QA runs	
 noxplayer	NoxPlayer	no	-	Windows and macOS desktop emulator, multi-instance gaming manager, and macro scripts	
 vmware-esxi	VMware ESXi	yes	proxmox-ve	vCenter and vMotion orchestration, certified vendor support and some backup tools	Bare-metal virtual machines, clustering, live migration, snapshots and a web console
 vmware-workstation-player	VMware Workstation Player	yes	virtualbox	VMware's faster 3D DirectX graphics acceleration and native .vmx file compatibility	Cross-platform desktop VM GUI, snapshots and shared folders

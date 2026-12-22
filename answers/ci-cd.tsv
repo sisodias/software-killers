@@ -16,4 +16,3 @@ red-hat-ansible	Red Hat Ansible	yes	ansible	Red Hat certified enterprise collect
 semaphore-ci	Semaphore CI	yes	semaphore	Managed cloud Linux/macOS build fleets and zero-ops hosted SaaS	Identical Semaphore YAML pipelines, promotions and monorepo workflows
 teamcity	TeamCity	yes	jenkins	Kotlin DSL build chains, native IntelliJ/Rider test integration and polished UI	Self-hosted build agents, artifact pipelines and CI plugins
 travis-ci	Travis CI	yes	woodpecker-ci	Managed cloud build VMs and turnkey macOS/Windows build images	YAML-configured automated CI builds and tests on commits
-tricentis	Tricentis	no	-	Codeless SAP/enterprise UI test automation, qTest management and risk-based QA	

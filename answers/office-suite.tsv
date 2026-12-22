@@ -10,6 +10,7 @@ microsoft-365	Microsoft 365	part	nextcloud	Managed Exchange email hosting, Micro
 microsoft-excel	Microsoft Excel	part	libreoffice	VBA macros, Power Query, Power Pivot and seamless real-time cloud co-authoring	Spreadsheets, formulas, pivot tables, charts and XLSX files
 microsoft-infopath	Microsoft InfoPath	no	-	SharePoint-integrated XML .xsn form publishing, rules engine and enterprise approval workflows	
 microsoft-office-2003	Microsoft Office 2003	yes	libreoffice	Complex VBA macro fidelity, legacy Outlook Exchange client and exact DOCX pagination	Desktop writer, spreadsheets, presentations, database and Office formats
+microsoft-office-2010	Microsoft Office 2010	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
 microsoft-office-365	Microsoft Office 365	part	libreoffice	Real-time cloud co-authoring, Exchange email, Teams, OneDrive and complex Excel macros	Offline desktop documents, spreadsheets and slide decks
 microsoft-office-for-mac-2011	Microsoft Office for Mac 2011	yes	libreoffice	Legacy Outlook desktop email client and complex Excel VBA macro compatibility	Modern offline macOS word processing, spreadsheets and slides
 microsoft-powerpoint	Microsoft PowerPoint	yes	libreoffice	Morph transitions, Designer AI layouts, real-time OneDrive co-authoring and pixel-perfect .pptx parity	Desktop slide creation, animations, masters and .pptx export

@@ -7,6 +7,7 @@ edonkey2000	eDonkey2000	no	-	Global eD2k peer-to-peer file search network and sh
 filemail	Filemail	part	send	UDP-accelerated desktop transfers, managed cloud storage, antivirus scan and upload forms	Encrypted browser big-file transfer links with automatic expiry
 filetopia	Filetopia	no	-	Public peer-to-peer chatrooms, community file directories and shared download network	
 filezilla-pro	FileZilla Pro	yes	cyberduck	Classic dual-pane local/remote FileZilla layout and site-manager migration	GUI transfers across SFTP, S3, B2, Azure, Drive
+github-gist	GitHub Gist	yes	opengist	GitHub's public discoverability, GitHub account identity and zero-ops hosting	Git-backed code snippets, version history, forks and embeds
 hightail	Hightail	part	send	Visual image/video proofing comments, version approvals, Spaces and managed storage	Large encrypted files via expiring browser download links
 icloud	iCloud	part	nextcloud	Native iPhone/iPad backups, iCloud Keychain, Find My and CloudKit app sync	Files, contacts, calendars and photo backups across devices
 kazaa	Kazaa	no	-	Public global peer-to-peer media search index and shared user file network	

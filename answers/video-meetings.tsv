@@ -5,6 +5,7 @@ around	Around	part	jitsi-meet	Floating circular desktop video bubbles, multi-lap
 bluejeans	BlueJeans	yes	jitsi-meet	Hardware SIP/H.323 conference-room bridges, Dolby Voice audio and managed PSTN dial-in	Multi-party video conferencing, screen sharing, chat and recording
 camfrog	Camfrog	no	-	Public multi-cam community chatroom directory, stranger discovery and virtual gifting	
 clickmeeting	ClickMeeting	part	bigbluebutton	Registration landing pages, paid ticketed webinars, automated email sequences and evergreen replays	Live webinar presentation rooms, slides, polls, chat and breakout rooms
+cluely	Cluely	no	-	Stealth screen/audio call overlay and real-time meeting answer prompts	
 daily	Daily	part	livekit	Managed global edge servers, TURN relays and drop-in Daily Prebuilt rooms	WebRTC audio/video SDKs, SFU server and voice agents
 demio	Demio	part	bigbluebutton	Registration funnels, email reminders, automated evergreen webinars, and marketing CRM sync	Live slide webinars, audience chat, polls, session recordings
 gather	Gather	yes	workadventure	Gather's polished drag-and-drop map designer, ready-made office furniture packs and hosted SaaS	2D pixel virtual office, proximity video and maps

@@ -17,6 +17,7 @@ datocms	DatoCMS	yes	strapi	Managed global GraphQL CDN and bundled Imgix or Mux m
 dotcms	DotCMS	part	drupal	Java/Spring headless runtime, enterprise visual edit mode and vendor SLA	Enterprise multi-site CMS, roles, APIs and content workflows
 dropinblog	DropInBlog	part	ghost	Zero-hosting script-tag embed inside Shopify/Webflow and built-in SEO grader	Blog authoring, categories, SEO metadata and article publishing
 elcom	Elcom	part	umbraco	Built-in intranet staff directory, LMS training modules and Australian vendor support	ASP.NET website pages, forms, permissions and editorial workflows
+github-pages	GitHub Pages	yes	coolify	Free GitHub-hosted bandwidth and global Fastly edge CDN	Git-triggered static site builds and custom HTTPS domains
 hubspot-cms-hub	HubSpot CMS Hub	part	wordpress	Native HubSpot CRM smart content, built-in attribution and managed hosting	Marketing pages, blog publishing, SEO and visual page building
 hygraph	Hygraph	yes	strapi	Remote API content federation and managed global GraphQL edge cache	Headless content models, GraphQL API, and editorial UI
 ibexa-dxp	Ibexa DXP	part	drupal	Built-in B2B commerce suite, customer data platform and commercial Symfony SLA	Enterprise PHP/Symfony content modeling, multisite and editorial workflows

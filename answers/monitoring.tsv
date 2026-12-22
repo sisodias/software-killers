@@ -46,4 +46,5 @@ splunk	Splunk	part	openobserve	SPL query language, Splunk Enterprise Security SI
 sumo-logic	Sumo Logic	part	openobserve	Managed Cloud SIEM threat detection, FedRAMP compliance and turnkey integrations	High-volume log ingestion, full-text search and alerting
 testfully	Testfully	part	hoppscotch	Scheduled multi-region API uptime monitoring, alerting and no-code contract assertions	API collections, environments, team workspaces and CLI tests
 traversal	Traversal	no	-	Hosted AI SRE reasoning engine, Slack alert triage and enterprise connectors	
+treblle	Treblle	part	monoscope	API quality governance scores, auto-generated OpenAPI docs and SDK compliance checks	API request logging, error monitoring and anomaly detection
 uptrends	Uptrends	no	-	200+ global checkpoint nodes, real-browser synthetic transactions and external SLA reports	

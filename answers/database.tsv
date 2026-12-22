@@ -2,9 +2,11 @@ id	product	answer	replacement	you lose	you keep
 amazon-aurora	Amazon Aurora	part	postgresql	Managed auto-scaling storage, fast cross-AZ failover, and Aurora Serverless	PostgreSQL queries, schemas, extensions, and ACID transactions
 amazon-dynamodb	Amazon DynamoDB	part	cassandra	DynamoDB API, serverless auto-scaling, Streams, and zero-ops AWS management	High-throughput distributed key-value storage and partitioning
 amazon-neptune	Amazon Neptune	part	neo4j	Managed AWS scaling, Gremlin and SPARQL queries, and IAM integration	Property graph storage and openCypher graph queries
+amazon-rds	Amazon RDS	part	cloudnativepg	Managed hosting, MySQL and automatic patching	Postgres with failover and backups on your own Kubernetes
 amazon-timestream	Amazon Timestream	yes	influxdb	Serverless memory-to-magnetic tiering and native AWS IoT pipeline integration	Time-series ingestion, downsampling, and metric queries
 aws-aurora	AWS Aurora	part	postgresql	AWS managed patching, instant read replicas, and decoupled cloud storage	PostgreSQL engine, SQL queries, and transactional workloads
 azure-data-explorer	Azure Data Explorer	part	clickhouse	KQL query language, managed Event Hubs ingestion, and Azure integration	Fast columnar ingestion and real-time log analytics
+cloud-bigtable	Cloud Bigtable	part	cassandra	HBase API compatibility, managed GCP auto-scaling, and storage separation	Wide-column distributed NoSQL storage for high-throughput workloads
 cloud-spanner	Cloud Spanner	part	tidb	Atomic-clock global consistency, Spanner SQL dialect, and managed scaling	Distributed horizontal SQL scaling and ACID guarantees
 cockroachdb-cloud	CockroachDB Cloud	part	tidb	PostgreSQL wire compatibility, managed serverless cloud, and geo-partitioning ops	Distributed horizontally scalable SQL with strong consistency
 cosmos-db	Cosmos DB	part	cassandra	Turnkey multi-region writes, multi-model APIs, and managed Azure scaling	Horizontally scalable distributed NoSQL storage and replication

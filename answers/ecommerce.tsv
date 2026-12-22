@@ -70,6 +70,7 @@ loja-mestre	Loja Mestre	part	woocommerce	Brazilian payment/Correios presets and 
 loja-virtual	Loja Virtual	part	woocommerce	Brazilian Pix/Boleto gateways, Correios rates and managed hosting	Online storefront, product catalog and checkout
 m-e-doc	M.E.Doc	no	-	Ukrainian tax authority e-reporting, VAT invoicing and digital signatures	
 magazord	Magazord	part	woocommerce	Integrated Brazilian ERP, fiscal invoicing, WMS and marketplace hub	Online storefront, catalog and order checkout
+magento	Magento	yes	magento-open-source	Adobe Commerce cloud hosting, B2B module, and enterprise support	Magento catalog, extensions, themes, and PHP storefront
 makeshop	MakeShop	part	woocommerce	Japanese payment gateways, Rakuten sync and local carrier formats	Storefront, product catalog and order processing
 matajer	Matajer	part	woocommerce	Saudi payment gateways, local shipping partners and managed Arabic hosting	Arabic storefront, catalog and order tracking
 microsoft-dynamics-365-commerce	Microsoft Dynamics 365 Commerce	no	-	Unified Dynamics 365 ERP, retail store POS hardware and call center	

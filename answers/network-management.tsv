@@ -2,6 +2,7 @@ id	product	answer	replacement	you lose	you keep
 auvik	Auvik	part	zabbix	Automatic live L2/L3 maps, router config backups, NetFlow insights, and MSP cloud	SNMP router/switch monitoring, bandwidth graphs, threshold alerts
 cisco-meraki	Cisco Meraki	no	-	Meraki hardware compatibility, zero-touch SD-WAN, Auto VPN and enterprise Cisco support	
 domotz	Domotz	part	zabbix	Multi-tenant MSP cloud portal, VPN-less remote device tunnels, and zero-config LAN maps	SNMP device monitoring, uptime, bandwidth metrics, alerts
+fast-com	Fast.com	part	librespeed	Netflix's global ISP-embedded test servers and zero-setup consumer speed checks	Self-hosted HTML5 download, upload, ping, jitter tests
 fing-app	Fing App	part	netalertx	Instant iOS/Android tap-to-scan app, commercial device-model fingerprinting and ISP outage feed	Self-hosted LAN device discovery, MAC tracking and alerts
 infoblox	Infoblox	part	netbox	Live HA DNS and DHCP server appliances plus BloxOne DNS threat intelligence	Enterprise IPAM tracking, VLANs, prefixes, racks, APIs
 manageengine-opmanager	ManageEngine OpManager	yes	zabbix	Built-in NetFlow traffic analyzer, automatic L2 switch maps, and commercial SLA	Enterprise SNMP network monitoring, metrics, dashboards, alerts

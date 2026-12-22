@@ -6,6 +6,7 @@ autodesk-inventor	Autodesk Inventor	part	freecad	Autodesk Vault PDM, large-assem
 bricscad	BricsCAD	part	librecad	Native DWG fidelity, 3D/BIM modeling, AutoLISP compatibility and mechanical assemblies	Basic 2D architectural and technical DXF drafting
 cadwork	cadwork	no	-	Timber-frame joinery libraries, structural wood BIM and Hundegger CNC machine output	
 catia	CATIA	no	-	Class-A surfacing, massive automotive/aerospace assemblies, 3DEXPERIENCE PLM and OEM compliance	
+diptrace	DipTrace	no	-	Electronic schematic capture, multi-layer PCB autorouting, DRC checks and Gerber output	
 draftsight	DraftSight	part	librecad	Native proprietary DWG fidelity, paper-space sheet sets, AutoLISP and 3D tools	2D CAD drafting, layers, blocks and DXF drawings
 fusion-360	Fusion 360	part	freecad	Cloud team sync, polished 5-axis CNC CAM, generative design and integrated PCB	Parametric 3D CAD modeling, drawings and basic CAM
 medusa-cad-schroer-de	MEDUSA	part	freecad	Industrial P&ID piping schematics, factory layout catalogs and enterprise ERP integration	3D mechanical modeling, 2D drafting and STEP/DXF export
