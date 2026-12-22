@@ -1,0 +1,36 @@
+# From Coolify's public recipe pgbackweb.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/pg-back-web
+services:
+  pgbackweb:
+    image: eduardolat/pgbackweb:0.5.2
+    volumes:
+    - pgbackweb_backups:/backups
+    environment:
+      PBW_ENCRYPTION_KEY: ${PASSWORD_64_PGBACKWEB:?}
+      PBW_POSTGRES_CONN_STRING: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-pgbackweb-db}?sslmode=disable
+      TZ: ${TIME_ZONE:-UTC}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+    - 8085:8085
+    restart: unless-stopped
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-pgbackweb-db}
+    volumes:
+    - pgbackweb_postgres_data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U ${USER_POSTGRES:-hubuser} -d pgbackweb
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  pgbackweb_backups:
+  pgbackweb_postgres_data:

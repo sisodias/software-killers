@@ -1,0 +1,55 @@
+# From Coolify's public recipe mindsdb.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/mindsdb
+services:
+  mindsdb:
+    image: mindsdb/mindsdb:v26.1.0
+    environment:
+      MINDSDB_DOCKER_ENV: 'true'
+      MINDSDB_STORAGE_DIR: /mindsdb/var
+      FLASK_DEBUG: ${FLASK_DEBUG:-1}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      LANGFUSE_HOST: ${LANGFUSE_HOST}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY}
+      LANGFUSE_RELEASE: ${LANGFUSE_RELEASE:-local}
+      LANGFUSE_DEBUG: ${LANGFUSE_DEBUG:-False}
+      LANGFUSE_TIMEOUT: ${LANGFUSE_TIMEOUT:-10}
+      LANGFUSE_SAMPLE_RATE: ${LANGFUSE_SAMPLE_RATE:-1.0}
+      MINDSDB_DB_CON: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql/${POSTGRES_DB:-mindsdb-db}
+    volumes:
+    - mindsdb-data:/mindsdb/var
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:47334/api/util/ping
+      interval: 30s
+      timeout: 5s
+      retries: 15
+    ports:
+    - 47334:47334
+    - 47335:47335
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    volumes:
+    - mindsdb-postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-mindsdb-db}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 10s
+      timeout: 5s
+      retries: 15
+    restart: unless-stopped
+volumes:
+  mindsdb-data:
+  mindsdb-postgresql-data:

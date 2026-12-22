@@ -1,0 +1,24 @@
+# From Coolify's public recipe glances.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/glances
+services:
+  glances:
+    image: nicolargo/glances:4.5.9
+    restart: unless-stopped
+    environment:
+      GLANCES_OPT: -w
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock:ro
+    - /run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock:ro
+    pid: host
+    privileged: true
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:61208
+      interval: 2s
+      timeout: 10s
+      retries: 30
+    ports:
+    - 61208:61208

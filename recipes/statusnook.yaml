@@ -1,0 +1,23 @@
+# From Coolify's public recipe statusnook.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/statusnook
+services:
+  statusnook:
+    environment: {}
+    volumes:
+    - statusnook-data:/app/statusnook-data
+    image: goksan/statusnook
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:8000
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+volumes:
+  statusnook-data:

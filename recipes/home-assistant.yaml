@@ -1,0 +1,45 @@
+# From Coolify's public recipe home-assistant.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/home-assistant
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:2026.11.1
+    environment:
+      TZ: ${TZ:-UTC}
+    volumes:
+    - homeassistant-config:/config
+    - /run/dbus:/run/dbus:ro
+    privileged: true
+    stop_grace_period: 60s
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8123
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    ports:
+    - 8123:8123
+    restart: unless-stopped
+    configs:
+    - source: homeassistant-configuration-yaml
+      target: /config/configuration.yaml
+volumes:
+  homeassistant-config:
+configs:
+  homeassistant-configuration-yaml:
+    content: |
+      # Loads default set of integrations. Do not remove.
+      default_config:
+
+      # Configuration for reverse proxy support (required for Coolify)
+      http:
+        use_x_forwarded_for: true
+        trusted_proxies:
+          - 10.0.0.0/8
+          - 172.16.0.0/12
+          - 192.168.0.0/16
+        ip_ban_enabled: true
+        login_attempts_threshold: 5

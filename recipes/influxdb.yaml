@@ -1,0 +1,34 @@
+# From Coolify's public recipe influxdb.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/influxdb
+services:
+  influxdb:
+    image: influxdb:2.9-alpine
+    environment:
+      INFLUXDB_HTTP_BIND_ADDRESS: :8086
+      INFLUXDB_INIT_MODE: setup
+      INFLUXDB_INIT_USERNAME: ${USER_INFLUXDB:-hubuser}
+      INFLUXDB_INIT_PASSWORD: ${PASSWORD_INFLUXDB:?}
+      INFLUXDB_INIT_ORG: ${ORG_INFLUXDB:-}
+      INFLUXDB_INIT_BUCKET: ${BUCKET_INFLUXDB:-}
+      INFLUXDB_INIT_RETENTION: '0'
+      INFLUXDB_INIT_ADMIN_TOKEN: ${PASSWORD_INFLUXDB_TOKEN:?}
+    volumes:
+    - influxdb-data:/var/lib/influxdb2
+    - influxdb-config:/etc/influxdb2
+    healthcheck:
+      test:
+      - CMD
+      - influx
+      - ping
+      - --host
+      - http://127.0.0.1:8086
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    ports:
+    - 8086:8086
+    restart: unless-stopped
+volumes:
+  influxdb-config:
+  influxdb-data:

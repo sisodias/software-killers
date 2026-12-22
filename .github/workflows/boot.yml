@@ -1,0 +1,59 @@
+name: Start them
+# Starts every recipe on a clean machine once a month, and the ones a pull request changes.
+on:
+  schedule: [{ cron: '20 3 2 * *' }]
+  workflow_dispatch:
+    inputs:
+      ids: { description: 'Only these, by id', required: false, default: '' }
+  pull_request:
+    paths: ['recipes/**']
+permissions:
+  contents: read
+concurrency: boot-${{ github.ref }}
+jobs:
+  deal:
+    runs-on: ubuntu-latest
+    outputs: { shards: '${{ steps.deal.outputs.shards }}' }
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 0, persist-credentials: false }
+      - id: deal
+        env:
+          IDS: ${{ inputs.ids }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          [ -n "$BASE" ] && IDS="$(git diff --name-only --diff-filter=AM "$BASE" HEAD -- recipes | sed -n 's#^recipes/\(.*\)\.yaml$#\1#p' | tr '\n' ' ')"
+          echo "shards=$(node boot.mjs plan 16 "$IDS")" >> "$GITHUB_OUTPUT"
+  start:
+    needs: deal
+    if: needs.deal.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix: { ids: '${{ fromJSON(needs.deal.outputs.shards) }}' }
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - env: { IDS: '${{ matrix.ids }}' }
+        run: node boot.mjs run out "$IDS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'boot-${{ strategy.job-index }}', path: out, retention-days: 30 }
+  write:
+    needs: start
+    if: ${{ !cancelled() && github.event_name != 'pull_request' }}
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with: { path: /tmp/got, pattern: boot-* }
+      - run: |
+          node boot.mjs merge /tmp/got
+          git diff --quiet && [ -z "$(git status --porcelain boot.tsv)" ] && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add boot.tsv
+          git commit -m "What started this time"
+          git pull --rebase && git push

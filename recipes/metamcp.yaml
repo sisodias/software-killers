@@ -1,0 +1,49 @@
+# From Coolify's public recipe metamcp.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/metamcp
+services:
+  app:
+    image: ghcr.io/metatool-ai/metamcp:2.4
+    environment:
+      POSTGRES_HOST: ${POSTGRES_HOST:-postgres}
+      POSTGRES_PORT: ${POSTGRES_PORT:-5432}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-metamcp_db}
+      DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@${POSTGRES_HOST:-postgres}:${POSTGRES_PORT:-5432}/${POSTGRES_DB:-metamcp_db}
+      APP_URL: ${ADDRESS:-http://localhost:12008}
+      NEXT_PUBLIC_APP_URL: ${ADDRESS:-http://localhost:12008}
+      BETTER_AUTH_SECRET: ${PASSWORD_AUTH:?}
+      TRANSFORM_LOCALHOST_TO_DOCKER_INTERNAL: ${TRANSFORM_LOCALHOST_TO_DOCKER_INTERNAL:-true}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:12008/health
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    ports:
+    - 12008:12008
+    restart: unless-stopped
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-metamcp_db}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U ${USER_POSTGRES:-hubuser} -d ${POSTGRES_DB:-metamcp_db}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  postgres_data:

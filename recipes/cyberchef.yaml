@@ -1,0 +1,23 @@
+# From Coolify's public recipe cyberchef.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/cyberchef
+services:
+  cyberchef:
+    image: ghcr.io/gchq/cyberchef:11.5.0
+    platform: linux/amd64
+    environment: {}
+    volumes:
+    - cyberchef-data:/app/data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8080
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  cyberchef-data:

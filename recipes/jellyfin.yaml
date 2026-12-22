@@ -1,0 +1,30 @@
+# From Coolify's public recipe jellyfin.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/jellyfin
+services:
+  jellyfin:
+    image: lscr.io/linuxserver/jellyfin:10.11.8
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: Europe/Madrid
+      JELLYFIN_PublishedServerUrl: ${ADDRESS:-http://localhost:8096}
+    volumes:
+    - jellyfin-config:/config
+    - jellyfin-tvshows:/data/tvshows
+    - jellyfin-movies:/data/movies
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8096
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8096:8096
+    restart: unless-stopped
+volumes:
+  jellyfin-config:
+  jellyfin-movies:
+  jellyfin-tvshows:

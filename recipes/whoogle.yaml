@@ -1,0 +1,18 @@
+# From Coolify's public recipe whoogle.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/whoogle
+services:
+  whoogle:
+    image: benbusby/whoogle-search:1.2.4
+    environment: {}
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:5000
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 5000:5000
+    restart: unless-stopped

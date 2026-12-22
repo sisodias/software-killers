@@ -1,0 +1,70 @@
+# From Coolify's public recipe cloudreve.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/cloudreve
+services:
+  cloudreve:
+    image: cloudreve/cloudreve:4.19.1
+    environment:
+      CR_CONF_Database.Type: postgres
+      CR_CONF_Database.Host: postgres
+      CR_CONF_Database.User: ${USER_POSTGRES:-hubuser}
+      CR_CONF_Database.Password: ${PASSWORD_POSTGRES:?}
+      CR_CONF_Database.Name: ${POSTGRES_DB:-cloudreve-db}
+      CR_CONF_Database.Port: '5432'
+      CR_CONF_Redis.Server: redis:6379
+      CR_CONF_Redis.Password: ${PASSWORD_REDIS:?}
+    volumes:
+    - cloudreve-data:/cloudreve/data
+    healthcheck:
+      test:
+      - CMD
+      - nc
+      - -z
+      - localhost
+      - '5212'
+      interval: 20s
+      timeout: 10s
+      retries: 3
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+    - 5212:5212
+    restart: unless-stopped
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-cloudreve-db}
+    volumes:
+    - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  redis:
+    image: redis:7-alpine
+    command: redis-server --requirepass ${PASSWORD_REDIS:?}
+    volumes:
+    - redis-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - -a
+      - ${PASSWORD_REDIS:?}
+      - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  cloudreve-data:
+  postgres-data:
+  redis-data:

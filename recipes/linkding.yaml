@@ -1,0 +1,21 @@
+# From Coolify's public recipe linkding-plus.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/linkding
+services:
+  linkding-plus:
+    image: sissbruecker/linkding:1.47.0-plus
+    volumes:
+    - linkding_data:/etc/linkding/data
+    environment:
+      LD_SUPERUSER_NAME: ${USER_LINKDING:-hubuser}
+      LD_SUPERUSER_PASSWORD: ${PASSWORD_LINKDING:?}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/9090' || exit 1
+      interval: 5s
+      timeout: 5s
+    ports:
+    - 9090:9090
+    restart: unless-stopped
+volumes:
+  linkding_data:

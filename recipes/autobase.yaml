@@ -1,0 +1,95 @@
+# From Coolify's public recipe autobase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/autobase
+services:
+  autobase:
+    image: autobase/console_ui:2.12.0
+    platform: linux/amd64
+    environment:
+      PG_CONSOLE_AUTHORIZATION_TOKEN: ${PASSWORD_UI:?}
+      PG_CONSOLE_API_HOST: autobase-api
+      PG_CONSOLE_DBDESK_STUDIO_HOST: dbdesk-studio
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - http://localhost:80/
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      autobase-api:
+        condition: service_healthy
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  autobase-db:
+    image: autobase/console_db:2.12.0
+    platform: linux/amd64
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    volumes:
+    - autobase-db-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U postgres
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  autobase-api:
+    image: autobase/console_api:2.12.0
+    platform: linux/amd64
+    environment:
+      PG_CONSOLE_DB_HOST: autobase-db
+      PG_CONSOLE_DB_PASSWORD: ${PASSWORD_POSTGRES:?}
+      PG_CONSOLE_AUTHORIZATION_TOKEN: ${PASSWORD_UI:?}
+      PG_CONSOLE_ENCRYPTIONKEY: ${BASE64_ENCRYPTIONKEY:?}
+      PG_CONSOLE_LOGGER_LEVEL: ${PG_CONSOLE_LOGGER_LEVEL:-info}
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    - /tmp/ansible:/tmp/ansible
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -fsS
+      - -H
+      - 'accept: application/json'
+      - -H
+      - 'Authorization: Bearer ${PASSWORD_UI:?}'
+      - http://localhost:8080/api/v1/version
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      autobase-db:
+        condition: service_healthy
+    restart: unless-stopped
+  dbdesk-studio:
+    image: docker.io/bhavikagarwal2001/dbdesk-studio:0.1.5
+    container_name: dbdesk-studio
+    environment:
+      PORT: '6789'
+      CORS_ORIGIN: ${CORS_ORIGIN:-*}
+      NODE_ENV: production
+      DEFAULT_SSL_MODE: require
+      STORAGE_PATH: /opt/dbdesk-studio/data
+    volumes:
+    - dbdesk_studio_data:/opt/dbdesk-studio
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -fsS
+      - http://localhost:6789/health
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      autobase-api:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  autobase-db-data:
+  dbdesk_studio_data:

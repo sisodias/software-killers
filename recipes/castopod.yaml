@@ -1,0 +1,70 @@
+# From Coolify's public recipe castopod.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/castopod
+services:
+  castopod:
+    image: castopod/castopod:1.15.6
+    volumes:
+    - castopod-media:/var/www/castopod/public/media
+    environment:
+      MYSQL_DATABASE: castopod
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+      CP_DISABLE_HTTPS: ${CP_DISABLE_HTTPS:-1}
+      CP_BASEURL: ${ADDRESS:-http://localhost:8080}
+      CP_ANALYTICS_SALT: ${REALBASE64_64_SALT:?}
+      CP_CACHE_HANDLER: redis
+      CP_REDIS_HOST: redis
+      CP_REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8080/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:12.1
+    volumes:
+    - castopod-db:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQL:?}
+      MYSQL_DATABASE: castopod
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  redis:
+    image: redis:8.4-alpine
+    command: --requirepass ${PASSWORD_REDIS:?}
+    volumes:
+    - castopod-cache:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - redis-cli -a ${PASSWORD_REDIS:?} ping | grep PONG
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  castopod-cache:
+  castopod-db:
+  castopod-media:

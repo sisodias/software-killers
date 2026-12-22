@@ -1,0 +1,73 @@
+# From Coolify's public recipe immich.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/immich
+services:
+  immich:
+    image: ghcr.io/immich-app/immich-server:${IMMICH_VERSION:-v3.4.1}
+    volumes:
+    - immich-uploads:/usr/src/app/upload
+    - /etc/localtime:/etc/localtime:ro
+    environment:
+      UPLOAD_LOCATION: ./library
+      DB_DATA_LOCATION: ./postgres
+      DB_PASSWORD: ${PASSWORD_POSTGRES:?}
+      DB_USERNAME: ${USER_POSTGRES:-hubuser}
+      DB_DATABASE_NAME: ${DB_DATABASE_NAME:-immich}
+      TZ: ${TZ:-Etc/UTC}
+    depends_on:
+      redis:
+        condition: service_healthy
+      database:
+        condition: service_healthy
+    healthcheck:
+      disable: false
+    ports:
+    - 2283:2283
+    restart: unless-stopped
+  immich-machine-learning:
+    container_name: immich_machine_learning
+    image: ghcr.io/immich-app/immich-machine-learning:${IMMICH_VERSION:-v3.4.1}
+    volumes:
+    - immich-model-cache:/cache
+    environment:
+      UPLOAD_LOCATION: ./library
+      DB_DATA_LOCATION: ./postgres
+      DB_PASSWORD: ${PASSWORD_POSTGRES:?}
+      DB_USERNAME: ${USER_POSTGRES:-hubuser}
+      DB_DATABASE_NAME: ${DB_DATABASE_NAME:-immich}
+      TZ: ${TZ:-Etc/UTC}
+    healthcheck:
+      disable: false
+    restart: unless-stopped
+  redis:
+    image: valkey/valkey:9-alpine
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - PING
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+  database:
+    image: ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_DB: ${DB_DATABASE_NAME:-immich}
+      POSTGRES_INITDB_ARGS: --data-checksums
+      DB_STORAGE_TYPE: ${DB_STORAGE_TYPE:-SSD}
+    volumes:
+    - immich-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  immich-model-cache:
+  immich-postgres-data:
+  immich-uploads:

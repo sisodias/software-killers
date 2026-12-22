@@ -1,0 +1,29 @@
+# From Coolify's public recipe duplicati.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/duplicati
+services:
+  duplicati:
+    image: lscr.io/linuxserver/duplicati:v2.4.1.0_stable_2026-10-29-ls318
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ:-Europe/London}
+      SETTINGS_ENCRYPTION_KEY: ${PASSWORD_ENCRYPT:?}
+      DUPLICATI__WEBSERVICE_PASSWORD: ${PASSWORD_WEB:?}
+    volumes:
+    - duplicati-config:/config
+    - duplicati-backups:/backups
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8200
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8200:8200
+    restart: unless-stopped
+volumes:
+  duplicati-backups:
+  duplicati-config:

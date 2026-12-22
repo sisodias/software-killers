@@ -1,0 +1,180 @@
+# From Coolify's public recipe rybbit.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/rybbit
+services:
+  rybbit_backend:
+    image: ghcr.io/rybbit-io/rybbit-backend:v2.9.2
+    environment:
+      NODE_ENV: production
+      TRUST_PROXY: 'true'
+      BASE_URL: ${ADDRESS:-http://localhost:3001}
+      CLICKHOUSE_PASSWORD: ${PASSWORD_CLICKHOUSE:?}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      BETTER_AUTH_SECRET: ${BASE64_64_BACKEND:?}
+      DISABLE_SIGNUP: ${DISABLE_SIGNUP:-false}
+      DISABLE_TELEMETRY: ${DISABLE_TELEMETRY:-true}
+      CLICKHOUSE_HOST: http://rybbit_clickhouse:8123
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:-default}
+      CLICKHOUSE_DB: ${CLICKHOUSE_DB:-analytics}
+      REDIS_HOST: rybbit_redis
+      REDIS_PORT: '6379'
+      REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+      POSTGRES_HOST: rybbit_postgres
+      POSTGRES_PORT: '5432'
+      POSTGRES_DB: ${POSTGRES_DB:-analytics}
+      POSTGRES_USER: ${POSTGRES_USER:-frog}
+    depends_on:
+      rybbit_clickhouse:
+        condition: service_healthy
+      rybbit_postgres:
+        condition: service_healthy
+      rybbit_redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --no-verbose
+      - --tries=1
+      - --spider
+      - http://127.0.0.1:3001/api/health
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    ports:
+    - 3001:3001
+    restart: unless-stopped
+  rybbit:
+    image: ghcr.io/rybbit-io/rybbit-client:v2.9.2
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_BACKEND_URL: ${ADDRESS:-http://localhost:3001}
+      NEXT_PUBLIC_DISABLE_SIGNUP: ${DISABLE_SIGNUP:-false}
+    depends_on:
+    - rybbit_backend
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - nc -z 127.0.0.1 3002
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+  rybbit_postgres:
+    image: postgres:17.4
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-analytics}
+      POSTGRES_USER: ${POSTGRES_USER:-frog}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+  rybbit_redis:
+    image: redis:8.6.4-alpine
+    command: redis-server --requirepass ${PASSWORD_REDIS:?} --appendonly yes --appendfsync everysec --maxmemory-policy noeviction
+    environment:
+      REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+    volumes:
+    - redis_data:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - redis-cli -a $${REDIS_PASSWORD} --no-auth-warning ping | grep PONG
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  rybbit_clickhouse:
+    image: clickhouse/clickhouse-server:26.3.17.4
+    environment:
+      CLICKHOUSE_DB: ${CLICKHOUSE_DB:-analytics}
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:-default}
+      CLICKHOUSE_PASSWORD: ${PASSWORD_CLICKHOUSE:?}
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: '1'
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --no-verbose
+      - --tries=1
+      - --spider
+      - http://localhost:8123/ping
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    volumes:
+    - clickhouse_data:/var/lib/clickhouse
+    restart: unless-stopped
+    configs:
+    - source: rybbit-clickhouse-logging-rules-xml
+      target: /etc/clickhouse-server/config.d/logging_rules.xml
+    - source: rybbit-clickhouse-network-xml
+      target: /etc/clickhouse-server/config.d/network.xml
+    - source: rybbit-clickhouse-resource-limits-xml
+      target: /etc/clickhouse-server/config.d/resource_limits.xml
+    - source: rybbit-clickhouse-user-settings-xml
+      target: /etc/clickhouse-server/users.d/user_settings.xml
+volumes:
+  clickhouse_data:
+  postgres_data:
+  redis_data:
+configs:
+  rybbit-clickhouse-logging-rules-xml:
+    content: |
+      <clickhouse>
+          <logger>
+              <level>warning</level>
+              <console>true</console>
+          </logger>
+          <query_thread_log remove="remove"/>
+          <query_log remove="remove"/>
+          <query_views_log remove="remove"/>
+          <query_metric_log remove="remove"/>
+          <error_log remove="remove"/>
+          <opentelemetry_span_log remove="remove"/>
+          <text_log remove="remove"/>
+          <trace_log remove="remove"/>
+          <metric_log remove="remove"/>
+          <asynchronous_metric_log remove="remove"/>
+          <session_log remove="remove"/>
+          <part_log remove="remove"/>
+          <latency_log remove="remove"/>
+          <processors_profile_log remove="remove"/>
+      </clickhouse>
+  rybbit-clickhouse-network-xml:
+    content: |
+      <clickhouse>
+          <listen_host>0.0.0.0</listen_host>
+      </clickhouse>
+  rybbit-clickhouse-resource-limits-xml:
+    content: |
+      <clickhouse>
+          <max_server_memory_usage_to_ram_ratio>0.80</max_server_memory_usage_to_ram_ratio>
+          <concurrent_threads_soft_limit_ratio_to_cores>1</concurrent_threads_soft_limit_ratio_to_cores>
+          <merges_mutations_memory_usage_to_ram_ratio>0.25</merges_mutations_memory_usage_to_ram_ratio>
+      </clickhouse>
+  rybbit-clickhouse-user-settings-xml:
+    content: |
+      <clickhouse>
+          <profiles>
+              <default>
+                  <enable_json_type>1</enable_json_type>
+                  <async_insert>1</async_insert>
+                  <wait_for_async_insert>1</wait_for_async_insert>
+                  <log_queries>0</log_queries>
+                  <log_query_threads>0</log_query_threads>
+                  <log_processors_profiles>0</log_processors_profiles>
+                  <max_memory_usage>32000000000</max_memory_usage>
+                  <max_threads>16</max_threads>
+              </default>
+          </profiles>
+      </clickhouse>

@@ -1,0 +1,35 @@
+# From Coolify's public recipe pydio-cells.yml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/pydio-cells
+services:
+  cells:
+    image: pydio/cells:5.1
+    environment:
+      CELLS_SITE_EXTERNAL: ${ADDRESS:-http://localhost:8080}
+      CELLS_SITE_NO_TLS: '1'
+    volumes:
+    - cells_data:/var/cells
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:11
+    volumes:
+    - mysql_data:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQLROOT:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-cells}
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 10s
+      timeout: 20s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  cells_data:
+  mysql_data:

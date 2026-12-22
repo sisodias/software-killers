@@ -1,0 +1,26 @@
+# From Coolify's public recipe radarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/radarr
+services:
+  radarr:
+    image: lscr.io/linuxserver/radarr:7.0.3
+    environment:
+      _APP_URL: ${ADDRESS:-http://localhost:7878}
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ:-America/Toronto}
+    volumes:
+    - radarr-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:7878/ping
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 7878:7878
+    restart: unless-stopped
+volumes:
+  radarr-config:

@@ -1,0 +1,58 @@
+# From Coolify's public recipe freescout.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/freescout
+services:
+  freescout:
+    image: nfrastack/freescout:2.2.25
+    volumes:
+    - freescout-data:/data
+    - freescout-logs:/logs
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      DB_TYPE: mariadb
+      DB_HOST: mariadb
+      DB_PORT: '3306'
+      DB_NAME: ${MARIADB_DATABASE:-freescout}
+      DB_USER: ${USER_MARIADB:-hubuser}
+      DB_PASS: ${PASSWORD_MARIADB:?}
+      APP_URL: ${ADDRESS:-http://localhost:8080}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
+      ADMIN_PASS: ${PASSWORD_ADMIN:?}
+      FREESCOUT_APP_DEBUG: ${FREESCOUT_APP_DEBUG:-false}
+      TIMEZONE: ${TIMEZONE:-UTC}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - 'busybox wget -qO /dev/null --header ''X-Forwarded-Proto: https'' http://127.0.0.1/login || exit 1'
+      start_period: 60s
+      interval: 5s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:13.0.2
+    volumes:
+    - mariadb-data:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: ${PASSWORD_ROOT:?}
+      MARIADB_DATABASE: ${MARIADB_DATABASE:-freescout}
+      MARIADB_USER: ${USER_MARIADB:-hubuser}
+      MARIADB_PASSWORD: ${PASSWORD_MARIADB:?}
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      start_period: 10s
+      interval: 5s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+volumes:
+  freescout-data:
+  freescout-logs:
+  mariadb-data:

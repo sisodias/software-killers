@@ -1,0 +1,33 @@
+# From Coolify's public recipe backrest.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/backrest
+services:
+  backrest:
+    image: ghcr.io/garethgeorge/backrest:v1.14.1-alpine
+    environment:
+      TZ: ${TZ:-UTC}
+    volumes:
+    - backrest-data:/data
+    - backrest-config:/config
+    - backrest-cache:/cache
+    - backrest-repos:/repos
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:9898/
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 15s
+    security_opt:
+    - no-new-privileges:true
+    ports:
+    - 9898:9898
+    restart: unless-stopped
+volumes:
+  backrest-cache:
+  backrest-config:
+  backrest-data:
+  backrest-repos:

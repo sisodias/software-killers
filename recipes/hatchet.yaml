@@ -1,0 +1,116 @@
+# From Coolify's public recipe hatchet.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/hatchet
+services:
+  hatchet-dashboard:
+    image: ghcr.io/hatchet-dev/hatchet/hatchet-dashboard:v0.120.6
+    command: sh ./entrypoint.sh --config /hatchet/config
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
+      SERVER_AUTH_SET_EMAIL_VERIFIED: ${SERVER_AUTH_SET_EMAIL_VERIFIED:-true}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      setup-config:
+        condition: service_completed_successfully
+      migration:
+        condition: service_completed_successfully
+    volumes:
+    - hatchet-certs:/hatchet/certs
+    - hatchet-config:/hatchet/config
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  hatchet-engine:
+    image: ghcr.io/hatchet-dev/hatchet/hatchet-engine:v0.120.6
+    command: /hatchet/hatchet-engine --config /hatchet/config
+    restart: on-failure
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      setup-config:
+        condition: service_completed_successfully
+      migration:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
+      SERVER_GRPC_BIND_ADDRESS: ${SERVER_GRPC_BIND_ADDRESS:-0.0.0.0}
+      SERVER_GRPC_INSECURE: ${SERVER_GRPC_INSECURE:-t}
+    volumes:
+    - hatchet-certs:/hatchet/certs
+    - hatchet-config:/hatchet/config
+  postgres:
+    image: postgres:16-alpine
+    volumes:
+    - postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-hatchet}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  rabbitmq:
+    image: rabbitmq:3-management
+    hostname: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: ${USER_RABBITMQ:-hubuser}
+      RABBITMQ_DEFAULT_PASS: ${PASSWORD_RABBITMQ:?}
+      PORT: ${RABBITMQ_PORT:-5672}
+    healthcheck:
+      test: rabbitmq-diagnostics -q check_port_connectivity
+      interval: 5s
+      timeout: 30s
+      retries: 20
+      start_period: 60s
+    volumes:
+    - rabbitmq-data:/var/lib/rabbitmq/
+    ports:
+    - 15672:15672
+    restart: unless-stopped
+  migration:
+    image: ghcr.io/hatchet-dev/hatchet/hatchet-migrate:v0.120.6
+    command: /hatchet/hatchet-migrate
+    restart: false
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
+    depends_on:
+      postgres:
+        condition: service_healthy
+  setup-config:
+    image: ghcr.io/hatchet-dev/hatchet/hatchet-admin:v0.120.6
+    command: /hatchet/hatchet-admin quickstart --skip certs --generated-config-dir /hatchet/config --overwrite=false
+    restart: false
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-hatchet}
+      SERVER_TASKQUEUE_RABBITMQ_URL: amqp://${USER_RABBITMQ:-hubuser}:${PASSWORD_RABBITMQ:?}@rabbitmq:5672/
+      SERVER_AUTH_COOKIE_DOMAIN: ${SERVER_AUTH_COOKIE_DOMAIN:-localhost:8080}
+      SERVER_AUTH_COOKIE_INSECURE: ${SERVER_AUTH_COOKIE_INSECURE:-t}
+      SERVER_GRPC_BIND_ADDRESS: ${SERVER_GRPC_BIND_ADDRESS:-0.0.0.0}
+      SERVER_GRPC_INSECURE: ${SERVER_GRPC_INSECURE:-t}
+      SERVER_GRPC_BROADCAST_ADDRESS: ${SERVER_GRPC_BROADCAST_ADDRESS:-localhost:7077}
+      SERVER_DEFAULT_ENGINE_VERSION: V1
+      SERVER_INTERNAL_CLIENT_INTERNAL_GRPC_BROADCAST_ADDRESS: ${SERVER_INTERNAL_CLIENT_INTERNAL_GRPC_BROADCAST_ADDRESS:-hatchet-engine:7070}
+    volumes:
+    - hatchet-certs:/hatchet/certs
+    - hatchet-config:/hatchet/config
+    depends_on:
+      migration:
+        condition: service_completed_successfully
+      rabbitmq:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+volumes:
+  hatchet-certs:
+  hatchet-config:
+  postgresql-data:
+  rabbitmq-data:

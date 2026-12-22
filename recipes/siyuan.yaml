@@ -1,0 +1,28 @@
+# From Coolify's public recipe siyuan.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/siyuan
+services:
+  siyuan:
+    image: b3log/siyuan:v3.8.10
+    volumes:
+    - siyuan_workspace:/siyuan/workspace
+    environment:
+      TZ: ${TZ:-UTC}
+      PUID: '1000'
+      PGID: '1000'
+      SIYUAN_ACCESS_AUTH_CODE: ${PASSWORD_SIYUAN:?}
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --spider
+      - --quiet
+      - http://127.0.0.1:6806/api/system/version
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+    ports:
+    - 6806:6806
+    restart: unless-stopped
+volumes:
+  siyuan_workspace:

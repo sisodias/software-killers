@@ -1,0 +1,75 @@
+# From Coolify's public recipe sequin.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/sequin
+services:
+  sequin:
+    image: sequin/sequin:v0.14.6
+    environment:
+      SERVER_HOST: ${HOST:-localhost:7376}
+      PG_HOSTNAME: postgres
+      PG_DATABASE: ${POSTGRES_DB:-sequin-db}
+      PG_PORT: '5432'
+      PG_USERNAME: ${USER_POSTGRES:-hubuser}
+      PG_PASSWORD: ${PASSWORD_POSTGRES:?}
+      PG_POOL_SIZE: '20'
+      SECRET_KEY_BASE: ${REALBASE64_64_SECRETKEY:?}
+      VAULT_KEY: ${REALBASE64_VAULTKEY:?}
+      REDIS_URL: redis://redis:6379
+      CONFIG_FILE_PATH: /config/playground.yml
+      FEATURE_ACCOUNT_SELF_SIGNUP: ${FEATURE_ACCOUNT_SELF_SIGNUP:-false}
+      SEQUIN_TELEMETRY_DISABLED: ${SEQUIN_TELEMETRY_DISABLED:-false}
+      CRASH_REPORTING_DISABLED: ${CRASH_REPORTING_DISABLED:-false}
+    depends_on:
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - http://localhost:7376/health
+    ports:
+    - 7376:7376
+    restart: unless-stopped
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sequin-db}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    command:
+    - postgres
+    - -c
+    - wal_level=logical
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U ${USER_POSTGRES:-hubuser} -d sequin
+      interval: 10s
+      timeout: 2s
+      retries: 5
+      start_period: 2s
+      start_interval: 1s
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+  redis:
+    image: redis:7
+    command:
+    - redis-server
+    - --port
+    - '6379'
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    volumes:
+    - redis_data:/data
+    restart: unless-stopped
+volumes:
+  postgres_data:
+  redis_data:

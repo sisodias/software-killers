@@ -1,0 +1,47 @@
+# From Coolify's public recipe sftpgo.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/sftpgo
+services:
+  sftpgo:
+    image: ghcr.io/drakkan/sftpgo:v2.7-alpine
+    ports:
+    - 2222:2222
+    - 8080:8080
+    environment:
+      SFTPGO_DATA_PROVIDER__DRIVER: postgresql
+      SFTPGO_DATA_PROVIDER__CONNECTION_STRING: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_64_POSTGRES:?}@postgresql:5432/${POSTGRES_DATABASE:-sftpgo-db}
+      SFTPGO_SFTPD__BINDINGS__0__PORT: ${PORT_SFTPGO:-2222}
+      SFTPGO_LOG_LEVEL: ${LOG_LEVEL:-info}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -qO- http://127.0.0.1:8080/
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    volumes:
+    - sftpgo-data:/srv/sftpgo/data
+    - sftpgo-keys:/var/lib/sftpgo
+    restart: unless-stopped
+  postgresql:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_64_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DATABASE:-sftpgo-db}
+    volumes:
+    - postgresql-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+volumes:
+  postgresql-data:
+  sftpgo-data:
+  sftpgo-keys:

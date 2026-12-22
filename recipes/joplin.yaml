@@ -1,0 +1,47 @@
+# From Coolify's public recipe joplin.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/joplin
+services:
+  postgres:
+    image: postgres:16
+    volumes:
+    - joplin-postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_64_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_DB: joplin
+    healthcheck:
+      test:
+      - CMD
+      - pg_isready
+      - -d
+      - joplin
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  joplin:
+    image: joplin/server:3.7.5
+    platform: linux/amd64
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_BASE_URL: ${ADDRESS:-http://localhost:22300}
+      DB_CLIENT: pg
+      POSTGRES_PASSWORD: ${PASSWORD_64_POSTGRES:?}
+      POSTGRES_DATABASE: joplin
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PORT: '5432'
+      POSTGRES_HOST: postgres
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/22300' || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 3
+    ports:
+    - 22300:22300
+    restart: unless-stopped
+volumes:
+  joplin-postgresql-data:

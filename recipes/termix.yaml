@@ -1,0 +1,15 @@
+# From Coolify's public recipe termix.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/termix
+services:
+  termix:
+    image: ghcr.io/termix-ssh/termix:26.11.1
+    environment:
+      PORT: '8080'
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+    volumes:
+    - termix-data:/app/data
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  termix-data:

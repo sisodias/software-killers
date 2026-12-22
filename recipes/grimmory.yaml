@@ -1,0 +1,52 @@
+# From Coolify's public recipe grimmory.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/grimmory
+services:
+  grimmory:
+    image: grimmory/grimmory:v3.5.0
+    environment:
+      USER_ID: ${GRIMMORY_USER_ID:-0}
+      GROUP_ID: ${GRIMMORY_GROUP_ID:-0}
+      TZ: ${TZ:-UTC}
+      DATABASE_URL: jdbc:mariadb://mariadb:3306/${MARIADB_DATABASE:-grimmory-db}
+      DATABASE_USERNAME: ${USER_MARIADB:-hubuser}
+      DATABASE_PASSWORD: ${PASSWORD_MARIADB:?}
+      BOOKLORE_PORT: '80'
+    volumes:
+    - grimmory-data:/app/data
+    - grimmory-books:/books
+    - grimmory-bookdrop:/bookdrop
+    healthcheck:
+      test: wget --no-verbose --tries=1 --spider http://127.0.0.1/health || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:12
+    environment:
+      MARIADB_USER: ${USER_MARIADB:-hubuser}
+      MARIADB_PASSWORD: ${PASSWORD_MARIADB:?}
+      MARIADB_ROOT_PASSWORD: ${PASSWORD_MARIADBROOT:?}
+      MARIADB_DATABASE: ${MARIADB_DATABASE:-grimmory-db}
+    volumes:
+    - mariadb-data:/var/lib/mysql
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  grimmory-bookdrop:
+  grimmory-books:
+  grimmory-data:
+  mariadb-data:

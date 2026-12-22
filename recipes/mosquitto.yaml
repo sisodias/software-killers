@@ -1,0 +1,26 @@
+# From Coolify's public recipe mosquitto.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/mosquitto
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.1.2-alpine
+    environment:
+      MQTT_USERNAME: ${USER_MOSQUITTO:-hubuser}
+      MQTT_PASSWORD: ${PASSWORD_MOSQUITTO:?}
+      REQUIRE_CERTIFICATE: ${REQUIRE_CERTIFICATE:-false}
+      ALLOW_ANONYMOUS: ${ALLOW_ANONYMOUS:-true}
+    volumes:
+    - ./mosquitto/config:/mosquitto/config
+    - ./certs:/certs
+    ports:
+    - 8883:8883
+    - 1883:1883
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    entrypoint: sh -c " if [ '${REQUIRE_CERTIFICATE:-false}' = 'true' ]; then echo 'listener 8883' > /mosquitto/config/mosquitto.conf && echo 'cafile /certs/ca.crt' >> /mosquitto/config/mosquitto.conf && echo 'certfile /certs/server.crt' >> /mosquitto/config/mosquitto.conf && echo 'keyfile  /certs/server.key' >> /mosquitto/config/mosquitto.conf; else echo 'listener 1883' > /mosquitto/config/mosquitto.conf; fi && echo 'require_certificate '${REQUIRE_CERTIFICATE:-false} >> /mosquitto/config/mosquitto.conf && echo 'allow_anonymous '${ALLOW_ANONYMOUS:-true} >> /mosquitto/config/mosquitto.conf; if [ -n '${USER_MOSQUITTO:-hubuser}' ] && [ -n '${PASSWORD_MOSQUITTO:?}' ]; then echo 'password_file /mosquitto/config/passwords' >> /mosquitto/config/mosquitto.conf && rm -f /mosquitto/config/passwords && mosquitto_passwd -b -c /mosquitto/config/passwords ${USER_MOSQUITTO:-hubuser} ${PASSWORD_MOSQUITTO:?} && chown mosquitto:mosquitto /mosquitto/config/passwords; fi && exec mosquitto -c /mosquitto/config/mosquitto.conf
+      "
+    restart: unless-stopped

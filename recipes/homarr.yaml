@@ -1,0 +1,24 @@
+# From Coolify's public recipe homarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/homarr
+services:
+  homarr:
+    image: ghcr.io/homarr-labs/homarr:v2.13.1
+    environment:
+      BASE_URL: ${ADDRESS:-http://localhost:7575}
+      SECRET_ENCRYPTION_KEY: ${HEX_64_HOMARR:?}
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    - ./homarr/appdata:/appdata
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:7575
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 7575:7575
+    restart: unless-stopped

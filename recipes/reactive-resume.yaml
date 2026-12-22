@@ -1,0 +1,49 @@
+# From Coolify's public recipe reactive-resume.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/reactive-resume
+services:
+  reactive-resume:
+    image: amruthpillai/reactive-resume:v6
+    environment:
+      APP_URL: ${ADDRESS:-http://localhost:3000}
+      DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-reactive_resume}
+      AUTH_SECRET: ${PASSWORD_64_AUTHSECRET:?}
+      ENCRYPTION_SECRET: ${PASSWORD_64_ENCRYPTIONSECRET:?}
+      FLAG_DISABLE_SIGNUPS: ${FLAG_DISABLE_SIGNUPS:-false}
+      FLAG_DISABLE_EMAIL_AUTH: ${FLAG_DISABLE_EMAIL_AUTH:-false}
+    volumes:
+    - reactive-resume-data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - node
+      - -e
+      - 'fetch(''http://127.0.0.1:3000/api/health'').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))'
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-reactive_resume}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    volumes:
+    - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  postgres-data:
+  reactive-resume-data:

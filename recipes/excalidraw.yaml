@@ -1,0 +1,19 @@
+# From Coolify's public recipe excalidraw.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/excalidraw
+services:
+  excalidraw:
+    image: excalidraw/excalidraw:latest
+    environment: {}
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --spider
+      - --quiet
+      - http://localhost
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    ports:
+    - 8080:80
+    restart: unless-stopped

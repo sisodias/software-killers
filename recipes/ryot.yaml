@@ -1,0 +1,43 @@
+# From Coolify's public recipe ryot.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/ryot
+services:
+  ryot:
+    image: ignisda/ryot:v10.5.8
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql:5432/${POSTGRES_DB:-ryot-db}
+      SERVER_ADMIN_ACCESS_TOKEN: ${PASSWORD_64_RYOT:?}
+      TZ: ${TZ:-Europe/Amsterdam}
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8000/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+  postgresql:
+    image: postgres:18-alpine
+    volumes:
+    - ryot_postgresql_data:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-ryot-db}
+      TZ: ${TZ:-Europe/Amsterdam}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  ryot_postgresql_data:

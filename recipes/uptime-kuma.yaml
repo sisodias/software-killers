@@ -1,0 +1,44 @@
+# From Coolify's public recipe uptime-kuma-with-mariadb.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/uptime-kuma
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+    volumes:
+    - uptime-kuma-data:/app/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - extra/healthcheck
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    ports:
+    - 3001:3001
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:11
+    environment:
+      MYSQL_USER: ${USER_MARIADB:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MARIADB:?}
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_ROOT:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-uptime-kuma-db}
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    volumes:
+    - mariadb-data:/var/lib/mysql
+    restart: unless-stopped
+volumes:
+  mariadb-data:
+  uptime-kuma-data:

@@ -1,0 +1,42 @@
+# From Coolify's public recipe shlink.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/shlink
+services:
+  shlink:
+    image: shlinkio/shlink:5.1.8
+    environment:
+      DEFAULT_DOMAIN: ${HOST:-localhost:8080}
+      IS_HTTPS_ENABLED: 'false'
+      INITIAL_API_KEY: ${BASE64_SHLINKAPIKEY:?}
+    volumes:
+    - shlink-data:/etc/shlink/data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8080/rest/v3/health
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  shlink-web:
+    image: shlinkio/shlink-web-client:4.9.0
+    environment:
+      SHLINK_SERVER_API_KEY: ${BASE64_SHLINKAPIKEY:?}
+      SHLINK_SERVER_URL: ${ADDRESS:-http://localhost:8080}
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8080
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8081:8080
+    restart: unless-stopped
+volumes:
+  shlink-data:

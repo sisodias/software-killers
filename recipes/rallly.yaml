@@ -1,0 +1,53 @@
+# From Coolify's public recipe rallly.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/rallly
+services:
+  rallly_db:
+    image: postgres:18
+    volumes:
+    - postgres-data:/var/lib/postgresql
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_DB: ${POSTGRES_DB:-rallly}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -d $${POSTGRES_DB} -U $${POSTGRES_USER}
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+  rallly:
+    image: lukevella/rallly:4.17.0
+    platform: linux/amd64
+    environment:
+      PROXY_MODE: external
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@rallly_db:5432/${POSTGRES_DB:-rallly}
+      SECRET_PASSWORD: ${PASSWORD_64_RALLLY:?}
+      NEXT_PUBLIC_BASE_URL: ${ADDRESS:-http://localhost:3000}
+      REGISTRATION_ENABLED: ${REGISTRATION_ENABLED:-true}
+      INITIAL_ADMIN_EMAIL: ${INITIAL_ADMIN_EMAIL:?}
+      ALLOWED_EMAILS: ${ALLOWED_EMAILS}
+      SUPPORT_EMAIL: ${SUPPORT_EMAIL:?}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_SECURE: ${SMTP_SECURE:-false}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PWD: ${SMTP_PWD}
+      SMTP_TLS_ENABLED: ${SMTP_TLS_ENABLED:-false}
+      BETTER_AUTH_TRUSTED_ORIGINS: ${ADDRESS:-http://localhost:3000}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/3000' || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      rallly_db:
+        condition: service_healthy
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+volumes:
+  postgres-data:

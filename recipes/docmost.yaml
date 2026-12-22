@@ -1,0 +1,71 @@
+# From Coolify's public recipe docmost.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/docmost
+services:
+  docmost:
+    image: docmost/docmost:0.97.0
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      APP_SECRET: ${BASE64_APPKEY:?}
+      APP_URL: ${ADDRESS:-http://localhost:3000}
+      DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql/docmost?schema=public
+      REDIS_URL: redis://redis:6379
+      MAIL_DRIVER: ${MAIL_DRIVER:?}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USERNAME: ${SMTP_USERNAME}
+      SMTP_PASSWORD: ${SMTP_PASSWORD}
+      SMTP_SECURE: ${SMTP_SECURE}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME}
+      POSTMARK_TOKEN: ${POSTMARK_TOKEN}
+    volumes:
+    - docmost:/app/data/storage
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000
+      interval: 2s
+      timeout: 10s
+      retries: 20
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgresql:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: docmost
+    volumes:
+    - postgresql-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+  redis:
+    image: redis:8.10-alpine
+    volumes:
+    - redis-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - PING
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+volumes:
+  docmost:
+  postgresql-data:
+  redis-data:

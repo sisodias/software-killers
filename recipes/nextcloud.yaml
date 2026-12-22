@@ -1,0 +1,27 @@
+# From Coolify's public recipe nextcloud.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/nextcloud
+services:
+  nextcloud:
+    image: lscr.io/linuxserver/nextcloud:35.0.3
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ:-Europe/Madrid}
+    volumes:
+    - nextcloud-config:/config
+    - nextcloud-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:80/status.php
+      interval: 30s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:80
+    restart: unless-stopped
+volumes:
+  nextcloud-config:
+  nextcloud-data:

@@ -1,0 +1,51 @@
+# From Coolify's public recipe glpi.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/glpi
+services:
+  glpi:
+    image: glpi/glpi:12
+    environment:
+      GLPI_DB_HOST: glpi-db
+      GLPI_DB_PORT: '3306'
+      GLPI_DB_NAME: ${MYSQL_DATABASE:-glpi-db}
+      GLPI_DB_USER: ${USER_MYSQL:-hubuser}
+      GLPI_DB_PASSWORD: ${PASSWORD_MYSQL:?}
+    volumes:
+    - glpi-data:/var/glpi:rw
+    depends_on:
+      glpi-db:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost/
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  glpi-db:
+    image: mysql:8
+    volumes:
+    - mysql-data:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_ROOT:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-glpi-db}
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+    healthcheck:
+      test:
+      - CMD
+      - mysqladmin
+      - ping
+      - -h
+      - 127.0.0.1
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  glpi-data:
+  mysql-data:

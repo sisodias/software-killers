@@ -1,0 +1,268 @@
+id	coolify	port	programs	secrets	asks	controls	docs
+9router	9router	20128	1	PASSWORD_PASSWORD=hex:16 PASSWORD_64_JWTSECRET=hex:32 PASSWORD_KEYSECRET=hex:16 HEX_64_HMACSALT=hex:32			https://github.com/decolua/9router
+activepieces	activepieces	8080	3	PASSWORD_64_APIKEY=hex:32 PASSWORD_ENCRYPTIONKEY=hex:16 PASSWORD_64_JWT=hex:32 PASSWORD_POSTGRES=hex:16			https://www.activepieces.com/docs/getting-started/introduction
+actual-budget	actualbudget	5006	1				https://actualbudget.org/docs/install/docker
+affine	affine	3010	4	PASSWORD_POSTGRES=hex:16			https://docs.affine.pro/docs/self-host-affine
+alexandrie	alexandrie	8200	4	PASSWORD_JWT=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_RUSTFS=hex:16 PASSWORD_MYSQLROOT=hex:16			https://github.com/Smaug6739/Alexandrie/tree/main/docs
+altcha	altcha	8080	1	PASSWORD_ALTCHA=hex:16			https://altcha.org/docs/sentinel/install/docker/
+anythingllm	anythingllm	3001	1	PASSWORD_SIGKEY=hex:16 PASSWORD_SIGSALT=hex:16 PASSWORD_JWTSECRET=hex:16 PASSWORD_AUTHTOKEN=hex:16			https://docs.anythingllm.com/installation-docker/overview
+appflowy	appflowy	8080	11	PASSWORD_POSTGRES=hex:16 PASSWORD_JWT=hex:16 PASSWORD_MINIO=hex:16 PASSWORD_ADMIN=hex:16			https://docs.appflowy.io/docs/documentation/appflowy-cloud
+appsmith	appsmith	8080	1				https://appsmith.com
+appwrite	appwrite	3000	15	PASSWORD_CLICKHOUSE=hex:16 PASSWORD_64_APPWRITE=hex:32 PASSWORD_64_NOTIFICATIONS=hex:32 PASSWORD_POSTGRES=hex:16 PASSWORD_64_EXECUTOR=hex:32 PASSWORD_64_JOBS=hex:32 PASSWORD_64_GEO=hex:32		docker	https://appwrite.io/docs
+argilla	argilla	6900	5	PASSWORD_POSTGRES=hex:16 PASSWORD_AUTHSECRET=hex:16 PASSWORD_ARGILLA=hex:16 PASSWORD_APIKEY=hex:16			https://docs.argilla.io/latest/
+audiobookshelf	audiobookshelf	8080	1				https://www.audiobookshelf.org/
+authentik	authentik	9000	3	PASSWORD_POSTGRESQL=hex:16 PASSWORD_64_AUTHENTIKSERVER=hex:32		docker	https://docs.goauthentik.io/docs/installation/docker-compose
+autobase	autobase	8080	4	PASSWORD_UI=hex:16 PASSWORD_POSTGRES=hex:16 BASE64_ENCRYPTIONKEY=hex:16		docker	https://autobase.tech/docs/
+baby-buddy	babybuddy	8000	1				https://docs.baby-buddy.net
+backrest	backrest	9898	1				https://garethgeorge.github.io/backrest/
+bentopdf	bento-pdf	8080	1				https://bentopdf.com/docs
+bookstack	bookstack	8080	2	PASSWORD_APPKEY=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_MYSQLROOT=hex:16			https://www.bookstackapp.com/docs/
+browserless-microlinkhq	browserless	3000	1	PASSWORD_BROWSERLESS=hex:16			https://docs.browserless.io/
+budibase	budibase	10000	6	PASSWORD_COUCHDB=hex:16 PASSWORD_MINIO=hex:16 BASE64_128_BUDIBASE=hex:64 BASE64_64_BUDIBASEAPI=hex:32 BASE64_64_BUDIBASE=hex:32 BASE64_64_BUDIBASEJWT=hex:32 PASSWORD_REDIS=hex:16			https://docs.budibase.com/docs/docker-compose
+bugsink	bugsink	8000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_BUGSINK=hex:32 PASSWORD_BUGSINK=hex:16	BUGSINK_ADMIN_EMAIL		https://www.bugsink.com/docs/
+buzz-block	buzz	3000	5	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_MINIO=hex:16 HEX_64_RELAYKEY=hex:32 HEX_64_GITHMAC=hex:32			https://github.com/block/buzz
+calibre-web	calibre-web	8083	1				https://github.com/linuxserver/docker-calibre-web
+campfire	once-campfire	8080	1	BASE64_64_CAMPFIRE=hex:32			https://github.com/basecamp/once-campfire
+cap	cap	3000	2	PASSWORD_MYSQL=hex:16 PASSWORD_64_DATABASEENCRYPTIONKEY=hex:32 PASSWORD_64_NEXTAUTHSECRET=hex:32 PASSWORD_MYSQLROOT=hex:16	CAP_AWS_ACCESS_KEY CAP_AWS_BUCKET CAP_AWS_ENDPOINT CAP_AWS_REGION CAP_AWS_SECRET_KEY S3_INTERNAL_ENDPOINT S3_PUBLIC_ENDPOINT		https://cap.so
+castopod	castopod	8080	3	PASSWORD_MYSQL=hex:16 REALBASE64_64_SALT=base64:64 PASSWORD_REDIS=hex:16			https://docs.castopod.org/main/en/
+changedetection-io	changedetection	5000	2				https://github.com/dgtlmoon/changedetection.io/
+chatwoot	chatwoot	3000	4	PASSWORD_CHATWOOT=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_POSTGRES=hex:16			https://www.chatwoot.com/docs/self-hosted/
+checkmate	checkmate	52345	2	PASSWORD_64_JWT=hex:32			https://docs.checkmate.so/
+chibisafe	chibisafe	8080	3				https://chibisafe.app/docs/intro
+chroma	chroma	8000	1				https://cookbook.chromadb.dev/
+classroomio	classroomio	9000	7	PASSWORD_POSTGRES=hex:16 PASSWORD_STORAGE=hex:16 HEX_64_BETTERAUTH=hex:32 HEX_64_PRIVATESERVER=hex:32			https://classroomio.com/docs/self-hosted/coolify
+cloudbeaver	cloudbeaver	8978	1				https://dbeaver.com/docs/cloudbeaver/
+cloudreve	cloudreve	5212	3	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://docs.cloudreve.org/
+cockpit-cockpit-hq	cockpit	8080	1				https://getcockpit.com/documentation/
+coder	code-server	8443	1	PASSWORD_64_PASSWORDCODESERVER=hex:32 PASSWORD_SUDOCODESERVER=hex:16			https://coder.com/docs/code-server/latest
+convertx	convertx	3000	1	PASSWORD_CONVERTXJWTSECRET=hex:16			https://github.com/C4illin/ConvertX
+coolify	openclaw	8080	2	PASSWORD_OPENCLAW=hex:16 PASSWORD_64_GATEWAYTOKEN=hex:32			https://coolify.io/docs/services/openclaw
+cryptgeon	cryptgeon	8000	2				https://github.com/cupcakearmy/cryptgeon
+cyberchef	cyberchef	8080	1				https://github.com/gchq/CyberChef
+dashy	dashy	8080	1				https://dashy.to/docs
+databasus	databasus	4005	1				https://databasus.com/installation
+dbx	dbx	4224	1	PASSWORD_DBX=hex:16			https://dbxio.com/en/docs/getting-started
+denokv	deno-kv	4512	1	PASSWORD_DENOKV=hex:16			https://docs.deno.com/deploy/kv/manual/
+dify-sandbox	dify	8080	15	PASSWORD_64_SECRETKEY=hex:32 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_WEAVIATE=hex:16 PASSWORD_SANDBOX=hex:16 PASSWORD_64_PLUGINDAEMON=hex:32 PASSWORD_64_PLUGININNER=hex:32 PASSWORD_64_AGENTAPI=hex:32 PASSWORD_64_AGENTSANDBOX=hex:32 PASSWORD_64_AGENTSERVER=hex:32			https://docs.dify.ai
+directus	directus	8055	1	BASE64_64_KEY=hex:32 BASE64_64_SECRET=hex:32 PASSWORD_ADMIN=hex:16			https://directus.io
+distribution	docker-registry	5000	1	PASSWORD_REGISTRY=hex:16			https://distribution.github.io/distribution/
+docker-firefox	firefox	5800	1				https://github.com/jlesage/docker-firefox
+docker-machine-docs-gitlab	gitlab	8080	1	PASSWORD_GITLAB=hex:16			https://docs.gitlab.com/ee/install/docker.html
+docling	docling	5001	1				https://github.com/DS4SD/docling-serve
+docmost	docmost	3000	3	BASE64_APPKEY=hex:16 PASSWORD_POSTGRES=hex:16	MAIL_DRIVER		https://docmost.com/docs/
+documenso	documenso	3000	2	BASE64_AUTHSECRET=hex:16 BASE64_ENCRYPTIONKEY=hex:16 BASE64_SECONDARYENCRYPTIONKEY=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_DOCUMENSO=hex:16			https://docs.documenso.com/
+docuseal	docuseal	3000	1				https://www.docuseal.co/
+dograh	dograh	9000	6	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 PASSWORD_MINIO=hex:16 PASSWORD_64_OSSJWT=hex:32 PASSWORD_64_TURN=hex:32	TURN_EXTERNAL_IP		https://docs.dograh.com
+dokuwiki	dokuwiki	8080	1				https://www.dokuwiki.org/
+dolibarr	dolibarr	8080	2	PASSWORD_MYSQL=hex:16 PASSWORD_DOLIBARR=hex:16 PASSWORD_ROOT=hex:16			https://www.dolibarr.org/documentation-home.php
+dozzle	dozzle-with-auth	8080	2	PASSWORD_DOZZLE=hex:16		docker	https://dozzle.dev/
+drupal	drupal-with-postgresql	8080	2	PASSWORD_POSTGRES=hex:16			https://www.drupal.org/about
+duplicati	duplicati	8200	1	PASSWORD_ENCRYPT=hex:16 PASSWORD_WEB=hex:16			https://duplicati.readthedocs.io
+easy-appointments	easyappointments	8080	2	PASSWORD_EASYAPPOINTMENTS=hex:16			https://easyappointments.org/
+engram	engram	8080	2	PASSWORD_POSTGRES=hex:16 BASE64_64_JWTSECRET=hex:32 PASSWORD_64_CLOUDTOKEN=hex:32 PASSWORD_64_ADMIN=hex:32 PASSWORD_64_TOKENPEPPER=hex:32			https://github.com/Gentleman-Programming/engram
+ente-photos	ente-photos	8080	4	PASSWORD_POSTGRES=hex:16 REALBASE64_ENCRYPTION=base64:32 REALBASE64_64_HASH=base64:64 PASSWORD_64_JWT=hex:32	S3_STORAGE_BUCKET S3_STORAGE_ENDPOINT S3_STORAGE_KEY S3_STORAGE_SECRET		https://help.ente.io/self-hosting/installation/compose
+esphome	esphome	6052	1	PASSWORD_ADMIN=hex:16			https://esphome.io/guides/getting_started_command_line/
+espocrm	espocrm	8080	4	PASSWORD_ADMIN=hex:16 PASSWORD_MARIADB=hex:16 PASSWORD_ROOT=hex:16			https://docs.espocrm.com
+excalidraw	excalidraw	8080	1				https://docs.excalidraw.com/docs
+executor	executor	4788	1				https://executor.sh/docs/hosted/docker
+faraday	faraday	5985	3	PASSWORD_POSTGRESQL=hex:16			https://faradaysec.com/
+fider	fider	3000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_FIDER=hex:32			https://fider.io
+filebrowser	filebrowser	8080	1				https://filebrowser.org
+firefly-iii	firefly	8080	3	BASE64_APPKEY=hex:16 PASSWORD_MYSQL=hex:16 BASE64_CRONTOKEN=hex:16 PASSWORD_MYSQLROOT=hex:16			https://firefly-iii.org
+flowise	flowise	3001	1	PASSWORD_FLOWISE=hex:16			https://docs.flowiseai.com/
+forgejo	forgejo-with-mariadb	3000	2	PASSWORD_MYSQL=hex:16 PASSWORD_MYSQLROOT=hex:16			https://forgejo.org/docs
+formbricks	formbricks	3000	14	PASSWORD_POSTGRESQL=hex:16 BASE64_NEXTAUTH=hex:16 BASE64_ENCRYPTION=hex:16 BASE64_CRON=hex:16 PASSWORD_64_HUBAPIKEY=hex:32 PASSWORD_64_CUBEJS=hex:32 PASSWORD_64_AUTHZEDTOKEN=hex:32 PASSWORD_MINIO=hex:16 PASSWORD_SPICEDB=hex:16	AUTHZED_DATABASE_PASSWORD POSTGRES_ADMIN_URL		https://formbricks.com/docs/self-hosting/setup/docker
+freescout	freescout	8080	2	PASSWORD_MARIADB=hex:16 PASSWORD_ADMIN=hex:16 PASSWORD_ROOT=hex:16			https://github.com/freescout-help-desk/freescout/wiki/
+freshrss	freshrss-with-mariadb	8080	2	PASSWORD_MARIADB=hex:16 PASSWORD_ROOT=hex:16			https://freshrss.org/index.html
+garage	garage	3900	1	HEX_64_RPCSECRET=hex:32 PASSWORD_GARAGE=hex:16 PASSWORD_GARAGEMETRICS=hex:16 PASSWORD_64_GARAGE=hex:32			https://garagehq.deuxfleurs.fr/documentation/
+ghost	ghost	2368	2	PASSWORD_MYSQL=hex:16 PASSWORD_MYSQLROOT=hex:16			https://ghost.org
+glance	glance	8080	1				https://github.com/glanceapp/glance
+glances	glances	61208	1			docker	https://nicolargo.github.io/glances/
+glitchtip	glitchtip	8000	3	PASSWORD_POSTGRESQL=hex:16 BASE64_64_ENCRYPTION=hex:32			https://glitchtip.com
+glpi	glpi	8080	2	PASSWORD_MYSQL=hex:16 PASSWORD_ROOT=hex:16			https://help.glpi-project.org/documentation
+goatcounter	goatcounter	8080	1				https://www.goatcounter.com/help
+gotenberg	gotenberg	3000	1	PASSWORD_GOTENBERG=hex:16			https://gotenberg.dev/docs/getting-started/introduction
+gotify	gotify	8080	1	PASSWORD_GOTIFY=hex:16			https://gotify.net/docs/install
+grafana	grafana-with-postgresql	3000	2	PASSWORD_GRAFANA=hex:16 PASSWORD_POSTGRES=hex:16			https://grafana.com
+gramps-web	gramps-web	5000	3				https://www.grampsweb.org/install_setup/setup/
+grimmory	grimmory	8080	2	PASSWORD_MARIADB=hex:16 PASSWORD_MARIADBROOT=hex:16			https://github.com/grimmory-tools/grimmory
+grist	grist	8484	3	REALBASE64_128=base64:32 PASSWORD_POSTGRES=hex:16	OIDC_IDP_CLIENT_ID OIDC_IDP_CLIENT_SECRET OIDC_IDP_ISSUER		https://support.getgrist.com/
+grocy	grocy	8080	1				https://github.com/grocy/grocy
+hatchet	hatchet	8080	6	PASSWORD_POSTGRES=hex:16 PASSWORD_RABBITMQ=hex:16			https://docs.hatchet.run/self-hosting/docker-compose
+healthchecks	healthchecks	8000	1	PASSWORD_64_HEALTHCHECKS=hex:32	SECRET_KEY		https://healthchecks.io/docs
+heimdall	heimdall	8080	1				https://github.com/linuxserver/Heimdall
+hermes-agent	hermes-agent	9119	1	PASSWORD_HERMESAGENT=hex:16 BASE64_64_HERMESAGENT=hex:32			https://github.com/NousResearch/hermes-agent
+heyform	heyform	9157	3	BASE64_64_SESSION=hex:32 BASE64_64_FORM=hex:32 PASSWORD_KEYDB=hex:16			https://docs.heyform.net/open-source/self-hosting
+hi-events	hi-events	8080	3	REALBASE64_APPKEY=base64:32 REALBASE64_JWTSECRET=base64:32 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://hi.events/docs
+homarr	homarr	7575	1	HEX_64_HOMARR=hex:32		docker	https://homarr.dev
+home-assistant	home-assistant	8123	1				https://www.home-assistant.io/installation/linux#docker-compose
+homebox	homebox	7745	1				https://github.com/sysadminsmedia/homebox
+homepage-by-gethomepage	homepage	3000	1				https://gethomepage.dev/latest/
+honcho	honcho	8000	4	PASSWORD_POSTGRES=hex:16			https://honcho.dev/docs/v3/contributing/self-hosting
+hoppscotch	hoppscotch	8080	3	PASSWORD_POSTGRES=hex:16 BASE64_DATAENCRYPTIONKEY=hex:16			https://docs.hoppscotch.io
+imgcompress	imgcompress	5000	1				https://imgcompress.karimzouine.com
+immich	immich	2283	4	PASSWORD_POSTGRES=hex:16			https://immich.app/docs/overview/introduction
+infisical	infisical	8080	3	PASSWORD_ENCRYPTIONKEY=hex:16 REALBASE64_64_AUTHSECRET=base64:64 PASSWORD_POSTGRES=hex:16			https://infisical.com/docs/documentation/getting-started/introduction
+influxdb	influxdb	8086	1	PASSWORD_INFLUXDB=hex:16 PASSWORD_INFLUXDB_TOKEN=hex:16			https://docs.influxdata.com/influxdb/
+it-tools	it-tools	8080	1				https://github.com/corentinth/it-tools
+jean	jean	3456	1	PASSWORD_64_JEAN=hex:32			https://github.com/coollabsio/jean/blob/main/docs/headless-server.md
+jellyfin	jellyfin	8096	1				https://jellyfin.org
+jenkins	jenkins	8080	1			docker	https://www.jenkins.io/doc/
+joomla	joomla-with-mariadb	8080	2	PASSWORD_JOOMLA=hex:16 PASSWORD_ROOT=hex:16			https://joomla.org
+joplin	joplin	22300	2	PASSWORD_64_POSTGRES=hex:32			https://github.com/laurent22/joplin/blob/dev/packages/server/README.md
+jupyterlab	jupyter-notebook-python	8888	1				https://jupyter.org/
+karakeep	karakeep	3000	3	PASSWORD_KARAKEEPNEXTAUTH=hex:16 PASSWORD_MEILI=hex:16			https://docs.karakeep.app/
+keycloak	keycloak-with-postgres	8080	2	PASSWORD_ADMIN=hex:16 PASSWORD_64_DATABASE=hex:32			https://www.keycloak.org
+kimai	kimai	8001	2	PASSWORD_MYSQL=hex:16 PASSWORD_ROOT=hex:16 PASSWORD_APPSECRET=hex:16 PASSWORD_ADMINPASS=hex:16			https://www.kimai.org/
+kuzzle	kuzzle	7512	3				https://kuzzle.io
+label-studio	labelstudio	8080	2	PASSWORD_POSTGRES=hex:16 PASSWORD_LABELSTUDIO=hex:16			https://labelstud.io/guide/
+langflow	langflow	7860	2	PASSWORD_LANGFLOW=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.langflow.org
+langfuse	langfuse	3000	5	PASSWORD_POSTGRES=hex:16 PASSWORD_SALT=hex:16 HEX_64_ENCRYPTIONKEY=hex:32 PASSWORD_CLICKHOUSE=hex:16 PASSWORD_REDIS=hex:16 BASE64_NEXTAUTHSECRET=hex:16 PASSWORD_LANGFUSE=hex:16			https://langfuse.com/docs
+leantime	leantime	8080	3	PASSWORD_MYSQLDB=hex:16 PASSWORD_64_SALT=hex:32 PASSWORD_MYSQLROOT=hex:16			https://leantime.io
+lib-jitsi-meet	jitsi	8000	4	PASSWORD_JICOFO=hex:16 PASSWORD_JVB=hex:16			https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-docker/
+librespeed	librespeed	8080	1				https://github.com/librespeed/speedtest
+libretranslate	libretranslate	5000	1				https://libretranslate.com/docs/
+lidarr	lidarr	8686	1				https://hub.docker.com/r/linuxserver/lidarr
+limesurvey	limesurvey	8080	3	PASSWORD_MYSQL=hex:16 PASSWORD_ADMIN=hex:16 PASSWORD_MYSQLROOT=hex:16			https://www.limesurvey.org/manual/
+linkding	linkding-plus	9090	1	PASSWORD_LINKDING=hex:16			https://linkding.link/
+linkwarden	linkwarden	3000	3	PASSWORD_LINKWARDENNEXTAUTH=hex:16 PASSWORD_MEILI=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.linkwarden.app/self-hosting/setup
+listmonk	listmonk	9000	3	PASSWORD_POSTGRES=hex:16			https://listmonk.app/
+litellm	litellm	4000	3	PASSWORD_MASTERKEY=hex:16 PASSWORD_SALTKEY=hex:16 PASSWORD_UI=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.litellm.ai
+livekit	livekit	7880	2	PASSWORD_64_LIVEKIT=hex:32 PASSWORD_64_REDIS=hex:32			https://docs.livekit.io/transport/self-hosting/
+logto	logto	3001	2	PASSWORD_POSTGRES=hex:16			https://docs.logto.io/docs/tutorials/get-started/#logto-oss-self-hosted
+lowcoder	lowcoder	3000	1	PASSWORD_ENCRYPTION=hex:16 PASSWORD_SALT=hex:16			https://docs.lowcoder.cloud/
+mailpit	mailpit	8025	1				https://mailpit.axllent.org/docs/
+maplibre-gl	martin	3000	2	PASSWORD_POSTGRES=hex:16			https://maplibre.org/martin/introduction.html/
+marimo	marimo	8080	1	PASSWORD_MARIMO=hex:16			https://marimo.io/
+mattermost	mattermost	8065	2	PASSWORD_POSTGRES=hex:16			https://docs.mattermost.com
+mcphub	mcphub	3000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_ADMIN=hex:16 PASSWORD_64_JWT=hex:32 REALBASE64_32_CREDENTIALS=base64:32			https://docs.mcphub.app/
+mcpo	ollama-with-open-webui	8080	2				https://docs.openwebui.com
+mealie	mealie	9000	1				https://docs.mealie.io/
+mediawiki	mediawiki	8080	1				https://www.mediawiki.org
+meilisearch	meilisearch	7700	1	PASSWORD_MEILISEARCH=hex:16			https://www.meilisearch.com
+memos	memos	5230	1				https://github.com/usememos/memos
+metabase	metabase	3000	2	PASSWORD_POSTGRESQL=hex:16			https://www.metabase.com
+metamcp	metamcp	12008	2	PASSWORD_POSTGRES=hex:16 PASSWORD_AUTH=hex:16			https://github.com/metatool-ai/metamcp
+metube	metube	8081	1				https://github.com/alexta69/metube
+mindsdb	mindsdb	47334	2	PASSWORD_POSTGRES=hex:16			https://docs.mindsdb.com/what-is-mindsdb
+miniflux	miniflux	8080	2	PASSWORD_64_ADMIN=hex:32 PASSWORD_POSTGRES=hex:16			https://miniflux.app/docs/index.html
+mixpost	mixpost	8080	3	BASE64_MIXPOST=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_ADMIN=hex:16 PASSWORD_MYSQLROOT=hex:16			https://docs.mixpost.app/lite
+monica	monica	8080	3	BASE64_APPKEY=hex:16 PASSWORD_64_HASHSALT=hex:32 PASSWORD_MARIADB=hex:16 PASSWORD_MARIADBROOT=hex:16			https://github.com/monicahq/docker
+mono	zero	4848	2	PASSWORD_64_POSTGRES=hex:32 PASSWORD_64_ADMIN=hex:32	ZERO_MUTATE_URL ZERO_QUERY_URL		https://zero.rocicorp.dev/docs/deployment
+mosquitto	mosquitto	1883	1	PASSWORD_MOSQUITTO=hex:16			https://mosquitto.org/documentation/
+n8n-ai-agents-masterclass	n8n-with-postgres-worker-and-ai-assistant	5678	9	PASSWORD_POSTGRES=hex:16 PASSWORD_ENCRYPTION=hex:16 PASSWORD_N8N=hex:16 PASSWORD_SANDBOXAPI=hex:16 PASSWORD_SANDBOXREG=hex:16 PASSWORD_SANDBOXRUNNER=hex:16 PASSWORD_SEARXNGSECRET=hex:16			https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-n8n-assistant
+navidrome	navidrome	4533	1				https://www.navidrome.org/docs/
+neon-open	neon-ws-proxy	802112	2	PASSWORD_POSTGRESQL=hex:16			https://neon.tech
+netbird	netbird	8080	3	REALBASE64_32_NBAUTH=base64:32 REALBASE64_32_NBCOOKIE=base64:32 REALBASE64_32_NBSTORE=base64:32			https://docs.netbird.io/selfhosted/selfhosted-quickstart
+new-api	newapi	3000	3	PASSWORD_POSTGRES=hex:16 BASE64_64_SESSION_SECRET=hex:32			https://docs.newapi.pro/en/getting-started/
+nextcloud	nextcloud	8080	1				https://docs.nextcloud.com
+nexus	nexus	8081	1				https://help.sonatype.com/en/sonatype-nexus-repository.html
+nocobase	nocobase	13000	2	BASE64_64_APPKEY=hex:32 PASSWORD_POSTGRES=hex:16			https://docs.nocobase.com/
+nodebb	nodebb	4567	2	PASSWORD_POSTGRES=hex:16			https://docs.nodebb.org/
+ntfy	ntfy	8080	1				https://docs.ntfy.sh/
+odoo	odoo	8069	2	PASSWORD_POSTGRES=hex:16			https://www.odoo.com/
+one-time-secret	onetimesecret	3000	2	PASSWORD_REDIS=hex:16 PASSWORD_ONETIMESECRET=hex:16			https://docs.onetimesecret.com
+onedev	onedev	6610	2	PASSWORD_64_DATABASE=hex:32 PASSWORD_ONEDEV=hex:16		docker	https://docs.onedev.io/
+open-archiver	open-archiver	3000	4	HEX_64_ENCRYPTIONKEY=hex:32 HEX_64_STORAGEENCRYPTIONKEY=hex:32 PASSWORD_POSTGRES=hex:16 PASSWORD_MEILISEARCH=hex:16 PASSWORD_VALKEY=hex:16 BASE64_128_JWT=hex:64			https://docs.openarchiver.com/
+openlitespeed	wordpress-with-openlitespeed	8080	3	PASSWORD_WORDPRESS=hex:16 PASSWORD_ROOT=hex:16			https://openlitespeed.org/kb/
+openobserve	openobserve	5080	1	PASSWORDWITHSYMBOLS_OPENOBSERVE=hex:16			https://openobserve.ai/docs/
+openpanel	openpanel	3000	6	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16 BASE64_COOKIESECRET=hex:16			https://openpanel.dev/docs
+opensearch-dashboards	opensearch	9200	1	PASSWORD_OPENSEARCH=hex:16			https://docs.opensearch.org/latest
+openwa	openwa-with-postgresql-and-redis	2785	3	PASSWORD_OPENWA=hex:16 PASSWORD_POSTGRES=hex:16			https://github.com/rmyndharis/OpenWA
+opnform	opnform	8080	7	BASE64_APIKEY=hex:16 PASSWORD_64_REDIS=hex:32 PASSWORD_POSTGRESQL=hex:16 PASSWORD_FRONTAPISECRET=hex:16 PASSWORD_JWTSECRET=hex:16			https://docs.opnform.com/introduction
+orbit	orbit	8080	1	REALBASE64_32_APPKEY=base64:32			https://github.com/coollabsio/orbit/blob/main/docs/operations.md
+organizr	organizr	8080	1				https://docs.organizr.app/
+pairdrop	pairdrop	3000	1				https://pairdrop.net/
+paperless-ngx	paperless	8000	2	PASSWORD_PAPERLESS=hex:16 REALBASE64_64_PAPERLESS=base64:64			https://docs.paperless-ngx.com/configuration/
+passbolt	passbolt	8080	2	PASSWORD_PASSBOLT=hex:16 PASSWORD_ROOTMARIADB=hex:16			https://www.passbolt.com/ce/docker
+paymenter	paymenter	8080	3	PASSWORD_MYSQL=hex:16 PASSWORD_64_REDIS=hex:32 BASE64_KEY=hex:16 PASSWORD_MYSQLROOT=hex:16			https://paymenter.org/docs/guides/docker
+peertube	peertube	9000	4	HEX_32_PEERTUBESECRET=hex:16 PASSWORD_POSTGRESQL=hex:16	PEERTUBE_ADMIN_EMAIL		https://docs.joinpeertube.org/install/docker
+penpot	penpot	8080	6	REALBASE64_64_PENPOT=base64:64 PASSWORD_POSTGRES=hex:16			https://help.penpot.app/technical-guide/getting-started/#install-with-docker
+pg-back-web	pgbackweb	8085	2	PASSWORD_64_PGBACKWEB=hex:32 PASSWORD_POSTGRES=hex:16			https://github.com/eduardolat/pgbackweb
+pgadmin	pgadmin	8080	1		PGADMIN_DEFAULT_EMAIL PGADMIN_DEFAULT_PASSWORD		https://www.pgadmin.org/docs/pgadmin4/latest/container_deployment.html
+phpmyadmin	phpmyadmin	8080	1				https://phpmyadmin.net
+pi-hole	pi-hole	8080	1	PASSWORD_PIHOLE=hex:16			https://pi-hole.net/
+plane	plane	8080	13	PASSWORD_64_LIVESECRET=hex:32 PASSWORD_MINIO=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_64_SECRETKEY=hex:32 PASSWORD_RABBITMQ=hex:16			https://docs.plane.so/self-hosting/methods/docker-compose
+plunk	plunk	3000	4	PASSWORD_POSTGRES=hex:16 PASSWORD_64_JWTSECRET=hex:32	AWS_SES_ACCESS_KEY_ID AWS_SES_REGION AWS_SES_SECRET_ACCESS_KEY		https://docs.useplunk.com/self-hosting/introduction
+pocket-id	pocket-id-with-postgresql	1411	2	PASSWORD_POSTGRESQL=hex:16 PASSWORD_64_POCKETID=hex:32			https://pocket-id.org/docs/setup/installation
+pocketbase	pocketbase	8080	1				https://pocketbase.io/docs/
+portabase	portabase	8080	2	PASSWORD_64_PORTABASE=hex:32 PASSWORD_POSTGRES=hex:16			https://portabase.io/docs
+portainer	portainer	9000	1			docker	https://docs.portainer.io
+postiz	postiz	5000	5	PASSWORD_JWTSECRET=hex:16 PASSWORD_POSTGRESQL=hex:16 PASSWORD_REDIS=hex:16			https://docs.postiz.com
+prefect	prefect	4200	3	PASSWORD_POSTGRES=hex:16 PASSWORD_APIKEY=hex:16			https://www.prefect.io/
+privatebin	privatebin	8080	1				https://github.com/PrivateBin/PrivateBin/blob/master/doc/README.md
+prowlarr	prowlarr	9696	1				https://hub.docker.com/r/linuxserver/prowlarr
+pterodactyl	pterodactyl-panel	8080	3	PASSWORD_MYSQLROOT=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_HASHIDS=hex:16 PASSWORD_ADMIN=hex:16			https://pterodactyl.io/
+pydio-cells	pydio-cells	8080	2	PASSWORD_MYSQLROOT=hex:16 PASSWORD_MYSQL=hex:16			https://docs.pydio.com/
+qdrant	qdrant	6333	1	PASSWORD_QDRANTAPIKEY=hex:16			https://qdrant.tech/documentation/
+rabbitmq	rabbitmq	15672	1	PASSWORD_RABBITMQ=hex:16			https://www.rabbitmq.com/documentation.html
+radarr	radarr	7878	1				https://hub.docker.com/r/linuxserver/radarr
+rallly	rallly	3000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_RALLLY=hex:32	INITIAL_ADMIN_EMAIL SUPPORT_EMAIL		https://support.rallly.co/self-hosting/introduction
+reactive-resume	reactive-resume	3000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_AUTHSECRET=hex:32 PASSWORD_64_ENCRYPTIONSECRET=hex:32			https://docs.rxresu.me/self-hosting/docker
+readeck	readeck	8000	1				https://readeck.org/en/docs/
+redis	redis-insight	5540	1	PASSWORD_RI_ENCRYPTION_KEY=hex:16			https://redis.io/docs/latest/operate/redisinsight/
+redlib	redlib	8080	1				https://github.com/redlib-org/redlib
+redmine	redmine	3000	2	PASSWORD_64_REDMINE=hex:32 PASSWORD_64_POSTGRES=hex:32			https://www.redmine.org/
+rivet	rivet-engine	6420	1	BASE64_TOKEN=hex:16			https://www.rivet.dev/docs
+rocket-chat	rocketchat	3000	2				https://github.com/RocketChat/Rocket.Chat
+rybbit	rybbit	3001	5	PASSWORD_CLICKHOUSE=hex:16 PASSWORD_POSTGRES=hex:16 BASE64_64_BACKEND=hex:32 PASSWORD_REDIS=hex:16			https://rybbit.io/docs
+ryot	ryot	8000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_RYOT=hex:32			https://github.com/ignisda/ryot
+seafile	seafile	8080	4	PASSWORD_MYSQLROOT=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_ADMIN=hex:16 PASSWORD_64_JWT=hex:32			https://manual.seafile.com
+searxng	searxng	8080	2	PASSWORD_SEARXNGSECRET=hex:16			https://docs.searxng.org
+seaweedfs	seaweedfs	8333	2	PASSWORD_S3=hex:16 PASSWORD_ADMIN=hex:16			https://github.com/seaweedfs/seaweedfs
+seerr	overseerr	5055	1				https://docs.seerr.dev/getting-started/docker
+self-hosted-ai-starter-kit	n8n-with-postgres-and-worker	5678	5	PASSWORD_POSTGRES=hex:16 PASSWORD_ENCRYPTION=hex:16 PASSWORD_N8N=hex:16			https://n8n.io
+sequin	sequin	7376	3	PASSWORD_POSTGRES=hex:16 REALBASE64_64_SECRETKEY=base64:64 REALBASE64_VAULTKEY=base64:32			https://sequinstream.com/docs/
+sessy	sessy	8080	1	HEX_64_SESSYSECRET=hex:32 PASSWORD_SESSY=hex:16			https://github.com/marckohlbrugge/sessy/blob/main/docs/docker-deployment.md
+setup-terraform	vault	8200	1				https://developer.hashicorp.com/vault/docs/deploy/run-container
+sftpgo	sftpgo	8080	2	PASSWORD_64_POSTGRES=hex:32			https://docs.sftpgo.com/2.7/
+shlink	shlink	8080	2	BASE64_SHLINKAPIKEY=hex:16			https://shlink.io/
+shoutrrr-coollabsio	shoutrrr	8080	1	REALBASE64_32_APPKEY=base64:32			https://github.com/coollabsio/shoutrrr
+signoz	signoz	8080	6	REALBASE64_JWTSECRET=base64:32 PASSWORD_64_OTELAUTH=hex:32			https://signoz.io/docs/introduction/
+silverbullet	silverbullet	3000	1	PASSWORD_SILVERBULLET=hex:16			https://v2.silverbullet.md/Install/Configuration
+siyuan	siyuan	6806	1	PASSWORD_SIYUAN=hex:16			https://github.com/siyuan-note/siyuan
+slash	slash	5231	1				https://github.com/yourselfhosted/slash
+snipe-it	snipe-it	8080	2	REALBASE64_32_APPKEY=base64:32 PASSWORD_MARIADB=hex:16 PASSWORD_ROOT=hex:16			https://snipe-it.readme.io/docs/introduction
+soju	soju	8080	2				https://soju.im/
+soketi	soketi	6001	1	REALBASE64_64_SOKETIKEY=base64:64 REALBASE64_64_SOKETISECRET=base64:64			https://docs.soketi.app
+sonarr	sonarr	8989	1				https://hub.docker.com/r/linuxserver/sonarr
+sparkyfitness	sparkyfitness	8080	3	PASSWORD_POSTGRES=hex:16 PASSWORD_64_APPDBPASSWORD=hex:32 PASSWORD_64_SERVERAPIENCRYPTIONKEY=hex:32 PASSWORD_64_BETTERAUTHSECRET=hex:32			https://codewithcj.github.io/SparkyFitness/
+stalwart	stalwart	8080	1				https://stalw.art/docs/
+statusnook	statusnook	8000	1				https://statusnook.com
+stirling-pdf	stirling-pdf	8080	1				https://github.com/Stirling-Tools/Stirling-PDF
+strapi	strapi	1337	2	PASSWORD_POSTGRESQL=hex:16 BASE64_64_SECRET=hex:32 BASE64_64_KEY=hex:32			https://docs.strapi.io/
+superplane	superplane	8000	6	PASSWORD_POSTGRES=hex:16 PASSWORD_RABBITMQ=hex:16 PASSWORD_64_JWT=hex:32 PASSWORD_64_SESSION=hex:32 PASSWORD_64_BLOBSIGNING=hex:32 REALBASE64_32_ENCRYPTION=base64:32		docker	https://docs.superplane.com/
+supertokens	supertokens-with-mysql	3567	2	PASSWORD_MYSQL=hex:16			https://supertokens.com/docs/guides
+sure	sure	3000	4	BASE64_BASE=hex:16 PASSWORD_POSTGRESQL=hex:16			https://github.com/we-promise/sure
+surrealkv	surrealdb	8000	1	PASSWORD_SURREALDB=hex:16			https://surrealdb.com/docs/surrealdb/installation/running/docker
+swag-secure-web-application-gateway	apprise-api	8000	1				https://docs.linuxserver.io/images/docker-apprise-api/
+swetrix	swetrix	8080	5	BASE64_64_SECRETKEYBASE=hex:32 PASSWORD_CLICKHOUSE=hex:16 PASSWORD_REDIS=hex:16			https://docs.swetrix.com/selfhosting/how-to
+syncthing	syncthing	8384	1				https://syncthing.net/
+teable	teable	3000	3	PASSWORD_POSTGRES=hex:16 PASSWORD_64_SECRET=hex:32 PASSWORD_REDIS=hex:16			https://help.teable.io/
+termix	termix	8080	1				https://docs.termix.site/install/server/docker
+tolgee	tolgee	8080	2	PASSWORD_TOLGEE=hex:16 PASSWORD_JWT=hex:16 PASSWORD_POSTGRESQL=hex:16			https://tolgee.io/
+traccar	traccar	8082	2	PASSWORD_POSTGRES=hex:16			https://www.traccar.org/documentation/
+trailbase	trailbase	4000	1				https://trailbase.io/
+trigger-dev	trigger	3000	6	PASSWORD_64_SESSION=hex:32 PASSWORD_64_MAGICLINK=hex:32 PASSWORD_ENCRYPTIONKEY=hex:16 PASSWORD_64_WORKERSECRET=hex:32 PASSWORD_POSTGRES=hex:16 PASSWORD_64_CLICKHOUSE=hex:32		docker	https://trigger.dev/docs/self-hosting/overview
+triliumnext	triliumnext	8080	1				https://github.com/TriliumNext/Trilium
+twenty	twenty	3000	4	BASE64_32_SECRET=hex:16 BASE64_32_ENCRYPTION=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.twenty.com
+typesense	typesense	8108	1		TYPESENSE_API_KEY		https://typesense.org/docs
+umami	umami	3000	2	PASSWORD_POSTGRES=hex:16 PASSWORD_64_UMAMI=hex:32			https://umami.is
+unleash-docker	unleash-with-postgresql	4242	2	PASSWORD_UNLEASH=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_64_UNLEASHFRONTEND=hex:32 PASSWORD_64_UNLEASHCLIENT=hex:32			https://docs.getunleash.io
+unstructured-api	unstructured	8000	1	PASSWORD_APIKEY=hex:16			https://github.com/Unstructured-IO/unstructured-api?tab=readme-ov-file#--general-pre-processing-pipeline-for-documents
+uptime-kuma	uptime-kuma-with-mariadb	3001	2	PASSWORD_MARIADB=hex:16 PASSWORD_ROOT=hex:16			https://github.com/louislam/uptime-kuma?tab=readme-ov-file
+usesend	usesend	3000	3	PASSWORD_POSTGRES=hex:16 BASE64_64_NEXTAUTHSECRET=hex:32	AWS_ACCESS_KEY AWS_DEFAULT_REGION AWS_SECRET_KEY GITHUB_ID GITHUB_SECRET		https://docs.usesend.com/self-hosting/overview
+vaultwarden	vaultwarden	8080	1	PASSWORD_64_ADMIN=hex:32			https://github.com/dani-garcia/vaultwarden
+vert	vert	8080	1				https://github.com/VERT-sh/VERT
+vikunja	vikunja-with-postgresql	3456	3	PASSWORD_JWTSECRET=hex:16 PASSWORD_POSTGRESQL=hex:16			https://vikunja.io
+wakapi	wakapi	3000	2	BASE64_64_PASSWORDSALT=hex:32 PASSWORD_DATABASE=hex:16			https://wakapi.dev/
+weaviate-claude-skills	weaviate	8080	1	PASSWORD_APIKEYS=hex:16			https://weaviate.io/developers/weaviate
+web-check	web-check	3000	1				https://github.com/lissy93/web-check
+weblate	weblate	8080	3	PASSWORD_WEBLATE=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://weblate.org
+wg-easy	wireguard-easy	51821	1	PASSWORD_ADMIN=hex:16			https://wg-easy.github.io/wg-easy/latest/
+whoogle	whoogle	5000	1				https://github.com/benbusby/whoogle-search?tab=readme-ov-file
+wiki-js	wikijs	3000	2	PASSWORD_ADMIN=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.js.wiki
+windmill	windmill	8000	7	PASSWORD_POSTGRES=hex:16			https://www.windmill.dev/docs/
+yamtrack	yamtrack-with-postgresql	8000	3	PASSWORD_SECRET=hex:16 PASSWORD_POSTGRESQL=hex:16			https://github.com/FuzzyGrim/Yamtrack/wiki
+zammad	zammad	8080	10	PASSWORD_POSTGRES=hex:16			https://docs.zammad.org/en/latest/install/docker-compose.html
+zipline	zipline	3000	2	PASSWORD_64_ZIPLINE=hex:32 PASSWORD_POSTGRES=hex:16			https://zipline.diced.sh/docs/config

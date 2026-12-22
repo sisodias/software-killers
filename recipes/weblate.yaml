@@ -1,0 +1,79 @@
+# From Coolify's public recipe weblate.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/weblate
+services:
+  weblate:
+    image: weblate/weblate:2026.11.2.0
+    environment:
+      WEBLATE_SITE_DOMAIN: ${HOST:-localhost:8080}
+      WEBLATE_ADMIN_NAME: ${WEBLATE_ADMIN_NAME:-Admin}
+      WEBLATE_ADMIN_EMAIL: ${WEBLATE_ADMIN_EMAIL:-admin@example.com}
+      WEBLATE_ADMIN_PASSWORD: ${PASSWORD_WEBLATE:?}
+      WEBLATE_SERVER_EMAIL: ${WEBLATE_SERVER_EMAIL:-admin@example.com}
+      WEBLATE_DEFAULT_FROM_EMAIL: ${WEBLATE_DEFAULT_FROM_EMAIL:-admin@example.com}
+      WEBLATE_EMAIL_HOST: ${WEBLATE_EMAIL_HOST:-localhost}
+      WEBLATE_EMAIL_PORT: ${WEBLATE_EMAIL_PORT:-587}
+      WEBLATE_EMAIL_HOST_USER: ${WEBLATE_EMAIL_HOST_USER}
+      WEBLATE_EMAIL_HOST_PASSWORD: ${WEBLATE_EMAIL_HOST_PASSWORD}
+      WEBLATE_EMAIL_USE_TLS: ${WEBLATE_EMAIL_USE_TLS:-true}
+      WEBLATE_EMAIL_USE_SSL: ${WEBLATE_EMAIL_USE_SSL:-false}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_DATABASE: ${POSTGRES_DB:-weblate}
+      POSTGRES_HOST: postgresql
+      POSTGRES_PORT: '5432'
+      REDIS_HOST: redis
+      REDIS_PORT: '6379'
+      REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+    volumes:
+    - weblate-data:/app/data
+    - weblate-cache:/app/cache
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8080
+      interval: 2s
+      timeout: 10s
+      retries: 30
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  postgresql:
+    image: postgres:18-alpine
+    volumes:
+    - postgresql-data:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-weblate}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  redis:
+    image: valkey/valkey:9-alpine
+    command: |
+      --appendonly yes --requirepass ${PASSWORD_REDIS:?}
+    environment:
+      REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+    volumes:
+    - weblate-redis-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  postgresql-data:
+  weblate-cache:
+  weblate-data:
+  weblate-redis-data:

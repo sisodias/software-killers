@@ -1,0 +1,43 @@
+# From Coolify's public recipe supertokens-with-mysql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/supertokens
+services:
+  supertokens:
+    image: registry.supertokens.io/supertokens/supertokens-mysql:10.1.4
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      API_KEYS: ${API_KEYS:-}
+      MYSQL_CONNECTION_URI: mysql://${USER_MYSQL:-hubuser}:${PASSWORD_MYSQL:?}@mysql:3306/${MYSQL_DATABASE:-supertokens}
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+    healthcheck:
+      test: |
+        bash -c 'exec 3<>/dev/tcp/127.0.0.1/3567 && echo -e "GET /hello HTTP/1.1\r\nhost: 127.0.0.1:3567\r\nConnection: close\r\n\r\n" >&3 && cat <&3 | grep "Hello"'
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    ports:
+    - 3567:3567
+    restart: unless-stopped
+  mysql:
+    image: mysql:26.10.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQL:?}
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-supertokens}
+    volumes:
+    - supertokens-mysql-data:/var/lib/mysql
+    healthcheck:
+      test:
+      - CMD
+      - mysqladmin
+      - ping
+      - -h
+      - localhost
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  supertokens-mysql-data:

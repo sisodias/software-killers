@@ -1,0 +1,90 @@
+# From Coolify's public recipe seaweedfs.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/seaweedfs
+services:
+  seaweedfs-master:
+    image: chrislusf/seaweedfs:4.53
+    environment:
+      AWS_ACCESS_KEY_ID: ${USER_S3:-hubuser}
+      AWS_SECRET_ACCESS_KEY: ${PASSWORD_S3:?}
+    volumes:
+    - seaweedfs-s3-data:/data
+    entrypoint: |
+      sh -c '\
+      sed "s/env:AWS_ACCESS_KEY_ID/$AWS_ACCESS_KEY_ID/g" /base-config.json > /base1-config.json; \
+      sed "s/env:AWS_SECRET_ACCESS_KEY/$AWS_SECRET_ACCESS_KEY/g" /base1-config.json > /config.json; \
+      weed server -dir=/data -master.port=9333 -s3 -s3.port=8333 -s3.config=/config.json\
+      '
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget --spider -q http://0.0.0.0:8333; [ $$? -le 8 ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    ports:
+    - 8333:8333
+    restart: unless-stopped
+    configs:
+    - source: seaweedfs-master-base-config-json
+      target: /base-config.json
+  seaweedfs-admin:
+    image: chrislusf/seaweedfs:4.53
+    environment:
+      SEAWEED_USER_ADMIN: ${USER_ADMIN:-hubuser}
+      SEAWEED_PASSWORD_ADMIN: ${PASSWORD_ADMIN:?}
+    command:
+    - admin
+    - -master=seaweedfs-master:9333
+    - -adminUser=${SEAWEED_USER_ADMIN}
+    - -adminPassword=${SEAWEED_PASSWORD_ADMIN}
+    - -port=23646
+    - -dataDir=/data
+    volumes:
+    - seaweedfs-admin-data:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget --spider -q http://0.0.0.0:23646; [ $$? -le 8 ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    depends_on:
+      seaweedfs-master:
+        condition: service_healthy
+    ports:
+    - 23646:23646
+    restart: unless-stopped
+volumes:
+  seaweedfs-admin-data:
+  seaweedfs-s3-data:
+configs:
+  seaweedfs-master-base-config-json:
+    content: |
+      {
+        "identities": [
+          {
+            "name": "anonymous",
+            "actions": [
+              "Read"
+            ]
+          },
+          {
+            "name": "admin",
+            "credentials": [
+              {
+                "accessKey": "env:AWS_ACCESS_KEY_ID",
+                "secretKey": "env:AWS_SECRET_ACCESS_KEY"
+              }
+            ],
+            "actions": [
+              "Admin",
+              "Read",
+              "ReadAcp",
+              "List",
+              "Tagging",
+              "Write",
+              "WriteAcp"
+            ]
+          }
+        ]
+      }

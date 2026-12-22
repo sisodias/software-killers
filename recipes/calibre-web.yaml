@@ -1,0 +1,28 @@
+# From Coolify's public recipe calibre-web.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/calibre-web
+services:
+  calibre-web:
+    image: lscr.io/linuxserver/calibre-web:0.6.27
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ:-Etc/UTC}
+      DOCKER_MODS: ${DOCKER_MODS:-linuxserver/mods:universal-calibre}
+    volumes:
+    - calibre_web_data:/config
+    - calibre_library:/books
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8083
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 8083:8083
+    restart: unless-stopped
+volumes:
+  calibre_library:
+  calibre_web_data:

@@ -1,0 +1,114 @@
+# From Coolify's public recipe homepage.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/homepage-by-gethomepage
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:v2.8.0
+    environment:
+      HOMEPAGE_VAR_BASE: ${ADDRESS:-http://localhost:3000}
+      HOMEPAGE_ALLOWED_HOSTS: ${HOST:-localhost:3000}
+    volumes:
+    - ./images:/app/public/images
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+    configs:
+    - source: homepage-bookmarks-yaml
+      target: /app/config/bookmarks.yaml
+    - source: homepage-custom-css
+      target: /app/config/custom.css
+    - source: homepage-custom-js
+      target: /app/config/custom.js
+    - source: homepage-docker-yaml
+      target: /app/config/docker.yaml
+    - source: homepage-kubernetes-yaml
+      target: /app/config/kubernetes.yaml
+    - source: homepage-services-yaml
+      target: /app/config/services.yaml
+    - source: homepage-settings-yaml
+      target: /app/config/settings.yaml
+    - source: homepage-widgets-yaml
+      target: /app/config/widgets.yaml
+configs:
+  homepage-bookmarks-yaml:
+    content: |
+      ---
+      # For configuration options and examples, please see:
+      # https://gethomepage.dev/configs/bookmarks
+
+      - Developer:
+          - Github:
+              - abbr: GH
+                href: https://github.com/
+
+      - Social:
+          - Reddit:
+              - abbr: RE
+                href: https://reddit.com/
+
+      - Entertainment:
+          - YouTube:
+              - abbr: YT
+                href: https://youtube.com/
+  homepage-custom-css:
+    content: ''
+  homepage-custom-js:
+    content: ''
+  homepage-docker-yaml:
+    content: |
+      ---
+      # For configuration options and examples, please see:
+      # https://gethomepage.dev/configs/docker/
+
+      # my-docker:
+      #   host: 127.0.0.1
+      #   port: 2375
+
+      # my-docker:
+      #   socket: /var/run/docker.sock
+  homepage-kubernetes-yaml:
+    content: |
+      ---
+      # sample kubernetes config
+  homepage-services-yaml:
+    content: |
+      ---
+      # For configuration options and examples, please see:
+      # https://gethomepage.dev/configs/services
+
+      - My First Group:
+          - My First Service:
+              href: http://localhost/
+              description: Homepage is awesome
+
+      - My Second Group:
+          - My Second Service:
+              href: http://localhost/
+              description: Homepage is the best
+
+      - My Third Group:
+          - My Third Service:
+              href: http://localhost/
+              description: Homepage is 😎
+  homepage-settings-yaml:
+    content: |
+      ---
+      # For configuration options and examples, please see:
+      # https://gethomepage.dev/configs/settings
+
+      providers:
+        openweathermap: openweathermapapikey
+        weatherapi: weatherapiapikey
+  homepage-widgets-yaml:
+    content: |
+      ---
+      # For configuration options and examples, please see:
+      # https://gethomepage.dev/widgets/services
+
+      - resources:
+          cpu: true
+          memory: true
+          disk: /
+
+      - search:
+          provider: duckduckgo
+          target: _blank

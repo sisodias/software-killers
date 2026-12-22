@@ -1,0 +1,61 @@
+# From Coolify's public recipe vikunja-with-postgresql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/vikunja
+services:
+  vikunja:
+    image: vikunja/vikunja:2.8.0
+    environment:
+      VIKUNJA_SERVICE_PUBLICURL: ${ADDRESS:-http://localhost:3456}
+      VIKUNJA_SERVICE_SECRET: ${PASSWORD_JWTSECRET:?}
+      VIKUNJA_SERVICE_ENABLEREGISTRATION: 'true'
+      VIKUNJA_DATABASE_TYPE: postgres
+      VIKUNJA_DATABASE_HOST: postgresql
+      VIKUNJA_DATABASE_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      VIKUNJA_DATABASE_USER: ${USER_POSTGRESQL:-hubuser}
+      VIKUNJA_DATABASE_DATABASE: ${POSTGRESQL_DATABASE:-vikunja}
+    volumes:
+    - vikunja-data:/app/vikunja/files
+    healthcheck:
+      test:
+      - CMD
+      - /app/vikunja/vikunja
+      - healthcheck
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    ports:
+    - 3456:3456
+    restart: unless-stopped
+  postgresql:
+    image: postgres:18-alpine
+    volumes:
+    - vikunja-postgresql-data:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-vikunja}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  init:
+    image: busybox:1.38.0
+    restart: false
+    volumes:
+    - vikunja-data:/app/vikunja/files
+    command:
+    - sh
+    - -c
+    - chown -R 1000 /app/vikunja/files
+volumes:
+  vikunja-data:
+  vikunja-postgresql-data:

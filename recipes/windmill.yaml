@@ -1,0 +1,146 @@
+# From Coolify's public recipe windmill.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/windmill
+services:
+  db:
+    image: postgres:18
+    shm_size: 1g
+    volumes:
+    - db-data:/var/lib/postgresql
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_DB: ${POSTGRES_DB:-windmill-db}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  windmill-server:
+    image: ghcr.io/windmill-labs/windmill:1.875.0
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@db/${POSTGRES_DB:-windmill-db}
+      MODE: server
+      BASE_URL: ${ADDRESS:-http://localhost:8000}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+    - worker-logs:/tmp/windmill/logs
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+  windmill-worker-1:
+    image: ghcr.io/windmill-labs/windmill:1.875.0
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@db/${POSTGRES_DB:-windmill-db}
+      MODE: worker
+      WORKER_GROUP: default
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+    - worker-dependency-cache:/tmp/windmill/cache
+    - worker-logs:/tmp/windmill/logs
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+  windmill-worker-2:
+    image: ghcr.io/windmill-labs/windmill:1.875.0
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@db/${POSTGRES_DB:-windmill-db}
+      MODE: worker
+      WORKER_GROUP: default
+    depends_on:
+      db:
+        condition: service_healthy
+      windmill-worker-1:
+        condition: service_started
+    volumes:
+    - worker-dependency-cache:/tmp/windmill/cache
+    - worker-logs:/tmp/windmill/logs
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+  windmill-worker-3:
+    image: ghcr.io/windmill-labs/windmill:1.875.0
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@db/${POSTGRES_DB:-windmill-db}
+      MODE: worker
+      WORKER_GROUP: default
+    depends_on:
+      db:
+        condition: service_healthy
+      windmill-worker-2:
+        condition: service_started
+    volumes:
+    - worker-dependency-cache:/tmp/windmill/cache
+    - worker-logs:/tmp/windmill/logs
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+  windmill-worker-native:
+    image: ghcr.io/windmill-labs/windmill:1.875.0
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@db/${POSTGRES_DB:-windmill-db}
+      MODE: worker
+      WORKER_GROUP: native
+      NUM_WORKERS: '8'
+      SLEEP_QUEUE: '200'
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+    - worker-logs:/tmp/windmill/logs
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+  lsp:
+    image: ghcr.io/windmill-labs/windmill-lsp:1.603.4
+    volumes:
+    - lsp-cache:/root/.cache
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+volumes:
+  db-data:
+  lsp-cache:
+  worker-dependency-cache:
+  worker-logs:

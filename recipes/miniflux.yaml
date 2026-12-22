@@ -1,0 +1,44 @@
+# From Coolify's public recipe miniflux.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/miniflux
+services:
+  miniflux:
+    image: ghcr.io/miniflux/miniflux:2.3.5
+    environment:
+      BASE_URL: ${ADDRESS:-http://localhost:8080}
+      PORT: ${PORT:-8080}
+      RUN_MIGRATIONS: ${RUN_MIGRATIONS:-1}
+      CREATE_ADMIN: ${CREATE_ADMIN:-1}
+      ADMIN_USERNAME: ${USER_ADMIN:-hubuser}
+      ADMIN_PASSWORD: ${PASSWORD_64_ADMIN:?}
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-miniflux-db}?sslmode=disable
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -qO- http://127.0.0.1:8080/
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  postgres:
+    image: postgres:18-alpine
+    volumes:
+    - miniflux-postgres-data:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-miniflux-db}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  miniflux-postgres-data:

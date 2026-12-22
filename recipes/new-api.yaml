@@ -1,0 +1,58 @@
+# From Coolify's public recipe newapi.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/new-api
+services:
+  new-api:
+    image: calciumion/new-api:v0.9.3.0
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      SQL_DSN: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql:5432/${POSTGRES_DATABASE:-newapi}?sslmode=disable&TimeZone=${TZ:-Asia/Shanghai}
+      REDIS_CONN_STRING: redis://redis:6379
+      TZ: ${TZ:-Asia/Shanghai}
+      SESSION_SECRET: ${BASE64_64_SESSION_SECRET:?}
+      ERROR_LOG_ENABLED: ${ERROR_LOG_ENABLED:-true}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -q -O - http://localhost:3000/api/status | grep -q '"success":\s*true'
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DATABASE:-newapi}
+    volumes:
+    - postgresql-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB:-newapi}
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+  redis:
+    image: redis:8-alpine
+    volumes:
+    - redis-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - PING
+      interval: 5s
+      timeout: 10s
+      retries: 20
+    restart: unless-stopped
+volumes:
+  postgresql-data:
+  redis-data:

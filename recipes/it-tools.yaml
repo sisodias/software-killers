@@ -1,0 +1,22 @@
+# From Coolify's public recipe it-tools.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/it-tools
+services:
+  it-tools:
+    image: corentinth/it-tools:2024.10.22-7ca5933
+    environment: {}
+    volumes:
+    - it-tools-data:/app/data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:80
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 8080:80
+    restart: unless-stopped
+volumes:
+  it-tools-data:

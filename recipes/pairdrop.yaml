@@ -1,0 +1,22 @@
+# From Coolify's public recipe pairdrop.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/pairdrop
+services:
+  pairdrop:
+    image: lscr.io/linuxserver/pairdrop:1.11.2
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: Europe/Madrid
+      DEBUG_MODE: 'false'
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 3000:3000
+    restart: unless-stopped

@@ -1,0 +1,27 @@
+# From Coolify's public recipe 9router.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/9router
+services:
+  9router:
+    image: decolua/9router:0.5.116
+    volumes:
+    - 9router:/app/data
+    environment:
+      DATA_DIR: /app/data
+      INITIAL_PASSWORD: ${PASSWORD_PASSWORD:?}
+      JWT_SECRET: ${PASSWORD_64_JWTSECRET:?}
+      API_KEY_SECRET: ${PASSWORD_KEYSECRET:?}
+      MACHINE_ID_SALT: ${HEX_64_HMACSALT:?}
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --spider
+      - http://127.0.0.1:20128/
+      interval: 5s
+      timeout: 10s
+      retries: 5
+    ports:
+    - 20128:20128
+    restart: unless-stopped
+volumes:
+  9router:

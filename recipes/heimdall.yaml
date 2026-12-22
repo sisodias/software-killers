@@ -1,0 +1,25 @@
+# From Coolify's public recipe heimdall.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/heimdall
+services:
+  heimdall:
+    image: lscr.io/linuxserver/heimdall:2.8.4
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: Europe/Madrid
+    volumes:
+    - heimdall-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:80
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:80
+    restart: unless-stopped
+volumes:
+  heimdall-config:

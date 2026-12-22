@@ -1,0 +1,52 @@
+# From Coolify's public recipe cap.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/cap
+services:
+  cap-web:
+    image: ghcr.io/capsoftware/cap-web:latest
+    environment:
+      DATABASE_URL: mysql://${USER_MYSQL:-hubuser}:${PASSWORD_MYSQL:?}@cap-db:3306/${MYSQL_DATABASE:-planetscale}
+      WEB_URL: ${ADDRESS:-http://localhost:3000}
+      NEXTAUTH_URL: ${ADDRESS:-http://localhost:3000}
+      DATABASE_ENCRYPTION_KEY: ${PASSWORD_64_DATABASEENCRYPTIONKEY:?}
+      NEXTAUTH_SECRET: ${PASSWORD_64_NEXTAUTHSECRET:?}
+      CAP_AWS_ACCESS_KEY: ${CAP_AWS_ACCESS_KEY:?}
+      CAP_AWS_SECRET_KEY: ${CAP_AWS_SECRET_KEY:?}
+      CAP_AWS_BUCKET: ${CAP_AWS_BUCKET:?}
+      CAP_AWS_REGION: ${CAP_AWS_REGION:?}
+      S3_PUBLIC_ENDPOINT: ${S3_PUBLIC_ENDPOINT:?}
+      S3_INTERNAL_ENDPOINT: ${S3_INTERNAL_ENDPOINT:?}
+      NEXT_RUNTIME: nodejs
+      S3_PATH_STYLE: ${S3_PATH_STYLE:-true}
+      CAP_AWS_ENDPOINT: ${CAP_AWS_ENDPOINT:?}
+    depends_on:
+      cap-db:
+        condition: service_healthy
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  cap-db:
+    image: mysql:8.0
+    environment:
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-planetscale}
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQLROOT:?}
+      MYSQL_ALLOW_EMPTY_PASSWORD: ${MYSQL_ALLOW_EMPTY_PASSWORD:-yes}
+    command:
+    - --max_connections=1000
+    - --default-authentication-plugin=mysql_native_password
+    healthcheck:
+      test:
+      - CMD
+      - mysqladmin
+      - ping
+      - -h
+      - 127.0.0.1
+      interval: 10s
+      timeout: 10s
+      retries: 5
+    volumes:
+    - cap_db:/var/lib/mysql
+    restart: unless-stopped
+volumes:
+  cap_db:

@@ -1,0 +1,63 @@
+# From Coolify's public recipe forgejo-with-mariadb.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/forgejo
+services:
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:17
+    environment:
+      FORGEJO__server__ROOT_URL: ${ADDRESS:-http://localhost:3000}
+      FORGEJO__migrations__ALLOWED_DOMAINS: ${FORGEJO__migrations__ALLOWED_DOMAINS}
+      FORGEJO__migrations__ALLOW_LOCALNETWORKS: ${FORGEJO__migrations__ALLOW_LOCALNETWORKS-false}
+      FORGEJO__server__DOMAIN: ${HOST:-localhost:3000}
+      FORGEJO__server__SSH_DOMAIN: ${HOST:-localhost:3000}
+      FORGEJO__server__SSH_PORT: ${FORGEJO_SSH_PORT:-22222}
+      USER_UID: '1000'
+      USER_GID: '1000'
+      FORGEJO__database__DB_TYPE: mysql
+      FORGEJO__database__HOST: mariadb
+      FORGEJO__database__NAME: ${MYSQL_DATABASE:-forgejo}
+      FORGEJO__database__USER: ${USER_MYSQL:-hubuser}
+      FORGEJO__database__PASSWD: ${PASSWORD_MYSQL:?}
+    volumes:
+    - forgejo-data:/data
+    - forgejo-timezone:/etc/timezone:ro
+    - forgejo-localtime:/etc/localtime:ro
+    ports:
+    - ${FORGEJO_SSH_PORT:-22222}:22
+    - 3000:3000
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:11
+    volumes:
+    - forgejo-mariadb-data:/var/lib/mysql
+    environment:
+      MYSQL_USER: ${USER_MYSQL:-hubuser}
+      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-forgejo}
+      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQLROOT:?}
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  forgejo-data:
+  forgejo-localtime:
+  forgejo-mariadb-data:
+  forgejo-timezone:

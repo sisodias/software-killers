@@ -1,0 +1,21 @@
+# From Coolify's public recipe dbx.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/dbx
+services:
+  dbx:
+    image: t8y2/dbx:${DBX_VERSION:-0.6.75}
+    environment:
+      DBX_PASSWORD: ${PASSWORD_DBX:?}
+    volumes:
+    - dbx-data:/app/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/4224' || exit 1
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    ports:
+    - 4224:4224
+    restart: unless-stopped
+volumes:
+  dbx-data:

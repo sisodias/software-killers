@@ -1,0 +1,219 @@
+# From Coolify's public recipe openpanel.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/openpanel
+services:
+  openpanel-dashboard:
+    image: lindesvard/openpanel-dashboard:2
+    environment:
+      NODE_ENV: production
+      SELF_HOSTED: 'true'
+      API_URL: ${ADDRESS_2:-http://localhost:3001}
+      DASHBOARD_URL: ${ADDRESS:-http://localhost:3000}
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${OPENPANEL_POSTGRES_DB:-openpanel-db}?schema=public
+      REDIS_URL: redis://default:${PASSWORD_REDIS:?}@redis:6379
+      CLICKHOUSE_URL: http://clickhouse:8123/openpanel
+    depends_on:
+      openpanel-api:
+        condition: service_healthy
+      openpanel-worker:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -f http://localhost:3000/api/healthcheck || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  openpanel-api:
+    image: lindesvard/openpanel-api:2
+    command: |
+      sh -c "
+        echo 'Running migrations...'
+        CI=true pnpm -r run migrate:deploy
+
+        pnpm start
+      "
+    environment:
+      NODE_ENV: production
+      SELF_HOSTED: 'true'
+      API_URL: ${ADDRESS_2:-http://localhost:3001}
+      DASHBOARD_URL: ${ADDRESS:-http://localhost:3000}
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${OPENPANEL_POSTGRES_DB:-openpanel-db}?schema=public
+      DATABASE_URL_DIRECT: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${OPENPANEL_POSTGRES_DB:-openpanel-db}?schema=public
+      REDIS_URL: redis://default:${PASSWORD_REDIS:?}@redis:6379
+      CLICKHOUSE_URL: http://clickhouse:8123/openpanel
+      COOKIE_SECRET: ${BASE64_COOKIESECRET:?}
+      ALLOW_REGISTRATION: ${OPENPANEL_ALLOW_REGISTRATION:-false}
+      ALLOW_INVITATION: ${OPENPANEL_ALLOW_INVITATION:-false}
+      EMAIL_SENDER: ${OPENPANEL_EMAIL_SENDER}
+      RESEND_API_KEY: ${RESEND_API_KEY}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -f http://localhost:3000/healthcheck || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    ports:
+    - 3001:3000
+    restart: unless-stopped
+  openpanel-worker:
+    image: lindesvard/openpanel-worker:2
+    environment:
+      DISABLE_BULLBOARD: ${DISABLE_BULLBOARD:-1}
+      NODE_ENV: production
+      SELF_HOSTED: 'true'
+      API_URL: ${ADDRESS_2:-http://localhost:3001}
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${OPENPANEL_POSTGRES_DB:-openpanel-db}?schema=public
+      DATABASE_URL_DIRECT: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${OPENPANEL_POSTGRES_DB:-openpanel-db}?schema=public
+      REDIS_URL: redis://default:${PASSWORD_REDIS:?}@redis:6379
+      CLICKHOUSE_URL: http://clickhouse:8123/openpanel
+    depends_on:
+      openpanel-api:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -f http://localhost:3000/healthcheck || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    ports:
+    - 3002:3000
+    restart: unless-stopped
+  postgres:
+    image: postgres:16-alpine
+    volumes:
+    - openpanel_postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: ${OPENPANEL_POSTGRES_DB:-openpanel-db}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  redis:
+    image: redis:7.4-alpine
+    volumes:
+    - openpanel_redis_data:/data
+    environment:
+      REDIS_PASSWORD: ${PASSWORD_REDIS:?}
+    command: redis-server --requirepass ${PASSWORD_REDIS:?} --maxmemory-policy noeviction
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - -a
+      - ${PASSWORD_REDIS:?}
+      - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.10.2.65
+    environment:
+      CLICKHOUSE_SKIP_USER_SETUP: '1'
+    volumes:
+    - openpanel_clickhouse_data:/var/lib/clickhouse
+    - openpanel_clickhouse_logs:/var/log/clickhouse-server
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - clickhouse-client --query "SELECT 1"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    configs:
+    - source: clickhouse-op-config-xml
+      target: /etc/clickhouse-server/config.d/op-config.xml
+    - source: clickhouse-op-user-config-xml
+      target: /etc/clickhouse-server/users.d/op-user-config.xml
+    - source: clickhouse-init-db-sh
+      target: /docker-entrypoint-initdb.d/init-db.sh
+volumes:
+  openpanel_clickhouse_data:
+  openpanel_clickhouse_logs:
+  openpanel_postgres_data:
+  openpanel_redis_data:
+configs:
+  clickhouse-op-config-xml:
+    content: |
+      <clickhouse>
+          <logger>
+              <level>warning</level>
+              <console>true</console>
+          </logger>
+          <keep_alive_timeout>10</keep_alive_timeout>
+          <!-- Stop all the unnecessary logging -->
+          <query_thread_log remove="remove"/>
+          <query_log remove="remove"/>
+          <text_log remove="remove"/>
+          <trace_log remove="remove"/>
+          <metric_log remove="remove"/>
+          <asynchronous_metric_log remove="remove"/>
+          <session_log remove="remove"/>
+          <part_log remove="remove"/>
+          <listen_host>0.0.0.0</listen_host>
+          <interserver_listen_host>0.0.0.0</interserver_listen_host>
+          <interserver_http_host>opch</interserver_http_host>
+          <!-- Disable cgroup memory observer -->
+          <cgroups_memory_usage_observer_wait_time>0</cgroups_memory_usage_observer_wait_time>
+          <!-- Not used anymore, but kept for backwards compatibility -->
+          <macros>
+              <shard>1</shard>
+              <replica>replica1</replica>
+              <cluster>openpanel_cluster</cluster>
+          </macros>
+      </clickhouse>
+  clickhouse-op-user-config-xml:
+    content: |
+      <clickhouse>
+          <profiles>
+              <default>
+                  <log_queries>0</log_queries>
+                  <log_query_threads>0</log_query_threads>
+              </default>
+          </profiles>
+      </clickhouse>
+  clickhouse-init-db-sh:
+    content: |
+      #!/bin/sh
+      set -e
+
+      clickhouse client -n <<-EOSQL
+        CREATE DATABASE IF NOT EXISTS openpanel;
+      EOSQL

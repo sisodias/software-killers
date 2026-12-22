@@ -1,0 +1,26 @@
+# From Coolify's public recipe prowlarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/prowlarr
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:2.7.0.5723-ls168
+    environment:
+      _APP_URL: ${ADDRESS:-http://localhost:9696}
+      PUID: '1000'
+      PGID: '1000'
+      TZ: ${TZ:-America/Toronto}
+    volumes:
+    - prowlarr-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:9696/ping
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 9696:9696
+    restart: unless-stopped
+volumes:
+  prowlarr-config:

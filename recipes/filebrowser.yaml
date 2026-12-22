@@ -1,0 +1,27 @@
+# From Coolify's public recipe filebrowser.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/filebrowser
+services:
+  filebrowser:
+    image: filebrowser/filebrowser:v2.63.23
+    environment: {}
+    volumes:
+    - type: bind
+      source: ./srv
+      target: /srv
+    ports:
+    - 8080:80
+    restart: unless-stopped
+    configs:
+    - source: filebrowser-database-db
+      target: /database.db
+    - source: filebrowser-filebrowser-json
+      target: /.filebrowser.json
+configs:
+  filebrowser-database-db:
+    content: ''
+  filebrowser-filebrowser-json:
+    content: |
+      {
+        "address": "0.0.0.0",
+        "port": 80
+      }

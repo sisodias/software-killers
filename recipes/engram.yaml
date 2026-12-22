@@ -1,0 +1,51 @@
+# From Coolify's public recipe engram.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/engram
+services:
+  engram:
+    image: ghcr.io/gentleman-programming/engram:3.7.2
+    command:
+    - cloud
+    - serve
+    environment:
+      ENGRAM_CLOUD_HOST: 0.0.0.0
+      ENGRAM_PORT: '8080'
+      ENGRAM_DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql:5432/${POSTGRES_DB:-engram-db}?sslmode=disable
+      ENGRAM_JWT_SECRET: ${BASE64_64_JWTSECRET:?}
+      ENGRAM_CLOUD_TOKEN: ${PASSWORD_64_CLOUDTOKEN:?}
+      ENGRAM_CLOUD_ADMIN: ${PASSWORD_64_ADMIN:?}
+      ENGRAM_CLOUD_TOKEN_PEPPER: ${PASSWORD_64_TOKENPEPPER:?}
+      ENGRAM_CLOUD_ALLOWED_PROJECTS: ${ENGRAM_CLOUD_ALLOWED_PROJECTS:-*}
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:8080/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  postgresql:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-engram-db}
+    volumes:
+    - engram-postgresql-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  engram-postgresql-data:

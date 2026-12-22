@@ -1,0 +1,45 @@
+# From Coolify's public recipe odoo.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/odoo
+services:
+  odoo:
+    image: odoo:20
+    command: --proxy-mode
+    environment:
+      HOST: postgresql
+      USER: ${USER_POSTGRES:-hubuser}
+      PASSWORD: ${PASSWORD_POSTGRES:?}
+    volumes:
+    - odoo-web-data:/var/lib/odoo
+    - odoo-extra-addons:/mnt/extra-addons
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8069
+      interval: 2s
+      timeout: 10s
+      retries: 30
+    ports:
+    - 8069:8069
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    volumes:
+    - postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: postgres
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d postgres
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  odoo-extra-addons:
+  odoo-web-data:
+  postgresql-data:

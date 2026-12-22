@@ -1,0 +1,51 @@
+# From Coolify's public recipe tolgee.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/tolgee
+services:
+  tolgee:
+    image: tolgee/tolgee:v3.243.1
+    environment:
+      TOLGEE_AUTHENTICATION_ENABLED: 'true'
+      TOLGEE_AUTHENTICATION_INITIAL_PASSWORD: ${PASSWORD_TOLGEE:?}
+      TOLGEE_AUTHENTICATION_INITIAL_USERNAME: admin
+      TOLGEE_AUTHENTICATION_JWT_SECRET: ${PASSWORD_JWT:?}
+      TOLGEE_POSTGRES_AUTOSTART_ENABLED: 'false'
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgresql:5432/${POSTGRES_DB:-tolgee}
+      SPRING_DATASOURCE_USERNAME: ${USER_POSTGRESQL:-hubuser}
+      SPRING_DATASOURCE_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+    volumes:
+    - tolgee-data:/data
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:8080
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    volumes:
+    - tolgee-postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-tolgee}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  tolgee-data:
+  tolgee-postgresql-data:

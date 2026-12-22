@@ -1,0 +1,66 @@
+# From Coolify's public recipe faraday.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/faraday
+services:
+  postgresql:
+    image: postgres:18.7
+    volumes:
+    - faraday-db:/var/lib/postgresql/data
+    environment:
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_DB: ${POSTGRES_DB:-faraday}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -d $${POSTGRES_DB} -U $${POSTGRES_USER}
+      interval: 15s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+  redis:
+    image: redis:8.10.3-alpine
+    command: --save 60 1 --loglevel warning
+    volumes:
+    - redis:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - redis-cli ping | grep PONG
+      interval: 15s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+  faraday:
+    image: faradaysec/faraday:5.25.4
+    entrypoint: /entrypoint.sh
+    environment:
+      AUTHENTIK_POSTGRESQL__PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      PGSQL_USER: ${USER_POSTGRESQL:-hubuser}
+      PGSQL_PASSWD: ${PASSWORD_POSTGRESQL:?}
+      PGSQL_DBNAME: ${POSTGRES_DB:-faraday}
+      PGSQL_HOST: postgresql
+      REDIS_SERVER: redis
+    volumes:
+    - faraday:/home/faraday/.faraday:rw
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - nc
+      - -z
+      - localhost
+      - '5985'
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+    - 5985:5985
+    restart: unless-stopped
+volumes:
+  faraday:
+  faraday-db:
+  redis:

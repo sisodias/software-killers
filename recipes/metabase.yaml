@@ -1,0 +1,40 @@
+# From Coolify's public recipe metabase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/metabase
+services:
+  metabase:
+    image: metabase/metabase:v0.65.4.4
+    volumes:
+    - /dev/urandom:/dev/random:ro
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_HOST: postgresql
+      MB_DB_PORT: '5432'
+      MB_DB_DBNAME: ${POSTGRESQL_DATABASE:-metabase}
+      MB_DB_USER: ${USER_POSTGRESQL:-hubuser}
+      MB_DB_PASS: ${PASSWORD_POSTGRESQL:?}
+    healthcheck:
+      test: curl --fail -I http://127.0.0.1:3000/api/health || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    volumes:
+    - metabase-postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-metabase}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  metabase-postgresql-data:

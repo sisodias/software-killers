@@ -1,0 +1,25 @@
+# From Coolify's public recipe dokuwiki.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/dokuwiki
+services:
+  dokuwiki:
+    image: lscr.io/linuxserver/dokuwiki:version-2026-07-14c
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: Europe/Madrid
+    volumes:
+    - dokuwiki-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:80
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:80
+    restart: unless-stopped
+volumes:
+  dokuwiki-config:

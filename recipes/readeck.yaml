@@ -1,0 +1,24 @@
+# From Coolify's public recipe readeck.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/readeck
+services:
+  readeck:
+    image: codeberg.org/readeck/readeck:0.23.5
+    environment:
+      READECK_USE_X_FORWARDED: ${READECK_USE_X_FORWARDED:-true}
+    volumes:
+    - readeck_data:/readeck
+    healthcheck:
+      test:
+      - CMD
+      - /bin/readeck
+      - healthcheck
+      - -config
+      - config.toml
+      interval: 30s
+      timeout: 2s
+      retries: 3
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+volumes:
+  readeck_data:

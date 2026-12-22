@@ -1,0 +1,34 @@
+# From Coolify's public recipe marimo.yml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/marimo
+services:
+  marimo:
+    image: ghcr.io/marimo-team/marimo:0.25.2-sql
+    environment:
+      TOKEN_PASSWORD: ${PASSWORD_MARIMO:?}
+    volumes:
+    - marimo:/app
+    command:
+    - marimo
+    - edit
+    - --token-password
+    - ${PASSWORD_MARIMO:?}
+    - --port
+    - '8080'
+    - --host
+    - 0.0.0.0
+    healthcheck:
+      test:
+      - CMD
+      - uvx
+      - --with
+      - httpx[cli]
+      - httpx
+      - http://localhost:8080/health
+      interval: 5s
+      timeout: 5s
+      retries: 3
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  marimo:

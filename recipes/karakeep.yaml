@@ -1,0 +1,51 @@
+# From Coolify's public recipe karakeep.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/karakeep
+services:
+  web:
+    image: ghcr.io/karakeep-app/karakeep:0.35.0
+    volumes:
+    - karakeep-data:/data
+    environment:
+      NEXTAUTH_URL: ${ADDRESS:-http://localhost:3000}
+      NEXTAUTH_SECRET: ${PASSWORD_KARAKEEPNEXTAUTH:?}
+      MEILI_MASTER_KEY: ${PASSWORD_MEILI:?}
+      MEILI_ADDR: http://meilisearch:7700
+      BROWSER_WEB_URL: http://chrome:9222
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      DISABLE_SIGNUPS: ${DISABLE_SIGNUPS:-false}
+      DATA_DIR: /data
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  chrome:
+    image: ghcr.io/karakeep-app/karakeep-chrome:157.0.8103.78-r1
+    init: true
+    command:
+    - --disable-gpu
+    - --disable-dev-shm-usage
+    - --hide-scrollbars
+    - --disable-blink-features=AutomationControlled
+    - --window-size=1440,900
+    restart: unless-stopped
+  meilisearch:
+    image: getmeili/meilisearch:v1.55.0
+    environment:
+      MEILI_NO_ANALYTICS: ${MEILI_NO_ANALYTICS:-true}
+      NEXTAUTH_SECRET: ${PASSWORD_KARAKEEPNEXTAUTH:?}
+      MEILI_MASTER_KEY: ${PASSWORD_MEILI:?}
+      NEXTAUTH_URL: ${ADDRESS:-http://localhost:3000}
+    volumes:
+    - karakeep-meilisearch:/meili_data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:7700/health
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    restart: unless-stopped
+volumes:
+  karakeep-data:
+  karakeep-meilisearch:

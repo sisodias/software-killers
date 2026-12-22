@@ -1,0 +1,49 @@
+# From Coolify's public recipe grafana-with-postgresql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/grafana
+services:
+  grafana:
+    image: grafana/grafana:13.3.1
+    environment:
+      GF_SERVER_ROOT_URL: ${ADDRESS:-http://localhost:3000}
+      GF_SERVER_DOMAIN: ${HOST:-localhost:3000}
+      GF_SECURITY_ADMIN_PASSWORD: ${PASSWORD_GRAFANA:?}
+      GF_DATABASE_TYPE: postgres
+      GF_DATABASE_HOST: postgresql
+      GF_DATABASE_USER: ${USER_POSTGRES:-hubuser}
+      GF_DATABASE_PASSWORD: ${PASSWORD_POSTGRES:?}
+      GF_DATABASE_NAME: ${POSTGRES_DB:-grafana}
+    volumes:
+    - grafana-data:/var/lib/grafana
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000/api/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+    - postgresql
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgresql:
+    image: postgres:16-alpine
+    volumes:
+    - postgresql-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-grafana}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  grafana-data:
+  postgresql-data:

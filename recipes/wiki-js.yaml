@@ -1,0 +1,47 @@
+# From Coolify's public recipe wikijs.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/wiki-js
+services:
+  wikijs:
+    image: ghcr.io/requarks/wiki:3
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
+      ADMIN_PASS: ${PASSWORD_ADMIN:?}
+      DB_HOST: postgres
+      DB_PORT: '5432'
+      DB_USER: ${USER_POSTGRES:-hubuser}
+      DB_PASS: ${PASSWORD_POSTGRES:?}
+      DB_NAME: ${POSTGRESQL_DATABASE:-wiki-db}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl --fail http://localhost:3000 || exit 1
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-wiki-db}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    logging:
+      driver: none
+    volumes:
+    - wikijs-postgresql-data:/var/lib/postgresql
+    restart: unless-stopped
+volumes:
+  wikijs-postgresql-data:

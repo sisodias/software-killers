@@ -1,0 +1,15 @@
+# From Coolify's public recipe pocketbase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/pocketbase
+services:
+  pocketbase:
+    image: ghcr.io/coollabsio/pocketbase:0.42.2
+    environment: {}
+    volumes:
+    - pocketbase-data:/app/pb_data
+    - pocketbase-hooks:/app/pb_hooks
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  pocketbase-data:
+  pocketbase-hooks:

@@ -1,0 +1,21 @@
+# From Coolify's public recipe actualbudget.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/actual-budget
+services:
+  actual_server:
+    image: actualbudget/actual-server:26.11.0
+    environment:
+      ACTUAL_LOGIN_METHOD: password
+    volumes:
+    - actual_data:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/5006' || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 3
+    ports:
+    - 5006:5006
+    restart: unless-stopped
+volumes:
+  actual_data:

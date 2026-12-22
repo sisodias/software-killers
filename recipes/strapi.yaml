@@ -1,0 +1,84 @@
+# From Coolify's public recipe strapi.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/strapi
+services:
+  strapi:
+    image: elestio/strapi-production:v5.62.0
+    entrypoint: /bin/sh
+    command:
+    - -c
+    - |
+      cat > /opt/app/src/admin/vite.config.js << 'EOFVITE'
+      const { mergeConfig } = require('vite');
+      module.exports = (config) => {
+        return mergeConfig(config, {
+          resolve: {
+            alias: {
+              '@': '/src',
+            },
+          },
+          server: {
+            allowedHosts: ['${HOST:-localhost:1337}']
+          }
+        });
+      };
+      EOFVITE
+      exec npm run develop
+    environment:
+      DATABASE_CLIENT: postgres
+      DATABASE_HOST: postgresql
+      DATABASE_PORT: '5432'
+      DATABASE_NAME: ${POSTGRESQL_DATABASE:-strapi}
+      DATABASE_USERNAME: ${USER_POSTGRESQL:-hubuser}
+      DATABASE_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      JWT_SECRET: ${BASE64_64_SECRET:?}
+      ADMIN_JWT_SECRET: ${BASE64_64_SECRET:?}
+      APP_KEYS: ${BASE64_64_KEY:?}
+      STRAPI_TELEMETRY_DISABLED: ${STRAPI_TELEMETRY_DISABLED:-true}
+      STRAPI_LICENSE: ${STRAPI_LICENSE}
+      NODE_ENV: ${NODE_ENV:-development}
+      BROWSER: ${BROWSER:-true}
+      STRAPI_PLUGIN_I18N_INIT_LOCALE_CODE: ${STRAPI_PLUGIN_I18N_INIT_LOCALE_CODE:-en}
+      STRAPI_ENFORCE_SOURCEMAPS: ${STRAPI_ENFORCE_SOURCEMAPS:-false}
+      FAST_REFRESH: ${FAST_REFRESH:-true}
+    volumes:
+    - strapi-config:/opt/app/config
+    - strapi-src:/opt/app/src
+    - strapi-uploads:/opt/app/public/uploads
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:1337/
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    depends_on:
+      postgresql:
+        condition: service_healthy
+    ports:
+    - 1337:1337
+    restart: unless-stopped
+  postgresql:
+    image: elestio/postgres:16
+    environment:
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-strapi}
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      PGDATA: /var/lib/postgresql/data
+    volumes:
+    - strapi-postgresql-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  strapi-config:
+  strapi-postgresql-data:
+  strapi-src:
+  strapi-uploads:

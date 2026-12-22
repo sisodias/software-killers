@@ -1,0 +1,79 @@
+# From Coolify's public recipe monica.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/monica
+services:
+  monica:
+    image: monica:4.1.2-apache
+    environment:
+      APP_KEY: ${BASE64_APPKEY:?}
+      HASH_SALT: ${PASSWORD_64_HASHSALT:?}
+      APP_ENV: production
+      APP_URL: ${ADDRESS:-http://localhost:8080}
+      APP_TRUSTED_PROXIES: '*'
+      DB_CONNECTION: mysql
+      DB_HOST: mariadb
+      DB_PORT: '3306'
+      DB_DATABASE: ${MARIADB_DATABASE:-monica}
+      DB_USERNAME: ${USER_MARIADB:-hubuser}
+      DB_PASSWORD: ${PASSWORD_MARIADB:?}
+      DB_USE_UTF8MB4: 'true'
+    volumes:
+    - monica-storage:/var/www/html/storage
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1/
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  monica-cron:
+    image: monica:4.1.2-apache
+    command: cron.sh
+    environment:
+      APP_KEY: ${BASE64_APPKEY:?}
+      HASH_SALT: ${PASSWORD_64_HASHSALT:?}
+      APP_ENV: production
+      APP_URL: ${ADDRESS:-http://localhost:8080}
+      APP_TRUSTED_PROXIES: '*'
+      DB_CONNECTION: mysql
+      DB_HOST: mariadb
+      DB_PORT: '3306'
+      DB_DATABASE: ${MARIADB_DATABASE:-monica}
+      DB_USERNAME: ${USER_MARIADB:-hubuser}
+      DB_PASSWORD: ${PASSWORD_MARIADB:?}
+      DB_USE_UTF8MB4: 'true'
+    volumes:
+    - monica-storage:/var/www/html/storage
+    depends_on:
+      monica:
+        condition: service_healthy
+    restart: unless-stopped
+  mariadb:
+    image: mariadb:11
+    environment:
+      MARIADB_USER: ${USER_MARIADB:-hubuser}
+      MARIADB_PASSWORD: ${PASSWORD_MARIADB:?}
+      MARIADB_ROOT_PASSWORD: ${PASSWORD_MARIADBROOT:?}
+      MARIADB_DATABASE: ${MARIADB_DATABASE:-monica}
+    volumes:
+    - mariadb-data:/var/lib/mysql
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  mariadb-data:
+  monica-storage:

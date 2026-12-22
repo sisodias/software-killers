@@ -1,0 +1,63 @@
+# From Coolify's public recipe hoppscotch.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/hoppscotch
+services:
+  backend:
+    image: hoppscotch/hoppscotch:2026.10.1
+    environment:
+      VITE_ALLOWED_AUTH_PROVIDERS: ${VITE_ALLOWED_AUTH_PROVIDERS:-GOOGLE,GITHUB,MICROSOFT,EMAIL}
+      DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@hoppscotch-db:5432/${POSTGRES_DB:-hoppscotch}
+      DATA_ENCRYPTION_KEY: ${BASE64_DATAENCRYPTIONKEY:?}
+      WHITELISTED_ORIGINS: ${ADDRESS:-http://localhost:8080}/backend,${ADDRESS:-http://localhost:8080},${ADDRESS:-http://localhost:8080}/admin
+      MAILER_USE_CUSTOM_CONFIGS: ${MAILER_USE_CUSTOM_CONFIGS:-true}
+      VITE_BASE_URL: ${ADDRESS:-http://localhost:8080}
+      VITE_SHORTCODE_BASE_URL: ${ADDRESS:-http://localhost:8080}
+      VITE_ADMIN_URL: ${ADDRESS:-http://localhost:8080}/admin
+      VITE_BACKEND_GQL_URL: ${ADDRESS:-http://localhost:8080}/backend/graphql
+      VITE_BACKEND_WS_URL: wss://${HOST:-localhost:8080}/backend/graphql
+      VITE_BACKEND_API_URL: ${ADDRESS:-http://localhost:8080}/backend/v1
+      VITE_APP_TOS_LINK: https://docs.hoppscotch.io/support/terms
+      VITE_APP_PRIVACY_POLICY_LINK: https://docs.hoppscotch.io/support/privacy
+      ENABLE_SUBPATH_BASED_ACCESS: 'true'
+    depends_on:
+      db-migration:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -qO- http://127.0.0.1:80/
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 8080:80
+    restart: unless-stopped
+  hoppscotch-db:
+    image: postgres:15
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-hoppscotch}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -h localhost -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 10s
+      retries: 10
+    restart: unless-stopped
+  db-migration:
+    image: hoppscotch/hoppscotch:2026.10.1
+    depends_on:
+      hoppscotch-db:
+        condition: service_healthy
+    command: pnpx prisma migrate deploy
+    restart: on-failure
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-hoppscotch}
+      DATABASE_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@hoppscotch-db:5432/${POSTGRES_DB:-hoppscotch}
+volumes:
+  postgres_data:

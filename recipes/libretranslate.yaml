@@ -1,0 +1,22 @@
+# From Coolify's public recipe libretranslate.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/libretranslate
+services:
+  libretranslate:
+    image: libretranslate/libretranslate:v1.9.6
+    environment:
+      LT_SSL: ${LT_SSL:-true}
+      LT_UPDATE_MODELS: ${LT_UPDATE_MODELS:-true}
+      LT_LOAD_ONLY: ${LT_LOAD_ONLY:-en,es,fr,de,ja}
+    volumes:
+    - libretranslate-api-keys:/app/db
+    - libretranslate-models:/home/libretranslate/.local
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - ./venv/bin/python scripts/healthcheck.py
+    ports:
+    - 5000:5000
+    restart: unless-stopped
+volumes:
+  libretranslate-api-keys:
+  libretranslate-models:

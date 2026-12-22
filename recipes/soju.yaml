@@ -1,0 +1,38 @@
+# From Coolify's public recipe soju.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/soju
+services:
+  soju:
+    image: codeberg.org/emersion/soju:v0.11.1
+    volumes:
+    - soju-db:/db
+    - soju-uploads:/uploads
+    - soju-run:/run/soju
+    networks:
+      default:
+        aliases:
+        - gamja-backend
+    restart: unless-stopped
+    configs:
+    - source: soju-soju-config
+      target: /soju-config
+  gamja:
+    image: codeberg.org/emersion/gamja:latest
+    environment: {}
+    depends_on:
+    - soju
+    ports:
+    - 8080:80
+    restart: unless-stopped
+volumes:
+  soju-db:
+  soju-run:
+  soju-uploads:
+configs:
+  soju-soju-config:
+    content: |
+      db sqlite3 /db/main.db
+      message-store db
+      file-upload fs /uploads/
+      listen irc+insecure://0.0.0.0:6667
+      listen ws+insecure://0.0.0.0:80
+      listen unix+admin:///run/soju/admin

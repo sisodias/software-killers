@@ -1,0 +1,29 @@
+# From Coolify's public recipe once-campfire.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/campfire
+services:
+  campfire:
+    image: ghcr.io/basecamp/once-campfire:${TAG:-v1.5.10}
+    restart: unless-stopped
+    volumes:
+    - campfire-storage:/rails/storage
+    environment:
+      SECRET_KEY_BASE: ${BASE64_64_CAMPFIRE:?}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY}
+      DISABLE_SSL: ${DISABLE_SSL:-true}
+      SSL_DOMAIN: ${SSL_DOMAIN:-false}
+      SKIP_TELEMETRY: ${SKIP_TELEMETRY:-true}
+      SENTRY_DSN: ${SENTRY_DSN}
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost/up
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    ports:
+    - 8080:80
+volumes:
+  campfire-storage:

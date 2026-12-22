@@ -1,0 +1,26 @@
+# From Coolify's public recipe babybuddy.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/baby-buddy
+services:
+  babybuddy:
+    image: lscr.io/linuxserver/babybuddy:2.11.0
+    environment:
+      PUID: '1000'
+      PGID: '1000'
+      TZ: Europe/Madrid
+      CSRF_TRUSTED_ORIGINS: ${ADDRESS:-http://localhost:8000}
+    volumes:
+    - babybuddy-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8000
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+volumes:
+  babybuddy-config:

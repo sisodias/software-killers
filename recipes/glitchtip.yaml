@@ -1,0 +1,59 @@
+# From Coolify's public recipe glitchtip.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/glitchtip
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_DB: ${POSTGRESQL_DATABASE:-glitchtip}
+    volumes:
+    - glitchtip-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  redis:
+    image: redis:8.10.3
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+  web:
+    image: glitchtip/glitchtip:7.0
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${USER_POSTGRESQL:-hubuser}:${PASSWORD_POSTGRESQL:?}@postgres:5432/${POSTGRESQL_DATABASE:-glitchtip}
+      SECRET_KEY: ${BASE64_64_ENCRYPTION:?}
+      EMAIL_URL: ${EMAIL_URL:-consolemail://}
+      GLITCHTIP_DOMAIN: ${ADDRESS:-http://localhost:8000}
+      DEFAULT_FROM_EMAIL: ${DEFAULT_FROM_EMAIL:-test@example.com}
+    volumes:
+    - uploads:/code/uploads
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - python3 /code/healthcheck.py || exit 1
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    ports:
+    - 8000:8000
+    restart: unless-stopped
+volumes:
+  glitchtip-postgres-data:
+  uploads:

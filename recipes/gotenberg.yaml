@@ -1,0 +1,24 @@
+# From Coolify's public recipe gotenberg.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/gotenberg
+services:
+  gotenberg:
+    image: gotenberg/gotenberg:9.5.1
+    environment:
+      GOTENBERG_API_BASIC_AUTH_USERNAME: ${USER_GOTENBERG:-hubuser}
+      GOTENBERG_API_BASIC_AUTH_PASSWORD: ${PASSWORD_GOTENBERG:?}
+    command:
+    - gotenberg
+    - --api-enable-basic-auth
+    - --api-disable-health-check-route-telemetry
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 3000:3000
+    restart: unless-stopped

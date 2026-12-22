@@ -1,0 +1,66 @@
+# From Coolify's public recipe heyform.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/heyform
+services:
+  heyform:
+    image: heyform/community-edition:v3.0.6
+    volumes:
+    - heyform-assets:/app/static/upload
+    depends_on:
+      mongo:
+        condition: service_healthy
+      keydb:
+        condition: service_healthy
+    environment:
+      APP_HOMEPAGE_URL: ${ADDRESS:-http://localhost:9157}
+      SESSION_KEY: ${BASE64_64_SESSION:?}
+      FORM_ENCRYPTION_KEY: ${BASE64_64_FORM:?}
+      MONGO_URI: mongodb://mongo:27017/heyform
+      REDIS_HOST: keydb
+      REDIS_PORT: '6379'
+      REDIS_PASSWORD: ${PASSWORD_KEYDB:?}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -qO- http://127.0.0.1:9157 || exit 1
+      interval: 5s
+      timeout: 5s
+      retries: 3
+    ports:
+    - 9157:9157
+    restart: unless-stopped
+  mongo:
+    image: percona/percona-server-mongodb:8.3.13
+    volumes:
+    - heyform-mongo-data:/data/db
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - echo 'ok' > /dev/null 2>&1
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    restart: unless-stopped
+  keydb:
+    image: eqalpha/keydb:latest
+    command: keydb-server --appendonly yes
+    environment:
+      KEYDB_PASSWORD: ${PASSWORD_KEYDB:?}
+    volumes:
+    - heyform-keydb-data:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - keydb-cli
+      - --pass
+      - ${PASSWORD_KEYDB:?}
+      - ping
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    restart: unless-stopped
+volumes:
+  heyform-assets:
+  heyform-keydb-data:
+  heyform-mongo-data:

@@ -1,0 +1,61 @@
+# From Coolify's public recipe portabase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/portabase
+services:
+  portabase:
+    image: portabase/portabase:1.36.2
+    restart: always
+    environment:
+      PROJECT_URL: ${ADDRESS:-http://localhost:8080}
+      PROJECT_SECRET: ${PASSWORD_64_PORTABASE:?}
+      DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-portabase}?schema=public
+      PROJECT_NAME: ${PROJECT_NAME:-Portabase}
+      TZ: ${TZ:-Europe/Paris}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      RETENTION_CRON: ${RETENTION_CRON:-0 7 * * *}
+      STALE_BACKUP_THRESHOLD_HOURS: ${STALE_BACKUP_THRESHOLD_HOURS:-6}
+      BACKUP_FOLDER_NAME: ${BACKUP_FOLDER_NAME:-backups}
+      TELEMETRY: ${TELEMETRY:-true}
+      SKIP_ONBOARDING: ${SKIP_ONBOARDING:-false}
+      API_ENABLED: ${API_ENABLED:-false}
+      OPENAPI_ENABLED: ${OPENAPI_ENABLED:-false}
+      MCP_ENABLED: ${MCP_ENABLED:-false}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PASSWORD: ${SMTP_PASSWORD}
+      SMTP_FROM: ${SMTP_FROM}
+      SMTP_SECURE: ${SMTP_SECURE:-false}
+    volumes:
+    - portabase-data:/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -f http://localhost/api/health
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    ports:
+    - 8080:80
+  postgres:
+    image: postgres:18-alpine
+    volumes:
+    - postgres-data:/var/lib/postgresql
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-portabase}
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $POSTGRES_USER -d ${POSTGRES_DB:-portabase}
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  portabase-data:
+  postgres-data:
