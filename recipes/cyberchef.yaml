@@ -1,5 +1,6 @@
 # From Coolify's public recipe cyberchef.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/cyberchef
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   cyberchef:
     image: ghcr.io/gchq/cyberchef:11.5.0
@@ -17,7 +18,7 @@ services:
       timeout: 10s
       retries: 3
     ports:
-    - 8080:8080
+    - 127.0.0.1:8080:8080
     restart: unless-stopped
 volumes:
   cyberchef-data:

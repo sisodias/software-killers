@@ -1,5 +1,6 @@
 # From Coolify's public recipe affine.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/affine
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   affine:
     image: ghcr.io/toeverything/affine:0.27.4
@@ -38,7 +39,7 @@ services:
       timeout: 20s
       retries: 3
     ports:
-    - 3010:3010
+    - 127.0.0.1:3010:3010
     restart: unless-stopped
   affine_migration:
     image: ghcr.io/toeverything/affine:${AFFINE_REVISION:-0.27.4}

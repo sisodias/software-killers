@@ -1,5 +1,6 @@
 # From Coolify's public recipe jitsi.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/jitsi-meet
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   jitsi-web:
     image: ghcr.io/jitsi/web:stable-11509
@@ -43,7 +44,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 8000:8000
+    - 127.0.0.1:8000:8000
   prosody:
     image: ghcr.io/jitsi/prosody:stable-11509
     restart: unless-stopped

@@ -1,5 +1,6 @@
 # From Coolify's public recipe backrest.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/backrest
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   backrest:
     image: ghcr.io/garethgeorge/backrest:v1.14.1-alpine
@@ -24,7 +25,7 @@ services:
     security_opt:
     - no-new-privileges:true
     ports:
-    - 9898:9898
+    - 127.0.0.1:9898:9898
     restart: unless-stopped
 volumes:
   backrest-cache:

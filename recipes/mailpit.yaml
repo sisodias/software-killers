@@ -1,11 +1,12 @@
 # From Coolify's public recipe mailpit.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/mailpit
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   mailpit:
     image: axllent/mailpit:v1.33.1
     ports:
-    - 1025:1025
-    - 8025:8025
+    - 127.0.0.1:1025:1025
+    - 127.0.0.1:8025:8025
     volumes:
     - mailpit-data:/data
     environment:

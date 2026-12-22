@@ -1,5 +1,6 @@
 # From Coolify's public recipe seafile.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/seafile
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   seafile:
     image: seafileltd/seafile-mc:12.0-latest
@@ -41,7 +42,7 @@ services:
       timeout: 20s
       retries: 5
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
   seadoc:
     image: seafileltd/sdoc-server:1.0-latest
@@ -70,7 +71,7 @@ services:
       timeout: 20s
       retries: 5
     ports:
-    - 8081:80
+    - 127.0.0.1:8081:80
     restart: unless-stopped
   mariadb:
     image: mariadb:11

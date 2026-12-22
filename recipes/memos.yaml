@@ -1,5 +1,6 @@
 # From Coolify's public recipe memos.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/memos
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   memos:
     image: neosmemo/memos:26.11.0
@@ -7,7 +8,7 @@ services:
     - memos:/var/opt/memos
     environment: {}
     ports:
-    - 5230:5230
+    - 127.0.0.1:5230:5230
     restart: unless-stopped
 volumes:
   memos:

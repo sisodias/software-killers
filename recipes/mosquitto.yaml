@@ -1,5 +1,6 @@
 # From Coolify's public recipe mosquitto.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/mosquitto
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   mosquitto:
     image: eclipse-mosquitto:2.1.2-alpine
@@ -12,8 +13,8 @@ services:
     - ./mosquitto/config:/mosquitto/config
     - ./certs:/certs
     ports:
-    - 8883:8883
-    - 1883:1883
+    - 127.0.0.1:8883:8883
+    - 127.0.0.1:1883:1883
     healthcheck:
       test:
       - CMD-SHELL

@@ -1,5 +1,6 @@
 # From Coolify's public recipe mattermost.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/mattermost
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   mattermost:
     image: mattermost/mattermost-team-edition:10.11.26
@@ -21,7 +22,7 @@ services:
       postgres:
         condition: service_healthy
     ports:
-    - 8065:8065
+    - 127.0.0.1:8065:8065
     restart: unless-stopped
   postgres:
     image: postgres:18-alpine

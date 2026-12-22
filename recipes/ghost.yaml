@@ -1,5 +1,6 @@
 # From Coolify's public recipe ghost.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/ghost
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   ghost:
     image: ghost:6
@@ -31,7 +32,7 @@ services:
       timeout: 20s
       retries: 10
     ports:
-    - 2368:2368
+    - 127.0.0.1:2368:2368
     restart: unless-stopped
   mysql:
     image: mysql:8.0

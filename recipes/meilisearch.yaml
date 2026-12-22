@@ -1,5 +1,6 @@
 # From Coolify's public recipe meilisearch.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/meilisearch
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   meilisearch:
     image: getmeili/meilisearch:v1.57.0
@@ -19,7 +20,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 7700:7700
+    - 127.0.0.1:7700:7700
     restart: unless-stopped
 volumes:
   meilisearch-data:

@@ -1,5 +1,6 @@
 # From Coolify's public recipe convex.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/convex
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   backend:
     image: ghcr.io/convex/convex-backend:a9a760ca10399ed42e1b4bb87c78539a235488c7
@@ -38,8 +39,8 @@ services:
       interval: 5s
       start_period: 10s
     ports:
-    - 3210:3210
-    - 3211:3211
+    - 127.0.0.1:3210:3210
+    - 127.0.0.1:3211:3211
     restart: unless-stopped
   dashboard:
     image: ghcr.io/convex/convex-dashboard:a9a760ca10399ed42e1b4bb87c78539a235488c7
@@ -53,7 +54,7 @@ services:
       interval: 5s
       start_period: 5s
     ports:
-    - 6791:6791
+    - 127.0.0.1:6791:6791
     restart: unless-stopped
 volumes:
   data:

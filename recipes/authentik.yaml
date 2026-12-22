@@ -1,5 +1,6 @@
 # From Coolify's public recipe authentik.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/authentik
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   authentik-server:
     image: ghcr.io/goauthentik/server:${AUTHENTIK_TAG:-2026.8.5}
@@ -27,7 +28,7 @@ services:
       postgresql:
         condition: service_healthy
     ports:
-    - 9000:9000
+    - 127.0.0.1:9000:9000
   authentik-worker:
     image: ghcr.io/goauthentik/server:${AUTHENTIK_TAG:-2026.8.5}
     restart: unless-stopped

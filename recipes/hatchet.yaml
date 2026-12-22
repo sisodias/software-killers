@@ -1,5 +1,6 @@
 # From Coolify's public recipe hatchet.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/hatchet
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   hatchet-dashboard:
     image: ghcr.io/hatchet-dev/hatchet/hatchet-dashboard:v0.120.6
@@ -20,7 +21,7 @@ services:
     - hatchet-certs:/hatchet/certs
     - hatchet-config:/hatchet/config
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
   hatchet-engine:
     image: ghcr.io/hatchet-dev/hatchet/hatchet-engine:v0.120.6
@@ -74,7 +75,7 @@ services:
     volumes:
     - rabbitmq-data:/var/lib/rabbitmq/
     ports:
-    - 15672:15672
+    - 127.0.0.1:15672:15672
     restart: unless-stopped
   migration:
     image: ghcr.io/hatchet-dev/hatchet/hatchet-migrate:v0.120.6

@@ -1,5 +1,6 @@
 # From Coolify's public recipe typesense.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/typesense
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   typesense:
     image: typesense/typesense:30.2
@@ -18,7 +19,7 @@ services:
       retries: 5
       timeout: 7s
     ports:
-    - 8108:8108
+    - 127.0.0.1:8108:8108
     restart: unless-stopped
 volumes:
   typesense_data:

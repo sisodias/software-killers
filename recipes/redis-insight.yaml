@@ -1,5 +1,6 @@
 # From Coolify's public recipe redis-insight.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/redis-insight
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   redisinsight:
     image: redis/redisinsight:2.70
@@ -23,7 +24,7 @@ services:
       timeout: 10s
       start_period: 10s
     ports:
-    - 5540:5540
+    - 127.0.0.1:5540:5540
     restart: unless-stopped
 volumes:
   redis_insight_data:

@@ -1,12 +1,13 @@
 # From Coolify's public recipe pi-hole.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/pi-hole
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   pihole:
     image: pihole/pihole:2026.11.0
     ports:
     - ${PIHOLE_DNS_BIND_ADDRESS:-127.0.0.1}:53:53/tcp
     - ${PIHOLE_DNS_BIND_ADDRESS:-127.0.0.1}:53:53/udp
-    - 8080:80
+    - 127.0.0.1:8080:80
     environment:
       TZ: ${TZ:-Europe/London}
       FTLCONF_webserver_api_password: ${PASSWORD_PIHOLE:?}

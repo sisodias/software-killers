@@ -1,5 +1,6 @@
 # From Coolify's public recipe metube.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/metube
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   metube:
     image: ghcr.io/alexta69/metube:2026.11.14
@@ -18,7 +19,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 8081:8081
+    - 127.0.0.1:8081:8081
     restart: unless-stopped
 volumes:
   metube-downloads:

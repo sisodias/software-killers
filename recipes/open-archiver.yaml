@@ -1,5 +1,6 @@
 # From Coolify's public recipe open-archiver.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/open-archiver
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   open-archiver:
     image: logiclabshq/open-archiver:v0.6.2
@@ -43,7 +44,7 @@ services:
       meilisearch:
         condition: service_healthy
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   postgres:
     image: postgres:17-alpine

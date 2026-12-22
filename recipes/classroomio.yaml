@@ -1,5 +1,6 @@
 # From Coolify's public recipe classroomio.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/classroomio
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   postgres:
     image: postgres:16-alpine
@@ -57,7 +58,7 @@ services:
       retries: 20
       start_period: 10s
     ports:
-    - 9000:9000
+    - 127.0.0.1:9000:9000
     restart: unless-stopped
   storage-init:
     image: chrislusf/seaweedfs:4.48
@@ -133,7 +134,7 @@ services:
       CSP_MEDIA_SRC_DOMAINS: ${ADDRESS:-http://localhost:9000}
       CSP_CONNECT_SRC_DOMAINS: ${ADDRESS:-http://localhost:9000}
     ports:
-    - 3082:3082
+    - 127.0.0.1:3082:3082
     restart: unless-stopped
   jobs:
     image: classroomio/jobs:${CIO_VERSION:-1.0.0}

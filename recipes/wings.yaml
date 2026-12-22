@@ -1,5 +1,6 @@
 # From Coolify's public recipe wings.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/wings
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   wings:
     image: ghcr.io/pterodactyl/wings:v1.13.5
@@ -15,8 +16,8 @@ services:
     - wings_lib:/var/lib/pterodactyl/
     - wings_logs:/var/log/pterodactyl/
     ports:
-    - 2022:2022
-    - 8443:8443
+    - 127.0.0.1:2022:2022
+    - 127.0.0.1:8443:8443
     restart: unless-stopped
     configs:
     - source: wings-config-yml

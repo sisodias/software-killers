@@ -1,5 +1,6 @@
 # From Coolify's public recipe radarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/radarr
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   radarr:
     image: lscr.io/linuxserver/radarr:7.0.3
@@ -20,7 +21,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 7878:7878
+    - 127.0.0.1:7878:7878
     restart: unless-stopped
 volumes:
   radarr-config:

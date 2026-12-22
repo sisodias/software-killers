@@ -1,5 +1,6 @@
 # From Coolify's public recipe langflow.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/langflow
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   langflow:
     image: langflowai/langflow:1.13.2
@@ -24,7 +25,7 @@ services:
     volumes:
     - langflow-data:/app/langflow
     ports:
-    - 7860:7860
+    - 127.0.0.1:7860:7860
     restart: unless-stopped
   postgres:
     image: postgres:18-alpine

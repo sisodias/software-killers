@@ -1,5 +1,6 @@
 # From Coolify's public recipe karakeep.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/karakeep
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   web:
     image: ghcr.io/karakeep-app/karakeep:0.35.0
@@ -15,7 +16,7 @@ services:
       DISABLE_SIGNUPS: ${DISABLE_SIGNUPS:-false}
       DATA_DIR: /data
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   chrome:
     image: ghcr.io/karakeep-app/karakeep-chrome:157.0.8103.78-r1

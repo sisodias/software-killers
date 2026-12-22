@@ -1,5 +1,6 @@
 # From Coolify's public recipe homarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/homarr
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   homarr:
     image: ghcr.io/homarr-labs/homarr:v2.13.1
@@ -20,5 +21,5 @@ services:
       timeout: 20s
       retries: 10
     ports:
-    - 7575:7575
+    - 127.0.0.1:7575:7575
     restart: unless-stopped

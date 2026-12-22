@@ -1,5 +1,6 @@
 # From Coolify's public recipe librespeed.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/librespeed
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   librespeed:
     container_name: librespeed
@@ -15,5 +16,5 @@ services:
       interval: 1m0s
       retries: 1
     ports:
-    - 8080:82
+    - 127.0.0.1:8080:82
     restart: unless-stopped

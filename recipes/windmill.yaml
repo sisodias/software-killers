@@ -1,5 +1,6 @@
 # From Coolify's public recipe windmill.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/windmill
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   db:
     image: postgres:18
@@ -39,7 +40,7 @@ services:
       timeout: 10s
       retries: 3
     ports:
-    - 8000:8000
+    - 127.0.0.1:8000:8000
     restart: unless-stopped
   windmill-worker-1:
     image: ghcr.io/windmill-labs/windmill:1.875.0

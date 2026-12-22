@@ -1,5 +1,6 @@
 # From Coolify's public recipe firefox.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/mozilla-firefox
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   firefox:
     image: jlesage/firefox:v26.09.1
@@ -17,7 +18,7 @@ services:
       timeout: 20s
       retries: 10
     ports:
-    - 5800:5800
+    - 127.0.0.1:5800:5800
     restart: unless-stopped
 volumes:
   firefox_config:

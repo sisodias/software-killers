@@ -1,5 +1,6 @@
 # From Coolify's public recipe beszel.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/beszel
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   beszel:
     image: henrygd/beszel:0.21.2
@@ -21,7 +22,7 @@ services:
       retries: 10
       start_period: 5s
     ports:
-    - 8090:8090
+    - 127.0.0.1:8090:8090
     restart: unless-stopped
   beszel-agent:
     image: henrygd/beszel-agent:0.21.2

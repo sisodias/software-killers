@@ -1,5 +1,6 @@
 # From Coolify's public recipe livekit.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/livekit
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   livekit:
     image: livekit/livekit-server:v1.13.11
@@ -15,9 +16,9 @@ services:
           udp_port: 7882-7889
           use_external_ip: ${LIVEKIT_USE_EXTERNAL_IP:-true}
     ports:
-    - 7881:7881/tcp
+    - 127.0.0.1:7881:7881/tcp
     - 7882-7889:7882-7889/udp
-    - 7880:7880
+    - 127.0.0.1:7880:7880
     depends_on:
       redis:
         condition: service_healthy

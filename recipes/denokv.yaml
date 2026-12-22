@@ -1,5 +1,6 @@
 # From Coolify's public recipe deno-kv.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/denokv
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   denokv:
     image: ghcr.io/denoland/denokv:0.14.0
@@ -19,7 +20,7 @@ services:
       timeout: 5s
       retries: 3
     ports:
-    - 4512:4512
+    - 127.0.0.1:4512:4512
     restart: unless-stopped
 volumes:
   app-data:

@@ -1,5 +1,6 @@
 # From Coolify's public recipe documenso.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/documenso
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   documenso:
     image: documenso/documenso:v2.22.0
@@ -129,7 +130,7 @@ services:
 
       ./start.sh
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   database:
     image: postgres:17

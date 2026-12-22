@@ -1,5 +1,6 @@
 # From Coolify's public recipe lidarr.yml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/lidarr
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   lidarr:
     image: lscr.io/linuxserver/lidarr:3.1.0.4875-ls40
@@ -21,7 +22,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 8686:8686
+    - 127.0.0.1:8686:8686
     restart: unless-stopped
 volumes:
   lidarr-config:

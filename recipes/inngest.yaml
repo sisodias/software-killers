@@ -1,5 +1,6 @@
 # From Coolify's public recipe inngest.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/inngest
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   inngest:
     image: inngest/inngest:v1.53.0
@@ -27,7 +28,7 @@ services:
       start_period: 40s
     restart: unless-stopped
     ports:
-    - 8288:8288
+    - 127.0.0.1:8288:8288
   postgres:
     image: postgres:17
     environment:

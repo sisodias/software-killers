@@ -1,5 +1,6 @@
 # From Coolify's public recipe openwa.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/openwa
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   openwa:
     image: ghcr.io/rmyndharis/openwa:0.30.3
@@ -58,7 +59,7 @@ services:
       retries: 3
       start_period: 30s
     ports:
-    - 2785:2785
+    - 127.0.0.1:2785:2785
     restart: unless-stopped
 volumes:
   openwa-data:

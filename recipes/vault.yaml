@@ -1,5 +1,6 @@
 # From Coolify's public recipe vault.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/vault
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   vault:
     image: hashicorp/vault:${VAULT_VERSION:-2.2.2}
@@ -19,7 +20,7 @@ services:
       retries: 12
       start_period: 15s
     ports:
-    - 8200:8200
+    - 127.0.0.1:8200:8200
     restart: unless-stopped
 volumes:
   vault-data:

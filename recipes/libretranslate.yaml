@@ -1,5 +1,6 @@
 # From Coolify's public recipe libretranslate.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/libretranslate
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   libretranslate:
     image: libretranslate/libretranslate:v1.9.6
@@ -15,7 +16,7 @@ services:
       - CMD-SHELL
       - ./venv/bin/python scripts/healthcheck.py
     ports:
-    - 5000:5000
+    - 127.0.0.1:5000:5000
     restart: unless-stopped
 volumes:
   libretranslate-api-keys:

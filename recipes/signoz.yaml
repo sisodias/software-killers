@@ -1,5 +1,6 @@
 # From Coolify's public recipe signoz.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/signoz
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   init-clickhouse:
     image: clickhouse/clickhouse-server:25.12.5-alpine
@@ -137,7 +138,7 @@ services:
       timeout: 5s
       retries: 3
     ports:
-    - 8080:8080
+    - 127.0.0.1:8080:8080
     restart: unless-stopped
   telemetrystore-migrator:
     image: signoz/signoz-otel-collector:v0.144.15
@@ -338,7 +339,7 @@ services:
       timeout: 5s
       retries: 3
     ports:
-    - 4318:4318
+    - 127.0.0.1:4318:4318
     restart: unless-stopped
 volumes:
   clickhouse:

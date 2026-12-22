@@ -1,5 +1,6 @@
 # From Coolify's public recipe notifuse.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/notifuse
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   notifuse:
     image: notifuse/notifuse:v44.0
@@ -37,7 +38,7 @@ services:
       postgres:
         condition: service_healthy
     ports:
-    - 8080:8080
+    - 127.0.0.1:8080:8080
     restart: unless-stopped
   postgres:
     image: postgres:18-alpine

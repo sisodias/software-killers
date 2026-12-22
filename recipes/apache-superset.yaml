@@ -1,5 +1,6 @@
 # From Coolify's public recipe superset-with-postgresql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/apache-superset
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   superset:
     image: amancevice/superset:6.1.0
@@ -25,7 +26,7 @@ services:
       timeout: 20s
       retries: 10
     ports:
-    - 8088:8088
+    - 127.0.0.1:8088:8088
     restart: unless-stopped
     configs:
     - source: superset-superset-config-py

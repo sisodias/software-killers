@@ -1,5 +1,6 @@
 # From Coolify's public recipe monica.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/monica
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   monica:
     image: monica:4.1.2-apache
@@ -31,7 +32,7 @@ services:
       mariadb:
         condition: service_healthy
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
   monica-cron:
     image: monica:4.1.2-apache

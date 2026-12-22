@@ -1,5 +1,6 @@
 # From Coolify's public recipe peertube.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/peertube
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   peertube:
     image: chocobozzz/peertube:v8.3.2
@@ -40,7 +41,7 @@ services:
         condition: service_healthy
     restart: always
     ports:
-    - 9000:9000
+    - 127.0.0.1:9000:9000
   postgres:
     image: postgres:17-alpine
     environment:

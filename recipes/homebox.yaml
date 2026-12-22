@@ -1,5 +1,6 @@
 # From Coolify's public recipe homebox.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/homebox
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   homebox:
     image: ghcr.io/sysadminsmedia/homebox:0.27.1
@@ -26,7 +27,7 @@ services:
       timeout: 5s
       retries: 10
     ports:
-    - 7745:7745
+    - 127.0.0.1:7745:7745
     restart: unless-stopped
 volumes:
   homebox-data:

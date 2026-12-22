@@ -1,5 +1,6 @@
 # From Coolify's public recipe strapi.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/strapi
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   strapi:
     image: elestio/strapi-production:v5.62.0
@@ -58,7 +59,7 @@ services:
       postgresql:
         condition: service_healthy
     ports:
-    - 1337:1337
+    - 127.0.0.1:1337:1337
     restart: unless-stopped
   postgresql:
     image: elestio/postgres:16

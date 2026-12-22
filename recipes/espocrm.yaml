@@ -1,5 +1,6 @@
 # From Coolify's public recipe espocrm.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/espocrm
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   espocrm:
     image: espocrm/espocrm:10
@@ -31,7 +32,7 @@ services:
       timeout: 20s
       retries: 3
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
   espocrm-daemon:
     image: espocrm/espocrm:10
     container_name: espocrm-daemon
@@ -76,7 +77,7 @@ services:
       timeout: 20s
       retries: 3
     ports:
-    - 8081:8080
+    - 127.0.0.1:8081:8080
   espocrm-db:
     image: mariadb:12.3
     container_name: espocrm-db

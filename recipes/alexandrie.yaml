@@ -1,5 +1,6 @@
 # From Coolify's public recipe alexandrie.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/alexandrie
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   frontend:
     image: ghcr.io/smaug6739/alexandrie-frontend:v8.14.4
@@ -14,7 +15,7 @@ services:
     depends_on:
     - backend
     ports:
-    - 8200:8200
+    - 127.0.0.1:8200:8200
     restart: unless-stopped
   backend:
     image: ghcr.io/smaug6739/alexandrie-backend:v8.14.4
@@ -45,7 +46,7 @@ services:
       rustfs:
         condition: service_healthy
     ports:
-    - 8201:8201
+    - 127.0.0.1:8201:8201
     restart: unless-stopped
   mysql:
     image: mysql:8.0
@@ -88,7 +89,7 @@ services:
       timeout: 5s
       retries: 5
     ports:
-    - 9000:9000
+    - 127.0.0.1:9000:9000
     restart: unless-stopped
 volumes:
   mysql-data:

@@ -1,5 +1,6 @@
 # From Coolify's public recipe pocket-id.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/pocket-id
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   pocket-id:
     image: ghcr.io/pocket-id/pocket-id:v2.19
@@ -32,7 +33,7 @@ services:
       retries: 3
       start_period: 10s
     ports:
-    - 1411:1411
+    - 127.0.0.1:1411:1411
     restart: unless-stopped
 volumes:
   pocket-id-data:

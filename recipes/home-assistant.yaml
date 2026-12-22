@@ -1,5 +1,6 @@
 # From Coolify's public recipe home-assistant.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/home-assistant
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   homeassistant:
     image: ghcr.io/home-assistant/home-assistant:2026.11.1
@@ -21,7 +22,7 @@ services:
       retries: 3
       start_period: 60s
     ports:
-    - 8123:8123
+    - 127.0.0.1:8123:8123
     restart: unless-stopped
     configs:
     - source: homeassistant-configuration-yaml

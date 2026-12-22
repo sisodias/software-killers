@@ -1,5 +1,6 @@
 # From Coolify's public recipe gitea.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/gitea
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   gitea:
     image: gitea/gitea:28.4.0
@@ -7,8 +8,8 @@ services:
       USER_UID: '1000'
       USER_GID: '1000'
     ports:
-    - '22222:22'
-    - 3000:3000
+    - 127.0.0.1:22222:22
+    - 127.0.0.1:3000:3000
     volumes:
     - gitea-data:/data
     - gitea-timezone:/etc/timezone:ro

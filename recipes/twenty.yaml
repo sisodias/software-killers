@@ -1,5 +1,6 @@
 # From Coolify's public recipe twenty.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/twenty
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   twenty:
     image: twentycrm/twenty:v2.58
@@ -53,7 +54,7 @@ services:
       redis:
         condition: service_healthy
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   worker:
     image: twentycrm/twenty:v2.58

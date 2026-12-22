@@ -1,5 +1,6 @@
 # From Coolify's public recipe anythingllm.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/anythingllm
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   anything-llm:
     image: mintplexlabs/anythingllm:1.19.0
@@ -27,7 +28,7 @@ services:
     - anythingllm-outputs:/app/collector/outputs
     user: ${UID:-1000}:${GID:-1000}
     ports:
-    - 3001:3001
+    - 127.0.0.1:3001:3001
     restart: unless-stopped
 volumes:
   anythingllm-hot:

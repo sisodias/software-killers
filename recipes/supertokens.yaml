@@ -1,5 +1,6 @@
 # From Coolify's public recipe supertokens-with-postgresql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/supertokens
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   supertokens:
     image: registry.supertokens.io/supertokens/supertokens-postgresql:12.5.0
@@ -16,7 +17,7 @@ services:
       timeout: 5s
       retries: 5
     ports:
-    - 3567:3567
+    - 127.0.0.1:3567:3567
     restart: unless-stopped
   postgres:
     image: postgres:16

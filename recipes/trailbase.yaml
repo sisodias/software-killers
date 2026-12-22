@@ -1,5 +1,6 @@
 # From Coolify's public recipe trailbase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/trailbase
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   trailbase:
     image: trailbase/trailbase:0.35.12
@@ -17,7 +18,7 @@ services:
       retries: 5
       start_period: 10s
     ports:
-    - 4000:4000
+    - 127.0.0.1:4000:4000
     restart: unless-stopped
 volumes:
   trailbase-data:

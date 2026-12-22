@@ -1,5 +1,6 @@
 # From Coolify's public recipe rabbitmq.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/rabbitmq
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   rabbitmq:
     image: rabbitmq:4-management
@@ -10,7 +11,7 @@ services:
       PORT: ${PORT:-5672}
     ports:
     - ${PORT:-5672}:5672
-    - 15672:15672
+    - 127.0.0.1:15672:15672
     healthcheck:
       test: rabbitmq-diagnostics -q check_port_connectivity
       interval: 5s

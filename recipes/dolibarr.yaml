@@ -1,5 +1,6 @@
 # From Coolify's public recipe dolibarr.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/dolibarr
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   dolibarr:
     image: dolibarr/dolibarr:24.0.2
@@ -30,7 +31,7 @@ services:
       timeout: 10s
       retries: 15
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
   mariadb:
     image: mariadb:13.0.2

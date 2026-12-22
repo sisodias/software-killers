@@ -1,5 +1,6 @@
 # From Coolify's public recipe audiobookshelf.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/audiobookshelf
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   audiobookshelf:
     image: ghcr.io/advplyr/audiobookshelf:2.37.2
@@ -19,7 +20,7 @@ services:
       retries: 3
       start_period: 15s
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
 volumes:
   audiobookshelf-audiobooks:

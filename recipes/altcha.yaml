@@ -1,5 +1,6 @@
 # From Coolify's public recipe altcha.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/altcha
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   altcha:
     image: ghcr.io/altcha-org/sentinel:${ALTCHA_VERSION:-1.43.0}
@@ -16,7 +17,7 @@ services:
       retries: 10
       start_period: 10s
     ports:
-    - 8080:8080
+    - 127.0.0.1:8080:8080
     restart: unless-stopped
 volumes:
   altcha-data:

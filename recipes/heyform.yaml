@@ -1,5 +1,6 @@
 # From Coolify's public recipe heyform.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/heyform
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   heyform:
     image: heyform/community-edition:v3.0.6
@@ -26,7 +27,7 @@ services:
       timeout: 5s
       retries: 3
     ports:
-    - 9157:9157
+    - 127.0.0.1:9157:9157
     restart: unless-stopped
   mongo:
     image: percona/percona-server-mongodb:8.3.13

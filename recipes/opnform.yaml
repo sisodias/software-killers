@@ -1,5 +1,6 @@
 # From Coolify's public recipe opnform.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/opnform
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   opnform-api:
     image: jhumanj/opnform-api:2.8.4
@@ -279,7 +280,7 @@ services:
       retries: 3
       start_period: 40s
     ports:
-    - 8080:80
+    - 127.0.0.1:8080:80
     restart: unless-stopped
     configs:
     - source: nginx-default-conf

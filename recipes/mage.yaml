@@ -1,5 +1,6 @@
 # From Coolify's public recipe mage-ai.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/mage
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   mage-ai:
     image: mageai/mageai:0.9.80
@@ -24,6 +25,6 @@ services:
       timeout: 10s
       retries: 5
     ports:
-    - 6789:6789
+    - 127.0.0.1:6789:6789
 volumes:
   mageai_data:

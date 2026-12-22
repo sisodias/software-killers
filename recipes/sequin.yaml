@@ -1,5 +1,6 @@
 # From Coolify's public recipe sequin.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/sequin
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   sequin:
     image: sequin/sequin:v0.14.6
@@ -29,7 +30,7 @@ services:
       - curl
       - http://localhost:7376/health
     ports:
-    - 7376:7376
+    - 127.0.0.1:7376:7376
     restart: unless-stopped
   postgres:
     image: postgres:16

@@ -1,5 +1,6 @@
 # From Coolify's public recipe openpanel.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/openpanel
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   openpanel-dashboard:
     image: lindesvard/openpanel-dashboard:2
@@ -31,7 +32,7 @@ services:
       retries: 5
       start_period: 15s
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   openpanel-api:
     image: lindesvard/openpanel-api:2
@@ -71,7 +72,7 @@ services:
       timeout: 5s
       retries: 5
     ports:
-    - 3001:3000
+    - 127.0.0.1:3001:3000
     restart: unless-stopped
   openpanel-worker:
     image: lindesvard/openpanel-worker:2
@@ -102,7 +103,7 @@ services:
       retries: 5
       start_period: 5s
     ports:
-    - 3002:3000
+    - 127.0.0.1:3002:3000
     restart: unless-stopped
   postgres:
     image: postgres:16-alpine

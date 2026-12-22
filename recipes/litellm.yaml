@@ -1,5 +1,6 @@
 # From Coolify's public recipe litellm.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/litellm
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   litellm:
     image: ghcr.io/berriai/litellm-database:1.109.1
@@ -49,7 +50,7 @@ services:
     - --max_requests_before_restart
     - '1000'
     ports:
-    - 4000:4000
+    - 127.0.0.1:4000:4000
     restart: unless-stopped
     configs:
     - source: litellm-config-yaml

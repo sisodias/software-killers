@@ -1,5 +1,6 @@
 # From Coolify's public recipe infisical.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/infisical
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   backend:
     image: infisical/infisical:v0.167.10
@@ -31,7 +32,7 @@ services:
       db:
         condition: service_healthy
     ports:
-    - 8080:8080
+    - 127.0.0.1:8080:8080
     restart: unless-stopped
   redis:
     image: redis:7

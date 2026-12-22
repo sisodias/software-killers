@@ -1,5 +1,6 @@
 # From Coolify's public recipe unstructured.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/unstructured
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   unstructured:
     image: downloads.unstructured.io/unstructured-io/unstructured-api:0.1.16
@@ -15,5 +16,5 @@ services:
       timeout: 30s
       retries: 10
     ports:
-    - 8000:8000
+    - 127.0.0.1:8000:8000
     restart: unless-stopped

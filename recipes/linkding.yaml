@@ -1,5 +1,6 @@
 # From Coolify's public recipe linkding.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/linkding
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   linkding:
     image: sissbruecker/linkding:1.47.0
@@ -15,7 +16,7 @@ services:
       interval: 5s
       timeout: 5s
     ports:
-    - 9090:9090
+    - 127.0.0.1:9090:9090
     restart: unless-stopped
 volumes:
   linkding_data:

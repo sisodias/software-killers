@@ -1,5 +1,6 @@
 # From Coolify's public recipe docmost.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/docmost
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   docmost:
     image: docmost/docmost:0.97.0
@@ -34,7 +35,7 @@ services:
       timeout: 10s
       retries: 20
     ports:
-    - 3000:3000
+    - 127.0.0.1:3000:3000
     restart: unless-stopped
   postgresql:
     image: postgres:18-alpine

@@ -1,5 +1,6 @@
 # From Coolify's public recipe budibase.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/budibase
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   app-service:
     image: budibase.docker.scarf.sh/budibase/apps:v4.0.1
@@ -115,7 +116,7 @@ services:
       retries: 5
       start_period: 10s
     ports:
-    - 10000:10000
+    - 127.0.0.1:10000:10000
     restart: unless-stopped
   couchdb-service:
     image: budibase/database:2.1.0

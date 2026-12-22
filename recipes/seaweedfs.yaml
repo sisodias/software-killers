@@ -1,5 +1,6 @@
 # From Coolify's public recipe seaweedfs.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/seaweedfs
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   seaweedfs-master:
     image: chrislusf/seaweedfs:4.53
@@ -22,7 +23,7 @@ services:
       timeout: 5s
       retries: 10
     ports:
-    - 8333:8333
+    - 127.0.0.1:8333:8333
     restart: unless-stopped
     configs:
     - source: seaweedfs-master-base-config-json
@@ -52,7 +53,7 @@ services:
       seaweedfs-master:
         condition: service_healthy
     ports:
-    - 23646:23646
+    - 127.0.0.1:23646:23646
     restart: unless-stopped
 volumes:
   seaweedfs-admin-data:

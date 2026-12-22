@@ -1,5 +1,6 @@
 # From Coolify's public recipe esphome.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/esphome
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   esphome:
     image: ghcr.io/esphome/esphome:2026.10.2
@@ -12,7 +13,7 @@ services:
       ESPHOME_USERNAME: ${USER_ADMIN:-hubuser}
       ESPHOME_PASSWORD: ${PASSWORD_ADMIN:?}
     ports:
-    - 6052:6052
+    - 127.0.0.1:6052:6052
     restart: unless-stopped
 volumes:
   esp_config:

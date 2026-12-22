@@ -1,5 +1,6 @@
 # From Coolify's public recipe uptime-kuma.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/uptime-kuma
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   uptime-kuma:
     image: louislam/uptime-kuma:2
@@ -14,7 +15,7 @@ services:
       timeout: 5s
       retries: 10
     ports:
-    - 3001:3001
+    - 127.0.0.1:3001:3001
     restart: unless-stopped
 volumes:
   uptime-kuma-data:

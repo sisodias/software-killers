@@ -1,5 +1,6 @@
 # From Coolify's public recipe metamcp.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/metamcp
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   app:
     image: ghcr.io/metatool-ai/metamcp:2.4
@@ -27,7 +28,7 @@ services:
       timeout: 5s
       retries: 5
     ports:
-    - 12008:12008
+    - 127.0.0.1:12008:12008
     restart: unless-stopped
   postgres:
     image: postgres:16-alpine
