@@ -6,7 +6,7 @@ services:
     environment:
       ACCESS_TOKEN: ${PASSWORD_DENOKV:?}
     volumes:
-    - ${COOLIFY_VOLUME_APP}:/data
+    - app-data:/data
     command: --sqlite-path /data/denokv.sqlite serve --access-token ${PASSWORD_DENOKV:?}
     healthcheck:
       test:
@@ -21,3 +21,5 @@ services:
     ports:
     - 4512:4512
     restart: unless-stopped
+volumes:
+  app-data:

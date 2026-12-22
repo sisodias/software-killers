@@ -4,10 +4,10 @@ services:
   memos:
     image: neosmemo/memos:26.11.0
     volumes:
-    - memos/:/var/opt/memos
+    - memos:/var/opt/memos
     environment: {}
     ports:
     - 5230:5230
     restart: unless-stopped
 volumes:
-  memos/:
+  memos:

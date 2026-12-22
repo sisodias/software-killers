@@ -1,0 +1,32 @@
+name: Start a whole stack
+# What a reader does with "Your stack": fetch the script from the live site, run it, open every page. Once a month, and by hand.
+on:
+  schedule: [{ cron: '40 9 3 * *' }]
+  workflow_dispatch:
+    inputs:
+      stack: { description: 'Product ids, with commas between', required: false, default: '' }
+permissions:
+  contents: read
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - env:
+          STACK: ${{ inputs.stack || 'slack,1password,uptimerobot,mailchimp' }}
+        run: |
+          case "$STACK" in *[!a-z0-9,-]*) echo "Ids only"; exit 1;; esac
+          curl -fsSLo stack.sh "https://software.sisolabs.space/stack.sh?s=$STACK"
+          cat stack.sh
+          sh stack.sh
+          bad=0
+          for u in $(grep -o 'http://localhost:[0-9]*' stack.sh); do
+            n=0; code=000
+            while [ $n -lt 36 ]; do
+              code="$(curl -sL -o /dev/null -m 5 -w '%{http_code}' "$u" || true)"
+              case "$code" in 2??|401|403) break;; esac
+              n=$((n + 1)); sleep 5
+            done
+            case "$code" in 2??|401|403) echo "$u answered $code after $((n * 5)) s";; *) echo "$u did not answer: $code"; bad=1;; esac
+          done
+          exit $bad

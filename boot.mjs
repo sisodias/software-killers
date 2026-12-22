@@ -26,12 +26,13 @@ async function answer(url) {
   try {
     const r = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(8000) });
     const t = await r.text();
-    return { code: r.status, title: flat(/<title[^>]*>([^<]*)/i.exec(t)?.[1], 80) };
+    return { code: r.status, door: /log.?in|sign.?in|authentication required/i.test(t), title: flat(/<title[^>]*>([^<]*)/i.exec(t)?.[1], 80) };
   } catch (e) {
     return { code: 0, why: e.cause?.code || e.name };
   }
 }
-export const alive = (a) => (a.code >= 200 && a.code < 400) || a.code === 401;
+// Jenkins answers 403 with a sign-in page: that is a start.
+export const alive = (a) => (a.code >= 200 && a.code < 400) || a.code === 401 || (a.code === 403 && !!a.door);
 const trouble = (e) => {
   const l = String(e.stderr || e.message).split('\n').filter(Boolean);
   return flat(l.filter((x) => /error|invalid|denied|not found|no such|failed|unhealthy/i.test(x)).pop() || l.pop(), 140);
