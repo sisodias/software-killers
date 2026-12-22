@@ -1,0 +1,22 @@
+# From Coolify's public recipe open-webui.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/open-webui
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:v0.13.3
+    volumes:
+    - open-webui:/app/backend/data
+    environment: {}
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8080
+      interval: 5s
+      timeout: 30s
+      retries: 10
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  open-webui:

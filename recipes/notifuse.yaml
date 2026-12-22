@@ -1,0 +1,60 @@
+# From Coolify's public recipe notifuse.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/notifuse
+services:
+  notifuse:
+    image: notifuse/notifuse:v44.0
+    environment:
+      API_ENDPOINT: ${ADDRESS:-http://localhost:8080}
+      SECRET_KEY: ${REALBASE64_64_NOTIFUSE:?}
+      DB_HOST: postgres
+      DB_PORT: '5432'
+      DB_USER: ${USER_POSTGRES:-hubuser}
+      DB_PASSWORD: ${PASSWORD_POSTGRES:?}
+      DB_NAME: notifuse_system
+      DB_SSLMODE: disable
+      ROOT_EMAIL: ${NOTIFUSE_ROOT_EMAIL:?}
+      SMTP_HOST: ${NOTIFUSE_SMTP_HOST}
+      SMTP_PORT: ${NOTIFUSE_SMTP_PORT}
+      SMTP_USERNAME: ${NOTIFUSE_SMTP_USERNAME}
+      SMTP_PASSWORD: ${NOTIFUSE_SMTP_PASSWORD}
+      SMTP_FROM_EMAIL: ${NOTIFUSE_SMTP_FROM_EMAIL}
+      SMTP_FROM_NAME: ${NOTIFUSE_SMTP_FROM_NAME}
+      SMTP_EHLO_HOSTNAME: ${NOTIFUSE_SMTP_EHLO_HOSTNAME}
+    volumes:
+    - notifuse-data:/app/data
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:8080/healthz
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: notifuse_system
+    volumes:
+    - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  notifuse-data:
+  postgres-data:

@@ -1,8 +1,8 @@
-# From Coolify's public recipe linkding-plus.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# From Coolify's public recipe linkding.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/linkding
 services:
-  linkding-plus:
-    image: sissbruecker/linkding:1.47.0-plus
+  linkding:
+    image: sissbruecker/linkding:1.47.0
     volumes:
     - linkding_data:/etc/linkding/data
     environment:

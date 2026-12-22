@@ -1,16 +1,14 @@
-# From Coolify's public recipe supertokens-with-mysql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# From Coolify's public recipe supertokens-with-postgresql.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/supertokens
 services:
   supertokens:
-    image: registry.supertokens.io/supertokens/supertokens-mysql:10.1.4
+    image: registry.supertokens.io/supertokens/supertokens-postgresql:12.5.0
     depends_on:
-      mysql:
+      postgres:
         condition: service_healthy
     environment:
       API_KEYS: ${API_KEYS:-}
-      MYSQL_CONNECTION_URI: mysql://${USER_MYSQL:-hubuser}:${PASSWORD_MYSQL:?}@mysql:3306/${MYSQL_DATABASE:-supertokens}
-      MYSQL_USER: ${USER_MYSQL:-hubuser}
-      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
+      POSTGRESQL_CONNECTION_URI: '"postgresql://${USER_POSTGRESQL:-hubuser}:${PASSWORD_POSTGRESQL:?}@postgres:5432/${POSTGRES_DB:-supertokens}"'
     healthcheck:
       test: |
         bash -c 'exec 3<>/dev/tcp/127.0.0.1/3567 && echo -e "GET /hello HTTP/1.1\r\nhost: 127.0.0.1:3567\r\nConnection: close\r\n\r\n" >&3 && cat <&3 | grep "Hello"'
@@ -20,24 +18,25 @@ services:
     ports:
     - 3567:3567
     restart: unless-stopped
-  mysql:
-    image: mysql:26.10.0
+  postgres:
+    image: postgres:16
     environment:
-      MYSQL_ROOT_PASSWORD: ${PASSWORD_MYSQL:?}
-      MYSQL_USER: ${USER_MYSQL:-hubuser}
-      MYSQL_PASSWORD: ${PASSWORD_MYSQL:?}
-      MYSQL_DATABASE: ${MYSQL_DATABASE:-supertokens}
+      POSTGRES_USER: ${USER_POSTGRESQL:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRESQL:?}
+      POSTGRES_DB: ${POSTGRES_DB:-supertokens}
     volumes:
-    - supertokens-mysql-data:/var/lib/mysql
+    - supertokens-postgres-data:/var/lib/postgresql/data
     healthcheck:
       test:
       - CMD
-      - mysqladmin
-      - ping
-      - -h
-      - localhost
-      timeout: 20s
-      retries: 10
+      - pg_isready
+      - -U
+      - ${USER_POSTGRESQL:-hubuser}
+      - -d
+      - ${POSTGRES_DB:-supertokens}
+      interval: 5s
+      timeout: 5s
+      retries: 5
     restart: unless-stopped
 volumes:
-  supertokens-mysql-data:
+  supertokens-postgres-data:

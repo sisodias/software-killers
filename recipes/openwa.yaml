@@ -1,9 +1,8 @@
-# From Coolify's public recipe openwa-with-postgresql-and-redis.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# From Coolify's public recipe openwa.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/openwa
 services:
   openwa:
     image: ghcr.io/rmyndharis/openwa:0.30.3
-    restart: unless-stopped
     stop_grace_period: 75s
     security_opt:
     - no-new-privileges:true
@@ -31,14 +30,10 @@ services:
       BASE_URL: ${ADDRESS:-http://localhost:2785}
       DASHBOARD_URL: ${ADDRESS:-http://localhost:2785}
       API_MASTER_KEY: ${PASSWORD_OPENWA:?}
-      DATABASE_TYPE: postgres
-      DATABASE_HOST: postgresql
-      DATABASE_PORT: '5432'
-      DATABASE_USERNAME: ${USER_POSTGRES:-hubuser}
-      DATABASE_PASSWORD: ${PASSWORD_POSTGRES:?}
-      DATABASE_NAME: ${POSTGRES_DB:-openwa}
-      DATABASE_SYNCHRONIZE: 'false'
-      POSTGRES_SCHEMA: public
+      DATABASE_TYPE: sqlite
+      DATABASE_NAME: ./data/openwa.sqlite
+      DATABASE_SYNCHRONIZE: 'true'
+      DATABASE_LOGGING: 'false'
       ENGINE_TYPE: ${ENGINE_TYPE:-whatsapp-web.js}
       SESSION_DATA_PATH: ./data/sessions
       PUPPETEER_HEADLESS: 'true'
@@ -46,19 +41,12 @@ services:
       PUPPETEER_EXECUTABLE_PATH: /usr/local/bin/puppeteer-chrome
       STORAGE_TYPE: local
       STORAGE_LOCAL_PATH: ./data/media
-      REDIS_ENABLED: 'true'
-      REDIS_HOST: openwa-redis
-      REDIS_PORT: '6379'
-      QUEUE_ENABLED: 'true'
-      CACHE_ENABLED: 'true'
+      REDIS_ENABLED: 'false'
+      QUEUE_ENABLED: 'false'
+      CACHE_ENABLED: 'false'
       AUTO_START_SESSIONS: ${AUTO_START_SESSIONS:-false}
     volumes:
     - openwa-data:/app/data
-    depends_on:
-      postgresql:
-        condition: service_healthy
-      openwa-redis:
-        condition: service_healthy
     healthcheck:
       test:
       - CMD
@@ -68,44 +56,9 @@ services:
       interval: 30s
       timeout: 10s
       retries: 3
-      start_period: 45s
+      start_period: 30s
     ports:
     - 2785:2785
-  postgresql:
-    image: postgres:16-alpine
     restart: unless-stopped
-    security_opt:
-    - no-new-privileges:true
-    environment:
-      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
-      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
-      POSTGRES_DB: ${POSTGRES_DB:-openwa}
-    volumes:
-    - postgresql-data:/var/lib/postgresql/data
-    healthcheck:
-      test:
-      - CMD-SHELL
-      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
-      interval: 5s
-      timeout: 3s
-      retries: 5
-  openwa-redis:
-    image: redis:7-alpine
-    restart: unless-stopped
-    security_opt:
-    - no-new-privileges:true
-    command: redis-server --appendonly yes --maxmemory-policy noeviction
-    volumes:
-    - redis-data:/data
-    healthcheck:
-      test:
-      - CMD
-      - redis-cli
-      - ping
-      interval: 5s
-      timeout: 3s
-      retries: 5
 volumes:
   openwa-data:
-  postgresql-data:
-  redis-data:

@@ -1,0 +1,23 @@
+# From Coolify's public recipe firefox.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/mozilla-firefox
+services:
+  firefox:
+    image: jlesage/firefox:v26.09.1
+    environment: {}
+    volumes:
+    - firefox_config:/config
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:5800/
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 5800:5800
+    restart: unless-stopped
+volumes:
+  firefox_config:

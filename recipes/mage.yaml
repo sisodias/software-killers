@@ -1,0 +1,29 @@
+# From Coolify's public recipe mage-ai.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/mage
+services:
+  mage-ai:
+    image: mageai/mageai:0.9.80
+    command: mage start default_project
+    environment:
+      PROJECT_NAME: default_project
+      USER_CODE_PATH: /home/src/default_project
+      ENV: production
+    volumes:
+    - mageai_data:/home/src/
+    restart: unless-stopped
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -s
+      - -f
+      - -o
+      - /dev/null
+      - http://127.0.0.1:6789
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    ports:
+    - 6789:6789
+volumes:
+  mageai_data:

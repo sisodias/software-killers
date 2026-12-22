@@ -1,0 +1,21 @@
+# From Coolify's public recipe browserless.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/browserless
+services:
+  browserless:
+    image: ghcr.io/browserless/chromium:v2.63.1
+    environment:
+      TOKEN: ${PASSWORD_BROWSERLESS:?}
+    expose:
+    - 3000
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:3000/docs
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 3000:3000
+    restart: unless-stopped

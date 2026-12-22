@@ -1,4 +1,4 @@
-# From Coolify's public recipe keycloak-with-postgres.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# From Coolify's public recipe keycloak.yaml (Apache-2.0), changed by the Software Hub to run on its own.
 # How to start it: https://software.sisolabs.space/s/keycloak
 services:
   keycloak:
@@ -9,20 +9,12 @@ services:
       TZ: ${TIMEZONE:-UTC}
       KC_BOOTSTRAP_ADMIN_USERNAME: ${USER_ADMIN:-hubuser}
       KC_BOOTSTRAP_ADMIN_PASSWORD: ${PASSWORD_ADMIN:?}
-      KC_DB: postgres
-      KC_DB_USERNAME: ${USER_DATABASE:-hubuser}
-      KC_DB_PASSWORD: ${PASSWORD_64_DATABASE:?}
-      KC_DB_URL_PORT: '5432'
-      KC_DB_URL: jdbc:postgresql://postgres/${POSTGRESQL_DATABASE:-keycloak}
       KC_HOSTNAME: ${ADDRESS:-http://localhost:8080}
       KC_HTTP_ENABLED: ${KC_HTTP_ENABLED:-true}
       KC_HEALTH_ENABLED: ${KC_HEALTH_ENABLED:-true}
       KC_PROXY_HEADERS: ${KC_PROXY_HEADERS:-xforwarded}
     volumes:
     - keycloak-data:/opt/keycloak/data
-    depends_on:
-      postgres:
-        condition: service_healthy
     healthcheck:
       test:
       - CMD-SHELL
@@ -33,22 +25,5 @@ services:
     ports:
     - 8080:8080
     restart: unless-stopped
-  postgres:
-    image: postgres:16-alpine
-    volumes:
-    - keycloak-postgresql-data:/var/lib/postgresql/data
-    environment:
-      POSTGRES_USER: ${USER_DATABASE:-hubuser}
-      POSTGRES_PASSWORD: ${PASSWORD_64_DATABASE:?}
-      POSTGRES_DB: ${POSTGRESQL_DATABASE:-keycloak}
-    healthcheck:
-      test:
-      - CMD-SHELL
-      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
-      interval: 5s
-      timeout: 20s
-      retries: 10
-    restart: unless-stopped
 volumes:
   keycloak-data:
-  keycloak-postgresql-data:

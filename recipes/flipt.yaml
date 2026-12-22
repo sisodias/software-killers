@@ -1,0 +1,23 @@
+# From Coolify's public recipe flipt.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/flipt
+services:
+  flipt:
+    image: docker.flipt.io/flipt/flipt:v1.62.0
+    volumes:
+    - flipt-data:/var/opt/flipt
+    environment: {}
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - --spider
+      - --quiet
+      - http://127.0.0.1:8080
+      interval: 2s
+      timeout: 10s
+      retries: 15
+    ports:
+    - 8080:8080
+    restart: unless-stopped
+volumes:
+  flipt-data:
