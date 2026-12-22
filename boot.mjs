@@ -39,7 +39,7 @@ const trouble = (e) => {
 async function one([id, , port, , keys = '', asks = ''], out) {
   const date = new Date().toISOString().slice(0, 10);
   const text = readFileSync(`recipes/${id}.yaml`, 'utf8');
-  const dir = '/tmp/boot';
+  const dir = `/tmp/boot/${id}`; // its own folder: some apps leave files here that only root may touch, and that must not stop the next one
   mkdirSync(dir, { recursive: true });
   writeFileSync(`${dir}/compose.yaml`, text);
   const env = { ...secrets(keys), ...Object.fromEntries(asks.split(' ').filter(Boolean).map((k) => [k, 'to-be-filled-in'])) };
@@ -79,7 +79,7 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     said({ started: 'no', note: `${step}: ${trouble(e)}` });
   } finally {
     try { dc(['down', '-v', '--rmi', 'all', '--timeout', '3'], 120e3); } catch { /* the machine is thrown away */ }
-    rmSync(dir, { recursive: true, force: true });
+    try { rmSync(dir, { recursive: true, force: true }); } catch { /* so is what root left behind */ }
   }
 }
 // A machine having a bad day must not take back a start we saw; a changed recipe must earn it again.
