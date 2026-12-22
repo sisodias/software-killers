@@ -1,0 +1,10 @@
+id	started	date	seconds	memory_mb	disk_mb	containers	version	title	recipe	note
+activepieces	yes	2026-12-22	19	2373	665	3	0.93.0	Activepieces	b094728e75	
+actual-budget	yes	2026-12-22	8	241	121	1	26.11.0	Actual	d3f079c183	
+affine	yes	2026-12-22	18	213	446	3	0.27.4	AFFiNE	9c571bbfef	
+chatwoot	yes	2026-12-22	31	877	952	4	v4.19.1	SuperAdmin | Chatwoot	06b11b1e0c	
+ghost	yes	2026-12-22	16	620	453	2	6	Ghost	0580eb067b	
+mattermost	yes	2026-12-22	14	248	626	2	10.11.26	Mattermost	b6964388f9	
+penpot	no	2026-12-22							adcbbad190	starting: dependency failed to start: container boot-penpot-exporter-1 is unhealthy
+uptime-kuma	yes	2026-12-22	14	201	723	2	2	Uptime Kuma	489822af82	
+vaultwarden	yes	2026-12-22	6	8	93	1	1.37.5	Vaultwarden Web	630f9b444c	
