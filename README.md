@@ -33,7 +33,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 <!-- list -->
 
-874 of the 5,784 paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).
+875 of the 5,784 paid products compared so far can go today. The site is stricter: when few people use or look after the replacement, it says "Partly" or shows none. The rest, with what they would cost you, are in [answers](answers).
 
 ### [3D, VFX and animation](https://software.sisolabs.space/jobs/3d-animation)
 
@@ -1193,6 +1193,7 @@ The list is free to use under [CC BY 4.0](LICENSE). Credit "Software Hub, SISO L
 
 ### [Run another system](https://software.sisolabs.space/jobs/virtual-machines)
 
+- [VMware ESXi](https://software.sisolabs.space/s/vmware-esxi) → [Proxmox VE](https://software.sisolabs.space/s/proxmox-ve). You lose: vCenter and vMotion orchestration, certified vendor support and some backup tools
 - [VMware Workstation Player](https://software.sisolabs.space/s/vmware-workstation-player) → [VirtualBox](https://software.sisolabs.space/s/virtualbox). You lose: VMware's faster 3D DirectX graphics acceleration and native .vmx file compatibility
 - [Windows Virtual PC](https://software.sisolabs.space/s/windows-virtual-pc) → [VirtualBox](https://software.sisolabs.space/s/virtualbox). You lose: Pre-licensed Windows XP Mode image and seamless legacy XP desktop windowing
 
