@@ -4,6 +4,23 @@ Paid software, the open source that does its job, and what you would lose by swi
 
 Look anything up at [software.sisolabs.space](https://software.sisolabs.space). It reads this list.
 
+<!-- siso-bigger:start software-killers. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#software-killers"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/software-killers-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/software-killers.svg" width="820" alt="A slow zoom out from Software Killers, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | Software Killers |
+|---|---|
+| **Where it fits** | Part of Software Hub, which shows what businesses pay for. |
+| **Today** | More than 5,700 paid products compared with open source. About one in seven has a free one a typical customer could move to today, and we say what they'd lose. |
+| **At 100 times the size** | Every tool a business rents, with an honest answer from people who have used both. |
+| **The impossible job** | No business pays for software just because it didn't know there was a choice. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## Found a wrong answer?
 
 - **Fastest:** [fill in the form](../../issues/new?template=fix.yml). A robot turns it into a change and we review it.
