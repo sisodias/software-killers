@@ -3,12 +3,9 @@ anaplan	Anaplan	no	-	Hyperblock multi-dimensional planning engine, enterprise sc
 causal	Causal	part	grist	Live accounting/HRIS actuals sync, time-series formulas, Monte Carlo and scenario sliders	Structured relational spreadsheets, formulas and custom financial tables
 cube-cubesoftware	Cube	no	-	Bi-directional Excel and Google Sheets sync, multi-dimensional cube and ERP connectors	
 fathom-fathomhq	Fathom	no	-	Out-of-the-box Xero/QuickBooks consolidation, 3-way forecasts and board PDF reports	
-fleur	FLEUR	no	-	Simple aesthetic iOS/mobile personal budget planner and quick daily expense logging	
 float	Float	no	-	Live Xero/QuickBooks invoice and bill sync with automated daily cash runway	
 jirav	Jirav	part	grist	Automated QuickBooks/Xero/Gusto sync, 3-statement driver templates and CFO board packs	Custom financial spreadsheets, formulas and scenario tables
 liveplan	LivePlan	no	-	Guided SBA business plan writer, 500+ templates and industry financial benchmarks	
-maple-mymapleadvisor	MAPLE	no	-	Personal financial planning scenarios, retirement modeling and guided advisor companion	
-modern-treasury	Modern Treasury	part	formance	Pre-certified commercial bank ACH/Wire connections, compliance rails and bank reconciliation	Programmable double-entry financial ledger and payment orchestration engine
 pigment	Pigment	no	-	Multi-dimensional enterprise planning engine, live ERP/HRIS connectors and scenario governance	
 planful	Planful	no	-	Enterprise financial consolidation, FP&A scenario modeling, Excel add-in and ERP sync	
 qapital	Qapital	no	-	Regulated savings accounts, debit card round-ups, automated transfers and investing	

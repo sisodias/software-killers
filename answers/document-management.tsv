@@ -2,10 +2,10 @@ id	product	answer	replacement	you lose	you keep
 docsend	DocSend	yes	papermark	Turnkey Dropbox integration, hosted zero-ops reliability and polished enterprise VDR billing	Tracked document links, viewer analytics and data rooms
 docuware	DocuWare	part	paperless-ngx	Multi-step AP invoice approval workflows, web e-forms and ERP accounting connectors	Automated OCR indexing, tagging, search and document archiving
 filehold	FileHold	part	paperless-ngx	Check-in/check-out versioning, formal document approval routing and Microsoft Office desktop add-ins	Automated OCR capture, tagging, full-text search and archiving
+gofileroom	GoFileRoom	no	-	CPA tax-workpaper DMS, UltraTax CS integration and client tax-filing workflows	
 hyland-onbase	Hyland OnBase	no	-	Certified Epic EHR healthcare links, municipal case-management workflows and enterprise records compliance	
 imanage	iManage	no	-	Law-firm Outlook matter filing, Word legal versioning, ethical walls and legal compliance	
 laserfiche	Laserfiche	part	alfresco	Visual e-forms/BPA process builder, public records portals and SEC/FINRA retention compliance	Centralized document archiving, OCR search, versioning and permissions
 m-files	M-Files	part	mayan-edms	Windows Explorer virtual drive, native M365 co-authoring and ISO quality-management workflows	Metadata-tagged storage, OCR, version control and role permissions
 netdocuments	NetDocuments	no	-	Matter-centric legal workspaces, predictive Outlook filing, Word legal add-ins and ethical walls	
 opentext	OpenText	part	alfresco	Native SAP xECM integration, global regulatory records holds and enterprise vendor SLAs	Enterprise document repository, versioning, metadata and access permissions
-paperpile	Paperpile	yes	zotero	Native Google Drive PDF storage and Paperpile's ultra-fast Google Docs UX	Browser paper capture, Google Docs/Word citing, annotations

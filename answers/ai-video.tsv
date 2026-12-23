@@ -1,23 +1,21 @@
 id	product	answer	replacement	you lose	you keep
-akool	Akool	no	-	Hosted streaming avatars, cloud GPU face-swap models and commercial developer API	
+arcads	Arcads	part	open-ai-ugc	Licensed human-actor avatar library, hosted GPU rendering and turnkey ad voices	Self-hosted AI UGC talking-head video generation pipeline
 boolvideo	Boolvideo	no	-	Product-URL scraping into e-commerce ad templates, cloud GPU and hosted voices	
-capcut-ai	CapCut AI	no	-	Polished mobile/desktop timeline editor, trending TikTok templates and cloud AI effects	
 claude-motion	Claude Motion	part	open-motion-archive228	Bundled hosted Claude models and zero-setup web preview workspace	Turning written reports into code-generated animated motion videos
+creatify	Creatify	no	-	Hosted AI avatar video generation from product URLs	
 deevid-ai	DeeVid AI	no	-	Cloud-hosted video diffusion models without owning an expensive local GPU	
-detail	Detail	no	-	iOS/Mac multi-cam recording, teleprompter, auto-cuts and instant creator captions	
 domoai	DomoAI	part	comfyui	Hosted cloud GPUs, turnkey anime style presets and one-click video restyling	Local AI video stylization, ControlNet and frame animation
-flexclip	FlexClip	no	-	Browser drag-and-drop timeline, licensed stock media library and ready-made templates	
 fliki	Fliki	part	moneyprinterturbo	Realistic hosted AI voices, talking avatars, licensed stock media and web editor	Automated script-to-video assembly with captions and voiceover
-grok-imagine	Grok Imagine	no	-	Hosted xAI image/video models, cloud GPUs and instant X app generation	
+gling	Gling	part	badwords	Cloud AI bad-take selection, auto-framing zooms and polished web review UI	Automatic silence and filler-word removal exporting to editors
+guideless	Guideless	no	-	Browser workflow capture, auto-zoomed screen tutorials and AI voiceover guides	
 hailuo-ai	Hailuo AI	part	comfyui	Proprietary MiniMax video model quality and instant cloud GPU generation	Self-hosted text-to-video and image-to-video generation with open models
-hedra	Hedra	no	-	Proprietary Character-model lip-sync quality, expressive acting and cloud GPU hosting	
+higgsfield-ai	Higgsfield AI	no	-	Proprietary cinematic camera-motion video models, one-click VFX presets, and cloud GPUs	
 invideo	InVideo	part	moneyprinterturbo	Thousands of marketing templates, licensed stock footage and drag-and-drop browser editor	Automated short-form video creation from topics and scripts
 invideo-ai	InVideo AI	part	moneyprinterturbo	Licensed iStock/Storyblocks footage, natural voiceovers and conversational web video editing	Automated topic-to-video generation with script, clips and captions
-invideo-invideoai	InVideo	no	-	Licensed commercial stock library, browser timeline editor and cloud video rendering	
 ltx-studio	LTX Studio	no	-	Bundled hosted AI video models, cloud GPU rendering, and one-click character consistency	
+luma-ai-dream-machine	Luma AI (Dream Machine)	part	wan2-1	Luma's proprietary Ray video model, cloud GPU cluster and 3D capture app	Local text-to-video and image-to-video generation on own GPU
 luma-dream-machine	Luma Dream Machine	part	comfyui	Proprietary Luma Ray video quality, keyframe UI and cloud GPU rendering	Text-to-video and image-to-video generation on your own GPU
 lumen5	Lumen5	part	moneyprinterturbo	B2B brand templates, licensed stock video library and drag-and-drop team editor	Automated text-to-video assembly with captions and narration
-magic-hour	Magic Hour	no	-	Hosted cloud GPU studio, commercial API and zero-setup video-to-video pipelines	
 magiclight	MagicLight	no	-	Hosted cloud GPU rendering, consistent animated story models and zero local setup	
 makeugc	MakeUGC	no	-	Hosted AI video/voice models, licensed UGC actor library and cloud rendering	
 openart-ai	Openart AI	part	comfyui	Hosted cloud GPU credits, one-click web UI and bundled proprietary video models	Local AI image/video workflows, LoRAs and character pipelines
@@ -26,11 +24,9 @@ pictory	Pictory	part	moneyprinterturbo	Licensed Getty/Storyblocks media, brand k
 revid	Revid	part	moneyprinterturbo	Cloud rendering, viral hook templates, hosted voices and browser editing UI	Automated script-to-short-video assembly with captions and stock clips
 sora-openai	Sora	no	-	Hosted OpenAI video model quality, physics coherence and zero GPU hardware	
 storyshort	StoryShort	part	moneyprinterturbo	Hosted AI image generation, ElevenLabs voices and automated TikTok/YouTube scheduling	Automated faceless short-video creation with voiceover and captions
-syllaby	Syllaby	no	-	Viral topic discovery, AI voiceovers, automated faceless video rendering and social scheduling	
 veo	Veo	no	-	Hosted Google Veo cinematic model, native audio generation and cloud compute	
 vid-ai	Vid.AI	no	-	Cloud-hosted AI video rendering, marketing analytics and hosted distribution tools	
 videogen	VideoGen	part	moneyprinterturbo	Hosted cloud rendering API, licensed stock library and commercial AI voices	Script-to-video assembly with narration, stock footage and subtitles
-vidiq-ai	vidIQ AI	no	-	YouTube keyword/view telemetry, channel audits, competitor tracking and AI title ideas	
 vidyo	Vidyo	part	ai-youtube-shorts-generator	Cloud processing, styled caption templates, multi-speaker layouts and social publishing	Automated clipping and vertical reframing of long-form videos
 viggle	VIGGLE	part	kawarimi-local-character-swap	Cloud GPU rendering, viral motion template library and mobile/web convenience	Local AI character swapping onto reference motion videos
 vizard	Vizard	part	ai-youtube-shorts-generator	Cloud timeline editor, branded caption templates, auto-scheduling and zero-GPU hosting	Automated vertical short-clip extraction from long videos

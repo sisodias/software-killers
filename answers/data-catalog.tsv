@@ -3,6 +3,7 @@ alation	Alation	part	datahub	Built-in Compose SQL editor, behavioral query popul
 atlan	Atlan	yes	datahub	Polished managed SaaS UX, zero-ops maintenance and automated active governance playbooks	Metadata catalog, column lineage, glossary and warehouse connectors
 bigeye	Bigeye	part	elementary	Standalone ML metric anomaly monitors, cross-database reconciliation and managed enterprise UI	Automated dbt freshness, volume and schema quality checks
 collibra	Collibra	part	datahub	Deep regulatory compliance workflows, GDPR privacy stewardship and enterprise consulting ecosystem	Enterprise metadata catalog, lineage tracking and business glossary
+data-studio	Data Studio	no	-	Master data cleansing, entity matching, address enrichment and data quality pipelines	
 data-world	data.world	part	datahub	Public open-data community hub, RDF knowledge-graph queries and managed cloud hosting	Internal enterprise data cataloging, documentation and lineage discovery
 monte-carlo	Monte Carlo	part	elementary	Zero-config ML anomaly detection across non-dbt pipelines, BI impact and managed SaaS	dbt data quality tests, schema alerts and lineage
 select-star	Select Star	yes	datahub	Zero-setup SaaS deployment, instant usage popularity metrics and lighter maintenance	Automated warehouse-BI metadata catalog and column lineage

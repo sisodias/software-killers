@@ -4,5 +4,4 @@ clc-genomics	CLC Genomics	yes	galaxy	Polished local desktop Windows-Mac GUI, cur
 dnanexus	DNAnexus	part	galaxy	Managed cloud compute billing, hosted UK Biobank datasets and GxP-FDA compliance	Reproducible browser genomics pipelines and workflow sharing
 illumina-dragen	Illumina DRAGEN	part	galaxy	Proprietary FPGA hardware acceleration, 25-minute whole-genome speed and clinical IVD validation	Software-based NGS alignment and variant calling pipelines
 partek-flow	Partek Flow	part	galaxy	Interactive single-cell UMAP visual exploration, turnkey hosting and commercial bioinformatics support	Web multi-omics and RNA-seq pipelines without scripting
-rosalind	Rosalind	no	-	Interactive bioinformatics programming challenges, automated dataset grading and problem progression tree	
 seven-bridges	Seven Bridges	part	galaxy	Elastic cloud genomics compute, controlled TCGA-biobank data hosting and pharma compliance	Collaborative browser-based bioinformatics workflow building and pipeline execution

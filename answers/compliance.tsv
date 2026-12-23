@@ -6,8 +6,8 @@ affinity-itsaffinity	Affinity	part	comp-ai	Hosted AI policy assistant and indust
 archer	Archer	part	ciso-assistant	Custom enterprise workflow builder, regulatory feeds, and legacy ERP connectors	Risk registers, compliance mapping, and audit management
 auditboard	AuditBoard	part	ciso-assistant	SOX 404 testing workpapers, internal audit workflows, and auditor portals	Risk registers, control frameworks, and compliance tracking
 axeptio	Axeptio	part	c15t	Third-party consent proof vault, IAB TCF certification and branded no-code widgets	GDPR cookie banner, consent categories and preference logging
+chipp	Chipp	no	-	Hosted LLM billing, built-in Stripe paywalls and user credit metering	
 clarip	Clarip	part	fides	Automated web/database privacy discovery, enterprise legal UI and commercial support	DSR request workflows, data mapping and consent governance
-clickcease	ClickCease	no	-	Google Ads/Meta click-fraud detection and automated ad-platform IP exclusion sync	
 commanders-act-trustcommander	Commanders Act TrustCommander	no	-	IAB TCF certification, server-side tag governance, cookie scanning and enterprise SLA	
 complianz	Complianz	part	c15t	WordPress admin plugin, automated cookie scanning and generated legal policy pages	Cookie consent banner, opt-in preferences and script blocking
 conversant-consent-tool	Conversant Consent Tool	no	-	IAB TCF v2.2 certification required by programmatic ad exchanges and bidders	
@@ -17,33 +17,26 @@ cookiebot	Cookiebot	part	klaro	Automated cookie scanning, auto-blocking database
 cookiefirst	CookieFirst	part	c15t	Automated monthly cookie scanning, hosted audit logs and turnkey legal declarations	GDPR/CCPA cookie consent banner and script-blocking controls
 cookieyes	CookieYes	part	c15t	Automated monthly cookie scanner, Google Certified CMP status, and policy generator	Cookie consent banner, category controls, and consent records
 delve-delvetool	Delve	no	-	Qualitative interview transcript coding, memos, and thematic analysis	
-doubleverify	DoubleVerify	no	-	Accredited fraud detection, viewability metrics and brand safety	
+diligent-godiligent-ai	Diligent	no	-	Pre-built fintech KYB/AML compliance workflows, regulatory data feeds and audit logs	
 drata	Drata	part	comp-ai	Continuous cloud evidence connectors, laptop compliance agent, and Trust Center	Compliance frameworks, policy templates, and audit readiness checklists
 efilli	Efilli	part	c15t	KVKK/GDPR cookie scanning, Turkish legal compliance templates and hosted logs	Cookie consent banner and opt-in script management
 evidon	Evidon	no	-	AdChoices/IAB compliance certification, global tag-drift monitoring and enterprise support	
-forter	Forter	no	-	Cross-merchant identity fraud graph, real-time ML scoring and chargeback guarantee	
-fraud-blocker	Fraud Blocker	no	-	Google Ads click-fraud scoring and automated PPC campaign IP exclusion	
 hulkapps-gdpr-ccpa-compliance-manager	HulkApps GDPR/CCPA Compliance Manager	no	-	Native Shopify Customer Privacy API sync, automated data-request forms and store app	
-integral-ad-science	Integral Ad Science	no	-	Accredited viewability scoring, brand safety and fraud verification	
 iubenda	iubenda	part	klaro	Lawyer-maintained legal documents, hosted consent database, and IAB TCF certification	Cookie consent banner and third-party script blocking
-konduto	Konduto	no	-	Real-time behavioral fraud scoring and Latin American e-commerce risk network	
-kount	Kount	no	-	Equifax identity-trust network, real-time payment fraud scoring and chargeback defense	
 legal-monster	Legal Monster	part	c15t	Hosted versioned Terms/Privacy acceptance widgets and managed legal audit trails	Cookie consent banner and stored user consent records
-monsido	Monsido	no	-	Automated WCAG accessibility audits, broken-link checks and site quality governance	
+marshal	Marshal	part	google-lighthouse	Continuous multi-page compliance monitoring, remediation tracking and formal audit documentation	Single-page automated WCAG accessibility checks in Chrome
 moove-gdpr-consent	Moove GDPR Consent	part	cookieconsent	No-code WordPress admin controls and automatic WordPress script hooking	GDPR cookie banner, category toggles and consent storage
-novomind-ishop	novomind iSHOP	no	-	Enterprise e-commerce catalog, checkout engine, omnichannel OMS and storefront	
 oneleet	Oneleet	part	comp-ai	Bundled penetration testing, vCISO advisory, and automated cloud monitors	SOC 2, ISO 27001 policies, control tracking
 onetrust	OneTrust	part	ciso-assistant	Automated data discovery, DSAR fulfillment workflows, and certified cookie CMP	Privacy risk assessments, compliance frameworks, and control tracking
 osano	Osano	part	klaro	DSAR request portal, vendor risk database, and regulatory fine guarantee	Website cookie consent banner and script blocking
 pandectes	Pandectes	no	-	Native Shopify Customer Privacy API integration, auto-scanning and DSR portal	
-piwik-pro-core	Piwik PRO Core	no	-	Privacy-first web analytics dashboards, tag manager and EU-hosted visitor reports	
+paxton-ai	Paxton AI	no	-	Legal/regulatory compliance database, citation engine and hosted legal AI	
 pyyaml	PyYAML	yes	pyyaml-pure	Fast C libyaml parsing bindings and PyYAML ecosystem maturity	Drop-in Python YAML parsing and emitting
 quantcast-choice	Quantcast Choice	no	-	Google-certified IAB TCF v2.2 CMP ID required for programmatic ad monetization	
-riskified	Riskified	no	-	Cross-retailer fraud ML network, instant order approvals and chargeback guarantee	
 scrut	Scrut	part	comp-ai	Continuous cloud security scans, automated evidence connectors, and vendor questionnaires	Compliance frameworks, policy docs, and audit readiness tracking
+seal-seal-run	Seal	no	-	Hardware manufacturing work instructions, eQMS traceability and regulated compliance logs	
 secureframe	Secureframe	part	comp-ai	Automated cloud evidence monitors, employee training, and AI RFP autofill	Compliance frameworks, policy management, and audit checklists
 segment-consent-manager	Segment Consent Manager	part	c15t	Native Twilio Segment destination gating without writing custom wrapper code	Consent banner UI and user tracking preference storage
-seon	Seon	part	marble	Email, phone, and social digital-footprint enrichment feeds and device fingerprinting intelligence	Real-time fraud and AML rule decisioning engine
 servicenow-grc	ServiceNow GRC	part	ciso-assistant	ServiceNow CMDB integration, enterprise ITSM workflows, and automated attestations	Risk registers, compliance framework mapping, and audit tracking
 snigel-adconsent	snigel AdConsent	no	-	Google-certified IAB TCF v2.2 CMP ID and programmatic header-bidding integration	
 sourcepoint	Sourcepoint	no	-	Google-certified IAB TCF CMP, consent-or-pay paywalls and publisher ad recovery	
@@ -57,4 +50,3 @@ trustarc	TrustArc	part	klaro	TRUSTe certifications, regulatory intelligence feed
 uniconsent	Uniconsent	no	-	Google-certified IAB TCF v2.2 registration, CCPA/GPP signals and hosted CDN	
 usercentrics	Usercentrics	part	c15t	Google and IAB TCF certification, automated cookie scanning, and mobile SDKs	Customizable cookie consent banners and script blocking
 vanta	Vanta	part	comp-ai	300+ automated evidence integrations, endpoint device agent, and auditor marketplace	SOC 2, ISO 27001 controls, policies, tracking
-very-good-security	Very Good Security	no	-	Hosted PCI-DSS Level 1 certified network proxy offloading cardholder audit scope	

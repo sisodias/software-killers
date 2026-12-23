@@ -8,62 +8,62 @@ adform	Adform	no	-	Programmatic DSP media buying, DMP audiences and rich-media t
 adfox	ADFOX	part	revive-adserver	Yandex programmatic mediation, header bidding and hosted CDN delivery	Direct ad serving, zone pacing and click stats
 adloox	Adloox	no	-	Accredited ad fraud detection, viewability and brand-safety auditing	
 admixer	Admixer	no	-	Programmatic SSP, DSP, RTB exchange and buyer connections	
-admo-tv	Admo.tv	no	-	Broadcast TV and radio spot detection with traffic attribution	
 adriver	AdRiver	part	revive-adserver	Third-party campaign auditing, anti-fraud checks and programmatic pipes	Direct ad delivery, capping and basic reporting
 adroll	AdRoll	no	-	Cross-web retargeting inventory, audience matching and bid optimization	
 adscale	AdScale	no	-	Automated Google and Meta ad bidding synced with store data	
 adthrive	AdThrive	no	-	Managed programmatic demand, direct brand deals and creator payouts	
 adverticum	Adverticum	part	revive-adserver	Managed CDN hosting, rich-media formats and Hungarian agency integrations	Direct ad serving, targeting and campaign statistics
-albacross	Albacross	no	-	IP-to-company visitor lookup database and B2B intent alerts	
 amazon-advertising	Amazon Advertising	no	-	Sponsored placements inside Amazon search and product pages	
 aniview-ad-server	Aniview Ad Server	no	-	HTML5 video player, video header bidding and programmatic demand	
-anyclip	AnyClip	no	-	AI video scene indexing, hosted player and video monetization	
+aniview-video-ad-player	Aniview Video Ad Player	no	-	Programmatic video ad demand, VAST/VPAID header bidding and managed ad yield	
 appnexus	AppNexus	no	-	Real-time bidding exchange, buyer liquidity and programmatic marketplace	
-assertive-yield	Assertive Yield	no	-	Real-time bidstream analytics, dynamic price floors and traffic shaping	
+avanser	AVANSER	no	-	APAC dynamic tracking numbers, website keyword attribution and CRM call analytics	
 broadstreet	Broadstreet	part	revive-adserver	Rich local ad templates, client preview links and hosted ops	Direct-sold ad serving, scheduling and advertiser stats
+callrail	CallRail	no	-	Rented dynamic tracking phone numbers, JS number swapping and Google Ads call attribution	
 carbon-ads	Carbon Ads	no	-	BuySellAds developer advertiser sales, demand pool and payouts	
+clickcease	ClickCease	no	-	Google Ads/Meta click-fraud detection and automated ad-platform IP exclusion sync	
 clickguard	ClickGUARD	no	-	Real-time click-fraud detection and automated Google Ads IP blocking	
 clickmagick	ClickMagick	no	-	Cross-network conversion tracking, bot filtering and ad-network event sync	
 container-media-group	Container Media Group	no	-	Managed campaign planning, media execution and agency reporting	
-creatify	Creatify	no	-	Hosted AI avatar video generation from product URLs	
 criteo	Criteo	no	-	Commerce data graph and automated product retargeting network	
 dianomi	Dianomi	no	-	Financial publisher native network and vetted finance advertiser demand	
 doubleclick-ad-exchange-adx	DoubleClick Ad Exchange (AdX)	no	-	Real-time ad exchange liquidity and Google buyer bids	
 doubleclick-for-publishers-dfp	DoubleClick for Publishers (DFP)	part	revive-adserver	Google AdX demand, inventory forecasting and global CDN hosting	Direct campaign serving, targeting and impression reports
+doubleverify	DoubleVerify	no	-	Accredited fraud detection, viewability metrics and brand safety	
 dreamdata	Dreamdata	no	-	CRM-linked B2B account journeys and multi-touch revenue attribution	
 dtscout	DTScout	no	-	Third-party consumer audience segments and marketing data feeds	
+epic-epicbrowser	Epic	yes	brave	Built-in free encrypted proxy toggle without buying a separate VPN	Private Chromium browsing, ad blocking and tracker shields
 exoclick	ExoClick	no	-	Two-sided ad network demand and automated publisher payouts	
 ezoic	Ezoic	no	-	Programmatic ad network demand, automated ad split-testing and publisher ad payouts	
+fraud-blocker	Fraud Blocker	no	-	Google Ads click-fraud scoring and automated PPC campaign IP exclusion	
 freakout	FreakOut	no	-	APAC programmatic DSP/SSP marketplace and native ad demand	
 geniee	Geniee	no	-	APAC programmatic SSP demand and managed yield optimization	
 google-ad-manager	Google Ad Manager	part	revive-adserver	Google AdX programmatic demand marketplace, Open Bidding yield and global CDN	Self-hosted direct banner ad serving and impression tracking
 google-ads	Google Ads	no	-	Advertising reach across Google Search, YouTube, Gmail, Maps and Display network	
 google-adsense	Google AdSense	no	-	Google advertiser demand, automated bidding and revenue payouts	
 gumgum	GumGum	no	-	Contextual page analysis and high-impact in-image ad demand	
+hockeystack	HockeyStack	no	-	B2B marketing attribution, CRM pipeline analytics and revenue reporting	
 hyros	Hyros	part	matomo	Automated Meta and Google CAPI conversion feedback loops and long-cycle call attribution	Self-hosted UTM campaign tracking, funnels and basic attribution
 i-mobile	i-mobile	no	-	Japanese advertiser demand network and mobile ad payouts	
-id5	ID5	no	-	Shared cross-publisher identity graph recognized by ad buyers	
 infolinks	Infolinks	no	-	Advertiser demand pool and automated in-text ad monetization	
+integral-ad-science	Integral Ad Science	no	-	Accredited viewability scoring, brand safety and fraud verification	
 kevel	Kevel	no	-	Low-latency server-side decision APIs and retail-media auctions	
 liveintent	LiveIntent	no	-	Email advertiser marketplace and hashed-email identity graph	
 mainad	MainAd	no	-	Programmatic RTB media buying and managed retargeting campaigns	
-marfeel	Marfeel	no	-	Editorial analytics, recirculation optimization and managed mobile monetization	
 media-net	Media.net	no	-	Contextual advertiser demand pool and publisher revenue payouts	
 mgid	MGID	no	-	Native advertiser marketplace, recommendation widgets and traffic monetization	
 microsoft-advertising	Microsoft Advertising	no	-	Access to Bing search traffic and Microsoft ad inventory	
 nativo	Nativo	no	-	Programmatic native demand and automated sponsored-article rendering	
 northbeam	Northbeam	part	meridian	Click-level multi-touch attribution pixel, automated Meta-TikTok-Shopify connectors and SaaS dashboard	Bayesian marketing mix modeling in Python
 omneky	Omneky	no	-	Hosted AI creative generation tied to cross-channel ad performance	
-openweb	OpenWeb	no	-	Hosted publisher comment sections, AI moderation and reader community	
 openx	OpenX	no	-	Programmatic ad exchange, DSP demand and real-time auctions	
+optmyzr	Optmyzr	part	ad-audit-pro	Automated Google-Amazon Ads bid execution, shopping feeds and agency client reports	Automated paid-advertising account health checks and optimization audits
 outbrain	Outbrain	no	-	Native advertiser demand pool and monetized recommendation widgets	
-pebblepost	PebblePost	no	-	Web-to-postal address matching, postcard printing and physical mailing	
 pencil-trypencil	Pencil	no	-	Hosted AI ad creative generation and spend-based performance scoring	
 primis	Primis	no	-	Syndicated video library and programmatic outstream video ad demand	
 pubguru	PubGuru	part	prebid-js	Unified revenue dashboard, invalid-traffic blocking and managed ad ops	Header bidding wrapper across ad partners
 pubmatic	PubMatic	no	-	Programmatic SSP demand, DSP connections and yield clearing	
 purpleads	PurpleAds	no	-	Managed ad network demand and cross-channel campaign distribution	
-quickads	Quickads	no	-	Hosted AI ad image and video generation plus ad library	
 revjet	RevJet	no	-	Dynamic creative optimization and automated cross-channel creative testing	
 rubicon-project	Rubicon Project	no	-	Programmatic buyer demand, DSP integrations and auction settlement	
 sharpspring-ads	SharpSpring Ads	no	-	External web and social retargeting inventory and bidding	
@@ -74,13 +74,15 @@ snap-pixel	Snap Pixel	no	-	Direct conversion feed into Snapchat bidding and audi
 snigel-adengine	snigel AdEngine	part	prebid-js	Managed SSP demand seats, dynamic floor pricing and ad ops	Client-side header bidding auction wrapper
 sortable	Sortable	part	prebid-js	Managed SSP demand partners, unified yield analytics and ad ops	Client-side header bidding auction wrapper
 sovrn	Sovrn	no	-	Programmatic SSP buyer demand, commerce affiliate links and payouts	
+sovrn-commerce	Sovrn//Commerce	no	-	Automated affiliate merchant network, link monetization and consolidated payouts	
 spotx	SpotX	no	-	Programmatic CTV and video ad exchange and buyer demand	
+sprites	Sprites	no	-	Autonomous AI ad generation, campaign launching, and cross-platform ad optimization	
 squadata	Squadata	no	-	Third-party consumer email database and CRM-matched retargeting network	
 steelhouse	SteelHouse	no	-	Streaming TV ad inventory, household targeting and CTV attribution	
-sublime	Sublime	no	-	Managed high-impact skin ad creative production and publisher programmatic demand network	
 taboola	Taboola	no	-	Native advertiser network, recommendation feed and publisher payouts	
 tapad	Tapad	no	-	Cross-device identity graph linking users across screens	
 thetradedesk	theTradeDesk	no	-	Programmatic media buying across exchanges, CTV inventory and data	
+trackify-x	Trackify X	no	-	Multi-pixel Shopify Facebook/TikTok CAPI tracking, custom audiences and ad attribution	
 trafficstars	TrafficStars	no	-	Adult-vertical ad marketplace, traffic supply and RTB bidding	
 triple-whale	Triple Whale	no	-	Turnkey Shopify daily MER-ROAS dashboard, first-party pixel and ad creative analytics	
 triplelift	TripleLift	no	-	Programmatic native demand and automated in-feed creative matching	
@@ -90,4 +92,5 @@ unruly	Unruly	no	-	Programmatic video ad marketplace and outstream buyer demand
 vdx-tv	VDX.tv	no	-	Cross-screen CTV video inventory and household-targeted media buys	
 vidazoo	Vidazoo	no	-	Turnkey video player, programmatic video demand and yield management	
 voluum	Voluum	no	-	Sub-millisecond global affiliate redirect CDN, traffic-source cost sync and anti-fraud rules	
+wildjar	WildJar	no	-	Australian dynamic tracking phone numbers, ad-source attribution and AI call summaries	
 wordads	WordAds	no	-	Turnkey programmatic ad partners and automated WordPress payouts	

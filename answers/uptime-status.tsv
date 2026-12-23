@@ -2,15 +2,16 @@ id	product	answer	replacement	you lose	you keep
 checkly	Checkly	part	oneuptime	Checkly Monitoring-as-Code CLI, 20+ managed AWS probe regions and Playwright trace cloud	Self-hosted Playwright browser checks, API monitoring and alerts
 cronitor	Cronitor	yes	healthchecks	Multi-region website/API probes, managed SaaS hosting and cron CLI discovery	Cron heartbeat dead-man switches, run-duration tracking and alerts
 freshping	Freshping	yes	uptime-kuma	Multi-region hosted probe locations and zero-maintenance SaaS hosting	Website uptime checks, SSL alerts and status pages
+freshping-freshping	Freshping	no	-	Global multi-region external uptime probes and managed public status pages	
 hund-io	Hund.io	part	openstatus	Managed multi-region cloud watchdog probes, isolated status hosting and bundled SMS alerts	Automated uptime monitoring, status pages and alert webhooks
 instatus	Instatus	yes	openstatus	Built-in SMS subscriber delivery, edge-cached managed hosting and third-party status embeds	Branded status pages, incident updates and subscriber alerts
 pingdom	Pingdom	part	uptime-kuma	100+ global probe servers, Real User Monitoring, browser transactions and waterfall charts	HTTP/DNS/SSL uptime checks, latency graphs and alert notifications
+pulsetic	Pulsetic	yes	uptime-kuma	Hosted multi-region global check nodes and built-in SMS/call credits	Website uptime checks, alert notifications and status pages
 site24x7	Site24x7	part	oneuptime	130+ global probe locations, SNMP network discovery, RUM and managed cloud hosting	Uptime monitoring, status pages, alerts, metrics and traces
 spike-api	Spike API	part	open-wearables	Managed wearable OAuth cloud, Apple Health/Garmin SDKs, CGM feeds and HIPAA hosting	Open-source wearable health data processing and metric normalization
 status-io	Status.io	part	oneuptime	Isolated managed global cloud hosting, bundled SMS alerts and enterprise vendor SLA	Component status matrix, incident timelines and maintenance updates
 statuscake	StatusCake	part	uptime-kuma	43-country global probe network, page-speed waterfall tests and off-network reliability	HTTP/SSL/DNS checks, 90+ alert channels and status pages
 statuspage	Statuspage	yes	openstatus	Built-in SMS subscriber notifications, private SSO pages and off-infra cloud SLA	Status pages, incident updates, monitoring and subscriber alerts
 statuspal	Statuspal	part	oneuptime	Zero-ops isolated cloud hosting, multi-language status pages and bundled SMS subscriber alerts	Public/private status pages, incident timelines and email subscribers
-teamviewer-monitis	TeamViewer	part	uptime-kuma	30+ global cloud monitoring locations, real-browser transaction checks and zero-server hosting	Self-hosted HTTP/TCP/ping monitoring, SSL alerts and status pages
 uptime-com	Uptime.com	part	uptime-kuma	30+ global probe locations, browser transaction scripting, RUM and managed SLA	Self-hosted HTTP/TCP/DNS uptime checks, status pages and alerts
 uptimerobot	UptimeRobot	yes	uptime-kuma	Multi-region hosted verification probes and zero-ops SaaS uptime independence	HTTP/keyword/port/heartbeat uptime checks, SSL alerts and status pages

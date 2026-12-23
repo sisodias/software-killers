@@ -1,10 +1,10 @@
 id	product	answer	replacement	you lose	you keep
+acquire-cobrowse	Acquire Cobrowse	no	-	Zero-download live browser co-browsing, sensitive-field masking and support agent controls	
 acquire-live-chat	Acquire Live Chat	part	chatwoot	Built-in live screen co-browsing, video chat and VoIP calling	Website live chat, omnichannel inbox and routing
 ada	Ada	no	-	Hosted LLMs, no-code CX builder, and managed enterprise integrations	
-aivia-aivia-ai	Aivia	no	-	Automated team task management and project collaboration workflows	
+algomo	Algomo	no	-	Hosted multilingual AI chatbots, automatic ticket resolution and knowledge-base training	
 apexchat	ApexChat	no	-	24/7 staffed human chat agents trained to qualify industry leads	
 apple-business-chat	Apple Business Chat	no	-	Apple iOS Messages channel, Apple Pay in chat and Maps entry	
-blip	blip	no	-	Fast cross-device P2P transfer of large files across platforms	
 bold-chat	Bold Chat	yes	chatwoot	Managed enterprise cloud hosting and GoTo suite integrations	Website live chat, agent routing and chat reports
 capacity	Capacity	part	chatwoot	Hosted AI answer engine, voice bots, and enterprise workflow automation	Live chat widget, help center, and agent inbox
 carrot-quest	Carrot quest	part	chatwoot	Triggered marketing popups, email campaigns and visitor funnel analytics	Website live chat, operator inbox and basic bots
@@ -12,33 +12,27 @@ channel-io	Channel.io	part	chatwoot	Built-in team chat, VoIP calling and CRM cam
 chaport	Chaport	yes	chatwoot	Managed hosting and out-of-the-box visual chatbot triggers	Website live chat, messenger inbox and team routing
 chatbase	Chatbase	no	-	Hosted AI models and one-click website or PDF training	
 chatbot	ChatBot	part	typebot	Turnkey website AI crawler, hosted LLM responses and native LiveChat/Shopify widgets	Visual chatbot flow builder and embeddable web widgets
-chatbotkit	ChatBotKit	part	botpress	Bundled multi-provider LLM tokens, hosted agent runtime and managed billing	Conversational bot builder, custom knowledge bases and widgets
+chatfuel	Chatfuel	part	botpress	Turnkey Meta/WhatsApp API setup, comment-to-DM triggers and Shopify templates	Automated omnichannel chat flows and AI replies
 chatling	Chatling	part	botpress	Bundled hosted LLM credits, automatic site recrawling and zero-ops setup	Visual chatbot flows, KB answers and web widget
 chatra	Chatra	yes	chatwoot	Managed hosting and live visitor typing preview	Website live chat, offline forms and team inbox
 chatstack	ChatStack	yes	chatwoot	Native PHP deployment on cheap shared hosting without Docker	Self-hosted website live chat, operator console and transcripts
-chekkit	Chekkit	no	-	Automated Google review requests, local SMS numbers and text-to-pay	
-chipp	Chipp	no	-	Hosted LLM billing, built-in Stripe paywalls and user credit metering	
 comm100	Comm100	part	chatwoot	Built-in audio/video co-browsing and managed HIPAA/enterprise compliance	Omnichannel live chat, routing and agent inbox
 corover	CoRover	part	botpress	Proprietary BharatGPT models, Indic voice/video avatars and enterprise SLAs	Multi-channel chatbot builder, API integrations and web widget
 crisp	Crisp	yes	chatwoot	Built-in status page, co-browsing, and drip email campaigns	Live chat widget, shared inbox, and help center
 crisp-live-chat	Crisp Live Chat	part	chatwoot	Built-in screen co-browsing, status page and automated drip campaigns	Live chat widget, omnichannel inbox and help center
 czater	Czater	part	chatwoot	Built-in browser video chat, phone callback and Polish CRM tools	Website live chat, visitor tracking and agent inbox
 decagon	Decagon	no	-	Hosted AI models, managed deployment, and turnkey enterprise support ops	
-docsbot	DocsBot	no	-	Hosted AI models and automatic doc crawling and indexing	
 dotdigital-chat	Dotdigital Chat	part	chatwoot	Native Dotdigital customer profiles, email campaigns and commerce attribution	Website live chat, team inbox and canned replies
 drift	Drift	part	chatwoot	Visitor company identification, ABM routing, and sales playbooks	Website live chat widget and team inbox
 droz-bot	Droz Bot	part	botpress	Managed Brazilian cloud hosting, turnkey WhatsApp/ERP flows and vendor support	Multi-channel chatbot builder, webhooks and live chat handoff
-edesk	eDesk	part	chatwoot	Native Amazon, eBay and Walmart marketplace order sync and SLA timers	Shared support inbox, web chat and email replies
 fernand	Fernand	yes	chatwoot	Keyboard-first inbox speed and native Stripe billing actions	Shared support inbox, collision detection, and macros
 freshchat	Freshchat	yes	chatwoot	Freshworks suite sync and built-in Freddy AI bots	Web chat, social channels, and shared inbox
 front-chat	Front Chat	part	chatwoot	Front collaborative email inbox, internal comment threads and CRM plugins	Website live chat, team assignments and shared inbox
 frontdesk-ai	Frontdesk AI	no	-	Hosted voice AI, managed phone lines, and booking integrations	
 getbutton	GetButton	no	-	Zero-backend floating button linking straight to WhatsApp and Messenger	
-gladly	Gladly	part	chatwoot	Native cloud voice contact center, IVR and unified lifelong timeline	Web chat, email, social messaging and shared inbox
 glassix	Glassix	part	chatwoot	Visual no-code bot flows, digital form signing and managed AI	Omnichannel chat inbox, WhatsApp, email and agent routing
-gleap	Gleap	part	chatwoot	Visual bug capture, session replay, and feature voting boards	In-app live chat and help center
+go-instore	Go Instore	no	-	Store-associate video routing queue, e-commerce product push and retail conversion tracking	
 goftino	Goftino	yes	chatwoot	Managed Iranian hosting, local payment billing and Persian support	Website live chat, canned replies and operator panel
-happyfox-live-chat	HappyFox Live Chat	part	chatwoot	Native HappyFox ticketing, SLA rules and enterprise asset management	Website live chat, shared inbox and canned replies
 haptik	Haptik	part	botpress	Enterprise WhatsApp commerce flows, voice AI and managed Indian SLAs	Multi-channel chatbot builder, API webhooks and web widget
 hubspot-chat	HubSpot Chat	part	chatwoot	Native HubSpot CRM contact timeline, deal routing and workflows	Website live chat widget, bots and shared inbox
 iadvize	iAdvize	no	-	On-demand network of paid brand experts and managed commerce AI	
@@ -46,49 +40,44 @@ infoset	Infoset	part	chatwoot	Built-in cloud call center telephony, Turkish CRM 
 instabot	Instabot	part	botpress	Managed cloud hosting, turnkey CRM routing and analytics dashboard	Website chatbot flows, lead capture and embed widget
 insyncai	InSyncai	part	botpress	Managed enterprise NLP hosting and pre-built industry dialogue packs	Multi-channel chatbot flows, API hooks and web chat
 intercom	Intercom	part	chatwoot	Fin hosted AI agent, product tours, and behavioral outbound campaigns	In-app messenger, shared team inbox, and help center
+intercom-fin-intercom	Intercom Fin	no	-	Hosted frontier LLM support agent deeply wired into Intercom tickets, billing and handoffs	
 jivochat	JivoChat	part	chatwoot	Built-in business telephony, callback widget and virtual phone numbers	Website live chat, social channels and team inbox
 landbot	Landbot	yes	typebot	Built-in human agent handoff desk and managed WhatsApp hosting	Visual chatbot builder, web embeds, and logic flows
 leadster	Leadster	part	typebot	Pre-built Brazilian lead scripts, managed hosting and native CRM scoring	Conversational lead-capture flows, forms and website widget
 liveagent	LiveAgent	part	chatwoot	Built-in VoIP call center, IVR routing and strict SLA ticketing	Website live chat, email inbox and social messaging
 livechat	LiveChat	yes	chatwoot	Live visitor browsing view and pre-built ecommerce product cards	Website live chat, agent queues, and transcripts
-livechat-livechatinc	LiveChat	yes	chatwoot	Live typing sneak-peek and turnkey 200-app SaaS marketplace	Website live chat, routing, canned replies and reports
 livehelp	LiveHelp	yes	chatwoot	Managed cloud hosting and turnkey Italian support team	Website live chat, operator routing and transcripts
 liveperson	LivePerson	part	chatwoot	Enterprise voice/telephony cloud, proprietary intent analytics and contact-center SLAs	Omnichannel messaging inbox, agent routing and bot handoff
 manychat	ManyChat	part	insta-p8	Pre-approved Meta app, WhatsApp, Messenger, SMS, and TikTok flows	Instagram DM, comment, and story automation
-mava-mava	Mava	part	chatwoot	Native Discord ticket bots, Web3 community integrations, and turnkey AI deflection	Omnichannel support inbox, live web chat, team routing
 mylivechat	MyLiveChat	yes	chatwoot	Hosted cloud widget with zero server maintenance	Website live chat, agent console and canned replies
-nemotron	Nemotron	no	-	Hosted large language model inference and conversational AI model weights	
 oct8ne	Oct8ne	part	chatwoot	Interactive shared product coviewer, live catalog sharing and visual markup	Website live chat, agent inbox and basic bots
-octane-ai	Octane AI	no	-	Shopify product recommendation quizzes, zero-party data sync and Klaviyo flows	
 olark	Olark	yes	chatwoot	Managed hosting and Olark's bundled accessibility certification	Website live chat, transcripts, and pre-chat forms
 orimon	Orimon	part	botpress	Bundled hosted LLM model, turnkey sales templates and managed hosting	Website AI chatbot, lead capture and knowledge base
-paxton-ai	Paxton AI	no	-	Legal/regulatory compliance database, citation engine and hosted legal AI	
-pika-trypika	Pika	part	botpress	Hosted AI model credits, turnkey docs crawling and managed hosting	Knowledge-base Q&A chatbot and website embed widget
-posh	Posh	no	-	24/7 live human phone receptionists answering calls and taking messages	
+premio-chaty	Premio Chaty	no	-	Floating website chat widget linking WhatsApp, Messenger, SMS and phone	
 provide-support	Provide Support	yes	chatwoot	Native desktop operator app and managed cloud chat hosting	Website live chat, visitor monitoring and chat transcripts
 pure-chat	Pure Chat	yes	chatwoot	Managed cloud hosting and turnkey one-snippet setup	Website live chat, visitor triggers and agent dashboard
+pushdaddy-whatsapp-chat	PushDaddy Whatsapp Chat	no	-	Shopify storefront WhatsApp button, automated order alerts and cart recovery	
+qualified	Qualified	no	-	Salesforce buyer-intent routing, real-time sales alerts and hosted Piper AI	
 reception-ai	Reception.ai	no	-	Hosted phone numbers, voice AI models, and turnkey call handling	
-resolve-ai	Resolve AI	no	-	Hosted AI models and turnkey custom data training	
+rep-ai	Rep AI	no	-	Hosted AI shopping concierge, product discovery chat and Shopify sync	
 respond-io	Respond.io	part	chatwoot	Visual workflow automation, broadcast campaigns, and WhatsApp voice calling	Omnichannel team inbox across WhatsApp, social, and email
 robofy	Robofy	part	botpress	Bundled hosted LLM inference, auto-crawling and zero-ops SaaS hosting	Website Q&A chatbot, custom docs and embed widget
 sierra	Sierra	no	-	Hosted multi-model orchestration, managed deployment, and outcome-backed SLA	
-sitegpt	SiteGPT	part	botpress	Bundled hosted LLM credits, automatic site recrawling and zero-ops hosting	Website Q&A chatbot, KB sources and embed widget
 smartsupp	Smartsupp	part	chatwoot	Built-in visitor session recordings and hosted zero-setup widget	Website live chat, shared team inbox and bots
 snapengage	SnapEngage	part	chatwoot	Managed HIPAA compliance, Health Cloud connectors and turnkey CRM sync	Website live chat, routing rules and team inbox
 snatchbot	SnatchBot	part	botpress	Managed cloud bot hosting, built-in voice channels and payment blocks	Visual chatbot builder, multi-channel deployment and NLP flows
 social-intents	Social Intents	part	chatwoot	Native Microsoft Teams and Google Chat reply-from-channel live chat	Website live chat widget, canned replies and routing
+superlemon-app	SuperLemon app	no	-	Shopify WhatsApp order notifications, cart recovery flows and customer chat widget	
+talkie-talkie-se	Talkie	no	-	Embeddable AI support/lead chat widget, hosted LLMs and zero-code customer inbox	
 tawk	Tawk	yes	chatwoot	Optional hired live chat agents and zero-maintenance cloud hosting	Website live chat, ticketing, and knowledge base
 tawk-to	tawk.to	yes	chatwoot	Real-time visitor screen monitoring and hired chat agents	Website live chat, shared inbox, and help center
 tidio	Tidio	part	chatwoot	No-code chatbot flow builder and hosted Lyro AI agent	Website live chat, shared inbox, and channel routing
 trengo	Trengo	yes	chatwoot	Built-in phone channel and visual flowbot builder	Shared omnichannel inbox, team notes, and routing
-uchat	Uchat	part	typebot	Instagram/Messenger/Voice IVR channels, built-in e-commerce checkout and agency white-labeling	Visual no-code chatbot flows, webhooks and WhatsApp/web embeds
-upfirst	Upfirst	no	-	Bundled phone line, hosted voice AI, and no-code call setup	
 userlike	UserLike	yes	chatwoot	Built-in browser audio/video calls and managed German cloud hosting	GDPR self-hosted web chat, WhatsApp and team inbox
 verloop	Verloop	no	-	Omnichannel customer support chatbots, WhatsApp automation and voice AI	
 virtualspirits	VirtualSpirits	part	botpress	Managed hosting, turnkey industry templates and bundled lead scripts	Website chatbot widget, lead forms and conversation flows
 wati	WATI	part	chatwoot	WhatsApp broadcast campaigns, visual bot builder, and Meta BSP onboarding	Shared WhatsApp team inbox and agent routing
+whatsapp-business	WhatsApp Business	no	-	Reach to WhatsApp's consumer network, product catalogs and Meta Business API	
 widgetwhats	WidgetWhats	no	-	Lightweight floating WhatsApp redirect button without hosting a server	
 yellow-ai	yellow.ai	part	botpress	Enterprise voice AI telephony, hosted proprietary models and managed SLAs	Multi-channel chatbot workflows, API integrations and web widget
-yourgpt	YourGPT	part	botpress	Bundled multi-LLM model access, hosted vector store and zero-ops setup	Custom KB chatbot flows, web widget and webhooks
 zendesk-chat	Zendesk Chat	part	chatwoot	Native Zendesk Support ticketing, enterprise SLA rules and marketplace apps	Website live chat, routing rules and team inbox
-zendesk-sunshine-conversations	Zendesk Sunshine Conversations	part	chatwoot	Managed mobile SDKs, Apple Business Chat bridge and Zendesk integration	Omnichannel messaging hub, webhooks and agent handoff

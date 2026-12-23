@@ -6,5 +6,4 @@ prompt	Prompt	yes	blink-shell	Native macOS companion app, Panic Sync cloud and v
 royal-ts	Royal TS	part	mremoteng	macOS-iOS Royal TSX apps, encrypted team vaults and dynamic PowerShell folders	Windows multi-protocol tabs for RDP, SSH and VNC
 securecrt	SecureCRT	yes	tabby-terminal	Legacy VBScript-Python Cisco automation scripts, FIPS 140-2 certification and enterprise support	Tabbed SSH, Telnet, serial consoles, SFTP and profiles
 termius	Termius	part	tabby-terminal	Native iOS-Android apps, turnkey encrypted cloud sync and team host vaults	Desktop SSH, SFTP, snippets and saved server profiles
-termius-q136218881	Termius	part	tabby-terminal	Native iOS and Android apps, turnkey cloud sync and team vaults	Desktop SSH sessions, SFTP file transfers and saved hosts
 xshell	Xshell	yes	tabby-terminal	Paired Xftp dual-pane file transfer polish and legacy VBScript session scripting	Tabbed Windows SSH, Telnet, serial, SFTP and panes

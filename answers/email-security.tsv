@@ -1,6 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 abnormal	Abnormal	no	-	API-native M365/Workspace behavioral BEC detection, vendor compromise AI and account-takeover defense	
-akismet	Akismet	no	-	Global crowdsourced web-comment spam network and one-click WordPress/form API	
 barracuda	Barracuda	part	rspamd	Cloud attachment sandboxing, M365 mailbox backup, impersonation AI and managed appliances	Self-hosted SMTP spam filtering, blacklists and mail authentication
 dmarcian	dmarcian	part	parsedmarc	Hosted DMARC dashboards, guided sender remediation, SPF flattening and alerts	Automated parsing of aggregate and forensic DMARC reports
 easydmarc	EasyDMARC	part	parsedmarc	Hosted SPF flattening, managed MTA-STS/BIMI hosting and turnkey compliance UI	Parsing and monitoring DMARC aggregate and forensic reports
@@ -9,3 +8,4 @@ proofpoint	Proofpoint	part	rspamd	Click-time URL sandboxing, attachment detonati
 spamsieve	SpamSieve	no	-	Local macOS Apple Mail/Outlook integration, personal Bayesian training and zero-server setup	
 spamtitan	SpamTitan	part	rspamd	Managed cloud MX gateway, commercial dual-engine AV sandboxing and turnkey UI	Fast self-hosted SMTP spam filtering and phishing rules
 valimail	Valimail	part	parsedmarc	Hosted dynamic SPF flattening, automated sender identification and BIMI management	Self-hosted DMARC report ingestion and authentication visibility
+whoscall	Whoscall	no	-	Global real-time caller ID database, crowdsourced scam lookup and iOS support	

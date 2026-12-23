@@ -1,19 +1,18 @@
 id	product	answer	replacement	you lose	you keep
 airdrop	AirDrop	part	localsend	Zero-install sharing to any Apple user and routerless Wi-Fi Direct discovery	Fast local-Wi-Fi file sharing across all major OSes
 apple-airdrop	Apple AirDrop	part	localsend	Built-in iOS/macOS zero-install sharing and offline peer-to-peer Wi-Fi Direct	Fast LAN file transfers across Apple, Windows, Android
-bittorrent	BitTorrent	yes	qbittorrent	Official BitTorrent Web browser streaming mode and bundled BTT Speed crypto	Fast ad-free BitTorrent downloading, seeding and scheduling
+blip	blip	no	-	Fast cross-device P2P transfer of large files across platforms	
 core-ftp	Core FTP	yes	winscp	Commercial Core FTP Pro scheduled PGP encryption and legacy site profiles	Windows GUI FTP/SFTP/FTPS transfers, sync and browsing
-edonkey2000	eDonkey2000	no	-	Global eD2k peer-to-peer file search network and shared media swarm	
 filemail	Filemail	part	send	UDP-accelerated desktop transfers, managed cloud storage, antivirus scan and upload forms	Encrypted browser big-file transfer links with automatic expiry
 filetopia	Filetopia	no	-	Public peer-to-peer chatrooms, community file directories and shared download network	
 filezilla-pro	FileZilla Pro	yes	cyberduck	Classic dual-pane local/remote FileZilla layout and site-manager migration	GUI transfers across SFTP, S3, B2, Azure, Drive
 github-gist	GitHub Gist	yes	opengist	GitHub's public discoverability, GitHub account identity and zero-ops hosting	Git-backed code snippets, version history, forks and embeds
 hightail	Hightail	part	send	Visual image/video proofing comments, version approvals, Spaces and managed storage	Large encrypted files via expiring browser download links
 icloud	iCloud	part	nextcloud	Native iPhone/iPad backups, iCloud Keychain, Find My and CloudKit app sync	Files, contacts, calendars and photo backups across devices
-kazaa	Kazaa	no	-	Public global peer-to-peer media search index and shared user file network	
 masv	MASV	no	-	Globally accelerated multi-terabyte edge network, watch-folders and Frame.io/S3 pipelines	
 quick-share	Quick Share	yes	localsend	OS-built-in share-sheet discovery without installing an app on both devices	Fast offline LAN file sharing across major OSes
 send-anywhere	Send Anywhere	part	croc	Polished consumer iOS/Android mobile UI, cloud link storage and Outlook plugin	Encrypted internet file transfers using a short code
 smash	Smash	yes	send	Managed European cloud bandwidth, custom branded download pages and mobile apps	Encrypted browser upload links with passwords and expiry
 wetransfer	WeTransfer	yes	send	Managed cloud bandwidth, branded wallpaper portals and recipient review tools	Browser upload links with passwords and automatic expiry
+xender	Xender	part	localsend	Native offline mobile Wi-Fi Direct hotspot app and phone-clone migration tools	Fast local P2P file transfers across phones/computers
 zapya	Zapya	yes	localsend	Built-in phone-cloning migration wizard and Wi-Fi hotspot group-radar discovery	Fast offline local Wi-Fi file transfers across devices

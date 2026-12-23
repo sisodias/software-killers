@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 hnsky	HNSKY	yes	stellarium	Legacy HNSKY FITS astrometry viewer and ultra-minimalist Windows footprint	Desktop planetarium, star catalogs, telescope control and simulation
 night-sky	Night Sky	part	stellarium	Native iPhone/Apple Watch AR camera sky overlay and live satellite push notifications	Real-time planetarium sky map, deep-sky catalogs and constellations
+registax	Registax	no	-	Automated planetary video frame alignment, lucky-imaging stacking and astronomical wavelets	
 skyglobe	Skyglobe	yes	stellarium	Retro MS-DOS compatibility and classic 1990s vector-dot sky display	Interactive desktop planetarium, star positions, constellations and time
 skysafari	SkySafari	part	stellarium	Native iOS/Android field app, Wi-Fi mobile telescope GoTo and observing logs	Desktop sky maps, deep-sky catalogs and telescope control
 skyview	SkyView	part	stellarium	Simple iOS-Android live camera AR sky overlay and zero-learning-curve consumer UX	Interactive star, planet and constellation sky charts

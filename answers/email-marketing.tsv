@@ -1,29 +1,23 @@
 id	product	answer	replacement	you lose	you keep
 activecampaign	ActiveCampaign	part	mautic	Built-in sales CRM, managed SMTP deliverability and turnkey SaaS integrations	Multi-step email workflows, lead scoring and segmentation
 aweber	AWeber	part	listmonk	Drag-and-drop templates, automated drip sequences, landing pages and managed SMTP	Mailing list management and broadcast email campaigns
-aweber-zpr	AWeber	part	mautic	Managed high-deliverability SMTP sending, template gallery and zero-ops setup	Email newsletters, autoresponders, signup forms and landing pages
 beehiiv	beehiiv	part	ghost	Ad Network sponsors, Boosts growth marketplace, referrals and bundled sending	Web publication, email newsletters and paid subscriptions
+beehiiv-rss-feed	Beehiiv RSS feed	no	-	Hosted email newsletter sending, subscriber growth tools and built-in Beehiiv monetization	
 benchmark-email	Benchmark Email	part	mautic	Managed email sending reputation, inbox checker and zero-ops SaaS hosting	Drag-and-drop email campaigns, lists, forms and automation
 bento-bentonow	Bento	part	dittofeed	Built-in live chat, managed SMTP reputation and ecommerce integrations	Event-driven user segmentation and automated email flows
 brevo	Brevo	part	listmonk	Managed transactional SMTP, SMS, WhatsApp campaigns, CRM and live chat	Self-hosted marketing lists and bulk newsletter broadcasts
-brevo-sendinblue	Brevo	part	mautic	Managed high-deliverability SMTP/SMS/WhatsApp sending, sales CRM and live chat	Email campaigns, contact lists, forms and drip automation
 bronto	Bronto	part	mautic	Managed high-volume email deliverability and native NetSuite commerce sync	Email automation campaigns, customer lists and segmentation
 buttondown	Buttondown	part	listmonk	Managed email deliverability, paid subscription billing and hosted archives	Markdown newsletters, subscriber management and REST API
 campaign-monitor	Campaign Monitor	part	listmonk	Drag-and-drop designer templates, agency client approvals and managed SMTP	Subscriber lists, segmentation and HTML email broadcasts
 campaign-refinery	Campaign Refinery	part	mautic	Managed high-reputation sending IPs, list cleaning and engagement gamification	Broadcast newsletters, tag-based sequences and contact segmentation
-clearbit	Clearbit	no	-	Proprietary B2B company and contact enrichment dataset	
 constant-contact	Constant Contact	part	listmonk	Managed email delivery, event signups, drag-and-drop templates and phone support	Contact lists and basic HTML newsletter blasts
 convertkit	ConvertKit	part	mautic	Managed email deliverability, creator recommendation network, digital product sales and simplicity	Subscriber tagging, visual email sequences and landing pages
 doppler-fromdoppler	Doppler	part	mautic	Managed email deliverability, turnkey LatAm ecommerce plugins and Spanish support	Visual email newsletters, lists, forms and drip automation
 drip-drip	Drip	part	mautic	Native Shopify revenue attribution, onsite popups and managed email sending	Behavioral email sequences and customer tag segmentation
-drip-getdrip	Drip	part	mautic	Native Shopify/WooCommerce revenue sync, dynamic cart blocks and managed SMTP	Automated email workflows, behavioral tagging and audience segmentation
 emailoctopus	EmailOctopus	part	listmonk	Bundled email sending, drag-and-drop editor and hosted signup pages	Low-cost bulk newsletters, subscriber lists and segments
-ematic-solutions	Ematic Solutions	no	-	Managed APAC email agency services, deliverability consulting and send-time AI	
+emblue	emBlue	no	-	Email and SMS marketing campaigns, audience automation and omnichannel analytics	
 getresponse	GetResponse	part	mautic	Hosted webinars, online course builder, ecommerce funnels and managed sending	Email campaigns, landing pages and automated nurture workflows
-gmass	GMass	part	getmyemail	GMass inbox warmup, email list verification, A/B testing and Chrome toolbar polish	Sending personalized Gmail mail-merge campaigns from Google Sheets
-hoppy-copy	Hoppy Copy	part	open-webui	Competitor email swipe-file database, spam-word checker and hosted LLM models	Reusable email copywriting prompts using own LLM
 icontact	iContact	part	mautic	Managed email deliverability, dedicated deliverability advisors and SaaS hosting	Email newsletters, signup forms, lists and basic automation
-kbzpay-customer	KBZPay Customer	no	-	Regulated Myanmar bank wallet, QR payments and mobile money transfers	
 kit	Kit	part	listmonk	Automated email sequences, creator landing pages, paid newsletters and SMTP	Tagged subscriber lists and broadcast email sending
 kit-convertkit	Kit (ConvertKit)	part	listmonk	Visual automation funnels, Creator Network recommendations, commerce and managed SMTP	Subscriber lists, tagging and broadcast newsletters
 klaviyo	Klaviyo	part	mautic	Deep Shopify catalog sync, SMS campaigns, predictive LTV and deliverability	Segmented contact lists and multi-step email automations
@@ -33,20 +27,13 @@ litmus-emltrk	Litmus	no	-	Live HTML email rendering previews across 100+ Outlook
 mailchimp	Mailchimp	part	mautic	Managed deliverability, e-commerce store sync, postcards and turnkey setup	Visual email campaigns, signup forms and marketing workflows
 mailerlite	MailerLite	part	listmonk	Drag-and-drop email builder, website pages, automations and managed deliverability	Subscriber management, segments and HTML newsletter campaigns
 mailmodo	Mailmodo	part	mautic	No-code interactive AMP email widgets, in-email forms and managed sending	Standard HTML campaigns, contact lists and drip journeys
-mailmunch	MailMunch	part	mautic	Visual exit-intent popups, turnkey Shopify/WP widgets and bundled email sending	Signup forms, landing pages, lists and autoresponders
-mailshake	Mailshake	no	-	Gmail/Outlook mailbox rotation, cold-sales dialer and peer inbox warmup	
 majordomo-greatcircle	Majordomo	part	listmonk	Two-way email discussion groups and email-command list administration	Self-hosted mailing list management, subscriptions and bulk announcements
-metrilo	Metrilo	part	mautic	Built-in ecommerce LTV/cohort analytics, store revenue dashboards and managed SMTP	Segmented customer email campaigns and basic lifecycle automations
-monetate	Monetate	no	-	AI product recommendations, visual no-code merchandising overlays and managed retail SLA	
 moosend	Moosend	part	listmonk	Visual workflow builder, drag-and-drop templates, landing pages and managed SMTP	Bulk email campaigns, lists and open tracking
 omnisend	Omnisend	part	mautic	Shopify product pickers, built-in SMS, web push and managed sending	Automated email journeys and customer list segmentation
-omnisend-email-marketing-and-sms	Omnisend Email Marketing & SMS	part	mautic	Native Shopify catalog sync, bundled SMS/email delivery and conversion popups	Automated email campaigns, subscriber lists and audience segments
-privy-app	Privy App	no	-	Native Shopify spin-wheel popups, cart-value targeting and bundled SMS/email	
-readwise	Readwise	no	-	Auto-sync from Kindle, podcasts and web, Reader app and Obsidian/Notion export	
-sailthru	Sailthru	part	dittofeed	Predictive LTV/churn models, managed high-volume delivery and dynamic content recs	Event-driven segments, lifecycle workflows and email/push triggers
+recapture	Recapture	part	mautic	One-click live cart capture, store sync and managed email/SMS delivery	Automated recovery email sequences and subscriber segmentation
 sendinblue	Sendinblue	part	mautic	Managed SMTP and SMS delivery, built-in sales CRM, WhatsApp and live chat	Email newsletters, segmentation, forms and visual marketing automations
 sendlane	Sendlane	part	mautic	Managed high-volume SMTP/SMS delivery, native Shopify sync and review collection	Segmented email automation, triggers and subscriber management
 sendpulse	SendPulse	part	mautic	Bundled SMTP/SMS delivery, WhatsApp/Telegram chatbots and course builder	Email campaigns, segmentation, web forms and drip flows
 sendy	Sendy	yes	listmonk	Multi-brand client sub-accounts with per-client billing	Self-hosted bulk newsletters over Amazon SES
 substack	Substack	part	ghost	Substack Notes discovery network, reader app and bundled Mailgun sending	Independent blog, email newsletter and paid memberships
-upsellit	UpSellit	no	-	Pay-for-performance managed abandonment recovery service and on-site lead capture	
+warmbox	Warmbox	no	-	Network of partner inboxes interacting to warm domain deliverability	

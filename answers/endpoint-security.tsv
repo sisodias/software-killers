@@ -8,6 +8,7 @@ eset	ESET	no	-	Real-time heuristic malware blocking, ransomware shield and centr
 fortinet	Fortinet	part	opnsense	FortiGate ASIC hardware, FortiGuard threat feeds, SD-WAN and centralized FortiManager	Stateful firewalling, WireGuard/IPsec VPNs, VLANs and Suricata IDS
 glasswire	GlassWire	part	portmaster	Android app, polished historical bandwidth timeline and GlassWire threat intelligence alerts	Per-app internet traffic visibility and one-click app blocking
 gmer	GMER	no	-	Low-level Windows kernel rootkit, hidden-driver and SSDT hook detection and removal	
+imunify360	Imunify360	no	-	Automated Linux/PHP malware scanning, file cleanup, Proactive Defense and cPanel security UI	
 kaspersky	Kaspersky	no	-	Real-time behavioral blocking, System Watcher ransomware rollback and banking protection	
 little-snitch	Little Snitch	yes	lulu	Interactive connection map, live traffic graphs and automatic network profiles	Per-application outbound firewall alerts and rules on macOS
 malwarebytes	Malwarebytes	no	-	Real-time behavioral ransomware shield, browser phishing guard and deep adware removal	

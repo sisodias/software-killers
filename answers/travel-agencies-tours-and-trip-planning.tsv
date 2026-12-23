@@ -1,9 +1,13 @@
 id	product	answer	replacement	you lose	you keep
 bokun	Bokun	no	-	2600+ Viator/OTA reseller channel connections, card checkout, multi-ticket pricing and QR scanning	
+bookingkit	bookingkit	no	-	Live OTA channel distribution (GetYourGuide/Viator), QR ticketing and tour payments	
 checkfront	Checkfront	no	-	Per-item rental inventory, card deposits, digital waivers, OTA channels and POS check-in	
 fareharbor	FareHarbor	no	-	Integrated tour card processing, Viator/Booking.com OTA network, digital waivers and crew manifests	
+getyourguide	GetYourGuide	no	-	Global traveler marketplace traffic, consumer app distribution and OTA payouts	
 peek-pro	Peek Pro	no	-	Card checkout, Viator/GetYourGuide OTA distribution, digital waivers and QR ticket check-in	
 polarsteps	Polarsteps	part	adventurelog	Background GPS mobile route tracking, live family sharing and printed photo books	Self-hosted visited-places map, trip logs, photos and planning
+resova	Resova	no	-	Multi-player activity ticketing, digital waivers, gift cards and venue POS	
 rezdy	Rezdy	no	-	Global tour-agent reseller marketplace, real-time OTA sync, card payments and manifest check-in	
+rezgo	Rezgo	no	-	Tour seat inventory, QR ticketing, OTA channel sync and digital waivers	
 tripit	TripIt	part	kde-itinerary	iOS app, real-time flight delay/gate push alerts and forward-to-email cloud parsing	Local boarding passes, itinerary parsing and offline timelines
 wanderlog	Wanderlog	part	trek	Native offline iOS/Android apps, Google Places/reviews lookup and automatic flight-email import	Collaborative day-by-day trip itineraries, route maps and budgets

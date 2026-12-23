@@ -1,15 +1,16 @@
 id	product	answer	replacement	you lose	you keep
-aiclicks	AIclicks	part	crawlseo	Managed multi-LLM polling without your own API keys and citation recommendations	Self-hosted AI search visibility and Search Console tracking
 askyourpdf	AskYourPDF	part	anythingllm	Bundled hosted AI models, Zotero plugin, mobile app and zero-install web access	Private desktop Q&A and summarization across uploaded PDFs
-athenahq	AthenaHQ	part	ansvisor	Managed AI-search prompt datasets, competitor share-of-voice benchmarks, and hosted LLM polling	Self-hosted brand citation and AI search visibility tracking
 chatdoc	ChatDOC	part	anythingllm	Interactive click-to-select PDF table highlighting, bundled AI models and browser hosting	Uploading research PDFs and asking cited questions privately
 chatpdf	ChatPDF	part	anythingllm	Bundled hosted AI models, zero-install web convenience and side-by-side page jumps	Uploading PDFs and chatting with cited desktop answers
-drift-drift	Drift	no	-	Website live chat, ABM visitor identification, sales playbooks and CRM routing	
+docsbot	DocsBot	no	-	Hosted AI models and automatic doc crawling and indexing	
 gauge-withgauge	Gauge	part	ansvisor	Managed multi-engine prompt scraping, bundled LLM query credits and enterprise benchmarks	Tracking and auditing brand mentions across AI search
 google-notebooklm	Google NotebookLM	part	open-notebook	Bundled Gemini long-context models, lifelike two-host Audio Overviews and zero-setup cloud	Source-grounded research notebooks, Q&A and local podcast summaries
 hebbia	Hebbia	part	ragflow	Multi-document Matrix comparison tables, financial data feeds and hosted frontier models	Deep PDF/table parsing, cited RAG and document search
 humata	Humata	part	anythingllm	Bundled hosted frontier models, zero-install web sharing and click-to-highlight PDF citations	Private PDF uploads, document Q&A and BYO-key summaries
+kapa-ai	kapa.ai	part	maxkb	Automatic GitHub-Discord-Zendesk doc connectors, bundled LLM credits and developer-docs analytics	Self-hosted AI docs Q&A chatbot widget
 pdf-ai	PDF.ai	part	anythingllm	Bundled frontier AI models, Chrome PDF extension and zero-setup cloud workspace	Interactive chat, summarization and Q&A over PDF files
-premio-chaty	Premio Chaty	no	-	Floating website chat widget linking WhatsApp, Messenger, SMS and phone	
+pika-trypika	Pika	part	botpress	Hosted AI model credits, turnkey docs crawling and managed hosting	Knowledge-base Q&A chatbot and website embed widget
+quilt-quilt	Quilt	part	anythingllm	Live Slack and Notion auto-sync connectors, hosted SaaS and bundled AI models	Private team RAG chat over uploaded documents
 rag	RAG	no	-	No specific paid product identified to evaluate replacement fit	
+resolve-ai	Resolve AI	no	-	Hosted AI models and turnkey custom data training	
 zapier-nla	Zapier NLA	no	-	5,000+ prebuilt Zapier SaaS app connectors, managed OAuth and reliable cloud execution	

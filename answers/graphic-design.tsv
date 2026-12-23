@@ -1,18 +1,17 @@
 id	product	answer	replacement	you lose	you keep
 adobe-express	Adobe Express	part	penpot	Firefly generative AI, Adobe Stock/Fonts, quick video templates and Creative Cloud sync	Browser graphic layouts, vector editing and team sharing
+adobe-fireworks	Adobe Fireworks	part	inkscape	Integrated pixel/bitmap layer editing, HTML image slicing and legacy .fw.png source files	Vector UI shapes, typography, layers and SVG/PNG exports
 bannerbear	Bannerbear	part	satori	Visual template designer UI, automated video/PDF generation and no-code Zapier/Airtable hooks	Programmatic dynamic social card and banner template generation
-canva	Canva	part	penpot	Millions of templates, licensed stock media, Magic AI tools and non-designer ease	Browser visual design, brand components and PNG/SVG/PDF exports
+canva	Canva	part	penpot	Quick posters and social posts (Penpot is made for app and website design), millions of templates, licensed stock media, Magic AI tools and non-designer ease	Browser visual design, brand components and PNG/SVG/PDF exports
+canva-ai	Canva AI	no	-	100k+ design templates, Brand Kits, drag-and-drop editor and hosted Magic Studio	
+canva-ai-photo-and-video-editor	Canva AI Photo & Video Editor	no	-	Drag-and-drop graphic design templates, brand kits, stock library and team editing	
 corel-paintshop-pro	Corel PaintShop Pro	yes	gimp	Built-in AI background/upscale tools and Corel proprietary .pspimage files	Layered raster editing, retouching, masks and color tools
-irfanview	irfanview	part	gaze-image-viewer	Massive IrfanView plugin ecosystem, advanced batch conversion and lossless JPEG cropping	Fast lightweight local Windows image and media viewing
-logoai	LogoAI	no	-	Editable vector SVG logos, font pairings and matched brand identity kits	
 lunacy	Lunacy	yes	penpot	Native offline desktop app, .sketch file support and bundled Icons8 stock assets	Vector UI/UX design, components, auto-layout and prototyping
 microsoft-designer	Microsoft Designer	no	-	Hosted generative AI image creation, prompt-to-poster layouts and Microsoft 365 integration	
 piktochart	Piktochart	part	penpot	Prebuilt infographic templates, built-in map/chart builders and AI text-to-infographic generator	Browser-based visual document layout and high-resolution PNG/PDF export
 pikzels	Pikzels	no	-	Hosted AI image generation, face-swap personas and YouTube thumbnail templates	
+printmaster	PrintMaster	no	-	Built-in greeting card templates, clip art library and folded home-printer layouts	
 snappa	Snappa	part	penpot	Prebuilt ad/social templates, 5M+ stock photo library and one-click background removal	Browser vector layout, custom sizes and PNG/SVG exports
 venngage	Venngage	part	penpot	Thousands of infographic and data-chart templates, icon library and WCAG PDF checker	Custom vector graphic layouts, styles and PDF/PNG exports
 visme	Visme	part	penpot	Interactive data-visualization widgets, animated business templates, stock library and SCORM export	Custom graphic layouts, brand components and PDF/PNG exports
 vistacreate	VistaCreate	part	penpot	150k+ marketing templates, Depositphotos stock library, animated social videos and VistaPrint sync	Browser vector graphic creation, styles and asset exports
-xara-photo-and-graphic-designer	Xara Photo & Graphic Designer	part	inkscape	Integrated photo retouching, content templates and single-app raster-vector workflow	Desktop vector illustration, typography and print-ready exports
-xnviewmp	XnViewMP	part	gaze-image-viewer	500-format support, deep IPTC/EXIF cataloging and powerful batch-conversion workflows	Fast customizable desktop image, video and folder browsing
-zoviz	Zóviz	no	-	Automated AI logo generation and instant matching brand-kit assets	

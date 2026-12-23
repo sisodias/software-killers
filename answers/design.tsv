@@ -7,16 +7,14 @@ framer-sites	Framer Sites	part	penpot	One-click live website publishing, global 
 galileo-usegalileo-ai	Galileo	no	-	Hosted generative AI model turning text prompts into editable UI screens	
 invision	InVision	yes	quant-ux	Figma/Sketch Craft plugin sync and Freehand whiteboard suite	Clickable screen prototypes, stakeholder comments and usability testing
 lovart	Lovart	part	loomic	Bundled hosted image/video AI models and turnkey cloud design canvas	AI-assisted infinite design canvas with your model keys
+magic-patterns	Magic Patterns	no	-	AI UI prototyping, design-system component generation and Figma-to-React export	
 marvel	Marvel	yes	quant-ux	Polished SaaS UI, Figma/Sketch import sync and participant recruitment panel	Web UI wireframing, interactive prototyping, heatmaps and handoff
 microsoft-sharepoint-designer	Microsoft SharePoint Designer	no	-	Native Microsoft SharePoint workflow builder, ASPX web parts and server data views	
 pen-dev	pen.dev	no	-	Unidentified product design workflow and hosted features	
 proto-io	Proto.io	part	quant-ux	Native iOS/Android UI kits, timeline animations and mobile preview app	Interactive screen prototypes, transitions, forms and user testing
-quantum-metric	Quantum Metric	no	-	Real-time session replay, user frustration scoring and revenue-impact digital analytics	
-rapidweaver	RapidWeaver	part	silex	Native macOS app, RapidWeaver Stacks plugin ecosystem and built-in SFTP publish	Visual website building and static HTML/CSS site export
-sitemanager	SiteManager	no	-	Hosted agency website publishing, client CMS editor and live deployment workflow	
 sketch	Sketch	yes	penpot	Native offline macOS app speed and legacy Sketch plugin ecosystem	Vector UI design, component libraries, prototypes and handoff
-stitch-stitch-withgoogle	Stitch	no	-	Hosted Google AI prompt-to-UI generator with direct Figma and HTML export	
 subframe	Subframe	part	onlook	Subframe curated Tailwind component kit, hosted workspace and cloud sync	Visual React and Tailwind UI editing with code
 uizard	Uizard	no	-	Text-to-UI generation, screenshot-to-mockup AI and non-designer templates	
 uxpin	UXPin	part	plasmic	UXPin state-driven prototyping, design-spec handoff and native Figma/Sketch import	Visual UI composition using real React code components
 zeplin	Zeplin	part	penpot	Figma/Sketch import sync, frozen handoff versions, Jira links and native mobile specs	Developer CSS/HTML inspect view, tokens and asset export
+zeroheight	zeroheight	no	-	Hosted design-system styleguides synced live with Figma components and tokens	

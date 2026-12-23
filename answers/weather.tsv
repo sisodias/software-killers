@@ -1,11 +1,10 @@
 id	product	answer	replacement	you lose	you keep
 accuweather	AccuWeather	part	breezy-weather	iOS app, proprietary MinuteCast precipitation timing and RealFeel index	Ad-free Android weather forecasts from 50+ sources
 carrot-weather	CARROT Weather	no	-	iOS, macOS and Watch apps, snarky weather personality and customizable Apple widgets	
-carrot-weather-apps-apple	CARROT Weather	part	oss-weather	Snarky AI personality, Apple Watch/CarPlay widgets, live radar and commercial weather feeds	Privacy-focused iOS/Android weather forecasts, charts and alerts
-dynamic-island	Dynamic Island	no	-	Native iOS Dynamic Island hardware integration and iPhone widget personalization	
 myradar	MyRadar	part	breezy-weather	Fast animated HD radar maps, aviation METAR charts and iOS mobile app	Android daily forecasts, alerts and basic precipitation radar
 radarscope	RadarScope	no	-	NEXRAD Level 2 super-resolution Doppler radar, velocity, debris balls and lightning	
 skai	SKAI	no	-	Personalized daily planning and mobile productivity features	
+skylight-app	Skylight App	part	beacon-asachs01	Dedicated wall frame hardware, mobile app, and Magic Import	Wall tablet family calendar, chores, and lists
 the-weather-channel	The Weather Channel	part	breezy-weather	iOS app, live Weather Channel video coverage and proprietary IBM radar layers	Android forecasts, precipitation graphs and severe weather warnings
 tide-tide-co	Tide	no	-	Regulated UK business bank accounts, debit cards, Faster Payments and FSCS protection	
 tomorrow-io	Tomorrow.io	part	open-meteo	Proprietary satellite radar sounders, hyper-local nowcasting and enterprise risk alerting dashboards	Open-data global weather forecast and historical APIs

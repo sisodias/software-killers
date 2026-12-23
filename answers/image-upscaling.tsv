@@ -1,6 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-glow-celestis-co	Glow	no	-	Hosted generative AI photo-to-video animation, portrait styles and mobile app	
-higgsfield-ai	Higgsfield AI	no	-	Proprietary cinematic camera-motion video models, one-click VFX presets, and cloud GPUs	
 hitpaw	HitPaw	part	upscayl	Bundled AI video upscaling, dedicated old-photo face restoration and object removal tools	Offline desktop AI photo upscaling and batch enlargement
 let-s-enhance	Let's Enhance	yes	upscayl	Cloud GPU batch processing without local hardware, color/tone presets and hosted API	Unlimited offline AI photo upscaling and folder batching
 magnific	Magnific	part	upscayl	Generative diffusion detail hallucination, Creativity/HDR sliders, Style Transfer and cloud GPUs	Fast local desktop 4x AI image enlargement offline

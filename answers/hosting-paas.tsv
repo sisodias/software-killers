@@ -1,10 +1,8 @@
 id	product	answer	replacement	you lose	you keep
-acquia-cloud-site-factory	Acquia Cloud Site Factory	no	-	Managed multi-site Drupal fleet governance, centralized codebase rollouts and enterprise SLA	
+acquia-cloud-platform	Acquia Cloud Platform	no	-	Managed Drupal cloud infrastructure, Dev/Stage/Prod pipelines, CDN and 24/7 Drupal SLA	
 aws-elastic-beanstalk	AWS Elastic Beanstalk	part	coolify	AWS EC2 Auto Scaling, managed ALB integration, and CloudWatch ops	Web app deployments, environment configs, and rollback management
-blesta	Blesta	part	fossbilling	Mature registrar and gateway module ecosystem, support desk, and commercial support	Hosting billing, client portal, cPanel and Plesk provisioning
 cloudflare-pages	Cloudflare Pages	part	coolify	300-city global edge CDN, unlimited bandwidth, and edge Functions	Git-triggered static builds, PR previews, and custom domains
 cloudflare-workers	Cloudflare Workers	no	-	300-city global edge network, V8 isolates, and Durable Objects	
-cloudron	Cloudron	part	casaos	Built-in mail server, managed app updates, and automated server backups	Web dashboard and one-click Docker app hosting
 cpanel	cPanel	part	hestiacp	WHM reseller billing ecosystem, CloudLinux isolation, Softaculous installer and familiar cPanel UI	Linux web server, DNS, SSL, database and mail
 developer-guide	Developer Guide	no	-	Not a hosting product, only generic developer documentation	
 digitalocean-app-platform	DigitalOcean App Platform	yes	coolify	Zero-ops Droplet maintenance, built-in CDN, and managed autoscaling	Git-push web apps, background workers, and static hosting
@@ -22,5 +20,4 @@ plesk	Plesk	part	hestiacp	Windows Server IIS support, WordPress Toolkit staging 
 railway	Railway	yes	coolify	Zero-ops hardware management, usage-based sleep scaling, and managed multi-region	Git-push app deploys, managed databases, and PR previews
 render	Render	yes	coolify	Managed server patching, DDoS protection, and zero-ops autoscaling	Web services, cron jobs, static sites, and databases
 sevalla	Sevalla	yes	coolify	Managed GCP hosting, Cloudflare edge CDN, and zero-ops maintenance	Git-push app deploys, static sites, and managed databases
-sigma-slappforge-github	Sigma	no	-	Visual drag-and-drop browser IDE wired directly to AWS Lambda, DynamoDB and SQS	
 vercel	Vercel	part	coolify	Global Edge Network CDN, serverless function autoscaling, and edge ISR	Git-push Next.js deploys, PR preview URLs, and SSL

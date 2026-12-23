@@ -4,6 +4,5 @@ clo-3d	CLO 3D	part	vitryne	Production-grade cloth physics, calibrated fabric lib
 gerber-accumark	Gerber AccuMark	part	seamly2d	Fabric marker nesting, Gerber CNC cutter drivers, grading tables and factory files	Parametric 2D garment pattern drafting and measurement resizing
 lectra-modaris	Lectra Modaris	part	seamly2d	Lectra automated cutting-room integration, industrial grading tables, marker nesting and 3D fit	Parametric 2D garment pattern creation, formulas and drafting
 optitex	Optitex	part	seamly2d	3D cloth drape simulation, fabric marker nesting and factory CNC cutter output	Parametric 2D garment pattern drafting and SVG/DXF export
-quilt-quilt	Quilt	part	anythingllm	Live Slack and Notion auto-sync connectors, hosted SaaS and bundled AI models	Private team RAG chat over uploaded documents
 style3d	Style3D	part	vitryne	Calibrated real-fabric physics, digital fabric scanner ecosystem, photorealistic renders and PLM sync	Basic open-source 3D garment visualization and pattern draping
 tukacad	TUKAcad	part	seamly2d	Automated fabric marker nesting, digitizer board input, grading rule tables and TUKA3D	Parametric 2D sewing pattern drafting, measurements and plotting

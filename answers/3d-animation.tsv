@@ -1,19 +1,15 @@
 id	product	answer	replacement	you lose	you keep
 adobe-animate	Adobe Animate	part	opentoonz	Interactive HTML5 Canvas and JavaScript authoring, FLA files and Creative Cloud sync	Professional 2D frame-by-frame animation, vector drawing and compositing
 anim8or	Anim8or	yes	blender	Tiny lightweight Windows executable and simple beginner-oriented interface	3D mesh modeling, skeletal rigging, keyframe animation and rendering
-arnold	Arnold	part	blender	Native Maya/Houdini/C4D render plugins, studio Arnold shaders and VFX farm compatibility	Production path-traced rendering, volumes, hair and GPU/CPU acceleration
 autodesk-3ds-max	Autodesk 3ds Max	yes	blender	V-Ray/Corona ecosystem, Forest Pack plugins and native .max studio file compatibility	Full 3D modeling, sculpting, UV, animation and rendering
 autodesk-maya	Autodesk Maya	part	blender	AAA studio rigging pipelines, Bifrost FX, Arnold integration and native .ma/.mb handoffs	Complete 3D modeling, rigging, animation and Cycles rendering
 cinema-4d	Cinema 4D	yes	blender	MoGraph effector ease, Redshift rendering, After Effects Cineware and .c4d files	3D motion graphics, procedural animation and GPU rendering
-discrete-anisotropic-radiative-transfer	Discrete Anisotropic Radiative Transfer	no	-	Calibrated hyperspectral canopy radiative-transfer physics and satellite sensor simulation	
 houdini	Houdini	part	blender	Film-grade Pyro/FLIP/Vellum solvers, deep procedural node architecture and Solaris USD	Geometry Nodes procedural modeling and basic fluid/smoke simulations
 imagine-q11711787	Imagine	yes	blender	Vintage Amiga/DOS compatibility and legacy Impulse IOB scene format	3D modeling, keyframe animation, textures and ray-traced rendering
 kerkythea	Kerkythea	yes	blender	Direct SketchUp plugin export and legacy Kerkythea material pack files	Photorealistic ray-traced rendering, global illumination and PBR materials
 keyshot	KeyShot	part	blender	One-click SolidWorks/Rhino CAD import, live CAD sync and drag-and-drop material studio	Photorealistic 3D product rendering, materials and studio lighting
 marvelous-designer	Marvelous Designer	no	-	2D sewing pattern editor, real-time garment draping and accurate fabric physics presets	
 matterport	Matterport	no	-	Hosted interactive 3D walkthroughs, schematic floor plans, and LiDAR capture apps	
-maxwell-render	Maxwell Render	part	luxcorerender	Native Rhino/SketchUp/C4D plugins, Maxwell Multilight editor and calibrated spectral materials	Physically-based unbiased rendering, caustics and realistic lighting
-metasequoia	Metasequoia	yes	blender	Native MQO/PMX anime workflow simplicity and lightweight modeling-only UI	Polygon 3D modeling, UV unwrapping, bones and mesh export
 mudbox	Mudbox	yes	blender	Native Maya/3ds Max pipeline links and Ptex multi-layer sculpting polish	High-poly 3D sculpting, brushes, UDIM texture painting and baking
 nuke	Nuke	part	natron	3D compositing space, deep EXR workflows, CopyCat ML tools and studio parity	2D node-based VFX compositing, keying, rotoscoping and tracking
 qlone	Qlone	part	meshroom	On-device iPhone/iPad AR scanning dome and instant mobile Apple Object Capture	Photogrammetry 3D mesh reconstruction and texturing from photos

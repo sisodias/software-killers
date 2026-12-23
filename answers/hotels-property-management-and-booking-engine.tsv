@@ -6,9 +6,7 @@ hotelogix	Hotelogix	part	qloapps	Two-way OTA channel sync, POS room-charge posti
 innroad	innRoad	part	qloapps	Two-way OTA/GDS sync, EMV card terminals, tape chart and yield pricing	Direct website booking engine and basic room reservations
 little-hotelier	Little Hotelier	part	qloapps	Real-time Booking.com/Expedia/Airbnb channel sync, integrated card terminals and mobile app	Direct hotel booking site, room calendar and reservations
 mews	Mews	no	-	Embedded Mews Payments, check-in kiosks, keycard locks, fiscalization and 1000+ integrations	
-mews-mewssystems	Mews	part	qloapps	Integrated hotel card terminals, automated Booking.com/Expedia OTA sync and check-in kiosks	Hotel room inventory, direct booking engine and billing
 oracle-opera	Oracle OPERA	no	-	GDS/CRS chain distribution, keycard/PBX hardware interfaces, complex folios and fiscal compliance	
 roomraccoon	RoomRaccoon	part	qloapps	Native OTA channel sync, dynamic pricing, RaccoonPay card terminals and guest upsells	Commission-free direct hotel website bookings and reservation management
 sirvoy	Sirvoy	no	-	Hotel PMS room grids, Airbnb/Booking.com channel sync, housekeeping and guest folio billing	
 stayntouch	Stayntouch	no	-	Self-check-in kiosks, RFID keycard encoders, GDS/OTA sync and hotel POS links	
-the-hotels-network	The Hotels Network	no	-	Live Booking.com/Expedia price-comparison overlays, hotel rate-parity checks and direct-booking widgets	

@@ -4,14 +4,18 @@ id	product	answer	replacement	you lose	you keep
 buy-me-a-coffee	Buy Me a Coffee	part	liberapay	One-time coffee tips, digital extras shop, wishlists and supporter wall	Ongoing recurring supporter donations with zero platform fees
 bypass-paywalls	Bypass Paywalls	part	ladder	One-click browser extension supporting site-specific hard paywall bypass rules	Self-hosted web proxy stripping soft paywalls and overlays
 checkout-page	Checkout Page	part	polar	No-code event-ticket QR check-in pages, zero-ops SaaS hosting and Stripe embed simplicity	Self-hosted checkout pages for digital products and subscriptions
+clickbank	ClickBank	no	-	Global affiliate network, merchant-of-record billing and digital marketplace	
 creem	Creem	no	-	Regulated Merchant of Record VAT compliance, global checkout and affiliate splits	
+digistore24	Digistore24	no	-	Merchant-of-Record checkout, EU VAT handling and affiliate marketplace	
 gumroad	Gumroad	part	gumroad-open	Merchant of Record tax handling, Gumroad Discover marketplace and managed hosting	Self-hosted creator storefront for selling digital products
 kelviq	Kelviq	part	polar	Managed SaaS pricing plans, enterprise billing workflows and hosted infrastructure	Self-hosted software subscription and entitlement billing
 ko-fi	Ko-fi	part	liberapay	One-time tips, digital product shop, commissions gallery and supporter posts	Fee-free recurring creator donations via Stripe or PayPal
 lemon-squeezy	Lemon Squeezy	no	-	Regulated Merchant of Record global sales tax filing and chargeback protection	
 memberful	Memberful	part	ghost	Native WordPress plugin integration, private podcast feeds and Discord sync	Paid audience memberships, gated articles and Stripe billing
+memberstack	Memberstack	no	-	Drop-in Webflow auth modals, no-code page gating and Webflow CMS sync	
 patreon	Patreon	part	ghost	Patreon mobile app, Discord tier sync, private podcasts and patron discovery	Tiered paid memberships, gated posts and member newsletters
 payhip	Payhip	part	gumroad-open	Hosted storefront, automatic EU VAT handling, course builder and zero-ops setup	Self-hosted digital download storefront and license delivery
+paykickstart	PayKickstart	no	-	Turnkey checkout funnels, order bumps, subscription dunning and built-in affiliate payouts	
 podia	Podia	part	ghost	Structured video courses, digital download store, webinars and affiliate program	Paid memberships, creator website and member email newsletters
 sellfy	Sellfy	part	gumroad-open	Print-on-demand merchandise, built-in email marketing and managed storefront hosting	Self-hosted digital file sales and direct customer checkout
 whop	Whop	no	-	Whop consumer marketplace, Merchant of Record taxes and Discord app ecosystem	

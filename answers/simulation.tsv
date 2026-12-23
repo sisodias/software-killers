@@ -13,8 +13,9 @@ maplesim	MapleSim	part	openmodelica	Maple symbolic equation simplification, prop
 mathcad	Mathcad	part	sagemath	WYSIWYG printable engineering calculation sheets and automatic physical-unit tracking	Symbolic algebra, equation solving, plotting and math notebooks
 mathematica	Mathematica	part	sagemath	Wolfram curated knowledgebase, Manipulate UI widgets and top symbolic integral coverage	Symbolic algebra, calculus, numerical computing and math notebooks
 matlab	MATLAB	part	gnu-octave	Simulink, specialized domain Toolboxes, Live Scripts, App Designer and JIT speed	MATLAB-compatible matrix scripting, linear algebra and scientific plotting
-ni-multisim	NI Multisim	part	kicad	Interactive virtual LabVIEW bench instruments, live breadboard view and NI hardware sync	Electronic schematics, ngspice circuit simulation and PCB layout
+phet-interactive-simulations	PhET Interactive Simulations	no	-	Interactive physics, chemistry, biology and math classroom HTML5 simulations	
 pspice	PSpice	no	-	Analog SPICE simulation engine, vendor component libraries and OrCAD PCB integration	
 simulink	Simulink	part	scilab	Simscape/automotive blocksets, Stateflow, HIL hardware and certified C code generation	Block-diagram modeling and dynamic control simulation via Xcos
 smath-studio	SMath Studio	part	sagemath	Mathcad-style 2D WYSIWYG paper worksheets and native SM/Mathcad file compatibility	Symbolic and numeric math calculations, units, matrices and plotting
 star-ccm-plus	STAR-CCM+	part	openfoam	Integrated GUI, automated CAD-to-polyhedral meshing, coupled physics and vendor support	Finite-volume CFD solvers, turbulence models and parallel runs
+vienna-ab-initio-simulation-package	Vienna Ab-initio Simulation Package	no	-	Commercial plane-wave DFT quantum-mechanics materials simulation engine and PAW potentials	

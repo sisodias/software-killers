@@ -3,4 +3,6 @@ alloy	Alloy	no	-	Pre-integrated 200+ KYC, credit bureau, and ID-verification ven
 complyadvantage	ComplyAdvantage	part	opensanctions	Continuous global adverse-media screening, managed AML case UI, commercial license	Structured international sanctions lists, PEP records, matching
 feedzai	Feedzai	no	-	Global banking fraud consortium models, regulated financial SLAs, and turnkey card integrations	
 plaid	Plaid	no	-	Live connectivity to 12,000+ retail banks, instant account verification, and balance feeds	
+seon	Seon	part	marble	Email, phone, and social digital-footprint enrichment feeds and device fingerprinting intelligence	Real-time fraud and AML rule decisioning engine
 sift	Sift	no	-	Global multi-merchant fraud consortium network, pre-trained chargeback models, and automated disputes	
+truvalidate	TruValidate	no	-	TransUnion global device-fraud consortium, identity proofing and banking risk scores	

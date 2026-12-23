@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+crystal-reports	Crystal Reports	part	metabase	Pixel-perfect banded PDF/print report layout designer and .NET/ERP .rpt runtime	SQL queries, interactive business dashboards, charts and exports
 databox	Databox	part	metabase	100+ zero-SQL marketing connectors, agency white-labeling, and goal scorecards	KPI charts, dashboards, and scheduled performance summaries
 domo	Domo	part	metabase	1,000+ pre-built SaaS connectors, Magic ETL, and bundled cloud storage	Interactive business dashboards, alerts, and visual query exploration
 geckoboard	Geckoboard	part	metabase	80+ direct SaaS connectors and zero-SQL TV wallboard cycling	KPI dashboards, charts, scheduled Slack/email snapshots
@@ -10,8 +11,8 @@ microsoft-power-bi	Microsoft Power BI	part	metabase	DAX formulas, Power Query ET
 microstrategy	MicroStrategy	part	metabase	Enterprise semantic layer, pixel-perfect paginated reports, and OLAP cubes	Interactive SQL dashboards, charts, and scheduled email reports
 mode	Mode	part	redash	Integrated Python and R notebooks, managed hosting, and visual explorer	SQL editor, query visualizations, and shared team dashboards
 omni	Omni	part	lightdash	Spreadsheet formula mode, ad-hoc semantic promotion, and managed cloud	dbt-backed semantic layer, governed metrics, and self-serve dashboards
+porter-portermetrics	Porter	no	-	Managed Meta/Google/TikTok ad connectors synced live into Looker Studio and Sheets	
 qlik	Qlik	part	metabase	Associative in-memory engine, Qlik ETL scripts, and enterprise report bursting	Interactive dashboards, cross-filtering, and SQL data exploration
-salesreps-io	SalesReps.io	no	-	Shopify sales-rep order tagging, tiered commission calculations and rep portals	
 sap-netweaver-business-intelligence	SAP NetWeaver Business Intelligence	part	apache-superset	Native SAP ERP data extractors, BW OLAP data warehouse and SAP authorization	Self-serve SQL dashboards, interactive charts and role permissions
 sigma-sigmacomputing	Sigma	part	metabase	Billion-row warehouse spreadsheet interface and live Input Table write-back	Cloud warehouse dashboards, visual queries, and scheduled exports
 sisense	Sisense	part	metabase	White-label embedded SDK, ElastiCube data caching, and AI analytics	SQL dashboards, drill-down charts, and basic signed embeds
@@ -19,6 +20,5 @@ tableau	Tableau	part	metabase	VizQL drag-and-drop visual grammar, LOD calculatio
 thoughtspot	ThoughtSpot	part	metabase	Search-bar natural-language analytics, AI anomaly detection, and enterprise semantic governance	Self-serve SQL and visual dashboards over cloud warehouses
 twik	Twik	no	-	Automated on-site DOM personalization, visitor fingerprint targeting and zero-code CRO	
 two-minute-reports	Two Minute Reports	no	-	Managed Google Ads, Meta, GA4 and TikTok connectors inside Sheets and Looker	
-vue-ai	Vue.ai	no	-	Retail computer-vision catalog tagging, AI fashion model photos and visual search	
 zoho-analytics	Zoho Analytics	part	metabase	Native Zoho suite sync, 500+ SaaS connectors, and Ask Zia AI	Self-service query builder, charts, and shared BI dashboards
 zotabox	Zotabox	no	-	Drop-in website marketing popups, promo bars, social buttons and lead widgets	

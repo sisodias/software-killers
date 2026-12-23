@@ -7,8 +7,6 @@ atatus	Atatus	part	signoz	Managed SaaS hosting, global synthetic checks and turn
 axiom	Axiom	yes	openobserve	Managed serverless ingestion, APL query language and Vercel native integration	Low-cost object-storage log, trace and event analytics
 azure-monitor	Azure Monitor	part	signoz	Native Azure PaaS zero-config diagnostics, KQL Log Analytics and Azure IAM	Application metrics, logs, distributed traces and alert dashboards
 better-stack	Better Stack	part	uptime-kuma	Phone/SMS on-call escalation schedules, global probes and bundled log search	HTTP uptime checks, outage alerts and status pages
-blue-triangle	Blue Triangle	no	-	Revenue-impact speed attribution, third-party marketing tag governance and client-side CSP alerts	
-brandmentions	BrandMentions	no	-	Web, news and social media crawling for brand mentions and PR sentiment	
 chronosphere	Chronosphere	part	victoriametrics	Managed petabyte SaaS, cardinality control plane and enterprise SLAs	High-cardinality Prometheus metrics storage and querying
 cleric	Cleric	no	-	Hosted AI SRE agent, proprietary investigation models and managed production integrations	
 cribl-stream	Cribl Stream	yes	vector	Visual pipeline UI, fleet management console and point-and-click replay	High-speed log and metric collection, transformation and routing
@@ -16,11 +14,8 @@ dash0	Dash0	yes	signoz	Zero-ops managed SaaS, PromQL-native UI polish and automa
 datadog	Datadog	part	signoz	700+ turnkey integrations, Cloud SIEM, RUM replay and managed SaaS scale	OpenTelemetry APM traces, logs, metrics and dashboards
 dynatrace	Dynatrace	part	signoz	OneAgent zero-code instrumentation, Davis AI root cause and mainframe/SAP support	Distributed tracing, infrastructure metrics, logs and alerting
 dynatrace-rum	Dynatrace RUM	part	highlight	Davis AI root-cause detection, OneAgent auto-instrumentation and enterprise SaaS scale	Browser real-user monitoring, session replay, errors and traces
-eggplant	Eggplant	no	-	Computer-vision GUI test automation, OCR screen verification and model-based QA scripts	
-freshping-freshping	Freshping	no	-	Global multi-region external uptime probes and managed public status pages	
 grafana-cloud	Grafana Cloud	part	grafana	Managed Mimir/Loki/Tempo backends, global synthetic probes and zero-ops scaling	Identical Grafana dashboards, panels, plugins and alerting
 honeycomb	Honeycomb	part	signoz	BubbleUp automatic dimension anomaly analysis and managed high-cardinality query speed	OpenTelemetry distributed tracing, logs and SLO dashboards
-hwinfo-hwinfo	Hwinfo	no	-	Windows kernel-driver access to motherboard VRM, CPU/GPU sensors and RAM timings	
 instana	Instana	part	coroot	Deep JVM/mainframe auto-instrumentation, 1-second enterprise retention and IBM support	Zero-code Kubernetes eBPF service maps, metrics and traces
 istat-menus	iStat Menus	yes	stats	Weather in the menu bar	Processor, memory, network, fan and sensor readings in the menu bar
 last9	Last9	part	signoz	Managed streaming cardinality rollups, hosted PromQL scale and zero-ops ingestion	OpenTelemetry metrics, logs, traces and alert rules
@@ -30,21 +25,15 @@ logicmonitor	LogicMonitor	part	zabbix	Managed SaaS platform, turnkey auto-discov
 logz-io	Logz.io	part	openobserve	Managed OpenSearch/Kibana compatibility, Cloud SIEM rules and zero-ops SaaS	Centralized log analytics, metrics, traces and alerts
 new-relic	New Relic	part	signoz	Browser and mobile RUM, synthetic monitoring, NRQL and zero-ops SaaS	APM traces, metrics, log search and alerts
 oh-dear	Oh Dear	part	uptime-kuma	Broken-link site crawler, mixed-content scans, multi-region probes and managed hosting	Uptime, SSL expiry, DNS checks and status pages
-opsgenie-opsgenie	OpsGenie	no	-	On-call shift schedules, phone/SMS paging escalations and mobile critical alerts	
 paessler-prtg	Paessler PRTG	yes	zabbix	Point-and-click Windows setup, native NetFlow collectors and turnkey sensor presets	SNMP, Windows, server monitoring, maps and alerting
 papertrail	Papertrail	yes	openobserve	Zero-setup hosted syslog intake and instant Heroku add-on pairing	Centralized log ingestion, live search and saved alerts
 pingdom-rum	Pingdom RUM	part	openobserve	Managed global beacon CDN, zero-ops SaaS and bundled synthetic uptime checks	Real-user browser load times, geography and performance charts
-pulsetic	Pulsetic	yes	uptime-kuma	Hosted multi-region global check nodes and built-in SMS/call credits	Website uptime checks, alert notifications and status pages
-rapidsec	RapidSec	no	-	Automated Content Security Policy management and Magecart browser-skimming defense	
 rapidspike	RapidSpike	no	-	Global synthetic user-journey checks, external uptime nodes and client-side Magecart alerts	
-rivatuner	RivaTuner	no	-	Windows GPU clock/fan tuning and real-time DirectX/Vulkan in-game FPS overlay	
-screenconnect	ScreenConnect	yes	rustdesk	Hidden Backstage admin shell, ConnectWise PSA sync and zero-ops cloud relay	Ad-hoc/unattended remote desktop, file transfer, UAC and relay
 sematext-experience	Sematext Experience	part	openobserve	Managed SaaS RUM ingestion, built-in Apdex scoring and zero-ops global beacons	Real-user browser performance telemetry, errors and Web Vitals
 solarwinds	SolarWinds	part	zabbix	Network config backup, NetFlow analysis, IPAM, switch-port mapping and vendor support	SNMP network monitoring, server metrics, maps and alerting
 speedcurve	SpeedCurve	no	-	Scheduled synthetic browser filmstrips, WebPageTest comparisons and performance budgets	
 splunk	Splunk	part	openobserve	SPL query language, Splunk Enterprise Security SIEM and enterprise app ecosystem	High-scale log storage, search, dashboards and alerting
 sumo-logic	Sumo Logic	part	openobserve	Managed Cloud SIEM threat detection, FedRAMP compliance and turnkey integrations	High-volume log ingestion, full-text search and alerting
-testfully	Testfully	part	hoppscotch	Scheduled multi-region API uptime monitoring, alerting and no-code contract assertions	API collections, environments, team workspaces and CLI tests
 traversal	Traversal	no	-	Hosted AI SRE reasoning engine, Slack alert triage and enterprise connectors	
 treblle	Treblle	part	monoscope	API quality governance scores, auto-generated OpenAPI docs and SDK compliance checks	API request logging, error monitoring and anomaly detection
 uptrends	Uptrends	no	-	200+ global checkpoint nodes, real-browser synthetic transactions and external SLA reports	

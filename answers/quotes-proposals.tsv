@@ -1,6 +1,8 @@
 id	product	answer	replacement	you lose	you keep
 better-proposals	Better Proposals	part	docuseal	Interactive web proposal templates, real-time read notifications, embedded chat and Stripe checkout	Self-hosted client document e-signatures, templates and audit trails
 dealhub	DealHub	no	-	Guided CPQ quoting, interactive buyer DealRooms, subscription billing and native CRM sync	
+getaccept	GetAccept	part	documenso	Digital Sales Rooms, video intros, live viewer analytics, CPQ quotes and CRM sync	Sending final contracts and collecting legally binding customer e-signatures
+ignition-ignitionapp	Ignition	no	-	Client engagement proposals, auto-billing ACH/card collection and Xero/QBO sync	
 pandadoc	PandaDoc	part	docuseal	Web proposal builder, interactive pricing tables, CRM sync and document analytics	Self-hosted legally binding e-signatures, templates and signing portals
 proposify	Proposify	part	docuseal	Visual drag-and-drop proposal designer, interactive pricing tables, CRM sync and view analytics	Legally binding PDF e-signatures, templates and audit logs
 qwilr	Qwilr	part	docuseal	Interactive web-page proposals, ROI calculators, live pricing toggles and CRM sync	Self-hosted legally binding PDF e-signatures and signing workflows

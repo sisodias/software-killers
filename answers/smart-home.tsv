@@ -3,22 +3,16 @@ amazon-alexa	Amazon Alexa	no	-	Echo smart speakers, Amazon Music, Alexa skills a
 apple-homekit	Apple HomeKit	part	home-assistant	Apple HomePod hubs, Siri voice commands and iCloud HomeKit Secure Video	Private local smart-home scenes, triggers and mobile control
 arduino-nano	Arduino Nano	no	-	Ready-made ATmega328P board hardware and full Arduino library compatibility	
 arduino-s-serial-plotter	Arduino's Serial Plotter	yes	serialviz	Built-in Arduino IDE window integration and non-Chromium browser support	Real-time serial port sensor data plotting
-arlo-secure	Arlo Secure	no	-	Arlo cloud video recording, AI alerts, battery camera integration and dispatch	
 aws-iot-core	AWS IoT Core	part	emqx	Serverless zero-ops scaling, AWS IAM/Lambda rules, Greengrass edge sync	High-scale MQTT broker, TLS auth, message routing
 azure-iot-hub	Azure IoT Hub	part	thingsboard	Managed global Azure scale, Device Provisioning Service, IoT Edge, Event Hubs	Bi-directional device messaging, telemetry ingestion, rule chains
 blynk	Blynk	part	thingsboard	Drag-and-drop iOS/Android control apps, WiFi provisioning, white-label mobile builds	IoT device telemetry, remote RPC controls, dashboards
 control4	Control4	part	home-assistant	Dealer-installed Control4 touchscreens, keypads, AV matrices and turnkey support	Whole-home lighting, climate, security and media automations
-cryptlex	Cryptlex	part	keygate	Mature multi-language SDKs, offline node-locked hardware fingerprinting and managed SLA	Self-hosted software license keys, trials and floating seats
 google-home	Google Home	part	home-assistant	Zero-setup cloud pairing, Google voice speakers and turnkey family app	Unified smart-home device control and automated routines
 homekit	HomeKit	part	home-assistant	Native iOS Control Center tiles, Siri voice control and iCloud camera storage	Local smart-home control, scenes and automated triggers
 homey	Homey	part	home-assistant	All-in-one multi-radio hub hardware, infrared blaster and turnkey visual Flows	Local multi-protocol smart home hub and automations
 hubitat	Hubitat	yes	home-assistant	Pre-built hub box with integrated Zigbee and Z-Wave radios	Local-first smart home automations, dashboards and device rules
-nintendo-today	Nintendo Today!	no	-	Official daily Nintendo news feed, game trailers and event calendar	
 particle	Particle	no	-	Particle cellular IoT hardware modules, global multi-carrier SIM plans, and turnkey OTA	
-philips-hue	Philips Hue	part	home-assistant	Hue HDMI TV sync, Spotify entertainment areas and plug-and-play consumer setup	Local Zigbee bulb control, scenes and lighting schedules
-ring-apps-apple	Ring	no	-	Ring cloud video history, live doorbell calling and 24/7 alarm monitoring	
 samsung-smartthings	Samsung SmartThings	part	home-assistant	Built-in Galaxy phone SmartThings Find, Samsung appliance setup and managed cloud	Self-hosted smart home dashboards and device automations
 smartthings	SmartThings	part	home-assistant	Zero-hardware cloud hub and effortless Samsung appliance and TV pairing	Cross-brand smart home device control and automation rules
-smartthings-apps-apple	SmartThings	yes	home-assistant	Zero-setup cloud hub and some proprietary Samsung appliance controls	Device control, local automations, Zigbee, Z-Wave and Matter
 tuya	Tuya	part	home-assistant	Zero-setup OEM WiFi pairing without local flashing and out-of-box cloud voice setup	Local smart-home automations, dashboards, local Zigbee control
 ubidots	Ubidots	yes	thingsboard	Zero-ops cloud hosting, white-label multi-tenant portals, and bundled SMS alerts	IoT device ingestion, telemetry storage, rules, dashboards

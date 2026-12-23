@@ -7,3 +7,5 @@ github	GitHub	part	gitea	Global open-source social network, GitHub Copilot, Mark
 gitlab-ultimate	GitLab Ultimate	part	gitlab	Multi-level epics, security vulnerability management dashboards, compliance pipelines and enterprise SLA	Self-hosted Git repos, CI/CD runners, issues and registries
 graphite-code-review	Graphite code review	no	-	GitHub-native stacked PR merge queue, Graphite CLI syncing and Diamond AI reviews	
 perforce-helix-core	Perforce Helix Core	part	apache-subversion	Multi-terabyte Unreal binary asset speed, P4V streams and WAN edge performance	Centralized version control with exclusive binary file locking
+pierre	Pierre	part	gitea	Hosted for you, stacked pull requests	Git hosting, pull requests and code review
+sourceforge	SourceForge	no	-	Public B2B software review marketplace, buyer comparison traffic and global mirror downloads	

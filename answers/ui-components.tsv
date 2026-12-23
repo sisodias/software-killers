@@ -11,6 +11,8 @@ fusioncharts	FusionCharts	yes	apache-echarts	Commercial vendor support and legac
 handsontable	Handsontable	part	ag-grid	Built-in spreadsheet formula engine, range copy-paste, and cell merging	Fast JS data grid, inline editing, filtering
 highcharts	Highcharts	yes	apache-echarts	Commercial enterprise SLA, native Gantt module, and Highcharts accessibility docs	Interactive JS charts, financial candlesticks, maps, and exports
 kendo-ui	Kendo UI	part	mui	Angular and jQuery suites, enterprise Scheduler, Gantt, and PDF export	React UI components, forms, dialogs, and accessible theming
+slider-revolution	Slider Revolution	no	-	WordPress animated hero sliders, visual timeline carousels and website banner templates	
+streamdown	Streamdown	no	-	Drop-in React Markdown component for incremental LLM token streaming	
 syncfusion	Syncfusion	part	mui	Blazor, .NET MAUI, WPF suites, Gantt schedulers, and PDF or Excel libraries	React UI components, forms, dialogs, and theming
 telerik	Telerik	no	-	.NET Blazor, WPF, WinForms, and MAUI grids plus Telerik Reporting	
 tinymce	TinyMCE	yes	tiptap	PowerPaste Word cleanup, hosted cloud plugins, and commercial SLA	Rich-text WYSIWYG HTML editor, toolbars, and custom extensions

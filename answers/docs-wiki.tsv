@@ -4,6 +4,8 @@ coda	Coda	part	appflowy	Coda Packs integrations, programmable formula actions, b
 confluence	Confluence	part	docmost	Deep native Jira sync, Atlassian Marketplace macros, and enterprise hosting	Team wiki spaces, collaborative docs, permissions, diagrams
 craft	Craft	part	appflowy	Native Swift Apple polish, visual card layouts, and styled share pages	Local-first documents, structured blocks, and cross-device notes
 dropbox-paper	Dropbox Paper	part	hedgedoc	WYSIWYG block editing, inline comment threads, and Dropbox file sync	Real-time collaborative markdown docs and quick link sharing
+dubble	Dubble	no	-	Automatic workflow recording into step-by-step guides, annotated screenshots and videos	
+folge	Folge	part	stepforge	Polished screenshot redaction, Word/PowerPoint/Confluence exports and mature macOS/Windows stability	Local desktop capture turning clicks into visual guides
 google-docs	Google Docs	yes	onlyoffice	Google Drive ecosystem sharing, zero-setup hosting, and Workspace integration	Real-time collaborative word processing, comments, and DOCX editing
 libreoffice-online	libreoffice online	yes	collabora-online	Direct upstream packaging without Collabora branding or enterprise builds	Browser-based LibreOffice Writer, Calc, Impress, and ODF compatibility
 microsoft-loop	Microsoft Loop	part	affine	Live synced blocks embedded inside Microsoft Teams, Outlook, and M365	Collaborative team workspaces, modular pages, and real-time editing

@@ -1,10 +1,8 @@
 id	product	answer	replacement	you lose	you keep
 amazon-api-gateway	Amazon API Gateway	part	apache-apisix	Serverless pay-per-call scaling, zero server ops and native Lambda/IAM integration	High-speed HTTP/WebSocket API routing, auth and rate limiting
-amazon-elb	Amazon ELB	part	haproxy	Managed multi-AZ AWS autoscaling, zero-ops hardware HA, ACM certs and AWS Shield	High-performance L4/L7 load balancing, health checks and TLS
 apigee	Apigee	part	apache-apisix	Turnkey API monetization, managed Google Cloud scaling and enterprise governance portal	API routing, auth, rate limiting and traffic policies
 apollo-graphql	Apollo GraphQL	yes	wundergraph	Managed Apollo GraphOS cloud studio and Apollo commercial enterprise support	Federated GraphQL supergraph routing and schema composition checks
 azure-api-management	Azure API Management	part	kong	Zero-ops Azure hosting, built-in developer portal and native Entra/Azure wiring	API proxy routing, auth, rate limiting and transforms
-ezproxy	EZproxy	part	canciella	OCLC maintained publisher stanzas, commercial support and battle-tested library scale	Library patron authentication proxy for off-campus journal access
 f5-nginx-plus	F5 NGINX Plus	yes	nginx	Active upstream health checks, built-in JWT/OIDC module, live dashboard and F5 SLA	Identical NGINX reverse proxy, load balancing and server
 jetpero	JetPero	no	-	Unclear product scope so gateway replacement fit cannot be verified	
 kong-konnect	Kong Konnect	yes	kong	Managed SaaS control plane, enterprise Dev Portal, analytics and enterprise plugins	Identical Kong Gateway proxy, declarative config and plugins

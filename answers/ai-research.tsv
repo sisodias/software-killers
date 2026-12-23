@@ -4,16 +4,12 @@ anara	Anara	part	agentset	Hosted frontier models, interactive side-by-side PDF r
 anything	Anything	no	-	Hosted application features and managed cloud service	
 appflow	Appflow	part	capgo	Managed iOS and Android cloud native builds and automated store publishing	Over-the-air web bundle updates for Capacitor apps
 capawesome	Capawesome	part	capgo	Capawesome commercial native plugins, managed cloud builds and enterprise SLA	Self-hosted over-the-air live updates for Capacitor mobile apps
-connected-papers	Connected Papers	yes	openpapers	Connected Papers's co-citation similarity weighting and hosted instant search	Visual interactive citation graphs and paper discovery
 consensus	Consensus	no	-	Curated 200M+ peer-reviewed paper index, Consensus Meter scoring and hosted AI models	
-dreamlab	DreamLab	no	-	Volunteer smartphone distributed-computing grid processing university medical and climate research	
-gemini-advanced	Gemini Advanced	no	-	Google's proprietary frontier Gemini model, native Gmail/Docs integration and 2TB storage	
 gemini-deep-research	Gemini Deep Research	no	-	Hosted Google Gemini reasoning models, Google Search grounding and Docs export	
 genspark	Genspark	no	-	Hosted frontier AI models, interactive Sparkpage synthesis and cloud super-agent compute	
-glean-glean	Glean	no	-	100+ native workplace SaaS connectors with real-time employee permission-aware enterprise search	
-maxqda	MAXQDA	part	obsidian-quadro	Audio-video coding, mixed-methods statistics, PDF markup and team collaboration	Basic qualitative text coding inside Markdown notes
 notebooklm-notebooklm-google	NotebookLM	part	agentset	Hosted Gemini 1M-context model, AI Audio Overview podcasts and Drive sync	Multi-document upload, grounded RAG Q&A and inline citations
 perplexity-ai	Perplexity AI	no	-	Bundled frontier LLMs, real-time managed search index, Deep Research and mobile apps	
-researchrabbit	Research Rabbit	part	openpapers	Automated new-paper alerts, co-author maps, and hosted Zotero collection sync	Interactive academic citation graph and paper discovery
+phind	Phind	no	-	Live developer web search index, instant citations and hosted reasoning models	
 scispace	SciSpace	no	-	280M+ academic paper catalog, side-by-side PDF Copilot UI and hosted AI credits	
 scispace-typeset	Scispace	part	local-deep-research	Curated 280M-paper citation database, side-by-side PDF copilot and hosted LLM credits	Automated arXiv/PubMed search, PDF Q&A and cited synthesis
+typesafe-jev	TypeSafe Jev	no	-	Calibrated text-classification models and hosted scoring API	

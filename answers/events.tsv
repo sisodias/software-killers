@@ -1,13 +1,10 @@
 id	product	answer	replacement	you lose	you keep
-addevent	AddEvent	no	-	Dynamic subscribable calendar feeds synced live across Apple, Google and Outlook	
 bizzabo	Bizzabo	part	hi-events	Salesforce and HubSpot attribution, mobile event app, smart badges, and streaming	Event registration pages, paid ticketing, and QR check-in
 cvent	Cvent	part	hi-events	Global hotel venue RFP marketplace, room blocks, badge kiosks, and CRM sync	Online event registration, ticket sales, attendee check-in
-easychair	EasyChair	yes	indico	Existing EasyChair reviewer account network and turnkey hosted proceedings publishing	Academic CFP, peer review workflows, timetables and registration
 etix	Etix	part	pretix	Managed box-office call center, venue merchant processing and consumer ticket marketplace	Self-hosted reserved seating, ticket sales, POS and check-in
 eventbrite	Eventbrite	part	hi-events	Built-in local consumer event marketplace, promoted listings, and zero-ops hosting	Event pages, ticket tiers, promo codes, check-in
+fandango	Fandango	no	-	Live cinema showtimes, reserved theater seat booking and ticket purchases	
 hopin	Hopin	no	-	Live multi-stage video streaming, backstage studio, expo booths, and networking	
-jw-library	JW Library	part	jwapi	Official iOS/Android/Windows apps, full JW media library and interactive study sync	Open-source access to JW Bible and publication content
-luma	Luma	no	-	Hosted AI video and 3D scene generation models (Dream Machine)	
 luma-events	Luma Events	yes	hi-events	Lu.ma city discovery calendars, one-click user RSVPs, and zero-ops hosting	Event pages, ticket sales, check-in, Stripe checkout
 meetup	Meetup	part	mobilizon	Meetup's built-in local member discovery network and consumer mobile app	Community group pages, event RSVPs, member calendars
 partiful	Partiful	no	-	SMS text blasts, phone-number RSVPs, playful party themes, and mobile app	
@@ -16,6 +13,7 @@ sympla	Sympla	part	hi-events	Sympla's Brazilian event discovery marketplace, loc
 the-events-calendar	The Events Calendar	part	hi-events	Native WordPress admin plugin, theme-matched month calendar views and recurring WP posts	Self-hosted event listings, ticket sales and embed widgets
 ticket-tailor	Ticket Tailor	yes	hi-events	Zero-ops cloud hosting, seated venue charts, and 24/7 phone support	Box office ticketing, recurring schedules, Stripe, check-in
 ticketmaster	Ticketmaster	no	-	Live Nation venue network, consumer ticket marketplace, and verified resale	
+tiqets	Tiqets	no	-	Global museum and attraction ticket inventory, booking API and affiliate payouts	
 tito	Tito	yes	hi-events	Zero-ops cloud reliability during high-demand ticket drops and Tito webhooks	Conference ticketing, discount codes, Stripe, QR check-in
-todaytix	TodayTix	no	-	Direct Broadway and West End theater ticket inventory, rush deals and lotteries	
+trumba	Trumba	no	-	Embeddable public event calendar widgets, community submissions and multi-calendar feeds	
 whova	Whova	part	hi-events	Native attendee networking mobile app, exhibitor lead scanning, and live session Q&A	Event registration, ticket tiers, attendee lists, check-in

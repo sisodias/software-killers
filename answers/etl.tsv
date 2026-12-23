@@ -16,3 +16,5 @@ rivery	Rivery	part	airbyte	Managed cloud ops, reverse-ETL workflows, and visual 
 stitch	Stitch	yes	airbyte	Zero-ops cloud hosting and managed Singer tap maintenance	Automated SaaS/database extraction into cloud warehouses
 supermetrics	Supermetrics	part	airbyte	Google Sheets and Excel add-ons, zero-ops hosting, and pre-built ad schemas	Automated ad and marketing API warehouse extraction
 talend	Talend	part	apache-hop	Enterprise data quality profiling, MDM governance, and commercial SAP connectors	Visual drag-and-drop ETL pipelines, transformations, and job orchestration
+tinybird	Tinybird	no	-	Managed ClickHouse ingestion, streaming SQL pipelines and low-latency API endpoints	
+windsor-ai	Windsor.ai	no	-	Managed ad-platform ETL connectors piping marketing data into BI warehouses	

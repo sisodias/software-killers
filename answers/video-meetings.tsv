@@ -1,6 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 agora	Agora	part	livekit	Global SD-RTN private routing network, managed scaling and built-in moderation add-ons	Real-time WebRTC voice, video, live streaming and SDKs
-arattai	Arattai	no	-	Zoho consumer chat network, persistent phone-number messaging and broadcast channels	
 around	Around	part	jitsi-meet	Floating circular desktop video bubbles, multi-laptop shared-room audio and Miro canvas sync	Lightweight instant video calls, screen sharing and voice
 bluejeans	BlueJeans	yes	jitsi-meet	Hardware SIP/H.323 conference-room bridges, Dolby Voice audio and managed PSTN dial-in	Multi-party video conferencing, screen sharing, chat and recording
 camfrog	Camfrog	no	-	Public multi-cam community chatroom directory, stranger discovery and virtual gifting	
@@ -14,6 +13,6 @@ google-meet	Google Meet	yes	jitsi-meet	One-click Google Calendar/Docs embedding,
 goto-meeting	GoTo Meeting	yes	jitsi-meet	Built-in global toll-free phone dial-in numbers, cloud transcripts and zero-ops hosting	Encrypted browser/mobile video meetings, screen sharing and recording
 goto-meeting-gotomeeting	GoTo Meeting	part	jitsi-meet	Global phone dial-in numbers, AI cloud transcripts, Outlook plugins and managed SLA	Video meetings, screen sharing, chat and browser guest joins
 livestorm	Livestorm	part	bigbluebutton	Branded registration pages, automated email cadences, lead scoring, and CRM integrations	Browser-based live presentations, screen sharing, polls, recordings
-plaud	Plaud	no	-	MagSafe and NotePin recording hardware, iPhone call capture and hosted AI summaries	
+ringid	RingID	no	-	RingID's local user network, live broadcasts and integrated voice/video calling	
 whereby	Whereby	yes	jitsi-meet	Managed zero-ops cloud rooms, branded waiting-room polish and turnkey embedded SaaS API	Permanent-URL browser video meetings, screen sharing and branding
 zoom	Zoom	part	jitsi-meet	100+ person call stability, Zoom Phone dial-in, AI Companion and polish	Self-hosted browser/mobile video calls, screen sharing and breakouts

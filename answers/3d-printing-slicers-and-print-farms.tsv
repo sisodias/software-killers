@@ -3,5 +3,6 @@ id	product	answer	replacement	you lose	you keep
 astroprint	AstroPrint	yes	octoprint	Zero-config cloud remote access without VPN and built-in browser cloud slicing	Local Raspberry Pi printer control, webcams and plugins
 bambu-handy	Bambu Handy	no	-	iOS/Android remote control, MakerWorld one-tap printing and Bambu Cloud push alerts	
 materialise-magics	Materialise Magics	no	-	Industrial metal/SLS/SLA build prep, automated 3D nesting and CAD mesh repair	
+metasequoia	Metasequoia	yes	blender	Native MQO/PMX anime workflow simplicity and lightweight modeling-only UI	Polygon 3D modeling, UV unwrapping, bones and mesh export
 simplify3d	Simplify3D	yes	orcaslicer	Legacy Simplify3D .factory project files and familiar manual support UI	Advanced FDM slicing, tree supports, profiles and previews
 simplyprint	SimplyPrint	part	octoprint	Multi-printer farm queues, filament spool inventory, fleet analytics and cloud access	Per-printer remote control, webcams, temp graphs and plugins

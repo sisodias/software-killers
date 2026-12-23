@@ -4,9 +4,9 @@ blazemeter	BlazeMeter	part	k6	Managed global cloud load generators, service virt
 browserstack	BrowserStack	no	-	Hosted farm of real iOS, Android phones and desktop browser VMs	
 chromatic	Chromatic	part	argos	Hosted per-PR Storybook hosting, Turbosnap, Figma sync and cloud browsers	Storybook component visual diffing and PR baseline approvals
 cypress-cloud	Cypress Cloud	part	cypress	Smart CI parallelization, Test Replay debugger and flake analytics dashboard	Running existing Cypress E2E and component tests
+eggplant	Eggplant	no	-	Computer-vision GUI test automation, OCR screen verification and model-based QA scripts	
 functionize	Functionize	no	-	AI test generation, self-healing UI locators, and cloud cross-browser execution	
 katalon	Katalon	part	playwright	Native mobile and desktop testing, keyword GUI and TestOps dashboards	Automated web browser and API end-to-end tests
-katalon-studio	Katalon Studio	part	playwright	Codeless keyword IDE, native iOS/Android/Windows desktop testing and TestOps reporting cloud	Fast cross-browser web E2E, API tests and recorder
 lambdatest	LambdaTest	no	-	Cloud farm of real iOS, Android devices and browser VMs	
 loadrunner	LoadRunner	part	k6	SAP, Citrix, RDP and legacy protocol emulation and enterprise support	High-scale HTTP, API, gRPC and browser load testing
 mabl	mabl	part	playwright	Low-code test authoring, AI self-healing selectors and managed cloud runners	Cross-browser E2E tests, codegen recorder and CI runs
@@ -15,6 +15,7 @@ percy	Percy	yes	argos	BrowserStack hosted cross-browser rendering and managed vi
 qa-wolf	QA Wolf	no	-	Managed QA engineers writing tests, 24-hour flake triage and parallel cloud	
 ranorex	Ranorex	part	playwright	Windows desktop and mobile UI testing, Ranorex Spy and codeless studio	Automated web application UI testing
 sauce-labs	Sauce Labs	no	-	Hosted cloud of real iOS, Android devices and OS browser VMs	
+test-driver	Test driver	no	-	Autonomous vision-based E2E UI test runner executing natural-language QA in CI	
 testcomplete	TestComplete	part	playwright	Windows desktop app testing (WPF, WinForms, SAP), mobile and GUI recorder	Automated web browser UI testing and CI execution
 testerarmy	TesterArmy	no	-	Managed QA testing platform or crowd-testing service	
 testrail	TestRail	yes	kiwi-tcms	Polished SaaS UI, enterprise Jira sync and turnkey cloud hosting	Test cases, plans, execution runs and bug links

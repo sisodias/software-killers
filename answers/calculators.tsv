@@ -2,13 +2,10 @@ id	product	answer	replacement	you lose	you keep
 calcbot	Calcbot	part	qalculate	Native iOS app, iCloud tape sync and polished Tapbots macOS interface	Desktop calculation history tape, units and currencies
 calculator	Calculator	part	qalculate	Native iOS/iPadOS/watchOS apps, iPad Math Notes handwriting and macOS built-in launch	Desktop arithmetic, scientific functions, unit conversions and history
 calculator-plus	Calculator₊	part	opencalc	iOS/iPadOS app support and Calculator Plus's editable paper-tape history view	Everyday mobile arithmetic, scientific keys and calculation history
-coin-currency-converter	Coin Currency Converter	no	-	Shopify storefront IP-geolocation currency switching and live exchange-rate feeds	
-derive	Derive	yes	sagemath	Derive's tiny lightweight Windows GUI and native legacy DFW worksheet files	Symbolic algebra, calculus, equation solving, matrices and 2D/3D plotting
 desmos	Desmos	yes	qalculate	Desmos ultra-snappy web graphing UX and curated US classroom activity library	Interactive 2D-3D function graphing, sliders and geometry
 mathway	Mathway	part	qalculate	Guided step-by-step homework explanations, camera photo solver and chemistry word problems	Symbolic equation solving, calculus and interactive graphing
 microsoft-math-solver	Microsoft Math Solver	part	geogebra	Mobile camera photo-scanning of handwritten math and guided step-by-step tutoring explanations	Equation solving, function graphing and interactive math checks
 numi	Numi	yes	numnum	Native macOS Alfred integration, live currency updates and mature polish	Natural-language notebook calculations with inline variables and units
-origin-originlab	Origin	part	labplot	Peak analyser, Origin project files, add-on apps	Plotting, curve fitting and data analysis in a window
 pcalc	PCalc	part	qalculate	Native iOS, Apple Watch and macOS widgets, themes and RPN polish	Scientific, programmer, unit-conversion and RPN desktop calculations
 photomath	Photomath	no	-	Smartphone handwritten equation camera OCR and animated step-by-step homework explanations	
 soulver	Soulver	part	numnum	Native iOS apps, iCloud sheet folders, live stock tickers and date math	Desktop notepad calculations with inline text and variables

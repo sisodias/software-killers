@@ -3,7 +3,5 @@ id	product	answer	replacement	you lose	you keep
 cometchat	CometChat	part	tinode	Drop-in chat UI kits, bundled voice/video calling, AI moderation and cloud hosting	Self-hosted in-app messaging backend with mobile/web SDKs
 dyte	Dyte	yes	livekit	Zero-ops global edge SFU/TURN network and Cloudflare turnkey billing	WebRTC video/audio SDKs, UI components and voice agents
 go-channels	Go channels	part	ringbuf-golang-cz	Native Go select-statement syntax, zero dependencies and standard-library compatibility	High-throughput in-memory concurrent message passing in Go programs
-google-hangouts	Google Hangouts	no	-	Ready-to-use consumer messaging and video-calling app connected to your Google contacts	
-kreya	Kreya	part	chapar	WebSocket debugging GUI, advanced gRPC scripting polish and managed team sync	Offline desktop API client for REST and gRPC
-netcore-cloud	Netcore Cloud	no	-	Carrier email, SMS and WhatsApp delivery, journey orchestration and personalization	
 pubnub	PubNub	part	centrifugo	Globally replicated zero-ops edge network, built-in mobile push and HIPAA/SOC2 SaaS	Real-time pub/sub messaging, presence tracking and message history
+vonage-video-api	Vonage Video API	part	ant-media-server	Managed global multi-region WebRTC/TURN network, enterprise SLA and mobile SDKs	Low-latency WebRTC video/audio rooms and streaming server

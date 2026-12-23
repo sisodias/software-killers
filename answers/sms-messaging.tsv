@@ -1,17 +1,21 @@
 id	product	answer	replacement	you lose	you keep
 ably	Ably	part	centrifugo	Global multi-region edge network, five-nines delivery SLA and MQTT adapters	High-throughput pub/sub messaging, presence and message history
+burner	Burner	no	-	Instant disposable US carrier phone numbers, SMS and zero-setup mobile app	
 courier	Courier	yes	novu	Managed cloud hosting, drag-and-drop brand designer and enterprise SOC 2 SLA	Multi-channel notification workflows, templates, digests and in-app inbox
-google-voice	Google Voice	no	-	Free US phone number, carrier PSTN calling, voicemail transcripts and mobile app	
+emotive	Emotive	no	-	Two-way conversational SMS marketing and subscriber compliance	
 infobip	Infobip	no	-	Global telecom SMS interconnect, WhatsApp Business, Viber and enterprise omnichannel delivery	
 knock	Knock	yes	novu	Managed cloud reliability, multi-tenant branding controls and Knock's workflow debugger	Notification routing, digests, user preferences and in-app feeds
 messagebird	MessageBird	no	-	Regulated global SMS carrier routes, WhatsApp Business BSP and PSTN numbers	
 plivo	Plivo	no	-	Carrier-grade global SMS delivery, rented phone numbers, SIP trunks and WhatsApp	
+pushbullet	Pushbullet	part	ntfy	Desktop Android SMS reply mirroring and automatic cross-device clipboard sync	Instant push notifications across phones and desktops
 pusher	Pusher	yes	centrifugo	Managed global edge hosting, Pusher Beams mobile push and drop-in SDK	Real-time pub/sub channels, presence and WebSocket messaging
 pushover	Pushover	yes	ntfy	Built-in iOS critical-alert bypass, emergency retry acknowledgements and zero-server setup	Instant HTTP push alerts to phone and desktop
 sendbird	Sendbird	part	tinode	Polished UIKits, voice and video calls, AI agents and moderation dashboard	Self-hosted instant messaging server and client SDKs
+seven-seven	seven	no	-	Global telecom SMS carrier delivery, PSTN voice-call routing and HLR number lookups	
 sinch	Sinch	no	-	Direct Tier-1 carrier SMS termination, WhatsApp, RCS and verified phone numbers	
 smsindiahub-india	SMSINDIAHUB (India)	no	-	TRAI DLT-registered Indian bulk SMS routes, sender IDs and high throughput	
 stream	Stream	part	tinode	Drop-in mobile UI kits, activity feeds, AI moderation and video calling	Self-hosted real-time chat backend and basic client SDKs
 telnyx	Telnyx	no	-	Private global telecom IP backbone, local numbers, SIP trunks and SMS carriers	
 twilio	Twilio	no	-	Global telecom carrier network, A2P SMS routes, PSTN numbers and Verify	
 vonage-api	Vonage API	no	-	Global PSTN voice minutes, carrier SMS delivery, Verify OTP and phone numbers	
+zendesk-sunshine-conversations	Zendesk Sunshine Conversations	part	chatwoot	Managed mobile SDKs, Apple Business Chat bridge and Zendesk integration	Omnichannel messaging hub, webhooks and agent handoff

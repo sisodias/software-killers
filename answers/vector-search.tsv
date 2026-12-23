@@ -10,10 +10,11 @@ bloomreach-discovery	Bloomreach Discovery	no	-	AI revenue-optimized ranking, ent
 boost-commerce	Boost Commerce	part	meilisearch	Native Shopify collection filter widgets, AI recommendations and visual merchandising UI	Fast typo-tolerant product search and attribute filtering
 constructor	Constructor	part	meilisearch	Clickstream-trained revenue-optimizing ranking AI, visual merchandising and automated A/B tests	Fast typo-tolerant ecommerce catalog search and faceted filtering
 coveo	Coveo	part	opensearch	Turnkey Salesforce and ServiceNow connectors, automated ML ranking and merchandising UI	Scalable self-hosted enterprise search indexing and hybrid relevance
+depict	Depict	no	-	Hosted AI fashion search, visual merchandising and personalized storefront recommendations	
 doofinder	Doofinder	part	meilisearch	Turnkey Shopify/Magento plugins, visual search, merchandising banners and search analytics	Fast typo-tolerant product search and faceted filtering
 elastic-cloud	Elastic Cloud	yes	opensearch	Managed cloud upgrades, Elastic proprietary SIEM detections and official Elastic support	Distributed full-text search, log analytics and visualization dashboards
 findify	Findify	part	meilisearch	AI-personalized ranking, smart collection merchandising, recommendations and Shopify widgets	Fast catalog search and multi-attribute product filters
-kapa-ai	kapa.ai	part	maxkb	Automatic GitHub-Discord-Zendesk doc connectors, bundled LLM credits and developer-docs analytics	Self-hosted AI docs Q&A chatbot widget
+glean-glean	Glean	no	-	100+ native workplace SaaS connectors with real-time employee permission-aware enterprise search	
 klevu	Klevu	part	meilisearch	Self-learning AI ranking, smart category merchandising, recommendations and store connectors	Fast typo-tolerant catalog search and faceted filters
 loop54	Loop54	part	meilisearch	Behavioral AI auto-ranking, automated related-product navigation and managed e-commerce onboarding	Typo-tolerant product search and faceted catalog filtering
 lucidworks	Lucidworks	part	opensearch	Prebuilt enterprise connectors, click-signal relevance tuning and commerce merchandising studio	Distributed high-scale search indexing and custom query pipelines

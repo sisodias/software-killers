@@ -1,19 +1,15 @@
 id	product	answer	replacement	you lose	you keep
-adobe-creative-cloud-libraries	Adobe Creative Cloud Libraries	no	-	Native Photoshop/Illustrator/InDesign panels, live swatches, styles and linked smart objects	
 box	Box	part	nextcloud	Box Shield DLP, legal-hold retention, Box Sign and FedRAMP/HIPAA cloud	Team cloud folders, granular sharing, versioning and collaboration
 citrix-sharefile	Citrix ShareFile	part	nextcloud	Built-in RightSignature e-signatures, HIPAA/FINRA BAA hosting and Outlook plugin	Self-hosted client file portals, upload drops and audits
 dropbox	Dropbox	yes	nextcloud	Managed cloud storage, block-level LAN sync speed and Dropbox Sign/Replay	Cross-device file syncing, virtual files, history and links
 egnyte	Egnyte	part	nextcloud	Automated DLP/PII governance, ransomware protection, CAD caching and GxP compliance	Self-hosted team file server, permissions, syncing and sharing
 google-drive	Google Drive	yes	nextcloud	Managed Google storage, native Google Docs ecosystem and zero-ops sharing	Cloud file storage, desktop/mobile sync and web editing
 icloud-drive	iCloud Drive	yes	nextcloud	Automatic macOS Desktop/Documents sync, zero-ops storage and Apple app containers	Cross-device cloud folders, sharing and Apple Files integration
-loom-54	Loom	yes	ente-photos-open-source-end-to-end-encrypted-al	Legacy Dropbox Carousel ecosystem and managed third-party storage	Automatic mobile photo/video backup, albums and search
 mega	MEGA	part	nextcloud	Managed multi-terabyte storage, browser-decrypted zero-knowledge links and bundled VPN	Self-hosted file sync, sharing, backups and optional encryption
 microsoft-onedrive	Microsoft OneDrive	part	nextcloud	Native Word/Excel desktop AutoSave, SharePoint libraries and managed M365 storage	Cloud storage, virtual files, mobile sync and sharing
-online-convert-com	online-convert.com	part	vert	Hosted conversion API for workflows, OCR and niche archive/document formats	Local conversion for images, audio, video and docs
 orange-logic	Orange Logic	part	resourcespace	Rights and licensing workflows, Adobe CC connectors, AI tagging and enterprise SLA	Self-hosted digital asset library, metadata and brand portals
 pcloud	pCloud	yes	nextcloud	Managed cloud disk space, lifetime hosting and built-in audio/video player	Cross-device file storage, virtual drive sync and links
 pcloud-encryption	pCloud Encryption	yes	cryptomator	Built-in pCloud web browser decryption without installing a desktop/mobile app	Client-side zero-knowledge file encryption on cloud storage
-pinata	Pinata	no	-	Managed IPFS content pinning, global IPFS gateway CDN and NFT/Web3 metadata APIs	
 resilio-sync-resilio	Resilio Sync	yes	syncthing	Selective placeholder sync on demand and commercial Resilio enterprise WAN acceleration	Serverless peer-to-peer folder sync across desktop and mobile
 sharefile	ShareFile	part	nextcloud	Built-in RightSignature e-signatures, managed HIPAA/FINRA compliance and Outlook encryption plugin	Self-hosted encrypted client portals, upload links and audits
 sync-com	Sync.com	part	nextcloud	Zero-knowledge web previews, encrypted external links, managed storage and HIPAA BAA	Self-hosted file sync, client encryption and team folders

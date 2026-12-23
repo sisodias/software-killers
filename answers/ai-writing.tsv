@@ -1,39 +1,35 @@
 id	product	answer	replacement	you lose	you keep
-1min-ai	1min.AI	no	-	Bundled hosted LLM/image/video model credits and consumer web app without API keys	
-ai21-studio	AI21 Studio	no	-	Proprietary Jamba/Jurassic hosted LLM models, cloud GPU inference and enterprise API	
-alttext-ai	AltText.Ai	no	-	Automated WordPress/Shopify image alt-text plugins and hosted vision model API	
+1of10	1of10	no	-	YouTube outlier video database, AI thumbnail generator and title ideation	
+aiprm	AIPRM	part	marciai	AIPRM community prompt marketplace, verified SEO prompts and team libraries	Reusable ChatGPT prompt templates inside the browser
 amazon-sqs-daemon	Amazon SQS Daemon	yes	sqsd	Official AWS Elastic Beanstalk support and bundled AMI integration	Polling SQS queues and forwarding HTTP worker jobs
 anyword	Anyword	no	-	Predictive ad-conversion scoring models, performance data and hosted copywriting AI	
-burstyai	BurstyAI	part	open-webui	Hosted frontier LLM credits, turnkey SEO templates and cloud automation	Prompt-driven text generation workflows with own LLM
 carbon-copy	Carbon Copy	part	open-webui	Hosted frontier AI model credits and turnkey marketing templates	Prompted copywriting drafts using own local/API LLM
-contently	Contently	no	-	Managed marketplace of vetted freelance writers, editorial workflows and talent payments	
+contentin	ContentIn	no	-	LinkedIn viral post templates, AI ghostwriter and LinkedIn post scheduling	
 copy-ai	Copy.ai	no	-	Hosted LLM credits, go-to-market sales workflows, CRM enrichment and brand templates	
 copysmith	Copysmith	part	open-webui	Bulk Shopify/catalog CSV generation, team approval queues and hosted LLM credits	Brand-prompted ad, email and product copy with LLM
-coschedule-awin1	CoSchedule	no	-	Unified marketing calendar, social publishing queue and editorial project workflows	
-deepseek	DeepSeek	part	deepseek-v3	Ultra-cheap managed cloud GPU API and zero-hardware web/mobile chat	Open-weight DeepSeek-V3 and R1 on your own hardware
+frase	Frase	no	-	Automated SERP content briefs, topic score grading and AI writer	
 fyxer	Fyxer	part	inbox-zero	AI meeting note-taker, hosted AI models and voice-matched auto-drafts	Automated inbox labeling, rules and AI reply drafting
-growave	Growave	no	-	Shopify loyalty points, customer reviews, wishlists and referral rewards app	
+hoppy-copy	Hoppy Copy	part	open-webui	Competitor email swipe-file database, spam-word checker and hosted LLM models	Reusable email copywriting prompts using own LLM
 hyperwrite	HyperWrite	part	writing-tools	Hosted AI models, browser personal assistant agent and Chrome inline autocomplete	System-wide desktop rewriting and grammar via own LLM
 jasper	Jasper	no	-	Hosted LLM usage, marketing campaign workflows, brand guardrails and image tools	
 last	Last	part	maloja-rs	Last.fm social listening charts, music discovery recommendations and artist pages	Self-hosted personal music scrobble logging and listening history
-listnr	Listnr	no	-	1,000+ hosted neural TTS voices, audio timeline editor and podcast hosting	
-nomi-heynomi	Nomi	no	-	Real-time sales call audio transcription, live objection prompts and CRM playbooks	
-notion-ai	Notion AI	no	-	Bundled hosted AI models, full Notion workspace Q&A and native database autofill	
+neuraltext	NeuralText	no	-	Hosted AI copywriting models, SERP content briefs and automated keyword clustering	
 novelai	NovelAI	part	koboldcpp	Hosted GPUs, proprietary Kayra story models and anime image generator	Local lorebook-driven AI fiction writing and story continuation
-openai-openai	OpenAI	no	-	Hosted frontier GPT models, multimodal voice mode, and managed cloud API	
 paragraph-ai	Paragraph AI	part	writing-tools	iOS/Android AI keyboard app, Chrome extension and bundled hosted LLM	System-wide desktop rewriting and proofreading with own LLM
+paraphrase-tool	Paraphrase Tool	part	writing-tools	Hosted multilingual paraphrasing models, 100-language web presets and instant browser access	System-wide sentence rewording and proofreading with own LLM
+paraphraser-io	Paraphraser.io	part	writing-tools	Hosted AI paraphrasing modes, live web plagiarism scanner and zero-setup web UI	Desktop text rephrasing, rewriting and cleanup with LLM
 reelevant	Reelevant	no	-	Real-time dynamic email image rendering triggered at recipient open time	
 rightblogger	RightBlogger	part	open-webui	Live SEO keyword data, one-click WordPress publishing and hosted frontier models	Custom blog drafting prompt workflows with own LLM
 ryne-ai	Ryne AI	no	-	Hosted Turnitin detector-bypass humanizer, academic citation models and cloud credits	
 rytr	Rytr	no	-	Bundled AI writing credits, 40+ copywriting templates and browser extension	
+seowriting-ai	SEOwriting.ai	no	-	Hosted 1-click AI article generation, AI images and WordPress auto-posting	
 simplified	Simplified	no	-	Graphic design studio, video editor, social media scheduler and hosted AI	
 smartli	Smartli	part	open-webui	Native Shopify product import/push, hosted LLM credits and SEO keyword tools	Custom prompt templates for product copy using LLM
-storystream	StoryStream	no	-	Enterprise UGC visual curation, rights clearance and omnichannel commerce syndication	
+subscribr	Subscribr	no	-	AI YouTube script writer, outlier video research and channel voice modeling	
 sudowrite	Sudowrite	no	-	Story Bible canvas, fiction prose coaching tools and hosted Muse models	
+syllaby	Syllaby	no	-	Viral topic discovery, AI voiceovers, automated faceless video rendering and social scheduling	
 typli-ai	Typli.ai	part	open-webui	Bundled hosted LLMs, live SERP/SEO scoring and built-in plagiarism checker	Long-form article drafting with prompts and own LLM
 undetectable-ai	Undetectable.ai	no	-	Hosted AI-detector scoring and fine-tuned humanizer models bypassing commercial detectors	
-vev	Vev	no	-	Visual interactive scrollytelling canvas, custom React embeds and hosted publishing	
-voila	Voilà	part	writing-tools	Browser-page context extension, Gmail integration and bundled frontier LLM credits	System-wide desktop AI writing with own LLM
 wordtune	Wordtune	part	writing-tools	Bundled AI credits, Chrome inline rewrite bubbles and document summarizer	System-wide text rewriting, shortening and grammar fixes
 writer	Writer	no	-	Distraction-free local Markdown editor, typography focus mode and export	
 writesonic	Writesonic	no	-	Hosted AI credits, AI search visibility tracking and SEO writing workflows	

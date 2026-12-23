@@ -1,7 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 droidcam	DroidCam	part	owlmic	iOS iPhone app, macOS support, and DroidCam's polished OBS virtual-camera plugin	Android phone as 1080p WiFi/USB PC webcam
-elgato-stream-deck	Elgato Stream Deck	part	bundeck	Physical tactile LCD key hardware and Elgato's official plugin marketplace	Software macro pad triggers via phone/tablet browser
-kumu	Kumu	no	-	Live social audience network, mobile discovery feed and virtual-gift monetization	
 marshall-bluetooth	Marshall Bluetooth	no	-	Marshall speaker and headphone hardware EQ, firmware updates, and ANC controls	
 podcastle	Podcastle	part	audacity	Browser remote guest studio, text-based editing, hosted AI cleanup, and voice cloning	Local multi-track podcast recording, noise reduction, mastering
 zencastr	Zencastr	part	vdo-ninja	Automatic cloud-synced local lossless guest tracks, AI mastering, and podcast hosting	Zero-install browser guest video/audio capture for podcasts

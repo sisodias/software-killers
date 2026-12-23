@@ -3,6 +3,7 @@ id	job
 3d-animation	3D, VFX and animation
 3d-printing-slicers-and-print-farms	Slicers and print farms
 ab-testing	Feature flags and A/B tests
+accountants-practice-management	Practice management
 accountants-tax-returns	Tax returns
 accounting	Accounting
 ad-blocking	Ad blocking
@@ -39,6 +40,7 @@ auth	Login and identity
 auto-repair-tuning-and-driver-assistance	Tuning and driver assistance
 auto-repair-workshop-management	Workshop management
 automation	Automation
+automotive-dealers-dealer-management	Dealer management
 aviation-space-flight-planning-and-drones	Flight planning and drones
 aviation-space-mission-control-and-satellites	Mission control and satellites
 backend	Backend as a service
@@ -171,6 +173,7 @@ hospitals-hospital-management	Hospital management
 hospitals-medical-imaging-pacs	Medical imaging (PACS)
 hosting-paas	Hosting and deploys
 hosting-panels	Hosting control panels
+hotels-channel-manager-and-pricing	Channel manager and pricing
 hotels-property-management-and-booking-engine	Property management and booking engine
 image-upscaling	Upscaling and restoring
 incident	On call and incidents
@@ -249,7 +252,6 @@ pim	Product information (PIM)
 podcast-apps	Podcast apps
 pos	Point of sale
 presentations	Presentations
-print-on-demand	Print on demand
 privileged-access	Privileged access
 procurement	Procurement
 product-analytics	Product analytics
@@ -307,6 +309,7 @@ subscription-billing	Subscription and usage billing
 subtitles-dubbing	Subtitles, transcripts and dubbing
 summaries	Summaries
 surveys-forms	Forms and surveys
+tax-compliance	Sales tax
 taxis-mobility-rides-rentals-and-timetables	Rides, rentals and timetables
 team-chat	Team chat
 telecoms-networks-radio-and-billing	Networks, radio and billing

@@ -1,18 +1,24 @@
 id	product	answer	replacement	you lose	you keep
+ai21-studio	AI21 Studio	no	-	Proprietary Jamba/Jurassic hosted LLM models, cloud GPU inference and enterprise API	
 amazon-bedrock	Amazon Bedrock	no	-	Serverless access to proprietary Claude/Nova models, Bedrock Guardrails and AWS IAM billing	
 amazon-sagemaker	Amazon SageMaker	part	skypilot	Managed AWS GPU clusters, SageMaker Feature Store, Autopilot and turnkey IAM billing	Multi-cloud GPU job orchestration, training and model serving
 anthropic-api	Anthropic API	no	-	Proprietary Claude frontier models, prompt caching and managed Anthropic cloud API	
 azure-ai-foundry	Azure AI Foundry	no	-	Hosted proprietary OpenAI models, managed Azure GPUs and enterprise compliance governance	
 baseten	Baseten	part	vllm	Managed multi-region GPU autoscaling, cold-start optimization and zero-ops inference cloud	High-throughput LLM serving on your own GPU servers
 cohere	Cohere	no	-	Proprietary Command, Embed and Rerank models plus managed enterprise inference	
+deepseek	DeepSeek	part	deepseek-v3	Ultra-cheap managed cloud GPU API and zero-hardware web/mobile chat	Open-weight DeepSeek-V3 and R1 on your own hardware
 fireworks-ai	Fireworks AI	part	vllm	Serverless pay-per-token GPUs, FireAttention speedups and managed fine-tuning endpoints	OpenAI-compatible serving of open-weight models on your GPUs
+gpt-4o	GPT-4o	part	internvl	Native voice mode, managed API hosting and frontier reasoning	Self-hosted open-weights text and vision inference
 groq	Groq	no	-	Proprietary LPU hardware chips, ultra-low-latency token speeds and serverless cloud billing	
 heimdall-heimdallapp	Heimdall	no	-	Managed cloud ML model training and one-click deployment hosting	
+higgsfield	Higgsfield	no	-	Hosted GPU video models and large-scale model training	
 hugging-face	Hugging Face	no	-	Global 1M-model/dataset repository hub, hosted Spaces and serverless cloud GPU endpoints	
 lm-studio	LM Studio	yes	jan	Native Apple MLX engine polish, hardware RAM estimator and developer inspector	Offline desktop GUI to chat and serve LLMs
 mistral-ai	Mistral AI	part	vllm	Hosted cloud GPU inference, proprietary Mistral Large/OCR models and managed Le Chat	Self-hosted serving of open-weight Mistral models on GPUs
 modal	Modal	part	skypilot	Sub-second serverless GPU cold starts, Python decorator DX and managed GPU fleet	Distributed ML and GPU workloads across your clouds
+msty-studio	Msty Studio	yes	cherry-studio	Split-chat branching UI and built-in local knowledge stack presets	Desktop chat combining local Ollama and cloud APIs
 openai-api	OpenAI API	no	-	Proprietary OpenAI frontier models, multimodal Realtime APIs and managed global scale	
+openai-openai	OpenAI	no	-	Hosted frontier GPT models, multimodal voice mode, and managed cloud API	
 openrouter	OpenRouter	part	litellm	Single credit balance, hosted model marketplace and zero-signup access to providers	Unified OpenAI-compatible proxy, routing fallbacks and spend tracking
 replicate	Replicate	part	bentoml	Pay-per-second serverless GPUs, instant community model catalog and zero-ops autoscaling	Packaging and serving custom ML models as APIs
 together-ai	Together AI	part	vllm	Serverless pay-per-token GPU fleet, managed fine-tuning clusters and zero-ops scaling	OpenAI-compatible serving of open-weight LLMs on your GPUs

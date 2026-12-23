@@ -1,7 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 codacy	Codacy	part	sonarqube	Turnkey inline PR review comments on OSS tier and zero-ops cloud hosting	Multi-language static code quality, security and coverage
 code-climate	Code Climate	yes	sonarqube	Code Climate Velocity engineering-productivity analytics, managed SaaS and free PR decoration	Static maintainability, complexity, duplication and test-coverage gates
-codeant-ai	CodeAnt AI	part	kodus	Built-in SAST/SCA/cloud security scanning, hosted AI models and code-health metrics	Automated AI pull-request code reviews and custom rules
 codescene	CodeScene	part	sonarqube	Git-history behavioral hotspot mining, developer knowledge-silo tracking and temporal coupling metrics	Static code maintainability, complexity, duplication and technical-debt metrics
 crucible-atlassian	Crucible	no	-	Human peer code-review threads for SVN/Perforce/Git repositories integrated natively with Jira	
 deepsource	DeepSource	part	sonarqube	One-click Autofix PR patches, OSS PR decoration and managed SaaS	Continuous static code analysis, bugs and issue dashboards

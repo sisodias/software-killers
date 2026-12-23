@@ -4,12 +4,13 @@ apifox	Apifox	part	hoppscotch	Visual OpenAPI design, smart auto-mocking, automat
 charles-proxy	Charles Proxy	yes	mitmproxy	Point-and-click desktop GUI, easy bandwidth throttling UI and AMF decoding	HTTPS traffic inspection, request modification, replay and scripting
 fern-buildwithfern	Fern	part	scalar	Automated idiomatic multi-language SDK generation, package publishing and hosted docs	Modern interactive OpenAPI reference docs and API playground
 fiddler	Fiddler	yes	mitmproxy	Desktop GUI polish, visual AutoResponder rules and cloud team sharing	HTTPS and WebSocket interception, replay and scripted mocking
+kreya	Kreya	part	chapar	WebSocket debugging GUI, advanced gRPC scripting polish and managed team sync	Offline desktop API client for REST and gRPC
 paw	Paw	yes	yaak	Native AppKit macOS extensions and legacy Paw file compatibility	Offline desktop API testing, environments and Git sync
 postman	Postman	yes	hoppscotch	Postman Public API Network, cloud mock servers, Monitors and Flows	REST/GraphQL/WebSocket testing, collections, environments and team workspaces
-postman-getpostman	Postman	yes	hoppscotch	Hosted cloud monitors, Postman Flows visual builder and public API Network	REST, GraphQL, WebSocket testing, environments and collections
 proxyman	Proxyman	yes	mitmproxy	Native macOS GUI polish, one-click iOS Simulator SSL setup and Atlantis SDK	HTTPS traffic interception, breakpoints, request rewriting and scripting
 rapidapi-for-mac	RapidAPI for Mac	yes	yaak	RapidAPI Hub sync, native AppKit extensions and legacy Paw files	Offline desktop API client, environments and Git sync
 redocly	Redocly	part	redoc	Interactive Try-It console, full Markdown developer portals, SSO and hosted builds	Three-panel OpenAPI reference documentation rendered from specs
 soapui-pro	SoapUI Pro	no	-	Native WSDL/SOAP tooling, WS-Security, data-driven JDBC tests and service virtualization	
 stoplight	Stoplight	part	swagger-ui	Visual OpenAPI Studio editor, Spectral governance, Prism mocks and hosted portals	Interactive HTML API reference rendering from OpenAPI specs
 swaggerhub	SwaggerHub	part	swagger-ui	Collaborative OpenAPI editor, style-guide governance, mock servers and team portal	Interactive browser documentation and Try-It-Out from OpenAPI specs
+testfully	Testfully	part	hoppscotch	Scheduled multi-region API uptime monitoring, alerting and no-code contract assertions	API collections, environments, team workspaces and CLI tests

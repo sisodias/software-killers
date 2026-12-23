@@ -5,7 +5,6 @@ amazon-neptune	Amazon Neptune	part	neo4j	Managed AWS scaling, Gremlin and SPARQL
 amazon-rds	Amazon RDS	part	cloudnativepg	Managed hosting, MySQL and automatic patching	Postgres with failover and backups on your own Kubernetes
 amazon-timestream	Amazon Timestream	yes	influxdb	Serverless memory-to-magnetic tiering and native AWS IoT pipeline integration	Time-series ingestion, downsampling, and metric queries
 aws-aurora	AWS Aurora	part	postgresql	AWS managed patching, instant read replicas, and decoupled cloud storage	PostgreSQL engine, SQL queries, and transactional workloads
-azure-data-explorer	Azure Data Explorer	part	clickhouse	KQL query language, managed Event Hubs ingestion, and Azure integration	Fast columnar ingestion and real-time log analytics
 cloud-bigtable	Cloud Bigtable	part	cassandra	HBase API compatibility, managed GCP auto-scaling, and storage separation	Wide-column distributed NoSQL storage for high-throughput workloads
 cloud-spanner	Cloud Spanner	part	tidb	Atomic-clock global consistency, Spanner SQL dialect, and managed scaling	Distributed horizontal SQL scaling and ACID guarantees
 cockroachdb-cloud	CockroachDB Cloud	part	tidb	PostgreSQL wire compatibility, managed serverless cloud, and geo-partitioning ops	Distributed horizontally scalable SQL with strong consistency

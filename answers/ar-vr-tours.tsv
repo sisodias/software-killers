@@ -3,13 +3,7 @@ id	product	answer	replacement	you lose	you keep
 8th-wall	8th Wall	part	ar-js	Markerless SLAM world tracking, Lightship VPS localization, sky segmentation and cloud IDE	Lightweight open-source browser marker and GPS AR tracking
 blippar	Blippar	part	ar-js	Blippbuilder no-code AR studio, markerless SLAM world tracking and managed hosting	Code-based web marker and location augmented reality experiences
 cloudpano	CloudPano	no	-	No-code tour builder, floor plans, live video walkthroughs and hosted client links	
-expivi	Expivi	no	-	Rule-based 3D product configuration, dynamic CPQ pricing, BOM output and store plugins	
 kuula	Kuula	no	-	Visual drag-and-drop 360 tour editor, hosted embeds and photographer galleries	
-levar	Levar	part	model-viewer	Done-for-you 3D product modeling, turnkey Shopify app and shopper engagement analytics	Interactive web 3D product rotation and mobile AR placement
-modiface	ModiFace	no	-	Photorealistic AI makeup/hair-color rendering, skin diagnostics and beauty-brand shade calibration	
-ocuco-fitmix	Ocuco FitMix	no	-	Millimeter-accurate eyewear sizing, photorealistic lens reflections and digitized 3D frame catalog	
 steamvr	SteamVR	no	-	Native PC OpenVR runtime, Valve Index Lighthouse tracking and Steam VR games	
 vrtk	VRTK	part	vr-instincts	Mature VRTK community ecosystem, cross-SDK adapters and Unity XR Interaction polish	Open-source Unity VR grabbing, locomotion and interaction scripts
-xbox-app	Xbox App	no	-	Xbox Live friends, party chat, Game Pass library and remote console play	
-zakeke-visual-customizer	Zakeke Visual Customizer	no	-	Live e-commerce product customization, dynamic pricing rules, print-ready files and Shopify cart sync	
 zappar	Zappar	part	ar-js	ZapWorks no-code studio, markerless instant world tracking and native Unity SDKs	Browser-based marker and location WebAR built in JavaScript

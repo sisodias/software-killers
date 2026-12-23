@@ -1,22 +1,14 @@
 id	product	answer	replacement	you lose	you keep
 123formbuilder	123FormBuilder	yes	heyform	Managed hosting, HIPAA tier and turnkey Salesforce/Wix connectors	Drag-and-drop web forms, conditional logic and submission exports
-ahaslides	AhaSlides	yes	claper	Managed cloud hosting, spinner wheels, and pre-built classroom quiz templates	Interactive slides with live polls, quizzes, Q&A
-aiva-aivalabs	Aiva	no	-	Visual website overlays, exit-intent banners and conversion A/B testing	
 alchemer	Alchemer	part	limesurvey	Salesforce and Zendesk workflow automations, conjoint questions and managed HIPAA	Complex survey logic, quotas, piping and statistical exports
 alchemer-surveygizmo	Alchemer	part	limesurvey	Turnkey Salesforce/enterprise workflow connectors and managed HIPAA/SOC2 hosting	Complex branching surveys, quotas, scripting and response exports
 amazon-wish-list	Amazon Wish List	part	wishlist-cmintey	One-click Amazon product adding, live price/stock sync and hidden-address gift shipping	Shareable family wishlists with links and surprise claiming
 asknicely	AskNicely	part	formbricks	Frontline staff leaderboards, coaching tools, SMS surveys and closed-loop routing	Automated NPS surveys, score tracking and webhook alerts
-asknicely-asknice-ly	AskNicely	part	formbricks	Frontline staff scorecards, daily coaching workflows and location leaderboards	Automated NPS/CSAT surveys, triggers and customer feedback tracking
-chameleon-trychameleon	Chameleon	part	formbricks	Interactive product tours, UI tooltips, onboarding checklists and launchers	In-app micro-surveys, user targeting and NPS/CSAT feedback
-convertflow	ConvertFlow	part	typebot	Visual popups, landing pages, Shopify cart upsells and split testing	Interactive lead quizzes, branching questions and CRM webhooks
 delighted	Delighted	yes	formbricks	Built-in SMS survey delivery and turnkey managed email sending	Web and email NPS, CSAT and CES surveys
-edicy	Edicy	no	-	No-code multilingual website and landing page builder with hosting	
-feefo	Feefo	no	-	Independent verified-buyer trustmark, Google Seller Ratings feed and public reviews	
 fillout	Fillout	part	opnform	Two-way Airtable and CRM record updates, scheduling pages and Stripe payments	Multi-page web forms, conditional logic and Notion syncing
 formaloo	Formaloo	part	heyform	Relational no-code database, customer portals and live analytics dashboards	Custom forms, conditional logic, quizzes and response tables
 formester	Formester	yes	heyform	Hosted HTML form-endpoint mode, built-in spam filter and e-sign	Drag-and-drop forms, conditional logic, embeds and webhooks
 formstack	Formstack	part	opnform	HIPAA BAA, PDF document generation, e-signatures and native Salesforce forms	Web forms, conditional logic and submission exports
-formstack-zpr	Formstack	part	heyform	PDF document generation, native e-signatures and HIPAA/Salesforce workflows	Drag-and-drop web forms, conditional logic and webhook integrations
 globo-form-builder	Globo Form Builder	part	heyform	Native Shopify admin integration, customer tagging and zero-server setup	Embedded contact forms, custom fields and email alerts
 google-forms	Google Forms	yes	opnform	Zero-setup Google Sheets live sync, quiz auto-grading and Workspace SSO	Web forms, file uploads, logic and CSV export
 gravity-forms	Gravity Forms	part	heyform	Native WordPress hooks, Gravity add-ons and local WP database storage	Multi-page web forms, conditional logic and webhook exports
@@ -29,23 +21,27 @@ jotform	Jotform	part	opnform	PDF e-signatures, 30+ payment gateways, approval wo
 marketo-forms	Marketo Forms	part	heyform	Native Marketo Munchkin tracking, progressive profiling and cookie pre-fill	Embeddable lead-capture forms, validation and webhook submission
 medallia	Medallia	no	-	Enterprise speech/text sentiment analytics, omnichannel XM and branch-level governance	
 microsoft-forms	Microsoft Forms	yes	opnform	Native Excel Online sync, Entra ID restriction and Teams integration	Classic web forms, branching logic and spreadsheet exports
+microsoft-infopath	Microsoft InfoPath	no	-	SharePoint-integrated XML .xsn form publishing, rules engine and enterprise approval workflows	
 ninja-forms	Ninja Forms	part	heyform	Native WordPress dashboard plugin, WP hooks and zero external hosting	Web contact forms, conditional logic and email notifications
 opinionlab	OpinionLab	part	formbricks	Verint enterprise CX analytics, call-center integration and managed global SLA	Page-targeted website feedback button, micro-surveys and sentiment tracking
 outgrow	Outgrow	part	typebot	Spreadsheet-formula ROI calculators, visual result charts and managed hosting	Interactive quizzes, conditional logic and lead-capture webhooks
 paperform	Paperform	part	heyform	Product checkout, subscription payments, appointment bookings and landing-page styling	Branded web forms, conditional logic and webhook submissions
 poll-everywhere	Poll Everywhere	no	-	Live PowerPoint/Keynote slide polling, real-time word clouds and SMS voting	
+provenexpert	ProvenExpert	no	-	Public trust seal, third-party portal review aggregation and Google stars	
 qualaroo	Qualaroo	yes	formbricks	Built-in sentiment analysis, prototype testing and managed SaaS hosting	Behavior-triggered website pop-up nudges and in-app micro-surveys
 qualtrics	Qualtrics	part	limesurvey	Paid respondent panels, conjoint analysis, AI text analytics and CX dashboards	Complex research surveys, quotas, branching and SPSS export
 refiner	Refiner	yes	formbricks	Managed cloud hosting and turnkey Segment/HubSpot profile sync	In-app event-triggered micro-surveys, NPS/CSAT and user segmentation
+revenuehunt	RevenueHunt	no	-	Interactive product recommendation quizzes embedded in existing stores	
 s-more	S'More	yes	heyform	Managed cloud hosting and pre-built quiz templates	Online surveys, quizzes, custom fields and response exports
-service-management-group	Service Management Group	no	-	Industry peer CX benchmarks, receipt-code programs and managed research consulting	
+scoreapp	ScoreApp	no	-	Scored lead-gen landing pages, personalized PDF reports and CRM funnel sync	
 surveymonkey	SurveyMonkey	part	limesurvey	SurveyMonkey Audience paid panels, industry benchmarks and polished SaaS hosting	Multi-page surveys, matrix questions, logic and statistical exports
-surveymonkey-zpr	SurveyMonkey	yes	limesurvey	Managed cloud hosting, polished template UX and paid respondent panels	Multi-page surveys, branching logic, quotas and data exports
 survicate	Survicate	yes	formbricks	Managed cloud hosting, AI response categorization and turnkey Intercom sync	In-app triggered micro-surveys, NPS, CSAT and email surveys
 survio	Survio	yes	limesurvey	Managed cloud hosting, polished visual templates and one-click PDF reports	Online questionnaires, branching logic, charts and data exports
 tally	Tally	yes	opnform	Slash-command doc editor, built-in Stripe payments and score calculators	Clean multi-page forms, conditional logic and file uploads
+thrive-quiz-builder	Thrive Quiz Builder	no	-	Lead-capture opt-in gates, A/B quiz testing, branching funnels and CRM sync	
 typeform	Typeform	yes	formbricks	Typeform polish, built-in payment fields, score calculators and SaaS hosting	Conversational forms, conditional logic, embeds and webhook integrations
-userreport	UserReport	part	formbricks	Publisher audience demographic benchmarking and public feedback voting forum	On-site website survey widgets, targeting and response reports
+visual-quiz-builder	Visual Quiz Builder	no	-	Store catalog syncing, shoppable product recommendations and conversion revenue tracking	
+waveform	Waveform	no	-	Shareable voice-survey links, respondent audio capture and AI theme-analysis dashboards	
 wpforms	WPForms	part	heyform	Native WordPress admin builder, WP user registration and local plugin hooks	Embedded contact forms, conditional fields and submission alerts
 wufoo	Wufoo	yes	heyform	Built-in PayPal payments, hosted SaaS convenience and legacy templates	Online web forms, file uploads, embeds and logic
 yay-forms	Yay! Forms	yes	heyform	Managed SaaS hosting, AI form generation and turnkey Zapier templates	Conversational web forms, conditional logic and webhook exports

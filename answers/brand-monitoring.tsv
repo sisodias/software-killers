@@ -1,8 +1,8 @@
 id	product	answer	replacement	you lose	you keep
 awario	Awario	no	-	Continuous web-wide brand keyword crawling, social mention feeds, and reach metrics	
 brand24	Brand24	no	-	Global social media firehose crawlers, podcast transcripts, sentiment, and reach scores	
+brandmentions	BrandMentions	no	-	Web, news and social media crawling for brand mentions and PR sentiment	
 brandwatch	Brandwatch	no	-	Historical social firehose archive, visual logo recognition, and enterprise consumer analytics	
-crystal-reports	Crystal Reports	part	metabase	Pixel-perfect banded PDF/print report layout designer and .NET/ERP .rpt runtime	SQL queries, interactive business dashboards, charts and exports
 distill	Distill	yes	changedetection-io	Local browser extension monitoring logged-in tabs and zero-setup cloud checks	Scheduled webpage monitoring, CSS/XPath selectors, visual diffs
 hexowatch	Hexowatch	yes	changedetection-io	Bundled residential proxies, tech-stack change checks, and hosted AI change summaries	Visual/text webpage change tracking, price alerts, webhooks
 meltwater	Meltwater	no	-	Licensed print news feeds, TV and radio broadcast monitoring, and journalist directory	

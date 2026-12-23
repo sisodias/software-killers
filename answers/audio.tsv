@@ -1,14 +1,18 @@
 id	product	answer	replacement	you lose	you keep
 ableton-live	Ableton Live	part	ardour	Real-time audio warping, Max for Live, Push hardware and stock instruments	Multi-track audio and MIDI recording, cues and VST3
 adobe-audition	Adobe Audition	part	audacity	Spectral Frequency visual noise painting, Premiere Pro round-trip and Essential Sound	Multitrack voice editing, cutting, noise reduction and export
+adobe-podcast-enhance	Adobe Podcast (Enhance)	no	-	Cloud AI speech restoration removing room echo/noise and text-based podcast editing	
+auphonic	Auphonic	no	-	Automated podcast loudness mastering, multi-track leveling, hum removal and chapter encoding	
 bitwig-studio	Bitwig Studio	part	ardour	The Grid modular environment, per-device modulators, audio warping and stock synths	Cross-platform Linux/Mac/Win multi-track audio, MIDI and VST3 mixing
 cubase	Cubase	part	ardour	VariAudio pitch editing, orchestral MIDI expression maps, score editor and stock instruments	Multi-track audio recording, mixing, MIDI and VST3 plugins
 dorico	Dorico	part	musescore	Multi-flow score layouts, automatic orchestral condensing, and DAW-grade VST expression maps	Score notation, part extraction, MusicXML exchange, realistic playback
 finale	Finale	yes	musescore	Native Finale .musx file opening and legacy JW/TGTools engraving plugins	Full music notation, part extraction, orchestral playback, PDFs
 fl-studio	FL Studio	part	lmms	Live audio recording, stock synths and FX, Piano Roll polish and VST3	Pattern-based beat sequencing, MIDI piano roll and synths
 garageband	GarageBand	part	ardour	iPad/iPhone apps, virtual Drummer, Apple Loops library and beginner-friendly UI	Multi-track vocal, guitar and MIDI recording with plugins
+goldwave	GoldWave	yes	audacity	GoldWave's expression-evaluator generator and saved GoldWave batch preset files	Audio recording, waveform editing, noise reduction, effects and format conversion
 hindenburg	Hindenburg	part	audacity	Transcript-based audio editing, auto voice EQ profiler, clipboards and broadcast LUFS	Podcast recording, waveform cutting, noise reduction and export
 izotope-rx	iZotope RX	part	ultimate-vocal-remover	Spectral repair editor, de-click/de-clip/de-reverb tools and DAW VST/ARA plugins	AI vocal isolation, stem separation and basic de-echo
+landr	LANDR	part	matchering	Spotify and Apple Music distribution, VST plugins, sample packs and cloud collaboration	Automated reference-based audio track mastering
 logic-pro	Logic Pro	part	ardour	70GB stock instruments, Session Players, Flex Pitch, Stem Splitter and iPad app	Multi-track macOS recording, MIDI, mixing and AU plugins
 mp3directcut	mp3DirectCut	part	audacity	Lossless MP3/AAC frame cutting without re-encoding quality loss and tiny instant startup	Trimming, splitting, fading and normalizing MP3 audio files
 niaoniao-virtual-singer	NIAONiao Virtual Singer	no	-	Singing voice piano-roll synthesis engine and Chinese NIAONiao vocal voicebanks	

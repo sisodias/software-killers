@@ -6,15 +6,14 @@ autodesk-inventor	Autodesk Inventor	part	freecad	Autodesk Vault PDM, large-assem
 bricscad	BricsCAD	part	librecad	Native DWG fidelity, 3D/BIM modeling, AutoLISP compatibility and mechanical assemblies	Basic 2D architectural and technical DXF drafting
 cadwork	cadwork	no	-	Timber-frame joinery libraries, structural wood BIM and Hundegger CNC machine output	
 catia	CATIA	no	-	Class-A surfacing, massive automotive/aerospace assemblies, 3DEXPERIENCE PLM and OEM compliance	
-diptrace	DipTrace	no	-	Electronic schematic capture, multi-layer PCB autorouting, DRC checks and Gerber output	
 draftsight	DraftSight	part	librecad	Native proprietary DWG fidelity, paper-space sheet sets, AutoLISP and 3D tools	2D CAD drafting, layers, blocks and DXF drawings
 fusion-360	Fusion 360	part	freecad	Cloud team sync, polished 5-axis CNC CAM, generative design and integrated PCB	Parametric 3D CAD modeling, drawings and basic CAM
 medusa-cad-schroer-de	MEDUSA	part	freecad	Industrial P&ID piping schematics, factory layout catalogs and enterprise ERP integration	3D mechanical modeling, 2D drafting and STEP/DXF export
-nx	NX	part	freecad	Class-A surfacing, 5-axis industrial CAM, multiphysics CAE and Teamcenter PLM	Basic 3D mechanical modeling, STEP and 2D drafting
+ni-multisim	NI Multisim	part	kicad	Interactive virtual LabVIEW bench instruments, live breadboard view and NI hardware sync	Electronic schematics, ngspice circuit simulation and PCB layout
 onshape	Onshape	part	freecad	Browser-based CAD, real-time team multiplayer editing and built-in cloud PDM branching	Parametric 3D solid modeling, assemblies and technical drawings
 orcad	OrCAD	part	kicad	Commercial PSpice simulation libraries, Cadence Allegro interoperability and enterprise constraint managers	Schematic capture, multi-layer PCB layout, DRC and simulation
-proteus	Proteus	part	kicad	Interactive microcontroller firmware simulation, virtual oscilloscopes and VSM circuit testing	Schematic capture, multi-layer PCB layout, SPICE and Gerbers
 ptc-creo	PTC Creo	no	-	Windchill PLM integration, large-assembly stability, generative design and enterprise CAE simulation	
+rayon-rayon-design	Rayon	part	pascal-editor	Figma-like multiplayer 2D CAD blocks, DWG architectural layers and presentation sheets	Browser-based architectural floor-plan sketching and building layout editing
 rhino-rhino3d	Rhino	no	-	Precision freeform NURBS surfacing, Grasshopper visual scripting and jewelry/architecture plugins	
 shapr3d	Shapr3D	part	freecad	iPad Apple Pencil direct modeling, Parasolid smoothness and instant visual rendering	Desktop 3D CAD modeling and STEP/STL manufacturing export
 siemens-nx	Siemens NX	no	-	Teamcenter PLM integration, multi-axis CAM, synchronous surfacing and enterprise CAE simulation	

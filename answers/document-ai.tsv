@@ -5,14 +5,13 @@ amazon-textract	Amazon Textract	part	paddleocr	Serverless AWS scaling, zero-GPU 
 assist	ASSIST	part	unstract	Turnkey hosted AI extraction workflows and pre-built domain templates	OCR and structured data extraction from documents
 docparser	Docparser	part	unstract	Visual zone-selection rules, hosted email ingestion and zero-code Zapier setup	Structured table and field extraction from recurring PDFs
 docsumo	Docsumo	part	unstract	Pretrained bank-statement and ACORD parsers, underwriting analytics and review UI	Structured extraction pipelines for financial and business PDFs
-google-lens	Google Lens	part	android-open-lens-ocr-text-scanner	Visual product/plant/landmark search, Google web matching and iOS support	Point-and-scan camera OCR text extraction on Android
+finereader-pdf	FineReader PDF	part	stirling-pdf	ABBYY's layout-preserving Word/Excel OCR accuracy, visual proofreader and document comparison	Scanned PDF OCR text layers, merging, splitting and basic conversion
 hyperscience	Hyperscience	no	-	Enterprise handwriting accuracy, human-in-the-loop supervision queues and banking/gov compliance	
 klippa	Klippa	part	unstract	Pretrained ID/KYC verification, document fraud detection and zero-ops cloud API	Structured JSON extraction from invoices, receipts and PDFs
+mathpix	Mathpix	part	pix2text	Mathpix Snip desktop-mobile apps, chemistry SMILES OCR and frontier handwriting accuracy	Local PDF-image math OCR to LaTeX and Markdown
 mindee	Mindee	part	unstract	Sub-second pretrained invoice/passport endpoints and zero-ops managed API hosting	API-driven structured JSON extraction from uploaded documents
 nanonets	Nanonets	part	unstract	Human-in-the-loop review queues, QuickBooks/NetSuite AP connectors and hosted models	Automated structured data extraction from PDFs and forms
 parseur	Parseur	part	unstract	Hosted inbound email mailboxes, point-and-click template editor and turnkey Zapier connectors	Automated structured field extraction from PDFs into APIs
 rossum	Rossum	part	unstract	Human-in-the-loop validation UI, three-way PO matching and SAP/NetSuite AP workflows	Automated field extraction from invoices and supply-chain PDFs
 searchapi	SearchAPI	part	openserp	Managed anti-bot proxy infrastructure, high-volume reliability and 50+ niche search engines	Self-hosted JSON search API for Google and Bing
-tinybird	Tinybird	no	-	Managed ClickHouse ingestion, streaming SQL pipelines and low-latency API endpoints	
 veryfi	Veryfi	part	unstract	Mobile camera Lens SDK, sub-second receipt API and duplicate fraud detection	Automated JSON extraction from invoices, receipts and PDFs
-vuescan	VueScan	part	naps2	Reverse-engineered drivers for unsupported legacy or film scanners and infrared dust removal	Desktop flatbed/ADF scanning to searchable PDFs

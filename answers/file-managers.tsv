@@ -1,13 +1,13 @@
 id	product	answer	replacement	you lose	you keep
+appcleaner	AppCleaner	yes	pearcleaner	Ultra-minimal legacy single-window drag-and-drop simplicity	Uninstalling macOS apps with caches and plist leftovers
 directory-opus	Directory Opus	part	double-commander	Deep Windows Explorer replacement, JScript-VBScript UI scripting and unmatched feature depth	Windows dual-pane file manager, tabs, multi-rename and archives
 es-file-explorer	ES File Explorer	yes	material-files	Built-in cloud-drive connectors like Google Drive/Dropbox and APK extractor	Android file manager, SMB/SFTP shares, archives and root
+filebot	FileBot	no	-	Automated batch renaming of video files using TMDB, TVDB and AniDB	
 forklift	ForkLift	part	double-commander	Native macOS UI, Amazon S3, Google Drive, WebDAV and fast sync previews	Cross-platform dual-pane file management and basic FTP-SFTP
-gallery	Gallery	no	-	Mobile iOS/Android encrypted photo vault and swipe-to-clean duplicate camera-roll cleaner	
 gemini-photos	Gemini Photos	part	czkawka	iOS Photos swipe-to-clean mobile app and AI best-shot quality radar	Fast desktop detection of duplicate and similar photos
 listary	Listary	part	flow-launcher	Windows Open and Save dialog quick-jump integration	Instant Windows file search, app launching and plugins
-mackeeper	MacKeeper	part	mole	Real-time antivirus protection, built-in VPN and ID-theft email monitoring	Cleaning macOS system caches, junk and disk clutter
 norton-commander	Norton Commander	yes	double-commander	Native 16-bit MS-DOS blue-screen compatibility on retro PCs	Dual-pane orthodox file manager, F-keys, archives and viewer
 path-finder	Path Finder	part	double-commander	Native macOS Cocoa polish, Drop Stack, AirDrop and Quick Look integration	Dual-pane file browsing, batch renaming and archive tools
 solid-explorer	Solid Explorer	yes	material-files	Side-by-side dual-pane phone view, encrypted vault and Google Drive-Dropbox plugins	Android local, root, archive and SMB-SFTP file manager
-xender	Xender	part	localsend	Native offline mobile Wi-Fi Direct hotspot app and phone-clone migration tools	Fast local P2P file transfers across phones/computers
+spotlight-developer-apple	Spotlight	no	-	Native macOS file indexing, Siri suggestions, and quick app launch	
 xyplorer	XYplorer	part	files	XYplorer scripting language, portable zero-registry mode, color tags and instant deep search	Modern tabbed Windows file manager, dual-pane and tags

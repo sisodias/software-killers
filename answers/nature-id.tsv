@@ -1,10 +1,8 @@
 id	product	answer	replacement	you lose	you keep
 birdweather	BirdWeather	part	birdnet-go	Weatherproof plug-and-play PUC microphone hardware and turnkey global station cloud map	Continuous 24/7 BirdNET bird-call detection and species logs
 picture-insect	Picture Insect	yes	inaturalist	Instant bite-safety warnings, household pest-control guides and streamlined consumer app UX	AI photo insect identification verified by community naturalists
-picture-insect-apps-apple	Picture Insect	part	inaturalist	Instant private offline bug-bite safety guides and dedicated pest-control care advice	Photo-based insect identification, species records and community-verified taxonomy
 picturethis	PictureThis	part	inaturalist	Instant AI plant-disease diagnosis, pet-toxicity alerts, watering care plans and consumer speed	Accurate AI photo identification of plants and flowers
 planta	Planta	part	hortusfox	Auto-calculated species watering schedules, phone light meter, AI doctor and mobile app	Self-hosted houseplant inventory, care logs and watering reminders
 plantin	PlantIn	part	hortusfox	Instant AI camera plant/disease identification, light meter and live botanist chat	Self-hosted plant inventory, care logs and watering schedules
 plantsnap	PlantSnap	yes	inaturalist	Instant offline-cached consumer plant care tips and PlantSnap gardening articles	Mobile AI photo identification of plants and trees
-plantum	Plantum	part	inaturalist	Instant plant-disease diagnosis, rock identification, watering reminders and offline mobile CV	Photo-based plant, mushroom and insect species ID community
 rock-identifier	Rock Identifier	no	-	Photo-based rock, mineral, crystal and gemstone AI identification with geological guides	
