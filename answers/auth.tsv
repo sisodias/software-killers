@@ -8,7 +8,6 @@ duo	Duo	part	privacyidea	Endpoint device health checks, Duo Mobile push app, and
 duo-mobile	Duo Mobile	part	ente-auth	Proprietary Cisco Duo Push approvals required by corporate IT	Standard TOTP six-digit 2FA codes and encrypted backup
 frontegg	FrontEgg	part	keycloak	Embeddable B2B customer admin portal, self-serve SSO setup, and billing UI	Multi-tenant authentication, SSO, MFA, and role-based access
 fusionauth	FusionAuth	yes	keycloak	Commercial support plans, Threat Detection, and FusionAuth kickstart tooling	Self-hosted user auth, multi-tenant realms, custom themes
-getsocial	GetSocial	no	-	Website social share buttons, dark-social traffic analytics and social publishing tools	
 jumpcloud	JumpCloud	part	authentik	Cross-platform MDM device management, OS patching, and local machine logins	Cloud user directory, LDAP, SAML SSO, and MFA
 kinde	Kinde	part	keycloak	Built-in feature flags, SaaS billing entitlements, and managed hosting	User authentication, B2B organizations, SSO, and role permissions
 lastpass-authenticator	LastPass Authenticator	yes	ente-auth	One-tap LastPass vault push approvals and SMS fallback codes	Cross-platform TOTP 2FA codes and encrypted cloud backup

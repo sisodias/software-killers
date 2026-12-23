@@ -1,14 +1,24 @@
 id	product	answer	replacement	you lose	you keep
+anchor-sayanchor	Anchor	part	invoiceshelf	Signed scope-to-auto-ACH billing, zero-chase payment collection and QuickBooks/Xero sync	Recurring client invoices, estimates, expenses and payment links
 baremetrics	Baremetrics	no	-	One-click Stripe MRR dashboards, automated dunning recovery, and cancellation surveys	
+billsby	Billsby	yes	lago	Managed hosting, drop-in checkout modal, and built-in cancel retention flows	Recurring subscription plans, invoicing, coupons, and gateway integrations
+blesta	Blesta	part	fossbilling	Mature registrar and gateway module ecosystem, support desk, and commercial support	Hosting billing, client portal, cPanel and Plesk provisioning
 chargebee	Chargebee	part	lago	Hosted drop-in checkout, Retention cancel flows, RevRec, and managed SaaS ops	Subscription plans, usage metering, invoicing, credits, webhooks
 chartmogul	ChartMogul	no	-	Turnkey Stripe and CRM MRR sync, cohort retention charts, and LTV forecasting	
+cryptlex	Cryptlex	part	keygate	Mature multi-language SDKs, offline node-locked hardware fingerprinting and managed SLA	Self-hosted software license keys, trials and floating seats
 dodo-payments	Dodo Payments	no	-	Regulated Merchant of Record tax remittance, global payouts and fraud liability	
+fastspring	FastSpring	no	-	Merchant-of-Record tax remittance, global payment processing, fraud and chargeback liability	
 maxio	Maxio	part	lago	Automated GAAP revenue recognition, deferred revenue schedules, and ERP ledger sync	B2B subscription plans, usage billing, automated invoices
 metronome	Metronome	part	lago	Managed billion-event scale, complex enterprise commit true-ups, and NetSuite sync	Real-time usage metering, prepaid credits, pricing, invoicing
 orb	Orb	yes	lago	Managed cloud scaling, Orb SQL pricing editor, and native ASC 606 rev-rec	Real-time usage metering, hybrid subscriptions, prepaid credits
 paddle	Paddle	no	-	Legal Merchant of Record status, global VAT tax remittance, and card acquiring	
+paywhirl	PayWhirl	part	kill-bill	No-code Shopify subscription widgets, hosted customer portals and zero-ops setup	Recurring billing schedules, invoices, proration and dunning logic
 profitwell	ProfitWell	no	-	Zero-setup Stripe MRR metrics, automated Retain churn recovery, and benchmarks	
+recharge	Recharge	no	-	Shopify recurring subscription billing, dunning and subscriber portal	
 recurly	Recurly	part	lago	ML-optimized dunning recovery, ASC 606 revenue recognition, and hosted checkout pages	Subscription plans, usage billing, invoicing, gateway connectors
 revenuecat	RevenueCat	part	revenuedot	Managed uptime, remote visual paywall builder, A/B experiments, and mobile cohorts	Self-hosted Apple/Google receipt validation and entitlements
+spurit-recurring-payments-app	SpurIT Recurring Payments App	no	-	Native Shopify subscription widgets, customer portal and automatic order creation	
 stripe-billing	Stripe Billing	yes	lago	Zero-ops Stripe Customer Portal, ML Smart Retries, and native Stripe Tax	Recurring subscriptions, usage metering, proration, PDF invoices
+subbly	Subbly	part	woocommerce	Native subscription box builder, shipping cutoffs and churn recovery	Online storefront, catalog and recurring orders
+whmcs	WHMCS	part	pnlcs	Hundreds of commercial cPanel/registrar/gateway modules and mature WHMCS ecosystem	Self-hosted web-hosting client portal, recurring billing and provisioning
 zuora	Zuora	part	lago	ASC 606 revenue recognition, enterprise CPQ quoting, and SAP or NetSuite sync	Subscription plans, usage metering, proration, and automated invoicing

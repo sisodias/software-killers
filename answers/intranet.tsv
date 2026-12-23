@@ -1,7 +1,5 @@
 id	product	answer	replacement	you lose	you keep
-beekeeper	Beekeeper	no	-	Frontline QR onboarding, shift-targeted broadcasts, inline translation and payroll sync	
 blink	Blink	part	humhub	Deskless phone-number onboarding, embedded payslip/shift micro-apps and polished mobile frontline chat	Private company news feed, group spaces and messaging
-bonusly-bonus-ly	Bonusly	no	-	Peer recognition points, Slack/Teams bots and global gift-card reward fulfillment	
 happeo	Happeo	part	humhub	Native Google Drive/Gmail/Calendar search, Workspace provisioning and intranet readership analytics	Team channels, company announcements, wiki pages and directory
 jalios	Jalios	part	nextcloud	Editorial intranet publishing, formal document approval workflows and enterprise support	Team file sharing, calendars, chat and internal collaboration
 jostle	Jostle	part	humhub	Visual interactive org charts, HRIS auto-sync, executive comms analytics and turnkey SaaS	Company news feed, team spaces, directory and discussions
@@ -10,4 +8,5 @@ powell	Powell	part	humhub	Native SharePoint/Teams integration, Microsoft 365 gov
 simpplr	Simpplr	part	humhub	Automated content-freshness governance, AI federated SaaS search, listening surveys and comms analytics	Company news stream, department spaces, events and directory
 staffbase	Staffbase	part	humhub	Branded frontline mobile app, multi-channel newsletter/SMS studio and executive readership analytics	Private company news stream, spaces, polls and directory
 unily	Unily	part	humhub	Enterprise audience targeting, SharePoint/M365 integration, readership analytics and branded mobile apps	Social news streams, team workspaces, events and directory
+viva-engage	Viva Engage	part	mastodon	Native Microsoft Teams/365 embedding, Entra ID directory and storyline analytics	Private self-hosted internal feed, communities and employee conversations
 workvivo	Workvivo	part	humhub	Peer recognition badges, pulse surveys, internal podcasts/livestreams and branded mobile app	Social company feed, department spaces, polls and profiles

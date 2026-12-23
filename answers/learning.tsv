@@ -3,35 +3,27 @@ id	product	answer	replacement	you lose	you keep
 absorb	Absorb	part	moodle	Turnkey HRIS connectors, polished corporate UI, built-in content libraries and SaaS SLA	SCORM/xAPI courses, compliance tracking, quizzes and completion reports
 absorb-lms	Absorb LMS	part	moodle	Built-in content libraries, ecommerce storefronts, HRIS sync and managed cloud	Corporate training modules, SCORM tracking and compliance reports
 blackboard	Blackboard	yes	moodle	Managed vendor hosting, Blackboard Ally accessibility tools and turnkey SLA	University courses, assignments, gradebooks, LTI tools and quizzes
-clever	Clever	no	-	District-wide K-12 SSO portal, automated SIS rostering and EdTech app marketplace	
 cornerstone-ondemand	Cornerstone OnDemand	part	moodle	HR performance reviews, succession planning, curated content libraries and compliance	Self-hosted employee course delivery and certification tracking
-coursera	Coursera	no	-	8,000+ university-backed courses, accredited degrees and verified career certificates	
 d2l-brightspace	D2L Brightspace	yes	moodle	Managed cloud hosting, Brightspace Pulse mobile polish and turnkey analytics	Full academic LMS with gradebooks, rubrics and LTI
 docebo	Docebo	part	moodle	AI content tagging, Salesforce integrations, multi-portal branding and managed SaaS	Enterprise SCORM training, certifications and learner reporting
-drops	Drops	part	anki	Curated visual illustrations, professional native audio and gamified mobile swipe drills	Spaced-repetition vocabulary practice and daily word review
 ezycourse	EzyCourse	part	courselit	White-label mobile apps, built-in communities, checkout funnels and managed hosting	Online course creation, lessons and student enrollment
-genially	Genially	no	-	Visual slide/infographic design editor, interactive animation templates and brand kits	
 go1	Go1	no	-	100,000+ licensed off-the-shelf corporate compliance and skills training courses	
 google-classroom	Google Classroom	part	moodle	Instant per-student Google Docs copies and zero-setup Google Workspace sync	Class assignments, announcements, file submissions and grading
 kajabi	Kajabi	part	frappe-lms	Email marketing, sales funnels, website builder, podcasts and coaching tools	Self-hosted online course delivery and member access
 learndash	LearnDash	part	sensei	Built-in course checkout, drip schedules, certificates and LearnDash add-on ecosystem	WordPress course lessons, quizzes and student progress tracking
 learnupon	LearnUpon	part	moodle	Multi-portal SaaS branding, Salesforce/HRIS sync, modern admin UX and vendor SLA	Course delivery, SCORM/xAPI modules, exams and training reports
 learnworlds	LearnWorlds	part	frappe-lms	Interactive video overlays, branded mobile apps, sales funnels and hosted streaming	Self-hosted online courses, assessments and learner certificates
+litmos	Litmos	no	-	Corporate LMS course player, SCORM tracking, mobile learning app and compliance course library	
 mondly	Mondly	no	-	Structured interactive language courses, voice conversation bots and curated grammar lessons	
-preply	Preply	no	-	Marketplace of live human native-speaker tutors, lesson scheduling and tutor payments	
-pronote	Pronote	no	-	School timetables, official report cards, daily attendance tracking and parent-teacher messaging	
 schoolmaker	SchoolMaker	part	learnhouse	Built-in coaching step approvals, hosted checkout, community feed and SaaS setup	Online course modules, video lessons and student progress
-sensei-cindori	Sensei	no	-	macOS hardware telemetry, fan control, SSD trim and system cleaner	
 simplero	Simplero	part	courselit	Built-in email marketing automation, affiliate system, sales funnels and hosted SaaS	Online course hosting, lessons, memberships and student access
 simplero-websites	Simplero Websites	part	courselit	Drag-and-drop marketing websites, bundled email broadcasts, coaching billing and SaaS hosting	Course pages, gated member lessons and basic site hosting
 skilljar	Skilljar	part	moodle	Native Salesforce/HubSpot training sync, polished SaaS academy branding and turnkey commerce	Course delivery, SCORM modules, quizzes and completion certificates
-skolengo	Skolengo	no	-	French Ministry ENT SSO, official attendance/gradebooks, school schedules and parent portal	
 skool	Skool	part	discourse	Built-in course classroom, gamified level unlocks, Stripe paywall and discovery directory	Threaded member community discussions, groups and moderation
 talentlms	TalentLMS	part	moodle	Turnkey cloud SaaS setup, built-in course library and multi-branch portals	SCORM courses, employee quizzes, certifications and progress tracking
 teachable	Teachable	part	frappe-lms	Built-in global VAT tax handling, upsell checkouts, hosted video and simplicity	Online course hosting, student enrollments and card checkout
 thinkific	Thinkific	part	frappe-lms	Drag-and-drop sales pages, affiliate payouts, hosted video and zero-ops SaaS	Self-hosted course lessons, quizzes and Stripe payments
 thrive-apprentice	Thrive Apprentice	part	sensei	Visual Thrive page-builder templates, drip marketing rules and paid membership paywalls	WordPress course lessons, modules and student enrollment
 totara	Totara	part	moodle	Corporate org hierarchies, automated compliance recertification programs and HR performance reviews	Moodle-based courses, SCORM support, quizzes and learner reporting
-udemy	Udemy	no	-	290,000+ ready-made video courses and instructor marketplace catalog	
 udemy-business	Udemy Business	no	-	11,000+ curated corporate skill courses and ready-made instructor catalog	
 workramp	WorkRamp	no	-	Sales enablement coaching, interactive training guides, customer academies and Salesforce LMS sync	

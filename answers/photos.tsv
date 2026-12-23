@@ -2,13 +2,14 @@ id	product	answer	replacement	you lose	you keep
 500px	500px	no	-	Global photographer community, Pulse discovery algorithm and commercial stock-photo licensing marketplace	
 amazon-photos	Amazon Photos	yes	immich	Zero-ops Prime unlimited photo storage, Echo Show frames and print ordering	Automatic phone photo backup, face search and albums
 flickr	Flickr	no	-	Massive photography interest groups, decades of community archives and managed Pro hosting	
+gallery	Gallery	no	-	Mobile iOS/Android encrypted photo vault and swipe-to-clean duplicate camera-roll cleaner	
 google-photos	Google Photos	yes	immich	Google Magic Editor AI, zero-ops cloud storage and Google TV/Nest Hub sync	Automatic phone backup, AI face/semantic search and albums
 icloud-photos	iCloud Photos	yes	immich	Native Apple Photos offloading, seamless iOS system sync and zero server ops	Automatic phone photo backup, face search and memories
 imgur	Imgur	no	-	Public viral meme community, upvotes/comments and zero-cost global CDN image hosting	
+irfanview	irfanview	part	gaze-image-viewer	Massive IrfanView plugin ecosystem, advanced batch conversion and lossless JPEG cropping	Fast lightweight local Windows image and media viewing
 photo-gallery	Photo Gallery	no	-	Zero-server local iOS Camera Roll photo gallery and private on-device vault	
 picasa	Picasa	yes	digikam	Picasa's ultra-lightweight instant UI and legacy Google Photos web album sync	Local desktop photo organization, face tagging and edits
-slider-revolution	Slider Revolution	no	-	WordPress animated hero sliders, visual timeline carousels and website banner templates	
 smugmug	SmugMug	part	piwigo	Automated pro print-lab fulfillment, client print checkout and unlimited managed cloud hosting	Custom web photo portfolios, gallery passwords and downloads
 windows-photo-gallery	Windows Photo Gallery	yes	digikam	Native Windows Essentials simplicity and built-in OneDrive/Movie Maker export	Local desktop photo browsing, tags, albums and fixes
 windows-photo-viewer	windows photo viewer	yes	gaze-image-viewer	Built-in zero-install Windows OS default integration	Fast local desktop image browsing, zooming and slideshows
-yope	YOPE	part	immich	Zero-setup consumer friend network, streaks, lock-screen widgets and hosted mobile sharing	Private shared photo albums on your own server
+xnviewmp	XnViewMP	part	gaze-image-viewer	500-format support, deep IPTC/EXIF cataloging and powerful batch-conversion workflows	Fast customizable desktop image, video and folder browsing

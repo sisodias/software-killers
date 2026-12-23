@@ -2,13 +2,11 @@ id	product	answer	replacement	you lose	you keep
 arcgis	ArcGIS	yes	qgis	Esri Living Atlas curated data, ArcGIS Online portal and legacy ArcPy scripts	Desktop GIS cartography, geoprocessing, spatial SQL and plugins
 arcgis-online	ArcGIS Online	part	geolens	Esri Living Atlas, StoryMaps, Survey123 field apps and managed cloud scalability	Self-hosted spatial catalog, web maps and GIS sharing
 carto	CARTO	part	dekart	Spatial Data Observatory third-party data, Snowflake Analytics Toolbox and managed SaaS	Self-hosted SQL geospatial visualizations powered by Kepler.gl
+discrete-anisotropic-radiative-transfer	Discrete Anisotropic Radiative Transfer	no	-	Calibrated hyperspectral canopy radiative-transfer physics and satellite sensor simulation	
 envi	ENVI	part	qgis	Hyperspectral unmixing libraries, FLAASH atmospheric correction and SAR radar processing	Multispectral raster viewing, band math and spatial analysis
 erdas-imagine	ERDAS Imagine	part	qgis	High-volume photogrammetric orthorectification, stereo 3D extraction and remote-sensing modeler	Desktop geospatial raster analysis, maps and GDAL processing
 felt	Felt	no	-	Handwritten physical greeting card printing, envelope addressing and postal mailing	
 global-mapper	Global Mapper	part	qgis	Ultra-fast massive LiDAR classification, 3D terrain editing and 300+ proprietary formats	Desktop vector-raster GIS mapping and elevation conversions
 google-earth-engine	Google Earth Engine	part	open-data-cube	Google's petabyte pre-ingested satellite catalog and serverless planetary compute cluster	Self-hosted multi-temporal satellite imagery indexing and Python analysis
 google-elevation-api	Google Elevation API	yes	opentopodata	Managed Google global scaling without downloading and hosting DEM raster tiles	REST API returning terrain elevation for latitude-longitude coordinates
-kaya	Kaya	no	-	Managed startup performance marketing agency services and ad campaign execution	
-mapchart-app	MapChart App	no	-	Point-and-click mobile map editor with preset historical and regional templates	
 mapinfo-pro	MapInfo Pro	yes	qgis	Precisely bundled demographic datasets, legacy TAB workspace quirks and commercial support	Desktop GIS mapping, spatial analysis and vector editing
-ocad	OCAD	part	qgis	Built-in ISOM orienteering symbol sets, course-setting tools and specialist drawing workflows	Vector cartography, LiDAR processing, styling and print layouts

@@ -1,4 +1,9 @@
 id	product	answer	replacement	you lose	you keep
-trynow	TryNow	no	-	Deferred Shopify payment authorization, try-before-you-buy risk underwriting and return-linked billing	
-viabill	ViaBill	no	-	Regulated BNPL consumer credit underwriting, upfront merchant payouts and default risk coverage	
+aplazame	Aplazame	no	-	Regulated Spanish consumer installment credit underwriting and instant merchant payout	
+dividebuy	DivideBuy	no	-	UK consumer POS credit lending, affordability checks and guaranteed merchant settlement	
+paidy	Paidy	no	-	Japanese BNPL consumer credit network, konbini billing and guaranteed merchant settlement	
+partial-ly	Partial.ly	no	-	Turnkey layaway checkout widgets, e-commerce plugins and automated Stripe plan schedules	
+payflex	Payflex	no	-	South African BNPL credit underwriting, shopper repayments and upfront payouts	
+payl8r	Payl8r	no	-	UK FCA-regulated consumer credit underwriting, open-banking checks and upfront payouts	
+spurit-partial-payments-app	SpurIT Partial Payments App	no	-	Shopify storefront split-payment widget, deposit checkout and order draft sync	
 zestmoney	ZestMoney	no	-	Regulated Indian NBFC lending partners, instant credit underwriting and cardless EMI checkout	

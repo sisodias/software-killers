@@ -1,10 +1,10 @@
 id	product	answer	replacement	you lose	you keep
 datagrip	DataGrip	yes	dbeaver	JetBrains SQL autocomplete, schema-wide refactoring, local history and snappy UI	Multi-engine SQL, schema browsing, ER diagrams and exports
-flipper-apps-apple	Flipper	no	-	iOS camera roll mirror-photo editing effects and App Store utility	
 mongodb-compass	MongoDB Compass	part	dbgate	Visual Aggregation Pipeline previewer, schema distribution analyzer and Atlas explain plans	MongoDB browsing, document editing, queries and JSON export
 navicat	Navicat	part	dbeaver	MongoDB/Redis support, visual schema/data diff sync, scheduled jobs and native speed	Multi-engine SQL, table editing, ER diagrams and exports
 postico	Postico	yes	dbeaver	Native macOS lightweight speed and Postico's clean minimal table UI	PostgreSQL queries, inline editing, SSH tunnels and exports
 querious	Querious	yes	dbeaver	Lightweight native macOS AppKit UI speed and macOS visual polish	MySQL/MariaDB table editing, SQL, SSH tunnels and exports
+reindeer	Reindeer	part	dbeaver	Built-in database browser, schema-aware SQL generation and AI fixing	Browsing and querying any database
 sql-server-management-studio	SQL Server Management Studio	part	dbeaver	SQL Server Agent jobs, graphical Execution Plans, Profiler and Always On admin	T-SQL querying, schema browsing, table editing and exports
 studio-3t	Studio 3T	part	dbgate	Visual Aggregation Pipeline builder, SQL-to-Mongo translation, migrations and IntelliShell	MongoDB browsing, document editing, filtering and JSON export
 tableplus	TablePlus	yes	dbeaver	Native instant startup speed, minimalist UI and built-in Redis/MongoDB drivers	SQL querying, inline editing, SSH tunnels and exports

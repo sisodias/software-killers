@@ -1,8 +1,8 @@
 id	product	answer	replacement	you lose	you keep
 birdeye	Birdeye	part	chatwoot	Automated Google and Yelp review generation, local listings sync, and SMS telephony	Webchat widget, customer messaging inbox, team routing
 clickfunnels	ClickFunnels	part	mautic	Drag-and-drop funnel builder, 1-click upsell checkouts, order bumps, and course portals	Lead capture forms, email follow-ups, landing pages
-funnelcockpit	FunnelCockpit	part	odoo	German funnel/webinar templates, native Digistore24/CopeCart checkout and one-click A/B split tests	Landing pages, email marketing, member courses and CRM
 gohighlevel	GoHighLevel	part	odoo	White-label client sub-accounts, SaaS rebilling, bundled SMS dialing, and review campaigns	CRM pipelines, landing pages, email campaigns, invoicing
+highlevel	HighLevel	no	-	White-label agency sub-accounts, SMS/calling, funnel builder and marketing workflows	
 kartra	Kartra	part	mautic	Built-in checkout carts, hosted video courses, calendar booking, and affiliate management	Automated email sequences, lead tagging, opt-in forms
 podium	Podium	part	chatwoot	Automated Google review invites, bundled A2P SMS lines, and text-to-pay links	Website live chat, shared inbox, messaging channels
 salesforce-service-cloud-etc	Salesforce Service Cloud etc	part	odoo	Enterprise CTI telephony, Field Service dispatch, Einstein AI, and AppExchange ecosystem	Customer CRM records, contact history, support workflows

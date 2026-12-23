@@ -1,26 +1,19 @@
 id	product	answer	replacement	you lose	you keep
 acuity-scheduling	Acuity Scheduling	part	easy-appointments	Client packages, gift certificates, HIPAA BAA, class signups and SMS reminders	Client booking pages, intake forms and Stripe payments
+addevent	AddEvent	no	-	Dynamic subscribable calendar feeds synced live across Apple, Google and Outlook	
 appointy	Appointy	part	easy-appointments	Built-in card prepayments, Reserve with Google, SMS reminders and gift cards	Online appointment booking, service menus and staff schedules
 bookeo	Bookeo	part	easy-appointments	Group class/tour ticketing, gift vouchers, memberships and built-in card payments	1-on-1 appointment booking, staff schedules and calendar sync
-bookingkit	bookingkit	no	-	Live OTA channel distribution (GetYourGuide/Viator), QR ticketing and tour payments	
 bookly	Bookly	part	easy-appointments	Native WordPress/WooCommerce integration, built-in card payments and SMS reminders	Online appointment booking, service slots and staff calendars
-bookvisit	BookVisit	no	-	Hotel room-night rates, OTA channel sync, PMS links and hospitality checkout	
 booxi	Booxi	part	easy-appointments	Multi-store retail clienteling, Reserve with Google, SMS reminders and POS links	Online appointment booking, service menus and staff calendars
 calendesk	Calendesk	part	easy-appointments	Built-in drag-and-drop full website builder, bundled SMS alerts and managed SaaS hosting	Online appointment booking, calendar sync and Stripe checkout
 calendly	Calendly	yes	easy-appointments	Managed cloud hosting and turnkey enterprise Salesforce routing without self-hosting	Booking pages, team round-robin, workflows and calendar sync
 carly-usecarly	Carly	yes	cal-com	Zero-ops hosted SaaS setup and Carly-specific AI scheduling helpers	Booking links, availability rules and calendar sync
 chili-piper	Chili Piper	part	easy-appointments	Instant CRM lead enrichment, Salesforce territory routing and live call handoff	Web-form meeting booking and team round-robin scheduling
 clockwise	Clockwise	part	fluidcalendar	Company-wide automatic team meeting reshuffling, Slack sync and Focus Time	Smart personal task time-blocking on your calendar
-dialzara	Dialzara	no	-	Hosted phone numbers, voice AI models, and turnkey call setup	
 doodle	Doodle	yes	rallly	Managed public hosting and direct calendar booking pages in one tool	Group meeting polls with participant voting and comments
-eveve	Eveve	no	-	Restaurant table floor plans, dining-room turn pacing and POS cover integration	
 fantastical	Fantastical	part	mozilla-thunderbird	Natural-language event entry, weather overlays, calendar sets and iOS apps	Desktop calendar management across iCloud, Google and CalDAV
-formitable	Formitable	no	-	Restaurant table floor plans, cover pacing, prepaid tickets and Google Reserve	
-getyourguide	GetYourGuide	no	-	Global traveler marketplace traffic, consumer app distribution and OTA payouts	
-goodcall	Goodcall	part	lobbystack	Turnkey hosted business phone numbers, bundled voice AI credits and zero-ops setup	AI phone answering, appointment booking and call handoffs
 google-calendar	Google Calendar	part	nextcloud	One-click Google Meet rooms, Workspace resources and Gmail auto-events	Shared web calendars, invites and CalDAV device sync
 hamro-patro	Hamro Patro	no	-	Nepali Bikram Sambat calendar, horoscopes, Nepali news, radio and remittance services	
-inspector-toolbelt	Inspector Toolbelt	part	openinspection	Offline iOS and Android field apps, defect libraries, contracts and payment collection	Self-hosted home inspection report creation and client delivery
 microsoft-bookings	Microsoft Bookings	part	easy-appointments	Native Microsoft 365 staff rosters, Entra ID login and Teams automation	Self-service customer booking pages linked to staff calendars
 microsoft-outlook-calendar	microsoft outlook calendar	part	nextcloud	Native Exchange shared rooms, Teams meeting links and Outlook mobile sync	Team shared calendars, invites and CalDAV sync
 mindbody-getmindbody	Mindbody	no	-	Class packs, memberships, POS card payments, client app and consumer marketplace	
@@ -30,22 +23,13 @@ occasion	Occasion	no	-	Group class/workshop seat ticketing, card checkout, add-o
 periodic	Periodic	part	cal-com	Managed multi-tenant booking infrastructure, white-label enterprise billing and vendor SLA	Embeddable booking flows, availability APIs and calendar syncing
 regiondo	Regiondo	no	-	OTA tour distribution channels, QR ticket scanning, voucher sales and payment processing	
 reservio	Reservio	part	easy-appointments	Online card payments, class passes, automated SMS reminders and hosted mobile app	Online appointment booking, service catalog and staff calendars
-resova	Resova	no	-	Multi-player activity ticketing, digital waivers, gift cards and venue POS	
-rezgo	Rezgo	no	-	Tour seat inventory, QR ticketing, OTA channel sync and digital waivers	
-rosie	Rosie	no	-	Turnkey non-technical setup, bundled phone number and managed AI call minutes	
+resource-guru	Resource Guru	part	librebooking	Staff utilization dashboards, project-hour capacity planning and team leave tracking	Shared equipment, room and resource booking schedules
 savvycal	SavvyCal	yes	easy-appointments	Managed hosting, ranked time preferences and ultra-fast recipient calendar overlay	Personal scheduling links with calendar availability overlay
 setmore	Setmore	part	easy-appointments	Built-in SMS reminders, staff shift rosters, mobile POS and hosted pages	Online client appointment booking and calendar syncing
 simplybook-me	SimplyBook.me	part	easy-appointments	Membership packages, gift cards, HIPAA compliance, POS and custom mobile app	24/7 online service booking pages and intake questions
-skedit	SkEdit	no	-	Pool-route optimization, chemical service logs, recurring field jobs and customer invoicing	
-spark-leakynozzle	Spark	no	-	Rotating shift-pattern templates, shift-sharing and overtime/pay tracking on mobile	
 square-appointments	Square Appointments	no	-	Square POS card hardware, retail inventory, staff payroll and no-show fees	
 tidycal	TidyCal	yes	easy-appointments	Zero-setup hosted pages and one-time lifetime SaaS convenience	Booking links, paid appointments and multi-calendar conflict checks
 timify	TIMIFY	part	easy-appointments	Multi-branch resource rules, Reserve with Google, payments and enterprise SLA	Online appointment booking, staff availability and customer reminders
-tookan-tookanapp	Tookan	no	-	Live GPS fleet tracking, route optimization, driver mobile app and proof-of-delivery	
-track	Track	part	cal-com	Automated inbound lead qualification, CRM routing rules and follow-up sequences	Routing forms, round-robin booking pages and calendar sync
-trumba	Trumba	no	-	Embeddable public event calendar widgets, community submissions and multi-calendar feeds	
 udio-udiosystems	Udio	no	-	Class enrollments, make-up lesson credits, skill assessments and family billing	
-vcita	vcita	no	-	Client self-booking calendars, online card payments, invoicing and client portal	
-walla	Walla	no	-	Fitness class rosters, recurring memberships, card payments and branded studio app	
 when2meet	When2Meet	yes	crab-fit	Zero-host public web availability without deploying your own instance	Drag-to-select group availability heatmaps without signups
 youcanbookme	YouCanBookMe	yes	easy-appointments	Managed cloud hosting and built-in SMS reminder credits	Customizable online booking pages synced to your calendar

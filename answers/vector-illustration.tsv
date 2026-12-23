@@ -1,12 +1,15 @@
 id	product	answer	replacement	you lose	you keep
-adobe-fireworks	Adobe Fireworks	part	inkscape	Integrated pixel/bitmap layer editing, HTML image slicing and legacy .fw.png source files	Vector UI shapes, typography, layers and SVG/PNG exports
+adobe-capture	Adobe Capture	no	-	Camera-based font identification, 3D PBR material capture, vectorizing and Creative Cloud sync	
 adobe-illustrator	Adobe Illustrator	part	inkscape	Native CMYK and Pantone prepress, Adobe Fonts, .ai handoffs, and vector AI	Bezier vector drawing, path operations, typography, SVG/PDF
 adobe-indesign	Adobe InDesign	part	scribus	Native .indd exchange, GREP styles, Adobe Fonts, InCopy workflows, and EPUB polish	Multi-page print layout, master pages, CMYK, PDF/X
 affinity-designer	Affinity Designer	yes	inkscape	Hybrid pixel-brush Persona, native iPad Apple Pencil app, and built-in CMYK	Desktop vector illustration, paths, gradients, SVG/PDF export
 affinity-publisher	Affinity Publisher	part	scribus	StudioLink photo and vector switching, iPad app, modern UI, and IDML polish	Multi-page book/magazine layouts, CMYK profiles, PDF/X export
 coreldraw	CorelDRAW	part	inkscape	Native CMYK prepress, Pantone spot colors, vinyl-cutter plugins, and .cdr files	Vector drawing, Bezier paths, typography, SVG/PDF export
+logoai	LogoAI	no	-	Editable vector SVG logos, font pairings and matched brand identity kits	
+microsoft-expression-design	Microsoft Expression Design	no	-	Vector illustration tools, native XAML/WPF export and Expression Suite integration	
 microsoft-publisher	Microsoft Publisher	yes	scribus	Direct .pub template compatibility and familiar Microsoft Office ribbon UI	Flyer, brochure, newsletter layouts, print-ready PDF export
 procreate	Procreate	no	-	iPadOS native app, ultra-low-latency Apple Pencil brush feel and Procreate Dreams animation	
 quarkxpress	QuarkXPress	part	scribus	Native .qxp file compatibility, refined OpenType typography, and faster layout UX	Multi-page print layout, CMYK profiles, master pages, PDF/X
 vectorizer-ai	Vectorizer.AI	yes	vtracer	Deep-learning sub-pixel curve smoothing on low-res or noisy artwork	Fast local raster-to-SVG vector tracing, zero fees
 vectornator	Vectornator	part	inkscape	Native iPad and iPhone Apple Pencil apps and Apple-native gesture workflow	Vector graphic design, Bezier paths, auto-tracing, SVG/PDF
+zoviz	Zóviz	no	-	Automated AI logo generation and instant matching brand-kit assets	

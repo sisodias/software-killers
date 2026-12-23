@@ -1,5 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 amazon-redshift	Amazon Redshift	part	clickhouse	Managed AWS Serverless ops, native IAM/Glue integration and Postgres SQL compatibility	Columnar SQL analytics, compression and BI dashboard queries
+azure-data-explorer	Azure Data Explorer	part	clickhouse	KQL query language, managed Event Hubs ingestion, and Azure integration	Fast columnar ingestion and real-time log analytics
 azure-synapse	Azure Synapse	part	clickhouse	Managed Spark pools, built-in ETL pipelines, Entra ID and native Power BI	Self-hosted columnar SQL analytics and BI dashboard queries
 bigquery	BigQuery	part	clickhouse	True zero-ops serverless scaling, GA4/GCP native feeds and BigQuery ML	Columnar SQL analytics, streaming ingestion and BI reporting
 databricks	Databricks	part	apache-spark	Unity Catalog governance, Photon engine, managed autoscaling clusters and hosted notebooks	Distributed PySpark, Scala and SQL on Delta Lake

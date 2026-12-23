@@ -15,13 +15,10 @@ druva	Druva	no	-	Zero-infra SaaS hosting, bundled cloud storage and Microsoft 36
 duplicacy	duplicacy	yes	restic	Lock-free architecture, built-in web GUI and erasure coding	Fast encrypted deduplicated backups to cloud or NAS
 idrive	IDrive	no	-	Bundled multi-terabyte cloud storage, mobile backup apps and drive seeding	
 macrium-reflect	Macrium Reflect	part	rescuezilla	Live Windows VSS scheduled incremental images and image mounting	Offline full-disk cloning and bare-metal partition recovery
-mozbackup	MozBackup	part	duplicati	One-click Mozilla profile auto-detection and selective Thunderbird/Firefox component restore	Scheduled encrypted backups of Firefox and Thunderbird profiles
 ottomatik	Ottomatik	part	portabase	Hosted web dashboard, server file backups and managed SSH scheduling	Automated self-hosted database backups and one-click restores
-rewind-rewind-ai	Rewind	part	openrelife	Meeting audio transcription, tiny video storage and AI summaries	Local screen capture with searchable OCR timeline
 rubrik	Rubrik	no	-	Immutable appliances, ransomware anomaly detection, M365 backup and instant recovery	
 simplebackups	SimpleBackups	part	restic	Web scheduler UI, managed database dump connectors, retention rules and alerts	Automated scripted backups across S3 and cloud storage
 snapshooter	SnapShooter	part	portabase	DigitalOcean volume snapshots, Linux file backups, and managed cloud alerts	Automated scheduled database backups and one-click restores
 time-machine	Time Machine	part	vorta	Bare-metal macOS Migration Assistant restores and APFS local snapshots	Scheduled encrypted incremental macOS file backups
-trackify-x	Trackify X	no	-	Multi-pixel Shopify Facebook/TikTok CAPI tracking, custom audiences and ad attribution	
 veeam	Veeam	part	bacula	Agentless VMware instant recovery, Microsoft 365 backups and SureBackup testing	Scheduled Linux and Windows server file backups
 veritas-netbackup	Veritas NetBackup	part	bacula	Enterprise appliances, agentless VMware/cloud snapshots and 24/7 vendor support	Enterprise-style client-server file, database and tape backups

@@ -9,6 +9,7 @@ forest-admin	Forest Admin	part	appsmith	Instant auto-generated ORM admin panels,
 interval	Interval	part	windmill	Inline backend code I/O prompts without defining separate UI layouts	Code-first internal scripts with auto-generated parameter forms
 jetadmin	Jetadmin	yes	budibase	Managed SaaS hosting and some turnkey SaaS connectors like HubSpot/Salesforce	No-code internal admin panels, SQL/REST views and workflows
 mendix	Mendix	no	-	Native mobile apps, deep SAP and Siemens integrations and enterprise governance	
+oracle-application-express	Oracle Application Express	part	budibase	Native inside-Oracle Database PL/SQL execution, Oracle ERP integration and enterprise support	Low-code internal web apps, forms, tables and RBAC
 outsystems	OutSystems	no	-	Native iOS and Android app compilation, enterprise lifecycle governance and scale	
 power-apps	Power Apps	part	appsmith	Native Dataverse, SharePoint, Teams embedding, offline mobile and M365 licensing	Internal business web apps over databases and APIs
 retool	Retool	yes	appsmith	Retool Mobile, Retool Workflows, managed cloud and free SAML SSO	Drag-and-drop internal dashboards, SQL queries and CRUD tools

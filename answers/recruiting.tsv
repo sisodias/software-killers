@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+ai-agents	AI Agents	no	-	Turnkey recruiting workflows, ATS integrations, hosted AI models and non-technical UI	
 applicantstack	ApplicantStack	part	frappe-hr	Digital US I-9/W-4/E-Verify forms, job-board syndication and candidate SMS texting	Applicant tracking, hiring questionnaires, stages and basic onboarding
 ashby	Ashby	part	frappe-hr	Automated panel scheduling, job board syndication, sourcing CRM, and funnel analytics	Job postings, applicant pipeline stages, interview tracking
 breezy-hr	Breezy HR	part	frappe-hr	One-click 50+ job board posting, self-scheduling links, and Chrome sourcing	Job openings, applicant stages, hiring team notes
@@ -13,7 +14,6 @@ indeed	Indeed	no	-	Two-sided marketplace of millions of active job seekers and s
 jazzhr	JazzHR	part	frappe-hr	Job board syndication, e-signature offers, and background check integrations	Applicant pipeline, job postings, and basic interview tracking
 jobadder	JobAdder	part	opencats	One-click Seek/Indeed/LinkedIn job multi-posting, SMS messaging and timesheet connectors	Candidate database, client contacts and recruiting stage pipelines
 jobvite	Jobvite	part	frappe-hr	Job board syndication, SMS candidate texting, recruitment marketing, and referral campaigns	Career page postings, applicant stages, and interview tracking
-juicebox	Juicebox	no	-	800M+ indexed external talent profile database, verified emails and AI sourcing agents	
 lever	Lever	part	frappe-hr	Talent CRM nurture sequences, LinkedIn Recruiter sync, and Chrome sourcing	Job openings, candidate pipeline stages, and interview feedback
 manatal	Manatal	part	frappe-hr	2,500+ job board syndication, AI candidate matching, and social profile enrichment	Candidate database, recruitment pipeline stages, and interview notes
 pcrecruiter	PCRecruiter	part	opencats	Built-in VoIP/SMS dialers, browser candidate capture, email sequences and vendor support	Candidate database, client companies, job orders and placement tracking

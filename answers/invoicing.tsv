@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-anchor-sayanchor	Anchor	part	invoiceshelf	Signed scope-to-auto-ACH billing, zero-chase payment collection and QuickBooks/Xero sync	Recurring client invoices, estimates, expenses and payment links
 bill-com	Bill.com	no	-	Automated vendor ACH/check mailing, AP approvals, 1099 filing and ERP sync	
 bonsai	Bonsai	part	invoice-ninja	Legally vetted e-sign contracts, lead CRM, bookkeeping tax estimates and client forms	Freelance invoicing, quotes, time tracking and payment gateways
 chaser	Chaser	part	invoiceshelf	Automated Xero/QuickBooks AR chasing sequences, credit scoring and debt-collection services	Invoice creation, payment tracking and overdue payment reminders
@@ -8,7 +7,5 @@ harvest	Harvest	yes	kimai	Receipt expense capture, QuickBooks/Xero sync and nati
 honeybook	HoneyBook	part	invoice-ninja	Interactive proposal brochures, e-sign contracts, built-in booking scheduler and lead CRM	Client invoicing, payment links, recurring billing and expenses
 invoice2go	Invoice2go	yes	invoiceshelf	Polished native mobile contractor app, instant card tap-to-pay and customer review prompts	Custom PDF invoices, estimates, expenses and payment records
 invoicely	Invoicely	yes	invoiceshelf	Zero-setup cloud hosting and turnkey Stripe/PayPal one-click onboarding	PDF invoices, recurring bills, estimates and expense tracking
-sellsy	Sellsy	part	invoiceshelf	CRM sales pipeline, email marketing, bank cash-flow sync and French tax compliance	Customer invoicing, quotes, expense tracking and payment records
 stripe-invoicing	Stripe Invoicing	part	invoiceshelf	Built-in Stripe Tax calculation, Smart Retries dunning and automatic Stripe ledger reconciliation	Custom PDF invoices, recurring schedules and payment links
-whmcs	WHMCS	part	pnlcs	Hundreds of commercial cPanel/registrar/gateway modules and mature WHMCS ecosystem	Self-hosted web-hosting client portal, recurring billing and provisioning
 zoho-invoice	Zoho Invoice	yes	invoiceshelf	Native Zoho CRM/Books integration, zero-ops cloud hosting and native mobile apps	Multi-currency invoices, estimates, recurring billing and expense tracking

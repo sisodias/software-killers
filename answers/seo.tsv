@@ -1,9 +1,11 @@
 id	product	answer	replacement	you lose	you keep
 ahrefs	Ahrefs	no	-	Web-scale live backlink index, keyword clickstream data and Site Explorer	
+aiclicks	AIclicks	part	crawlseo	Managed multi-LLM polling without your own API keys and citation recommendations	Self-hosted AI search visibility and Search Console tracking
 aiktp	AIKTP	no	-	Hosted AI long-form article generation and bulk WordPress publishing	
 alli-ai	Alli AI	no	-	Live on-page code/meta deployment via snippet and agency workflow automation	
 alli-alliai	Alli	no	-	Live JS-snippet bulk on-page optimization and automated AI schema deployment	
 anagram	Anagram	no	-	Hosted SEO workflow and proprietary search intelligence data	
+athenahq	AthenaHQ	part	ansvisor	Managed AI-search prompt datasets, competitor share-of-voice benchmarks, and hosted LLM polling	Self-hosted brand citation and AI search visibility tracking
 autoblogging-ai	Autoblogging.ai	no	-	Hosted bulk AI article generation, Amazon reviews and WordPress autoposting	
 avada-seo	Avada SEO	no	-	Shopify storefront meta tags, JSON-LD schema, image compression and speed tools	
 brightedge	BrightEdge	no	-	Enterprise Data Cube search index, market-share tracking and executive reporting	
@@ -12,7 +14,6 @@ clearscope	Clearscope	no	-	IBM Watson NLP term grading, content inventory and Do
 content-harmony	Content Harmony	no	-	Automated SERP intent analysis, topic models and shareable writer brief workflows	
 dashword	Dashword	no	-	Automated SERP content briefs, real-time NLP grading and page decay alerts	
 dataforseo	DataForSEO	part	openserp	Managed proxy pool, keyword volume, backlink, review and ads APIs	Self-hosted Google, Bing and Yandex SERP scraping
-frase	Frase	no	-	Automated SERP content briefs, topic score grading and AI writer	
 getgenie	GetGenie	no	-	WordPress AI writing sidebar, SERP competitor scoring and WooCommerce copy generation	
 gmb-everywhere	GMB Everywhere	no	-	Chrome extension inspecting Google Business Profile categories, posts and local audits	
 jetoctopus	JetOctopus	no	-	Cloud-scale million-page crawling, server log analysis and GSC correlation	
@@ -20,14 +21,13 @@ keysearch	Keysearch	no	-	Included keyword volume database, difficulty scores and
 keyword-insights	Keyword Insights	no	-	Live SERP-overlap keyword clustering, search-intent scoring and automated content briefs	
 koala-ai	Koala AI	no	-	Hosted LLM article writer with live SERP data and Amazon product integration	
 lowfruits	LowFruits	no	-	Automated Google autocomplete mining and weak-domain SERP spot detection	
+lumar	Lumar	no	-	Enterprise multi-million-URL SEO crawls, hreflang audits and automated architecture alerts	
 majestic	Majestic	no	-	Historic backlink crawl index, Trust Flow and Citation Flow metrics	
 mangools	Mangools	no	-	KWFinder keyword difficulty database, SERPChecker metrics and LinkMiner backlinks	
 mega-gomega-ai	Mega	no	-	Hosted AI SEO agents creating content and automating site optimization	
 merchynt	Merchynt	no	-	Automated Google Business Profile posts, review replies and local map optimization	
 moz	Moz	no	-	Domain Authority link index, keyword explorer database and local listings	
-neuraltext	NeuralText	no	-	Hosted AI copywriting models, SERP content briefs and automated keyword clustering	
 neuronwriter	NeuronWriter	no	-	Competitor SERP NLP term scoring, content editor and hosted AI drafting	
-okara	Okara	part	open-webui	Hosted private GPU inference for 20+ open models and zero-setup cloud access	Private chat interface for local or API models
 oncrawl	Oncrawl	no	-	Enterprise log file analyzer, Data Studio connectors and multi-million URL crawls	
 otterly-ai	Otterly.AI	part	marmalade	Hosted daily ChatGPT and Perplexity link tracking without API keys	Self-hosted brand mention monitoring in AI answers
 outrank	Outrank	part	dispatchseo	Hosted AI writing credits, backlink exchange network and CMS auto-sync	Automated SEO article drafting and publishing
@@ -36,11 +36,9 @@ prepostseo	Prepostseo	no	-	Web plagiarism checker, AI paraphraser, domain-author
 pro-rank-tracker	Pro Rank Tracker	part	serpbear	Built-in SERP scraping, local/YouTube/Amazon tracking and white-label client reports	Daily Google keyword rank tracking and position history
 product-hunt	Product Hunt	no	-	Product Hunt audience, maker community and launch-day distribution	
 profound	Profound	part	marmalade	Real ChatGPT web scraping, prompt volume datasets and AI bot logs	Scheduled brand mention checks across LLM APIs
-promptwatch	Promptwatch	part	ansvisor	Managed AI crawler logs, citation gap analysis and hosted prompt runs	Tracking brand presence across LLM prompts
 rank-math	Rank Math	no	-	WordPress meta tags, schema builder, XML sitemaps and redirect rules	
 rank-prompt	Rank Prompt	no	-	Managed multi-LLM prompt tracking, citation benchmarks and hosted scraping	
 ranked-ai	Ranked AI	no	-	Done-for-you weekly SEO articles, on-page edits and managed backlink building	
-reviewgrower	ReviewGrower	no	-	White-label review generation, Google/Facebook reputation monitoring and agency portals	
 scalenut	Scalenut	no	-	Hosted AI article writer, SERP NLP content scoring and keyword clustering	
 screaming-frog	Screaming Frog	part	librecrawl	JavaScript rendering, custom XPath extraction, GA and Search Console integrations	Local desktop crawling for broken links and metadata
 scrunch-scrunchai	Scrunch	part	ansvisor	Hosted multi-model scraping, citation benchmarks and content gap recommendations	Tracking brand visibility in AI-generated answers
@@ -53,7 +51,6 @@ seobot	SEObot	part	dispatchseo	Managed AI credits, automated internal linking an
 seomatic	SEOmatic	no	-	Automated AI SEO agents generating and publishing live site fixes	
 seospace	SEOSpace	no	-	Squarespace-specific page audit extension and tailored CMS fix checklists	
 seotesting	SEOTesting	no	-	GSC-backed SEO split tests, time-based CTR experiments and decay reports	
-seowriting-ai	SEOwriting.ai	no	-	Hosted 1-click AI article generation, AI images and WordPress auto-posting	
 similarweb	Similarweb	no	-	Clickstream web traffic estimates, audience demographics and app market intelligence	
 sitebulb	Sitebulb	part	seonaut	Visual crawl maps, JavaScript rendering, prioritized hints and PDF client reports	Automated technical SEO site crawl audits
 spyfu	SpyFu	no	-	Historical Google Ads competitor spend, ad copy and keyword archives	

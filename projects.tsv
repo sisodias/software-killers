@@ -130,7 +130,6 @@ certbot	Certbot	https://github.com/certbot/certbot
 changedetection-io	Changedetection.io	https://github.com/dgtlmoon/changedetection.io
 chapar	Chapar	https://github.com/chapar-rest/chapar
 chat2db	Chat2DB	https://github.com/OtterMind/Chat2DB
-chatterbox	Chatterbox	https://github.com/resemble-ai/chatterbox
 chatwoot	Chatwoot	https://github.com/chatwoot/chatwoot
 cheating-daddy	cheating-daddy	https://github.com/sohzm/cheating-daddy
 cherry-studio	Cherry Studio	https://github.com/CherryHQ/cherry-studio
@@ -152,7 +151,6 @@ collabora-online	Collabora Online	https://github.com/CollaboraOnline/online
 collectiveaccess	CollectiveAccess	https://github.com/collectiveaccess/providence
 comfyui	ComfyUI	https://github.com/Comfy-Org/ComfyUI
 comp-ai	Comp AI	https://github.com/trycompai/comp
-continue	Continue	https://github.com/continuedev/continue
 convertx	ConvertX	https://github.com/C4illin/ConvertX
 convex	Convex	https://github.com/convex/convex-backend
 convoy	Convoy	https://github.com/frain-dev/convoy
@@ -231,7 +229,6 @@ emqx	EMQX	https://github.com/emqx/emqx
 en-croissant	en-croissant	https://github.com/franciscoBSalgueiro/en-croissant
 endurain	Endurain	https://github.com/endurain-project/endurain
 ente-auth	Ente Auth	https://github.com/ente/ente
-ente-photos-open-source-end-to-end-encrypted-al	Ente Photos - Open source, end-to-end encrypted al	https://github.com/ente/ente
 erpnext	ERPNext	https://github.com/frappe/erpnext
 erxes	Erxes	https://github.com/erxes/erxes
 espanso	Espanso	https://github.com/espanso/espanso
@@ -317,6 +314,7 @@ google-fonts	Google Fonts	https://github.com/google/fonts
 google-lighthouse	Google Lighthouse	https://github.com/GoogleChrome/lighthouse
 goose	Goose	https://github.com/aaif-goose/goose
 gophish	Gophish	https://github.com/gophish/gophish
+gpt-sovits	GPT-SoVITS	https://github.com/RVC-Boss/GPT-SoVITS
 grafana	Grafana	https://github.com/grafana/grafana
 gramps	Gramps	https://github.com/gramps-project/gramps
 gretl	gretl	https://github.com/gretl-project/gretl
@@ -350,7 +348,6 @@ hopp	Hopp	https://github.com/gethopp/hopp
 hoppscotch	Hoppscotch	https://github.com/hoppscotch/hoppscotch
 hortusfox	HortusFox	https://github.com/danielbrendel/hortusfox-web
 hsluv-dart	hsluv-dart	https://github.com/bernaferrari/hsluv-dart
-huly	Huly	https://github.com/hcengineering/platform
 humhub	HumHub	https://github.com/humhub/humhub
 hyperswitch	Hyperswitch	https://github.com/juspay/hyperswitch
 hyprnote	Hyprnote	https://github.com/fastrepl/anarlog
@@ -404,6 +401,7 @@ keycloak	Keycloak	https://github.com/keycloak/keycloak
 keygate	keygate	https://github.com/tabloy/keygate
 kicad	KiCad	https://github.com/KiCad/kicad-source-mirror
 kill-bill	Kill Bill	https://github.com/killbill/killbill
+kilo-code	Kilo Code	https://github.com/Kilo-Org/kilocode
 kimai	Kimai	https://github.com/kimai/kimai
 kinovea	Kinovea	https://github.com/Kinovea/Kinovea
 kitchenowl	KitchenOwl	https://github.com/TomBursch/kitchenowl
@@ -416,6 +414,7 @@ kobotoolbox	KoboToolbox	https://github.com/kobotoolbox/kpi
 kodi	Kodi	https://github.com/xbmc/xbmc
 kodus	Kodus	https://github.com/kodustech/kodus-ai
 koha	Koha	https://github.com/Koha-Community/Koha
+kokoro-fastapi	Kokoro-FastAPI	https://github.com/remsky/Kokoro-FastAPI
 kong	Kong	https://github.com/Kong/kong
 kopia	Kopia	https://github.com/kopia/kopia
 koreader	KOReader	https://github.com/koreader/koreader
@@ -654,7 +653,6 @@ opentracks	OpenTracks	https://OpenTracksApp.com
 openvas	OpenVAS	https://github.com/greenbone/openvas-scanner
 openvpms	OpenVPMS	https://openvpms.org
 openvpn	OpenVPN	https://github.com/OpenVPN/openvpn
-openwhispr	OpenWhispr	https://github.com/OpenWhispr/openwhispr
 openwork	OpenWork	https://github.com/different-ai/openwork
 operational	Operational	https://github.com/operational-co/operational.co
 opm-flow	OPM Flow	https://github.com/OPM/opm-simulators
@@ -686,6 +684,7 @@ parse-server	Parse Server	https://github.com/parse-community/parse-server
 parsedmarc	parsedmarc	https://github.com/domainaware/parsedmarc
 pascal-editor	Pascal Editor	https://github.com/pascalorg/editor
 payload	Payload	https://github.com/payloadcms/payload
+pearcleaner	Pearcleaner	https://github.com/alienator88/Pearcleaner
 peazip	PeaZip	https://github.com/peazip/PeaZip
 pecofence	PecoFence	https://github.com/DayuanJiang/PecoFence
 peertube	PeerTube	https://github.com/Chocobozzz/PeerTube

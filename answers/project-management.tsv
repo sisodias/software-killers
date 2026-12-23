@@ -1,16 +1,15 @@
 id	product	answer	replacement	you lose	you keep
+aivia-aivia-ai	Aivia	no	-	Automated team task management and project collaboration workflows	
 asana	Asana	part	plane	Automated workflow rules, executive portfolios, workload balancing and intake forms	Team tasks, boards, timelines and project views
-basecamp	Basecamp	part	huly	Hill Charts, automatic team check-ins, simple message boards and client access	Unified project tasks, team chat and shared documents
+basecamp	Basecamp	part	openproject	Hill Charts, automatic check-ins, team chat and its simplicity for clients	Tasks, schedules, a forum, a wiki, files and meeting notes per project
 blue	Blue	yes	plane	Managed SaaS hosting, public intake forms and white-label client portals	Team boards, lists, custom properties and project tracking
 clickup	ClickUp	part	plane	Built-in whiteboards, native time tracking, team chat and no-code automations	Multi-view task management, docs and team workflows
 dailybot	Dailybot	no	-	Automated Slack/Teams daily standup check-ins, team kudos and async surveys	
-dovetail	Dovetail	no	-	User-interview video transcription, highlight tagging, insight reels and research repository	
 favro	Favro	yes	plane	Live cross-board card mirroring across independent team collections and managed hosting	Kanban boards, backlogs, sprints, roadmaps and team planning
 feishu	Feishu	no	-	Enterprise IM, HD video meetings, Bitable spreadsheets, mail and HR approvals	
 fogbugz	FogBugz	yes	plane	Evidence-Based Scheduling forecasts and integrated customer support email inbox	Bug tracking, milestones, priorities, search and developer workflows
 freedcamp	Freedcamp	part	openproject	Built-in client invoicing, lightweight CRM and managed SaaS hosting	Project tasks, Gantt charts, calendars, wiki and time
 gather-teamgather-co	Gather	no	-	HRIS/Slack onboarding triggers, employee lifecycle timelines and IT provisioning tasks	
-google-tasks	Google Tasks	part	super-productivity	Native Gmail email-to-task sidebar, Google Calendar sync, and zero-setup cloud	Simple task lists, subtasks, due dates, and reminders
 height	Height	yes	plane	Per-task live chat threads, spreadsheet keyboard polish and autonomous AI triage	Software task tracking, list views and sprint cycles
 hive	Hive	part	plane	Creative proofing approvals, built-in email inbox, timesheets and resource capacity planning	Project tasks, boards, timelines and team collaboration
 jira	Jira	part	plane	JQL queries, complex enterprise permission schemes and Atlassian Marketplace apps	Agile sprints, issue tracking, backlogs and GitHub sync
@@ -20,7 +19,7 @@ meistertask	MeisterTask	yes	wekan	Polished UI, visual section automations and Mi
 microsoft-planner	Microsoft Planner	part	planka	Native Microsoft Teams tab, Outlook task sync and Microsoft 365 SSO	Kanban boards, buckets, checklists, assignments and due dates
 microsoft-project	Microsoft Project	part	openproject	Native .mpp files, resource leveling, earned value and Office 365 integration	Gantt charts, task dependencies, milestones and timelines
 monday-com	Monday.com	part	plane	Visual no-code automations, spreadsheet Work OS templates, forms and 200+ integrations	Team boards, list views, statuses and project tracking
-nifty	Nifty	part	huly	Milestone progress automation, native time tracking and client-facing project portals	Combined project tasks, team chat and shared docs
+nifty	Nifty	part	openproject	Milestones that fill in by themselves, team chat and portals for clients	Tasks, milestones, a Gantt chart, time tracking and a wiki
 paymo	Paymo	part	openproject	Built-in client invoicing, online payments and desktop automatic time tracker	Project tasks, Gantt timelines, time logs and budgets
 pivotal-tracker	Pivotal Tracker	yes	plane	Automatic rolling velocity sizing and strict icebox-to-current story workflow	Agile backlog, story tracking and sprint cycles
 plaky	Plaky	yes	plane	CAKE.com suite bundle with Clockify/Pumble and turnkey cloud hosting	Team task boards, list views and custom statuses
@@ -31,10 +30,9 @@ proworkflow-nexus	ProWorkflow Nexus	part	worklenz	Client quotes, invoicing, fina
 shortcut	Shortcut	yes	plane	Polished Shortcut UI speed, built-in docs polish and managed GitHub sync	Agile stories, epics, sprint cycles and roadmaps
 smartsheet	Smartsheet	part	openproject	Spreadsheet cell formulas, cross-sheet lookups, automated approvals and intake forms	Gantt timelines, milestones, task tracking and project portfolios
 solo	Solo	part	worklenz	Built-in freelancer client CRM, simple invoicing and lightweight solo UX	Client project organization, task lists and time tracking
-taskade	Taskade	part	huly	Bundled hosted AI agent fleet, mind-map views and zero-ops cloud sync	Unified workspace with tasks, docs and team chat
+taskade	Taskade	part	affine	Hosted AI agents, chat and video beside the tasks and ready-made automations	Notes, tasks, tables, mind maps and a whiteboard in one workspace
 teamwork	Teamwork	part	worklenz	Retainer budgets, client invoicing, profitability reports and accounting sync	Agency project tracking, client tasks and time logging
 trello	Trello	yes	wekan	Butler rule automations, Power-Up integrations and native mobile app polish	Kanban boards, lists, cards, labels and checklists
-upkeep-onupkeep	UpKeep	no	-	QR equipment asset tracking, preventive maintenance schedules, spare parts and mobile CMMS	
 workfront	Workfront	part	openproject	Adobe Creative Cloud integration, creative proofing, scenario planner and enterprise approvals	Enterprise Gantt planning, project portfolios and resource tracking
 wrike	Wrike	part	openproject	Creative asset proofing, dynamic intake forms, automations and Adobe integrations	Gantt schedules, task dependencies, portfolios and time tracking
 youtrack	YouTrack	yes	plane	Native JetBrains IDE/TeamCity integration, custom JS workflows and built-in helpdesk	Agile issue tracking, sprints, boards and wiki pages

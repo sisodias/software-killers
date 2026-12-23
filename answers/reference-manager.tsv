@@ -1,12 +1,14 @@
 id	product	answer	replacement	you lose	you keep
 citavi	Citavi	yes	zotero	Structured outline knowledge-item organizer and built-in research task planner	Reference libraries, PDF annotations, Word citations and BibTeX
+connected-papers	Connected Papers	yes	openpapers	Connected Papers's co-citation similarity weighting and hosted instant search	Visual interactive citation graphs and paper discovery
 covidence	Covidence	part	asreview	Blinded dual-reviewer screening, conflict adjudication, data extraction tables, and RevMan export	AI-assisted title/abstract screening prioritization for systematic reviews
 elicit	Elicit	part	paperqa	Web literature-review tables, 125M-paper hosted search index and bundled LLM credits	Cited RAG answers over scientific PDFs via Python
 endnote	EndNote	yes	zotero	Native .enl library format, Web of Science bundle, and institutional tech support	Reference libraries, Word/Docs citations, PDF reader, styles
-led	LEd	yes	texstudio	LEd's legacy Windows-specific UI shortcuts and integrated DVI preview workflow	Desktop LaTeX editing, syntax highlighting and PDF preview
 mendeley	Mendeley	yes	zotero	Free 2GB default cloud PDF storage and Elsevier Scopus profile links	Reference library, Mendeley import, PDF annotator, Word
 overleaf	Overleaf	yes	overleaf-community	Track Changes review comments, Git or Dropbox sync, and managed cloud hosting	Real-time collaborative browser LaTeX editing, live PDFs
+paperpile	Paperpile	yes	zotero	Native Google Drive PDF storage and Paperpile's ultra-fast Google Docs UX	Browser paper capture, Google Docs/Word citing, annotations
 papers	Papers	yes	zotero	Enhanced clickable inline PDF citations, auto full-text fetch, and AI chat	Cross-platform reference library, PDF annotations, Word citing
 readcube	ReadCube	yes	zotero	Enterprise article licensing rentals, Enhanced PDF links, and AI monitoring	Reference library, PDF highlights, capture, citation plugins
 refworks	RefWorks	yes	zotero	University-paid unlimited cloud storage and direct ProQuest institutional SSO	Reference collection, PDF annotations, Word/Docs citations, groups
+researchrabbit	Research Rabbit	part	openpapers	Automated new-paper alerts, co-author maps, and hosted Zotero collection sync	Interactive academic citation graph and paper discovery
 scite	Scite	no	-	Proprietary Smart Citations database classifying supporting and contrasting citations across publishers	

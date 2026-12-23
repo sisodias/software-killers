@@ -7,5 +7,6 @@ otter-inedo	Otter	part	ansible	Windows-first GUI, native PowerShell DSC visual a
 pulumi-cloud	Pulumi Cloud	yes	pulumi	Managed web console, Pulumi Insights search, ESC secrets and hosted deployments	Identical Pulumi IaC programs with self-hosted S3 state
 puppet-enterprise	Puppet Enterprise	yes	puppet	Puppet Enterprise web console, role-based access control, Code Manager and SLA support	Identical Puppet manifests, modules and desired-state agent enforcement
 scalr	Scalr	part	atlantis	Hierarchical multi-tenant RBAC, drift detection, cost estimation and managed remote state	PR-based Terraform and OpenTofu plan and apply automation
+slickstack	SlickStack	yes	1panel	Lightweight Bash-only provisioning and SlickStack's opinionated WordPress mu-plugin tuning	WordPress LEMP stack, SSL, backups and server management
 spacelift	Spacelift	part	atlantis	Continuous drift detection, cross-stack dependencies, private module registry and enterprise RBAC	PR-driven Terraform and OpenTofu plan and apply automation
 terraform-cloud	Terraform Cloud	part	atlantis	Managed remote state, private module registry, continuous drift detection and Sentinel RBAC	Automated Terraform pull-request plan, lock and apply workflows

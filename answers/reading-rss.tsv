@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-beehiiv-rss-feed	Beehiiv RSS feed	no	-	Hosted email newsletter sending, subscriber growth tools and built-in Beehiiv monetization	
 feedly	Feedly	yes	freshrss	Feedly Leo AI deduplication, team shared boards and zero-ops cloud hosting	Organizing, reading and filtering RSS feeds across devices
 flipboard	Flipboard	part	freshrss	Algorithmic topic curation, publisher magazine layouts and social discovery feed	News and blogs collected in one RSS feed
 glasp	Glasp	part	omnivore	In-page live browser/YouTube highlighting extension and public social highlight discovery	Article saving, passage highlights, notes and knowledge-base export
@@ -10,12 +9,11 @@ matter	Matter	part	wallabag	Neural text-to-speech audio queue, newsletter email 
 microsoft-edge-sync	microsoft edge sync	part	floccus	Synced extensions, passwords, open tabs, Edge Collections and autofill	Private cross-device native browser bookmark synchronization
 onetab	OneTab	yes	nicetab	OneTab's hosted share-as-web-page link service	One-click tab collapsing, saved lists and session recovery
 opera-sync	opera sync	part	floccus	Synced passwords, open tabs, browsing history and Opera Speed Dial	Private cross-browser bookmark synchronization using your own storage
+particle-particlenews-ai	Particle	no	-	Curated daily news feeds, multi-source AI story summaries and mobile news reader	
 pinboard	Pinboard	yes	linkding	Zero-ops hosted uptime and Pinboard's legacy full-text cloud archive	Fast, minimal tag-based bookmarking, notes and Wayback archival
 pocket	Pocket	yes	wallabag	Managed cloud hosting, built-in article audio listen mode and recommendation feed	Offline article saving, tagging, highlights and Kobo sync
 raindrop-io	Raindrop.io	yes	karakeep	Managed cloud sync, nested folder hierarchy polish and cloud PDF highlighting	Visual bookmark manager, tagging, archives and extensions
+readwise	Readwise	no	-	Auto-sync from Kindle, podcasts and web, Reader app and Obsidian/Notion export	
 readwise-reader	Readwise Reader	part	wallabag	PDF, EPUB and YouTube transcripts, Ghostreader AI and spaced-repetition review	Saving, tagging and highlighting articles for offline reading
-swym-wishlist-plus	Swym Wishlist Plus	no	-	Shopify storefront customer wishlists, save-for-later carts and automated back-in-stock alerts	
 wayback-machine	Wayback Machine	no	-	30 years of historical internet snapshots across hundreds of billions of URLs	
 workona	Workona	part	zen-node-org	Team shared workspaces, Drive/Slack/Jira resource search and managed cloud sync	Browser tab workspaces, session grouping and quick switching
-xmarks	Xmarks	part	karakeep	Automatic two-way native browser bookmark-bar and open-tab synchronization	Cross-device bookmark saving, tagging, search and web access
-yahoo	Yahoo	no	-	Yahoo Mail email hosting, Yahoo Finance market data and Yahoo news portal	

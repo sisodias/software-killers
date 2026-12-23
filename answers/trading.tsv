@@ -1,18 +1,16 @@
 id	product	answer	replacement	you lose	you keep
 3commas	3Commas	part	freqtrade	No-code DCA/Grid web UI, SmartTrade manual terminal and managed cloud execution	Automated crypto bot trading and backtesting across exchanges
-autopilot	Autopilot	no	-	Automated copy-trading of politician/hedge-fund portfolios inside linked retail brokerage accounts	
-bamboo-investbamboo	Bamboo	no	-	Regulated brokerage custody, African local-currency funding and fractional US/Nigerian stock execution	
 binance-binance	Binance	no	-	Massive global liquidity, hundreds of altcoins, futures markets and fiat rails	
 bitfinex	Bitfinex	no	-	Deep centralized liquidity, margin lending markets, altcoins and instant execution	
 bloomberg-terminal	Bloomberg Terminal	no	-	Licensed real-time global asset feeds, Bloomberg IB chat network and bond pricing	
 cryptohopper	Cryptohopper	part	freqtrade	No-code web bot builder, paid signal marketplace and 24/7 managed cloud hosting	Automated crypto strategies, backtesting and exchange API execution
 factset	FactSet	no	-	Licensed institutional fundamentals, Wall Street consensus estimates, fixed-income feeds and Excel add-ins	
+instinct	Instinct	no	-	Brokerage execution, live market feeds and trading signals	
 koyfin	Koyfin	part	openbb	Bundled Capital IQ financials, analyst estimates, earnings transcripts and zero-setup web dashboards	Custom equity, ETF and macro data research dashboards
 metatrader	MetaTrader	no	-	Native forex/CFD broker connectivity, MQL4/MQL5 Expert Advisors and mobile trading apps	
 metatrader-4	MetaTrader 4	no	-	Direct MT4 Forex/CFD broker execution, MQL4 Expert Advisors and liquidity feeds	
 ninjatrader	NinjaTrader	no	-	Regulated futures brokerage, real-time Level 2 DOM charting and NinjaScript indicators	
 quantconnect	QuantConnect	part	lean	Curated survivorship-free historical market data, cloud backtest clusters and managed hosting	Identical Python/C# LEAN backtesting and live algorithmic trading
-spark-sparkadvisors	Spark	no	-	Medicare carrier plan quoting, CMS-compliant enrollment workflows and insurance agent commissions	
 thinkorswim	thinkorswim	no	-	Direct Schwab options/futures trade execution, live OPRA chains and margin account management	
 trade-ideas	Trade Ideas	no	-	Real-time exchange tick scanners, intraday momentum alerts and Holly AI trade signals	
 tradestation	TradeStation	no	-	Regulated brokerage custody, real-time exchange data feeds, options/futures execution and EasyLanguage	

@@ -1,15 +1,17 @@
 id	product	answer	replacement	you lose	you keep
 4k-video-downloader	4K Video Downloader	part	yt-dlp	Beginner-friendly desktop interface, Smart Mode presets and visual subscription tracker	4K video, YouTube playlist, channel and subtitle downloads
+bittorrent	BitTorrent	yes	qbittorrent	Official BitTorrent Web browser streaming mode and bundled BTT Speed crypto	Fast ad-free BitTorrent downloading, seeding and scheduling
 downie	Downie	part	yt-dlp	macOS drag-and-drop GUI, Safari browser extension and automatic Permute handoff	Downloading videos and audio from 1,000+ websites
+edonkey2000	eDonkey2000	no	-	Global eD2k peer-to-peer file search network and shared media swarm	
 float-floatflyapp	Float	no	-	Mobile private browser, built-in hosted VPN proxy servers and one-tap phone downloads	
 folx	Folx	yes	motrix	Native Safari extension, Apple Music tagging and smart bandwidth scheduler	Multi-threaded HTTP downloads, BitTorrent, magnets and queues
+freemake-video-downloader	Freemake Video Downloader	yes	open-video-downloader	Freemake's Windows-specific preset profiles and automatic cloud-drive upload buttons	Simple GUI downloading of YouTube and web videos or MP3 audio
 getright	GetRight	yes	motrix	Classic Windows shell-only scripting and legacy GetRight segmented server-mirror lists	Multi-connection HTTP/FTP downloads, pause/resume and BitTorrent downloading
 idm	IDM	yes	ab-download-manager	Built-in browser video panel grabbing and mature Windows shell integration	Segmented parallel downloads, resume queues and browser capture
 internet-download-manager	Internet Download Manager	yes	ab-download-manager	IDM's automatic in-page streaming video grabber bar and decades of Windows polish	Multi-connection accelerated HTTP downloads, queues and browser capture
-jbl-headphones	JBL Headphones	no	-	Bluetooth JBL headphone ANC controls, custom EQ profiles and firmware updates	
 jdownloader	JDownloader	part	motrix	Cyberlocker hoster plugins, premium debrid logins, CAPTCHA handling and auto-unRAR	Multi-connection HTTP/FTP/torrent download acceleration, queuing and resume
+kazaa	Kazaa	no	-	Public global peer-to-peer media search index and shared user file network	
 orbit-downloader	Orbit Downloader	yes	xtreme-download-manager	Legacy Windows XP/IE browser hooks from the old Orbit era	Accelerated multi-segment downloads, browser capture and streaming video saving
-seal-seal-run	Seal	no	-	Hardware manufacturing work instructions, eQMS traceability and regulated compliance logs	
 snapdownloader	SnapDownloader	part	yt-dlp	Point-and-click desktop GUI, visual video trimmer and built-in proxy switcher	High-resolution video, playlist and subtitle downloading
 soulseek	Soulseek	no	-	Global peer-to-peer music-lover community, shared library search and rare audio catalog	
 utorrent	uTorrent	yes	qbittorrent	uTorrent Web browser streaming and legacy mobile client interface	Lightweight ad-free torrent downloads, RSS and web UI

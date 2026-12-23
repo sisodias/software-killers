@@ -1,11 +1,11 @@
 id	product	answer	replacement	you lose	you keep
-bentobox-getbento	Bentobox	no	-	Managed restaurant websites, hospitality menus, catering portals and event inquiries	
 bsale	Bsale	part	odoo	Turnkey Latin American tax e-invoicing and local marketplace payment integrations	Retail POS, stock tracking and online store sync
 cegid	Cegid	part	odoo	Certified 75-country fiscal tax compliance, luxury clienteling apps and enterprise retail SLA	Multi-store retail POS, inventory, purchasing and reports
-depict	Depict	no	-	Hosted AI fashion search, visual merchandising and personalized storefront recommendations	
+city-hive	City Hive	no	-	Liquor POS inventory sync, age-verified alcohol delivery and mobile app	
 heartland-retail	Heartland Retail	part	odoo	Integrated Heartland EMV card processing, turnkey retail analytics and zero-IT SaaS hosting	Retail POS, multi-location stock and purchase orders
 kiotviet	KiotViet	part	odoo	Turnkey Shopee and Lazada sync, Vietnamese e-invoice compliance and plug-and-play SMB UX	Self-hosted retail POS checkout, inventory and sales reports
 lightspeed-retail	Lightspeed Retail	part	odoo	Built-in supplier vendor catalogs, integrated Lightspeed Payments hardware and managed SaaS support	Retail POS, variant inventory, customers and purchasing
+m-e-doc	M.E.Doc	no	-	Ukrainian tax authority e-reporting, VAT invoicing and digital signatures	
 oracle-retail	Oracle Retail	no	-	Enterprise AI merchandising, demand allocation, dynamic pricing and multi-thousand-store Xstore POS	
 retailpro	RetailPro	part	odoo	Specialty retail hardware drivers, resilient store-server sync and certified partner support	Multi-store POS, size-color variants and stock control
 sapo	Sapo	part	odoo	Native Shopee, Lazada and TikTok Shop Vietnam sync, local couriers and e-invoices	Storefront POS, inventory tracking and basic ecommerce

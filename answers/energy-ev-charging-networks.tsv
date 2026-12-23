@@ -4,5 +4,4 @@ chargepoint	ChargePoint	no	-	Public driver network, payment settlement, driver a
 driivz	Driivz	part	steve	Utility billing, OCPI roaming, smart energy load balancing and driver apps	Basic OCPP station control and charging session logs
 evbox	EVBox	part	steve	EVBox charger hardware, roaming charge cards, driver billing and firmware management	OCPP control and RFID access for compatible chargers
 monta	Monta	part	steve	Driver charging app, roaming network, payment billing and home reimbursement	OCPP charger control, RFID authorization and session logs
-plugshare	PlugShare	part	evmap-ev-chargers	PlugShare's large crowdsourced check-in network, iOS/CarPlay apps and in-app charging payments	EV charger maps, filters and community station data
 virta	Virta	part	steve	Turnkey payment billing, European roaming, driver app and V2G energy management	OCPP station management, RFID tags and charge records

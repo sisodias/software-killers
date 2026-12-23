@@ -5,4 +5,5 @@ bardeen	Bardeen	part	automa	AI Magic Box prompt builder, bundled B2B enrichment 
 blue-prism	Blue Prism	part	robot-framework	Visual enterprise process studio, Control Room governance, mainframe hooks and compliance	Python-backed workflow automation for web, APIs and desktop
 browserflow	Browserflow	yes	automa	Managed 24/7 cloud browser runners without keeping your own computer open	Visual no-code Chrome automation, scraping, loops and exports
 keyboard-maestro	Keyboard Maestro	part	hammerspoon	Visual no-code macro editor, built-in clipboard switcher UI and image-click actions	Deep macOS hotkeys, window management and app automation
+tinytask	TinyTask	yes	ontytask	Classic TinyTask single-EXE compilation export and decades-old familiarity	Lightweight Windows mouse/keyboard macro recording and loop playback
 uipath	UiPath	part	robot-framework	Visual drag-and-drop Studio, Orchestrator bot-fleet governance, Document Understanding AI and Citrix/SAP selectors	Automated web, API and desktop workflows in Python

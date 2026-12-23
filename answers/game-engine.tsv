@@ -8,13 +8,16 @@ gamemaker	GameMaker	part	godot	Official Switch, PlayStation, and Xbox export mod
 id-tech-5	id Tech 5	part	godot	MegaTexture virtual texturing pipeline and studio console FPS optimizations	3D FPS rendering, physics, scripting and cross-platform builds
 id-tech-7	id Tech 7	part	godot	Ultra-high-frame-rate AAA Vulkan renderer, destructible tech and console SDKs	Vulkan 3D rendering, FPS physics and PC builds
 iw	IW	part	godot	AAA 60fps multiplayer netcode, console SDKs and Call of Duty pipeline	3D FPS rendering, audio, physics and custom logic
+maxwell-render	Maxwell Render	part	luxcorerender	Native Rhino/SketchUp/C4D plugins, Maxwell Multilight editor and calibrated spectral materials	Physically-based unbiased rendering, caustics and realistic lighting
 nscripter	NScripter	yes	ren-py	Legacy Japanese NScripter script syntax and existing Windows VN archives	Visual novel scripts, sprites, audio and cross-platform exports
 odyssey-engine	Odyssey Engine	part	godot	BioWare RPG dialogue/party systems and legacy console SDKs	3D world building, scripting, audio and PC exports
 redengine	REDengine	part	godot	AAA RPG quest/dialogue tooling, ray-traced open world and console SDKs	3D scene editing, scripting, shaders and cross-platform builds
 refractor-engine	Refractor Engine	part	godot	Large-scale vehicle/destruction multiplayer netcode and legacy Battlefield pipeline	3D terrain, physics, multiplayer networking and game scripting
 renderware	RenderWare	part	godot	Legacy PS2/Xbox/GameCube console SDKs and EA RenderWare middleware	3D rendering, physics, audio and cross-platform game tooling
+retro-engine	Retro Engine	no	-	2D Sonic-style platformer game engine, pixel-physics runtime and console publishing tools	
 roblox-studio	Roblox Studio	no	-	Roblox's 80M+ daily player network, Robux payouts, and managed multiplayer hosting	
 rockstar-advanced-game-engine	Rockstar Advanced Game Engine	part	godot	AAA open-world streaming, Euphoria physics and certified console SDKs	3D scene editor, physics, scripting and PC/mobile builds
+rosebud	Rosebud	no	-	Browser AI game generation, interactive asset creation and instant sharing	
 rpg-maker	RPG Maker	part	gdevelop	Turnkey JRPG battle database, built-in map autotiling, and bundled RTP art packs	No-code 2D RPG event scripting, dialogues, web/PC exports
 source	Source	part	godot	Valve Steam Workshop modding pipelines, Hammer BSP maps, and Source 2 rendering	Standalone 3D game engine, physics, shaders, PC
 texture2d	Texture2D	no	-	Internal Unity engine API class rather than a standalone game engine	

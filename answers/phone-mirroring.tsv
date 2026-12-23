@@ -1,7 +1,9 @@
 id	product	answer	replacement	you lose	you keep
 airdroid	AirDroid	part	kde-connect	Remote cellular internet access, AirDroid Business MDM fleet kiosks and remote camera	Local Wi-Fi file transfer, SMS, clipboard and notifications
 airserver	AirServer	part	uxplay	Google Cast and Miracast protocols, Xbox app and simultaneous multi-screen grid	Receiving wireless AirPlay streams on Linux or Mac
+android-auto	Android Auto	no	-	Factory car head-unit projection, Google Assistant and certified apps	
 apowermirror	ApowerMirror	part	scrcpy	iOS AirPlay mirroring, PIN-code pairing without ADB and mobile gaming keymapping overlay	High-framerate Android screen mirroring and desktop mouse-keyboard control
+audiorelay	AudioRelay	part	phone-input	iOS support, ultra-low-latency multi-room audio sync, and polished AudioRelay drivers	Android phone as wireless/USB PC mic, speaker
 letsview	LetsView	part	scrcpy	Wireless iPhone-iPad AirPlay mirroring, smart TV casting and on-screen whiteboard annotation	USB and Wi-Fi Android screen mirroring and control
 reflector	Reflector	part	uxplay	Windows native GUI polish, Google Cast, Miracast and multi-device recording frames	Wireless iPhone, iPad and Mac AirPlay mirroring receiver
 vysor	Vysor	yes	scrcpy	Browser-link remote device sharing across the internet and paid enterprise GUI	Low-latency USB and Wi-Fi Android mirroring and control

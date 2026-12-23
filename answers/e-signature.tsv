@@ -1,11 +1,9 @@
 id	product	answer	replacement	you lose	you keep
-adobe-acrobat-sign	Adobe Acrobat Sign	part	documenso	Acrobat PDF sync, Microsoft 365/Salesforce connectors, 21 CFR Part 11 and QES	PDF signing, reusable templates, routing and audit trails
+adobe-acrobat-sign	Adobe Acrobat Sign	part	documenso	Acrobat PDF sync, Microsoft 365/Salesforce connectors, QES, and 21 CFR Part 11 without the paid edition	PDF signing, reusable templates, routing and audit trails
 boldsign	BoldSign	yes	documenso	Managed SOC2/HIPAA cloud hosting, SMS signer verification and bulk CSV sends	Legally binding e-signatures, templates, team workspaces and signing API
-docusign	DocuSign	part	documenso	Salesforce/Workday connectors, ID verification, notary, 21 CFR Part 11 and brand trust	PDF contract signing, workflows, templates, audits and API
+docusign	DocuSign	part	documenso	Salesforce/Workday connectors, ID verification, notary, and 21 CFR Part 11 without the paid edition	PDF contract signing, workflows, templates, audits and API
 dropbox-sign	Dropbox Sign	yes	documenso	Native Dropbox/Google Drive sync, SMS verification and zero-ops embedded API SLA	PDF signing, templates, embedded API, audits and webhooks
-dropbox-sign-hellosign	Dropbox Sign	yes	documenso	Native Dropbox/Salesforce integrations, SMS 2FA signing and zero-ops cloud hosting	Document e-signatures, reusable templates, signing links, audit trails and API
 eversign	Eversign	yes	documenso	Managed cloud hosting, SMS two-factor signer verification and turnkey cloud-drive sync	PDF signing, templates, routing, audit trails and API
-getaccept	GetAccept	part	documenso	Digital Sales Rooms, video intros, live viewer analytics, CPQ quotes and CRM sync	Sending final contracts and collecting legally binding customer e-signatures
 signnow	SignNow	yes	documenso	Offline iOS/Android kiosk signing app, payment collection fields and managed cloud	PDF e-signatures, templates, bulk signing links and API
 signrequest	SignRequest	yes	documenso	Zero-ops cloud hosting, Google Docs add-on and built-in SMS signer codes	Fast PDF signing, multi-party routing, templates and API
 signwell	SignWell	yes	documenso	Managed cloud hosting, HubSpot/Salesforce connectors and turnkey email deliverability	PDF signing, templates, signing links, audits and API

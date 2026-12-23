@@ -2,21 +2,17 @@ id	product	answer	replacement	you lose	you keep
 adobe-firefly	Adobe Firefly	part	comfyui	Native Photoshop Generative Fill integration, commercial IP indemnity and zero-GPU cloud	Local AI image generation, inpainting and GPU outpainting
 adwisely	Adwisely	no	-	Automated Meta and Google Shopping ad management and ROAS optimization	
 aitubo	Aitubo	part	comfyui	Hosted cloud GPUs, one-click web UI and curated hosted style models	Local AI image generation, LoRAs and style workflows
+akool	Akool	no	-	Hosted streaming avatars, cloud GPU face-swap models and commercial developer API	
 apiframe	Apiframe	no	-	Hosted REST API access to Midjourney and proprietary models without GPUs	
 backlog-by-nulab-inc	Backlog by Nulab Inc	no	-	Team project tracking, Gantt charts, wikis and integrated Git repositories	
-canva-ai	Canva AI	no	-	100k+ design templates, Brand Kits, drag-and-drop editor and hosted Magic Studio	
-canva-ai-photo-and-video-editor	Canva AI Photo & Video Editor	no	-	Drag-and-drop graphic design templates, brand kits, stock library and team editing	
-cara	Cara	no	-	Human artist social network, portfolio hosting, job board and Glaze protection	
 dall-e	DALL-E	part	comfyui	Zero-GPU cloud generation, ChatGPT conversational image editing and simple prompting	Local text-to-image generation using open-weights models on GPU
 dall-e-3	DALL-E 3	part	comfyui	OpenAI's hosted DALL-E 3 model, ChatGPT integration and cloud compute	Local prompt-to-image generation using open FLUX/SDXL models
 domer-ai	Domer AI	no	-	Hosted AI media generation and managed cloud compute	
 dzine	Dzine	part	invokeai	Hosted cloud GPUs, curated commercial style presets and web team access	Layered AI design canvas, inpainting, ControlNet and composition
-fast-flux	Fast flux	no	-	Hosted business workflow automation and managed cloud AI execution	
 flora-flora-ai	FLORA	part	comfyui	Multiplayer web canvas, cloud GPUs and bundled proprietary video/image APIs	Node-based chaining of image and video AI models
 fotor	Fotor	part	invokeai	Consumer photo editor, graphic templates, mobile app and cloud GPUs	Local AI image generation, background edits and inpainting
-fyuse	Fyuse	no	-	360-degree vehicle capture app, dealership inventory sync and AI damage inspection	
-grok-2-x-ai	Grok 2	no	-	Hosted Grok LLM, real-time X/Twitter data access and Aurora model	
-guideless	Guideless	no	-	Browser workflow capture, auto-zoomed screen tutorials and AI voiceover guides	
+glow-celestis-co	Glow	no	-	Hosted generative AI photo-to-video animation, portrait styles and mobile app	
+grok-imagine	Grok Imagine	no	-	Hosted xAI image/video models, cloud GPUs and instant X app generation	
 heygen	HeyGen	no	-	Hosted lifelike avatar models, interactive streaming avatars, cloud GPUs and studio	
 ideogram	Ideogram	part	comfyui	Zero-GPU cloud rendering, top-tier poster typography accuracy and simple web UI	Local open-weights image/text generation via FLUX workflows
 image-playground	Image Playground	part	mochi-diffusion	Native iOS/Messages integration, Apple Photos people portraits and zero setup	Offline Apple Silicon local AI image generation
@@ -24,16 +20,20 @@ kling-ai	Kling AI	no	-	Hosted Kling models, cloud GPU rendering, web studio and 
 krea	Krea	part	comfyui	Zero-GPU instant real-time canvas painting, multi-model video suite and easy enhancer	Local AI upscaling, ControlNet and customizable generation nodes
 leonardo-ai	Leonardo AI	part	comfyui	Managed cloud GPUs, one-click cloud LoRA training and game-asset web studio	Custom LoRA workflows, ControlNet and local image/video pipelines
 limewire	LimeWire	part	comfyui	Cloud GPU compute, hosted proprietary models and creator monetization marketplace	Local AI image and video generation with weights
+luma	Luma	no	-	Hosted AI video and 3D scene generation models (Dream Machine)	
 luma-ai	Luma AI	part	wan2-1	Zero-GPU cloud video rendering, Ray2 motion control and mobile 3D capture	Local open-weights text-to-video and image-to-video generation on GPU
-luma-ai-dream-machine	Luma AI (Dream Machine)	part	wan2-1	Luma's proprietary Ray video model, cloud GPU cluster and 3D capture app	Local text-to-video and image-to-video generation on own GPU
+magic-hour	Magic Hour	no	-	Hosted cloud GPU studio, commercial API and zero-setup video-to-video pipelines	
 midjourney	Midjourney	part	comfyui	Midjourney proprietary aesthetic engine, zero-GPU fast cloud and style references	Local high-res AI image generation and workflow control
+openart	OpenArt	part	comfyui	Hosted cloud GPUs, one-click character training and bundled proprietary video models	Node-based image generation, ControlNet, LoRAs and inpainting
 photoroom	Photoroom	part	rembg	AI product scene generation, realistic shadows, mobile studio app, and store templates	Automated subject cutout and transparent background removal
 pika	Pika	no	-	Hosted Pika video models, Pikaffects presets, cloud GPUs and web editor	
 pinin	Pinin	no	-	Hosted creative platform and managed cloud tools	
 playground-ai	Playground AI	part	invokeai	Cloud GPU generation, Playground proprietary models and community remix feed	Layered canvas AI image generation, inpainting and outpainting
 playground-playgroundai	Playground	part	invokeai	Cloud GPUs, ready-made graphic design templates and clean SVG cut files	Local AI image generation, canvas editing and inpainting
 promeai	PromeAI	part	comfyui	Cloud GPUs, turnkey architectural render presets and zero-setup web workflow	Sketch-to-image ControlNet rendering and local high-res upscaling
+reface	Reface	part	faceswap	Instant mobile app, curated viral templates and zero-GPU cloud rendering	Local face-swapping on photos and videos with control
 remove-bg	remove.bg	yes	rembg	Zero-install web UI, Photoshop plugin integration, and finest hair-edge refinement	Automatic single and bulk image background removal
+roomgpt	RoomGPT	part	roomgpt-using-next-js	Managed hosting, bundled Replicate GPU inference credits and newer commercial style presets	Self-hosted AI room restyling with your API keys
 runway	Runway	no	-	Hosted Gen-4 models, cloud GPUs, Act-One and browser video editor	
 shedevrum	Shedevrum	no	-	Mobile social feed, YandexART hosted model and free cloud generation	
 sora	Sora	no	-	OpenAI's hosted Sora model, cloud compute, storyboard UI and remix tools	

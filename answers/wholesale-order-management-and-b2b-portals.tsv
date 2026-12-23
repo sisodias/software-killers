@@ -1,9 +1,10 @@
 id	product	answer	replacement	you lose	you keep
 b2b-wave	B2B Wave	part	orocommerce	Zero-IT SaaS onboarding, lightweight SMB setup and turnkey QuickBooks-Xero sync	Self-hosted B2B wholesale storefront, price lists and quotes
+bigcommerce-b2b-edition	BigCommerce B2B Edition	part	spree	Managed SaaS hosting, buyer quote portals and invoice payment workflows	B2B catalog, customer pricing and order management
 handshake	Handshake	part	orocommerce	Offline iPad field-sales rep barcode ordering app and turnkey trade-show catalog UX	Self-service B2B wholesale ordering portal with customer-specific pricing
 joor	JOOR	no	-	Global luxury fashion buyer-brand wholesale network, showroom linesheets and JOOR Pay	
-lark-larkagents	Lark	no	-	Hosted AI order-intake agents, automated ERP entry and distributor quote workflows	
 nuorder	NuORDER	no	-	Global retail buyer marketplace network, fashion showroom linesheets and department-store EDI	
 ordercloud	OrderCloud	part	medusa	Managed multi-tenant cloud SaaS scale and built-in complex B2B buyer-approval schemas	Headless API-first commerce engine for custom B2B builds
 pepperi	Pepperi	part	orocommerce	Offline iOS-Android van-sales rep app, retail shelf-audit merchandising and ERP connectors	Online B2B wholesale portal, quotes and buyer reorders
 repspark	RepSpark	part	orocommerce	Apparel size-run grids, custom embroidery logo configurators and prebuilt fashion ERP sync	B2B wholesale ordering portal with corporate catalogs
+sellerscommerce	SellersCommerce	part	spree	Employee uniform allowance portals, company group stores and vendor catalogs	B2B product catalog, customer pricing and checkout

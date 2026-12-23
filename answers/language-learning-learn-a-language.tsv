@@ -1,13 +1,14 @@
 id	product	answer	replacement	you lose	you keep
 babbel	Babbel	no	-	Linguist-authored grammar lessons, interactive dialogues, speech recognition and live Babbel classes	
 busuu	Busuu	no	-	CEFR-structured courses, native-speaker community exercise corrections and official language certificates	
+drops	Drops	part	anki	Curated visual illustrations, professional native audio and gamified mobile swipe drills	Spaced-repetition vocabulary practice and daily word review
 duolingo	Duolingo	no	-	Structured interactive lessons, speaking/listening drills, gamified streaks and Duolingo Max AI roleplay	
 elsa-speak	ELSA Speak	no	-	Phoneme-level AI pronunciation scoring, accent feedback and guided English speaking drills	
-elsa-speak-apps-apple	ELSA Speak	no	-	Phoneme-level AI speech recognition, pronunciation scoring and guided speaking drills	
 lingopie	Lingopie	part	asbplayer	Bundled licensed foreign TV/movie catalog, curated dual subtitles and mobile app	Interactive subtitle lookup and sentence mining while watching videos
 lingq	LingQ	part	lute	Massive curated audio/story library, native iOS/Android apps and automatic YouTube/Netflix imports	Foreign-text reading with pop-up dictionaries and word tracking
 memrise	Memrise	part	anki	Curated native-speaker video clips, AI MemBot chat scenarios and turnkey course structure	Spaced-repetition vocabulary flashcards, audio decks and mobile review
 pimsleur	Pimsleur	no	-	30-minute hands-free narrated audio lessons across 50+ languages for commuting	
+preply	Preply	no	-	Marketplace of live human native-speaker tutors, lesson scheduling and tutor payments	
 promova	Promova	no	-	Curated bite-sized lessons, live human tutors, AI speaking roleplay and conversation clubs	
 readly	Readly	no	-	Mobile camera scanning of physical Chinese text with instant pinyin/definition overlays	
 rosetta-stone	Rosetta Stone	no	-	Immersive structured image-audio curriculum, TruAccent speech recognition and guided tutoring	

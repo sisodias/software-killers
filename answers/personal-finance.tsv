@@ -1,8 +1,12 @@
 id	product	answer	replacement	you lose	you keep
+autopilot	Autopilot	no	-	Automated copy-trading of politician/hedge-fund portfolios inside linked retail brokerage accounts	
 copilot-money	Copilot Money	part	sure	Native iOS and Mac apps, Plaid/Apple Card sync, AI tagging	Spending tracking, budgets, net worth, and account dashboards
 empower	Empower	part	ghostfolio	Automatic 401k and brokerage sync, retirement fee analyzer, and advisory services	Investment portfolio tracking, net worth, asset allocation
 empower-personal-wealth	Empower Personal Wealth	part	ghostfolio	Automatic brokerage and 401k bank feeds, Monte Carlo planner, and human advisors	Portfolio tracking, net worth charts, asset allocation
+fleur	FLEUR	no	-	Simple aesthetic iOS/mobile personal budget planner and quick daily expense logging	
+homey-homeyapp	Homey	no	-	Kids chore checklists, automated allowance payouts, savings jars and parent approval app	
 kubera	Kubera	part	ghostfolio	Automatic Plaid/Yodlee bank and brokerage sync, Zillow valuations and beneficiary handover	Stock, ETF and crypto portfolio tracking and charts
+maple-mymapleadvisor	MAPLE	no	-	Personal financial planning scenarios, retirement modeling and guided advisor companion	
 mint	Mint	part	sure	Turnkey US bank aggregation, credit score tracking, and native mobile apps	Transaction categorization, monthly budgets, and net worth tracking
 monarch-money	Monarch Money	part	sure	Turnkey Plaid and MX bank feeds, native mobile apps, and zero-ops hosting	Household budgets, transaction rules, investments, net worth
 moneydance	Moneydance	yes	gnucash	Paid Plaid bank sync, official mobile companion apps, and modern UI polish	Desktop double-entry registers, investments, budgets, OFX import

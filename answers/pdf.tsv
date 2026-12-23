@@ -3,7 +3,6 @@ adobe-acrobat	Adobe Acrobat	part	stirling-pdf	Inline PDF text editing, interacti
 adobe-acrobat-reader	Adobe Acrobat Reader	yes	okular	Complex Adobe XFA dynamic forms, Adobe Cloud sync and mobile Reader apps	Desktop PDF viewing, printing, text search, comments and form filling
 adobe-reader	Adobe Reader	yes	okular	Proprietary XFA dynamic forms, Adobe Cloud sync, and mobile reader app	Fast desktop PDF viewing, annotations, form filling
 bluebeam	Bluebeam	no	-	Bluebeam Studio live sessions, certified AEC takeoff tools, and CAD workflows	
-finereader-pdf	FineReader PDF	part	stirling-pdf	ABBYY's layout-preserving Word/Excel OCR accuracy, visual proofreader and document comparison	Scanned PDF OCR text layers, merging, splitting and basic conversion
 foxit	Foxit	part	stirling-pdf	Desktop inline text editing, legal eSign audit trails, and Office plugins	PDF merging, splitting, OCR, compression, and format conversion
 foxit-pdf-editor	Foxit PDF Editor	part	stirling-pdf	Desktop inline paragraph editing, interactive form builder, and cloud reviews	PDF merge, split, OCR, redaction, and Office conversions
 ilovepdf	iLovePDF	yes	stirling-pdf	Zero-setup cloud web access and iLovePDF mobile or desktop apps	PDF merge, split, compress, OCR, format conversion
@@ -13,7 +12,6 @@ pdf-xchange-editor	PDF-XChange Editor	part	okular	Direct inline PDF text editing
 pdfelement	PDFelement	part	stirling-pdf	Desktop WYSIWYG text editing, fillable form builder, and mobile app sync	PDF OCR, format conversion, merge, split, and compression
 pdffiller	pdfFiller	part	documenso	Full online PDF text editing, prebuilt legal/tax form library and cloud fax/mail	Fillable document templates, signature fields and online e-signing
 pdfgear	PDFgear	part	stirling-pdf	Native desktop/mobile PDF reading, direct inline text editing and AI document chat	PDF merging, splitting, compression, OCR, watermarking and format conversion
-printfriendly	PrintFriendly	part	stirling-pdf	One-click browser extension and interactive click-to-delete paragraph/image page cleanup	Converting web pages and HTML documents into clean PDF files
 sejda	Sejda	yes	stirling-pdf	Browser inline text editing and zero-setup hosted web access	PDF merge, split, compress, OCR, crop, conversion
 smallpdf	Smallpdf	yes	stirling-pdf	Zero-setup cloud hosting, mobile scanner app, and bundled AI summaries	PDF compression, conversion, merge, split, OCR, and signing
 soda-pdf	Soda PDF	part	stirling-pdf	Desktop reader app, inline PDF text editing, and interactive form design	PDF merge, split, compress, OCR, and format conversions

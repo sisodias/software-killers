@@ -1,12 +1,13 @@
 id	product	answer	replacement	you lose	you keep
+arattai	Arattai	no	-	Zoho consumer chat network, persistent phone-number messaging and broadcast channels	
 beeper	Beeper	no	-	Managed unified inbox bridging iMessage, Instagram, Slack, SMS and LinkedIn	
 bip	BiP	part	signal	Turkcell carrier integration, Turkish user network and built-in local channels	Encrypted chats, group messaging, voice and video calls
-callbell	Callbell	no	-	Shared team inbox routing customer WhatsApp, Instagram and Facebook messages	
 cisco-webex	cisco webex	part	jitsi-meet	Webex Calling PSTN phone system, Cisco room hardware, webinars and compliance	Self-hosted browser video meetings, screen sharing and calls
 facebook-messenger	Facebook Messenger	no	-	Facebook friends network, Marketplace chats and business Page messaging	
 facetime	FaceTime	part	jitsi-meet	Native iPhone incoming-call ringing, Apple Contacts integration and SharePlay	Encrypted 1-on-1 and group video and audio calls
 gizmo5	Gizmo5	no	-	Paid PSTN landline calling minutes, virtual phone numbers and Google Voice relay	
 google-allo	Google Allo	yes	signal	Built-in Google Assistant replies and Smart Reply AI suggestions	Phone-number private chats, groups, stickers and media sharing
+google-hangouts	Google Hangouts	no	-	Ready-to-use consumer messaging and video-calling app connected to your Google contacts	
 google-talk	Google Talk	yes	signal	Gmail web sidebar integration and XMPP federation without phone numbers	Private text chats, group messaging and voice calls
 hike	Hike	yes	signal	Indian regional sticker packs, built-in mini-games and local wallet features	Private phone-number messaging, group chats and voice calls
 hiya-apps-apple	Hiya	no	-	Public social voice-chat rooms, stranger discovery and live party hosts	
@@ -25,16 +26,12 @@ messenger-plus	Messenger Plus!	no	-	Windows Live Messenger/Skype plugin skins, c
 msn-messenger	MSN Messenger	yes	signal	Email-based login without phone numbers, winks/nudges and Hotmail integration	1-on-1 chats, group conversations, file transfers and calls
 mxit	Mxit	no	-	J2ME feature-phone low-data support, public chatrooms and Moola micro-apps	
 purestatus	PureStatus	no	-	WhatsApp Status HD video encoding presets and mobile AI studio	
-pushdaddy-whatsapp-chat	PushDaddy Whatsapp Chat	no	-	Shopify storefront WhatsApp button, automated order alerts and cart recovery	
-rambox	Rambox	part	ferdium	Preconfigured app directory, workspace cloud sync and extension support	Grouped desktop tabs for multiple web apps
+remind	Remind	no	-	Two-way teacher-parent SMS without sharing numbers, 90-language translation and school rostering	
 skype	Skype	part	jitsi-meet	PSTN phone numbers, international landline calling and persistent contact chat	Free encrypted video calls, screen sharing and meetings
-skype-for-business	Skype for Business	part	wire	Microsoft 365 presence, Active Directory integration and PSTN phone calling	Encrypted enterprise team chat, voice and video meetings
-superlemon-app	SuperLemon app	no	-	Shopify WhatsApp order notifications, cart recovery flows and customer chat widget	
 telegram	Telegram	no	-	Telegram contact network, public broadcast channels, supergroups and bot ecosystem	
 trillian	Trillian	part	wire	Managed HIPAA BAA compliance, clinical EHR links and legacy IM bridges	Encrypted team messaging, group rooms and file sharing
 viber	Viber	no	-	Regional Viber contact network, Viber Out landline calls and business chats	
 wechat	WeChat	no	-	China contact network, WeChat Pay, Mini Programs and Official Accounts	
 whatsapp	WhatsApp	no	-	2B+ WhatsApp contact network, existing groups and WhatsApp Business chats	
-whatsapp-business	WhatsApp Business	no	-	Reach to WhatsApp's consumer network, product catalogs and Meta Business API	
 whatsapp-web	WhatsApp Web	no	-	Access to WhatsApp contacts, groups and business messages from browser	
 zalo	Zalo	no	-	Vietnam contact and work network, ZaloPay and local business accounts	

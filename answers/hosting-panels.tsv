@@ -1,4 +1,5 @@
 id	product	answer	replacement	you lose	you keep
+cloudron	Cloudron	part	casaos	Built-in mail server, managed app updates, and automated server backups	Web dashboard and one-click Docker app hosting
 directadmin	DirectAdmin	yes	hestiacp	Commercial WHMCS reseller billing integrations, CloudLinux CageFS and vendor SLA	Multi-user web hosting, email, DNS zones and backups
 gridpane	GridPane	part	cyberpanel	Multi-server WordPress agency staging, automated WP updates, custom WAF and sysadmin support	OpenLiteSpeed WordPress hosting, LSCache performance, SSL and backups
 hostinger	Hostinger	no	-	Managed web servers, domain registration, email hosting and AI website builder	
@@ -6,4 +7,3 @@ moss	Moss	yes	vito	Managed cloud control plane, zero-downtime atomic deploy poli
 ploi	Ploi	yes	vito	Managed cloud control plane, zero-downtime staging polish and built-in status monitoring	Multi-server VPS provisioning, Laravel/PHP sites, SSL and queues
 runcloud	RunCloud	yes	vito	Managed SaaS dashboard, RunCloud Hub WordPress caching and team security scans	Multi-server VPS provisioning, Nginx/PHP, SSL and Git deploys
 serverpilot	ServerPilot	yes	vito	Zero-ops managed SaaS dashboard and automated OS security-patch monitoring	Automated VPS setup, PHP/WordPress hosting, SSL and firewall
-slickstack	SlickStack	yes	1panel	Lightweight Bash-only provisioning and SlickStack's opinionated WordPress mu-plugin tuning	WordPress LEMP stack, SSL, backups and server management

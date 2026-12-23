@@ -3,10 +3,12 @@ boot-dev	Boot.dev	part	freecodecamp	Go/DevOps backend track, local CLI verifier,
 codecademy	Codecademy	yes	freecodecamp	Interactive C++/Go/Rust tracks, built-in AI code hints and mobile practice	Interactive browser coding lessons, projects and free certifications
 codility	Codility	no	-	Validated private coding tasks, anti-cheat detection, CodeLive interviews and ATS sync	
 datacamp	DataCamp	part	freecodecamp	R, Tableau, Power BI, dbt tracks, interactive video loops and team analytics	Interactive Python, SQL, data analysis and ML lessons
+flowgorithm	Flowgorithm	no	-	Executable flowchart runtime, step-by-step variable debugger and code export	
 hackerrank	HackerRank	no	-	Vetted private question bank, anti-cheat proctoring, plagiarism checks and ATS integrations	
-interview-coder	Interview Coder	part	cheating-daddy	Bundled hosted AI model credits, turnkey stealth updates and zero-config setup	Real-time screen and audio AI coding-interview overlay assistant
 leetcode	LeetCode	no	-	3000+ curated interview problems, company frequency tags and official editorials	
 mimo	Mimo	part	freecodecamp	Native iOS/Android micro-lessons, streak gamification and commute-friendly phone playground	Interactive HTML, CSS, JavaScript, Python and SQL curriculum
+rosalind	Rosalind	no	-	Interactive bioinformatics programming challenges, automated dataset grading and problem progression tree	
 sololearn	Sololearn	part	freecodecamp	Mobile-first bite-sized phone app, daily streak gamification and AI hints	Free interactive web, Python and SQL coding lessons
 treehouse	Treehouse	yes	freecodecamp	Studio-produced short video courses, UX design tracks and human Techdegree grading	Structured web development, JavaScript, Python and SQL curriculum
 tynker	Tynker	part	scratch	Guided K-12 curriculum, Minecraft/Roblox modding, Python bridge and teacher grading	Drag-and-drop block coding, game creation and kid community
+unwrap	Unwrap	no	-	Interactive iPhone Swift lessons, quizzes, and coding challenges	

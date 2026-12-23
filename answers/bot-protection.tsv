@@ -1,6 +1,7 @@
 id	product	answer	replacement	you lose	you keep
 akamai-bot-manager	Akamai Bot Manager	part	crowdsec	Global Akamai edge network, mobile SDK telemetry and behavioral fingerprinting	Origin WAF rules, crowdsourced IP lists and rate-limiting
 akamai-web-application-protector	Akamai Web Application Protector	part	bunkerweb	Global edge volumetric DDoS absorption and managed Akamai cloud CDN	Self-hosted OWASP WAF, rate limiting and bot blocking
+akismet	Akismet	no	-	Global crowdsourced web-comment spam network and one-click WordPress/form API	
 arkose-labs	Arkose Labs	no	-	Adaptive 3D enforcement challenges, global fraud telemetry and financial warranty	
 aws-waf-captcha	AWS WAF Captcha	part	altcha	Native AWS CloudFront edge integration and managed AWS WAF rule actions	Self-hosted proof-of-work CAPTCHA challenges blocking automated web bots
 cloudflare-bot-management	Cloudflare Bot Management	part	crowdsec	Global edge DDoS absorption, internet-scale ML bot scoring and invisible challenges	Self-hosted WAF, crowdsourced IP blocklists and bot mitigation
@@ -10,12 +11,9 @@ geetest	GeeTest	part	altcha	Adaptive behavioral puzzle scoring, mobile app SDKs 
 hcaptcha	hCaptcha	part	cap-tiagozip	Global threat-intelligence reputation network and enterprise fraud-scoring API	Self-hosted privacy-friendly CAPTCHA widget without third-party trackers
 human-security	HUMAN Security	no	-	Real-time client-side ad-fraud, account takeover and scraping bot telemetry network	
 imperva	Imperva	part	safeline	Multi-terabit Anycast DDoS network scrubbing, global CDN edge and managed SOC	Self-hosted reverse-proxy Web Application Firewall blocking HTTP attacks
-imunify360	Imunify360	no	-	Automated Linux/PHP malware scanning, file cleanup, Proactive Defense and cPanel security UI	
 kasada	Kasada	no	-	Dynamic client-side cryptographic obfuscation defeating headless browser and sneaker bots	
 mtcaptcha	MTCaptcha	yes	altcha	Managed cloud CAPTCHA CDN and traditional audio/image fallback challenges	GDPR-compliant, WCAG-accessible form CAPTCHA and automated bot blocking
 reblaze	Reblaze	part	safeline	Managed cloud VPC deployment, behavioral bot ML and global DDoS absorption	Self-hosted WAF blocking SQLi, XSS and probes
 recaptcha	reCAPTCHA	part	cap-tiagozip	Google global behavioral risk-scoring network and invisible v3 fraud signals	Self-hosted privacy-preserving CAPTCHA challenge blocking basic form spam
 sucuri	Sucuri	part	safeline	Global Anycast CDN DDoS protection and human hacked-site malware cleanup service	Self-hosted WAF filtering malicious HTTP traffic and exploits
-threatmetrix	ThreatMetrix	no	-	LexisNexis Digital Identity consortium network and cross-bank fraud intelligence	
-truvalidate	TruValidate	no	-	TransUnion global device-fraud consortium, identity proofing and banking risk scores	
 wordfence	Wordfence	part	safeline	WordPress PHP malware scanner, plugin vulnerability alerts and WP-admin 2FA	Reverse-proxy Web Application Firewall blocking web exploit requests

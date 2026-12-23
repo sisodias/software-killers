@@ -9,6 +9,8 @@ optimoroute	OptimoRoute	part	vroom	Web dispatch UI, driver mobile app, live ETAs
 route4me	Route4Me	part	vroom	Dispatch web UI, driver mobile app, proof of delivery and live traffic	Multi-stop vehicle route optimization solver engine via API
 samsara	Samsara	no	-	Proprietary GPS/IoT hardware, AI safety dashcams, FMCSA ELD compliance and SIM data	
 shipsy	Shipsy	part	fleetbase	Pre-integrated global shipping carriers, freight rate procurement and turnkey SaaS	Self-hosted last-mile delivery dispatch and fleet tracking
+stream-go2stream	Stream	no	-	Delivery route optimization, driver mobile ePOD workflows, live ETAs and fleet dispatch	
 tookan	Tookan	part	fleetbase	Turnkey SaaS hosting, ready-made driver apps and prebuilt e-commerce plugins	Self-hosted dispatch console, tracking APIs and driver workflows
+tookan-tookanapp	Tookan	no	-	Live GPS fleet tracking, route optimization, driver mobile app and proof-of-delivery	
 verizon-connect	Verizon Connect	no	-	Cellular GPS and dashcam hardware, FMCSA ELD compliance and managed fleet support	
 webfleet	Webfleet	no	-	LINK telematics hardware, EU digital tachograph downloads, truck nav and SIM plans	

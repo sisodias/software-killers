@@ -4,36 +4,35 @@ alfred	Alfred	part	sol	Alfred Powerpack visual workflows, file actions and snipp
 amphetamine	Amphetamine	yes	keepingyouawake	Trigger rules by app, Wi-Fi network or closed-display clamshell mode	Menu bar toggle and timed macOS sleep prevention
 android-s-adaptive-brightness	Android's adaptive brightness	no	-	Android OS ambient light sensor learning and display control	
 aura	Aura	no	-	Credit bureau monitoring, identity theft insurance, VPN and antivirus	
-b1-free-archiver	B1 Free Archiver	yes	7-zip	Proprietary .b1 archive format creation and mobile Android/iOS archive apps	Cross-platform ZIP, 7z, TAR and RAR extraction/compression
-bandizip	Bandizip	yes	nanazip	Smart archive image preview, macOS app and commercial password-recovery tools	Fast Windows ZIP/7z/RAR extraction, compression and context menu
 bartender	Bartender	yes	ice	Trigger rules for icon visibility and custom preset profiles	Hiding, arranging and searching macOS menu bar icons
 bettertouchtool	BetterTouchTool	part	hammerspoon	Visual GUI, custom trackpad gestures, Magic Mouse and Stream Deck	macOS keyboard automation, window rules and scripted triggers
-bold-bundles	Bold Bundles	no	-	Native Shopify mix-and-match product bundles and automatic checkout discounts	
-carecart-sales-pop-up	CareCart Sales Pop Up	no	-	Shopify live recent-sales social-proof popups and stock countdown widgets	
 ccleaner	CCleaner	yes	bleachbit	Automated Windows driver updater, startup manager and consumer-friendly one-click Health Check	Cleaning browser caches, system temp files and junk
 cleanmymac	CleanMyMac	part	mole	Polished macOS menu-bar monitor, Moonlock malware engine and visual Space Lens	Cleaning macOS caches, junk logs and app leftovers
 daisydisk	DaisyDisk	part	dust	Interactive macOS visual sunburst wheel, purgeable-space scanning and drag-to-delete GUI	Fast terminal directory breakdown finding large files
 deepl	DeepL	part	libretranslate	DeepL translation accuracy, tone controls, glossaries and formatted DOCX/PDF	Self-hosted offline text translation API and web UI
 drivedroid	DriveDroid	yes	bootstick	Built-in Linux distro ISO downloader catalog	Booting PCs from ISO images via rooted Android
-foursixty	Foursixty	no	-	Shoppable Instagram/TikTok photo galleries synced to ecommerce product pages	
+emeditor	EmEditor	part	bigtext	CSV cell editing, fast multi-GB sorting, macros and encodings	Opening and searching huge log and text files
+furmark	FurMark	no	-	OpenGL/Vulkan GPU thermal burn-in stress testing, hardware stability checks and FPS benchmarks	
 google-translate	Google Translate	part	libretranslate	200+ languages, camera OCR, live voice translation and translation accuracy	Self-hosted text translation across major European languages
 grammarly	Grammarly	part	languagetool	Native universal desktop overlay, generative tone rewrites, and team style guides	Grammar and spelling checks across browsers and editors
-locket-widget	Locket Widget	no	-	Social friend network pushing live camera photos to iOS/Android home-screen widgets	
+hwinfo-hwinfo	Hwinfo	no	-	Windows kernel-driver access to motherboard VRM, CPU/GPU sensors and RAM timings	
+hypertune	Hypertune	no	-	Automated CPU and GPU overclocking and gaming system tuning	
+mackeeper	MacKeeper	part	mole	Real-time antivirus protection, built-in VPN and ID-theft email monitoring	Cleaning macOS system caches, junk and disk clutter
 mit	MIT	no	-	Unidentified product functionality and support	
 moom	Moom	yes	rectangle	Saved multi-window layout snapshots and green-button hover menu	macOS window snapping, resizing and keyboard shortcuts
 msi-center	MSI center	no	-	MSI fan curves, battery limits, MUX switch and driver updates	
 nitrosense	NitroSense	yes	raptorsense	Official Acer firmware updates and warranty-backed presets	Fan speed control, power modes and thermal monitoring
+notepad-q274098	Notepad	yes	notepad-plus-plus	Pre-installed zero-download Windows OS bundling	Fast lightweight plain-text editing, tabs and shell integration
 optery	Optery	part	privacyscrub	Managed CAPTCHA handling, human-assisted removals and screenshot proof	Data broker directory scanning and self-hosted opt-out requests
 paste	Paste	part	maccy	iOS app, iCloud cross-device sync, visual pinboards and sharing	Fast macOS clipboard history, search and instant pasting
-personizely	Personizely	no	-	Website popups, visitor personalization widgets and A/B testing	
+picpick	PicPick	no	-	Hotkey scrolling screenshots, on-screen pixel ruler, magnifier and instant annotations	
 predatorsense	PredatorSense	yes	raptorsense	Official Acer firmware presets and game-specific auto profiles	Fan curves, thermal telemetry and performance mode switching
 raycast	Raycast	part	sol	Raycast Extension Store, bundled AI, team sync and Windows version	Fast macOS launcher, clipboard history and window actions
-sennheiser-smart-control	Sennheiser Smart Control	no	-	Sennheiser headphone firmware updates, ANC tuning and hardware EQ	
+sensei-cindori	Sensei	no	-	macOS hardware telemetry, fan control, SSD trim and system cleaner	
 shimeji	Shimeji	part	desksprite	Native desktop window climbing and Shimeji character pack library	Interactive animated mascot pet widget
-speedsize	SpeedSize	no	-	Automated AI psycho-visual image/video compression proxy and edge media delivery	
-tagembed	Tagembed	no	-	Embeddable website social feed widgets, review aggregation and moderation	
+ted-notepad	TED Notepad	yes	notepad-plus-plus	Tiny single-kilobyte footprint and quirky built-in text-sorting menu shortcuts	Fast portable Windows text editing, macros and regex
 textexpander	TextExpander	part	espanso	Visual GUI editor, hosted team snippet sync, admin permissions and iOS keyboard	Cross-platform desktop text expansion, forms and dynamic snippets
 total-commander	Total Commander	yes	double-commander	Decades of Total Commander Windows polish and full proprietary plugin binary compatibility	Dual-pane file browsing, multi-rename, tabs, FTP and archives
+unrar	UnRAR	yes	7-zip	RARLAB's standalone official unrar CLI flag syntax in existing scripts	Fast cross-platform RAR4/RAR5 archive extraction via CLI/GUI
 winrar	WinRAR	yes	7-zip	Creating proprietary RAR archives and built-in RAR recovery records	Fast ZIP/7z compression, RAR extraction and AES encryption
 winzip	WinZip	yes	7-zip	Direct cloud-drive sharing, PDF conversion tools and scheduled backup presets	File compression, archive extraction and strong AES-256 encryption
-zipgenius	ZipGenius	yes	7-zip	Legacy ZipGenius CZIP encryption format and built-in FTP upload wizard	Fast Windows extraction, ZIP/7z creation, encryption and shell

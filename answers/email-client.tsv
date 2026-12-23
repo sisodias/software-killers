@@ -11,12 +11,12 @@ gmail	Gmail	part	proton-mail	Google Workspace apps, 15GB free storage and @gmail
 gyazmail	GyazMail	yes	mozilla-thunderbird	Native macOS Cocoa minimalism and legacy GyazMail mailbox format	Desktop IMAP/POP3 email, filtering rules and local archives
 hey	Hey	no	-	The Screener, Imbox, Feed, Paper Trail workflow and @hey.com address	
 icloud-mail	icloud mail	part	proton-mail	@icloud.com address, native Apple Hide My Email and iCloud+ storage	Hosted personal email account with encrypted inbox
+inbox-by-gmail	Inbox by Gmail	part	mozilla-thunderbird	Bundles, snoozing and trip cards	All your mail in one place
 incredimail	IncrediMail	yes	mozilla-thunderbird	Animated email stationery, 3D notifier characters and whimsical sound effects	Desktop email reading, sending, contacts and local folders
 mail-q212211	Mail	part	mozilla-thunderbird	Native iOS/iPadOS/watchOS Mail apps, macOS Spotlight search and iCloud Hide My Email	Desktop multi-account IMAP/SMTP email, folders and calendars
 mailbird	Mailbird	yes	mozilla-thunderbird	Built-in WhatsApp and Slack sidebar apps and polished Windows UI	Unified multi-account desktop email, calendar and contacts
 microsoft-outlook	Microsoft Outlook	part	mozilla-thunderbird	Native Exchange shared calendars, Teams rooms, Purview DLP and iOS app	Desktop email, calendar, contacts and local mail archives
 newton-mail	Newton Mail	part	mailspring	iOS and Android apps and cloud-synced read receipt notifications	Desktop email with snooze, templates and read tracking
-open-xchange-app-suite	Open-Xchange App Suite	part	roundcube	Browser office document editing, cloud Drive storage and ISP multi-tenant groupware	Self-hosted browser IMAP webmail, contacts and folder management
 opera-mail	Opera Mail	yes	mozilla-thunderbird	Opera Mail's virtual label-only M2 view engine and tiny footprint	Desktop email accounts, RSS feeds, contacts and mailing lists
 outlook-express	Outlook Express	yes	mozilla-thunderbird	Direct import of legacy Outlook Express DBX mailbox archives	Desktop IMAP/POP3 email, contacts, folders and Usenet newsgroups
 scape	Scape	part	inbox-zero	Managed AI inbox intelligence and turnkey mobile experience	Automated email sorting and AI-assisted inbox cleanup

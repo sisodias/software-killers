@@ -7,6 +7,7 @@ fathom-fathom-video	Fathom	part	meetily	Shareable cloud video clips, team search
 fathom-notetaker	Fathom Notetaker	part	meetily	Recorded video clips, shared team playlists and automated HubSpot/Salesforce sync	Meeting transcripts, AI summaries and follow-up action items
 fellow	Fellow	part	meetily	Shared team agendas, 1-on-1 workspaces, assigned action items and Jira/Slack sync	Local meeting audio transcription and AI summary notes
 fireflies	Fireflies	part	meetily	Cloud meeting bot, shared team call archive, soundbites and CRM integrations	Local audio transcription and AI meeting summaries
+fireflies-ai	Fireflies.ai	no	-	Automated Zoom/Teams/Meet calendar bots, team search workspace and CRM/Slack sync	
 gong	Gong	no	-	Enterprise revenue forecasting, multi-channel deal risk alerts and deep Salesforce sync	
 grain	Grain	part	meetily	Cloud video highlight reels, team workspace and automated Salesforce/HubSpot CRM updates	Meeting transcripts and AI-generated call summaries
 granola	Granola	part	hyprnote	Bundled frontier AI models, iOS companion app and polished team note sharing	Bot-free local meeting notepad merging notes with transcripts
@@ -16,6 +17,7 @@ krisp	Krisp	part	deepfilternet	Turnkey Mac/Windows virtual mic app, speaker nois
 meetgeek	MeetGeek	part	meetily	Cloud video recording bots, team KPI analytics, hosted AI and CRM integrations	Local audio transcription and private on-device meeting summaries
 minutes-myminutes-ai	Minutes	part	meetily	iOS mobile recording app, cloud sync, YouTube link summaries and hosted AI	Local desktop meeting transcription and AI summary notes
 otter-ai	Otter.ai	part	meetily	Auto-joining cloud meeting bots, shared team library, mobile app and cloud search	Local real-time meeting transcription and AI summaries
+plaud	Plaud	no	-	MagSafe and NotePin recording hardware, iPhone call capture and hosted AI summaries	
 read-ai	Read AI	part	meetily	Cloud video playback, engagement/sentiment metrics and Slack/email/Jira workspace search	Automatic meeting transcripts, summaries and action items
 rev	Rev	no	-	Human transcriptionists, 99% verbatim legal accuracy and human-verified ADA captions	
 rewind-ai	Rewind.ai	part	screenpipe	Limitless hardware pendant, polished compressed macOS rewind scrubber and hosted AI	Continuous local screen OCR and audio recording search

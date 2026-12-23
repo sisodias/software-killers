@@ -3,10 +3,7 @@ adyen	Adyen	no	-	Licensed global acquiring bank, card settlement, and physical P
 airwallex	Airwallex	no	-	Multi-currency bank accounts, interbank FX transfers, corporate cards and acquiring	
 alipay	Alipay	no	-	Alipay consumer wallet network, Chinese QR payments and regulated settlement	
 amazon-pay	Amazon Pay	no	-	Saved Amazon shopper payment credentials, address book and A-to-z trust	
-aplazame	Aplazame	no	-	Regulated Spanish consumer installment credit underwriting and instant merchant payout	
 authorize-net	Authorize.net	no	-	Certified card gateway network, merchant bank connectivity, and fraud suite	
-bill	BILL	no	-	Vendor ACH/check/wire payouts, AP approval workflows, invoice OCR and accounting sync	
-billsby	Billsby	yes	lago	Managed hosting, drop-in checkout modal, and built-in cancel retention flows	Recurring subscription plans, invoicing, coupons, and gateway integrations
 bolt-payments	Bolt Payments	no	-	Cross-merchant 1-click shopper login network and 100% fraud chargeback guarantee	
 braintree	Braintree	no	-	Card acquiring, bank settlement, PayPal and Venmo processing, and PCI vault	
 checkout-com	Checkout.com	no	-	Direct card scheme acquiring, global bank settlement, and fraud underwriting	
@@ -14,9 +11,8 @@ citruspay	CitrusPay	no	-	Indian card/netbanking acquiring, consumer wallet and r
 coinbase	Coinbase	no	-	Regulated fiat on-ramps, multi-asset trading, custody and mobile app	
 coinbase-commerce	Coinbase Commerce	yes	btcpay-server	Automatic USD fiat conversion, turnkey USDC support, and Coinbase custody	Self-hosted crypto checkout, invoices, and direct wallet settlement
 conekta	Conekta	no	-	Mexican card acquiring, OXXO cash vouchers and SPEI bank settlement	
-dividebuy	DivideBuy	no	-	UK consumer POS credit lending, affordability checks and guaranteed merchant settlement	
 dola	Dola	no	-	Consumer digital wallet network and stored-credential 1-click checkout	
-epos-now-eposnowhq	Epos Now	no	-	Retail/hospitality POS hardware, in-store card terminals and inventory registers	
+dots	Dots 💸	no	-	Regulated global payout rails, ACH-Venmo transfers, KYC checks and 1099 tax filing	
 fragment	Fragment	no	-	Managed ledger API hosting and workflow automation beyond raw ledgering	
 gocardless	GoCardless	no	-	Regulated bank Direct Debit rails across Bacs, SEPA, and ACH	
 heartland-payment-systems	Heartland Payment Systems	no	-	US merchant acquiring, physical card terminals, payroll and bank settlement	
@@ -25,28 +21,25 @@ iamport	Iamport	no	-	Native South Korean PG connectors, KakaoPay/NaverPay suppor
 instamojo	Instamojo	no	-	Regulated Indian UPI/card acquiring, instant settlement and SMB store pages	
 iyzico	iyzico	no	-	Turkish bank card acquiring, installment rails, escrow protection and TRY settlement	
 klarna-checkout	Klarna Checkout	no	-	Klarna BNPL consumer credit underwriting, buyer network and hosted checkout	
+maven	Maven	no	-	Payment processing infrastructure for conversational AI agents	
+modern-treasury	Modern Treasury	part	formance	Pre-certified commercial bank ACH/Wire connections, compliance rails and bank reconciliation	Programmable double-entry financial ledger and payment orchestration engine
 mollie	Mollie	no	-	Licensed EU payment processing, iDEAL and SEPA clearing, and merchant payouts	
 moneris	Moneris	no	-	Canadian card acquiring, Interac settlement and physical POS payment terminals	
 onepay	Onepay	no	-	Regulated card acquiring, bank settlement and hosted payment-link processing	
 pagar-me	Pagar.me	no	-	Brazilian card acquiring, Pix/boleto rails, antifraud and marketplace split settlement	
 pagseguro	PagSeguro	no	-	Brazilian card acquiring, Pix/boleto settlement, PagBank accounts and card readers	
-paidy	Paidy	no	-	Japanese BNPL consumer credit network, konbini billing and guaranteed merchant settlement	
-partial-ly	Partial.ly	no	-	Turnkey layaway checkout widgets, e-commerce plugins and automated Stripe plan schedules	
-payflex	Payflex	no	-	South African BNPL credit underwriting, shopper repayments and upfront payouts	
-payl8r	Payl8r	no	-	UK FCA-regulated consumer credit underwriting, open-banking checks and upfront payouts	
 paypal	PayPal	no	-	400M+ consumer wallet network, card acquiring, and buyer protection	
 paypal-braintree	PayPal Braintree	no	-	Regulated card processing, PayPal buyer network, and merchant fund settlement	
 paystack	Paystack	no	-	African local card, bank transfer and mobile-money acquiring and payouts	
-paywhirl	PayWhirl	part	kill-bill	No-code Shopify subscription widgets, hosted customer portals and zero-ops setup	Recurring billing schedules, invoices, proration and dunning logic
 primer	Primer	part	hyperswitch	Managed PCI Level 1 hosting, visual workflow builder, and vendor SLAs	Multi-PSP payment routing, unified checkout API, and failover
 razorpay	Razorpay	no	-	RBI-licensed card and UPI acquiring, instant settlements, and RazorpayX banking	
 revolut-business	Revolut Business	no	-	Licensed business bank accounts, IBANs, corporate cards and multi-currency FX	
-skyverge	SkyVerge	no	-	Ready-made WooCommerce WordPress plugins for memberships, shipping and gateways	
-spurit-partial-payments-app	SpurIT Partial Payments App	no	-	Shopify storefront split-payment widget, deposit checkout and order draft sync	
-spurit-recurring-payments-app	SpurIT Recurring Payments App	no	-	Native Shopify subscription widgets, customer portal and automatic order creation	
 stripe	Stripe	no	-	Regulated card processing, bank payouts, Connect splits, and Radar fraud ML	
 twisp	Twisp	yes	formance	Managed cloud hosting, GraphQL ledger API, and turnkey card hooks	Double-entry financial ledger, multi-currency journals, and audit trail
+vanco-payment-solutions	Vanco Payment Solutions	no	-	Regulated ACH/card merchant processing, church giving app and school cafeteria billing	
 verifone-2checkout	Verifone 2Checkout	no	-	Merchant-of-Record tax remittance, global card acquiring and compliance liability	
+viabill	ViaBill	no	-	Regulated BNPL consumer credit underwriting, upfront merchant payouts and default risk coverage	
+webtoffee-stripe-payment-plugin-for-woocommerce	WebToffee Stripe Payment Plugin for WooCommerce	no	-	Drop-in Stripe Apple Pay, SEPA and Alipay WooCommerce checkout	
 wepay	WePay	no	-	Integrated card acquiring, sub-merchant KYC onboarding and JPMorgan bank settlement	
 worldpay	Worldpay	no	-	Licensed card acquiring, Visa and Mastercard settlement, and POS terminals	
 yampi-checkout	Yampi Checkout	no	-	Brazilian 1-click checkout, Pix/boleto acquirer rails and local store integrations	

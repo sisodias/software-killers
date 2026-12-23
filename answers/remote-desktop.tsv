@@ -1,12 +1,13 @@
 id	product	answer	replacement	you lose	you keep
 anydesk	AnyDesk	yes	rustdesk	Managed global relay servers and proprietary DeskRT ultra-low-latency codec	Cross-platform remote desktop, unattended access and file transfer
 apple-remote-desktop	Apple Remote Desktop	part	meshcentral	Native macOS multi-screen wall, remote .pkg installs and Apple Screen Sharing integration	Remote macOS screen control, file transfer and terminal
-chaser-chaser-ru	Chaser	no	-	Automated telephone callback routing and PSTN voice bridge service	
 chrome-remote-desktop	Chrome Remote Desktop	yes	rustdesk	Zero-setup Google account sign-in and managed Google relay servers	Unattended cross-platform remote desktop access and clipboard sync
 citrix-daas	Citrix DaaS	no	-	HDX/ICA app streaming, automated VDI image provisioning and peripheral redirection	
 citrix-virtual-apps	Citrix Virtual Apps	part	apache-guacamole	Seamless single-window Windows app publishing, HDX acceleration and enterprise farm orchestration	Clientless browser gateway to remote RDP/VNC with SSO
+citrix-workspace	Citrix Workspace	no	-	Managed enterprise VDI broker, Citrix HDX remote-app streaming and unified endpoint client	
 connectwise-screenconnect	ConnectWise ScreenConnect	part	meshcentral	ScreenConnect ultra-fast Windows backstage shell, safe-mode reconnect and ConnectWise PSA	Self-hosted browser remote control, unattended agents and terminal
 datto-rmm	Datto RMM	part	tactical-rmm	Autotask PSA billing sync, macOS patching, ransomware rollback and vendor SLA	Endpoint monitoring, Windows patching, scripting and remote access
+drovio	Drovio	no	-	Multi-cursor remote screen control and low-latency collaborative IDE pair programming	
 getscreen-me	Getscreen.me	yes	rustdesk	Browser-only zero-install client access and managed cloud relay	Attended support sessions, unattended agents and remote control
 kaseya	Kaseya	part	tactical-rmm	Integrated PSA billing, IT Glue docs, managed SOC and enterprise SLA	RMM endpoint monitoring, remote desktop, scripting and patching
 logmein	LogMeIn	yes	rustdesk	Remote printing, bundled endpoint antivirus and managed cloud control plane	Unattended cross-platform remote desktop control and file transfer
@@ -15,6 +16,7 @@ ninjaone	NinjaOne	part	tactical-rmm	macOS and mobile MDM, 200+ third-party app p
 nx-technology	NX technology	part	rustdesk	Proprietary NX low-bandwidth compression and multi-user Linux virtual application sessions	Cross-platform remote desktop, audio, clipboard and file transfer
 parsec	Parsec	part	sunshine	Zero-config WAN relay, Wacom pen pressure, multi-monitor switching and team SSO	Low-latency 120fps hardware-encoded GPU desktop and game streaming
 remote-mouse	Remote Mouse	part	kde-connect	Media remote panels, polished Bluetooth pairing	Your phone as a touchpad and keyboard for the computer
+screenconnect	ScreenConnect	yes	rustdesk	Hidden Backstage admin shell, ConnectWise PSA sync and zero-ops cloud relay	Ad-hoc/unattended remote desktop, file transfer, UAC and relay
 splashtop	Splashtop	yes	rustdesk	Managed cloud relay, enterprise audit logs and Splashtop SOS billing console	Fast cross-platform remote desktop, unattended access and transfers
 teamviewer	TeamViewer	yes	rustdesk	Managed global relay fleet, enterprise Tensor SSO and AR remote support	Cross-platform remote desktop, unattended access and file transfer
 tuple	Tuple	part	hopp	Tuple 5K crisp text polish, screen annotation and managed relay reliability	Low-latency developer screen sharing, remote control and voice

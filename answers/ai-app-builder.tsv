@@ -2,13 +2,17 @@ id	product	answer	replacement	you lose	you keep
 base44	Base44	no	-	Bundled AI models, built-in zero-config database, user auth, and instant hosting	
 bind-getbind-co	Bind	no	-	Bundled multi-model AI subscriptions and managed cloud coding workspace	
 bolt-new	Bolt.new	part	bolt-diy	Bundled frontier AI tokens, one-click Netlify deploys, and managed Supabase sync	Browser WebContainer AI workspace and live preview
+claude-artifacts	Claude Artifacts	no	-	Hosted Claude models with instant shareable live app previews	
 create	Create	part	bolt-diy	Bundled AI model credits, hosted databases, and instant cloud deployment	Prompt-driven web app generation and live browser preview
 emergent	Emergent	no	-	Bundled frontier AI models, managed cloud agent VMs, and turnkey hosting	
+firebase-studio	Firebase Studio	no	-	Browser cloud IDE, hosted Gemini app prototyping and one-click Firebase deploys	
 google-ai-studio	Google AI Studio	no	-	Hosted Google Gemini frontier models, free quota tier, and API key management	
 imagine-dev	Imagine.dev	no	-	Bundled hosted AI models and managed cloud app deployment	
 lovable	Lovable	part	dyad	Bundled Claude API tokens, zero-setup Supabase auth/DB, and one-click web hosting	Local prompt-to-React app builder and live component preview
 onspace-ai	OnSpace AI	part	bolt-diy	Bundled frontier AI credits, managed cloud backend and native mobile publishing	Prompt-driven full-stack web app generation and live preview
+pickaxe-pickaxe-co	Pickaxe	no	-	No-code monetized AI prompt apps, hosted LLM credits and built-in Stripe paywalls	
 replit-agent	Replit Agent	no	-	Bundled AI models, managed cloud containers, built-in Postgres, and one-click hosting	
 rork	Rork	no	-	Bundled frontier AI models, React Native Expo builds, and phone QR previews	
 v0	v0	part	dyad	Vercel's fine-tuned UI models, bundled tokens, and one-click Vercel deploys	Prompt-driven React/Tailwind component generation with local preview
+v0-by-vercel	v0 by Vercel	part	opencode	Live browser UI preview sandbox, proprietary v0 model and one-click Vercel deploy	Prompt-driven React, Tailwind and shadcn component generation
 vibecode	Vibecode	no	-	Mobile native iOS/Expo generation, bundled AI models, and phone preview app	

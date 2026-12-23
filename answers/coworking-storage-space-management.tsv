@@ -5,3 +5,4 @@ cobot	Cobot	no	-	Automated membership billing, invoicing, Wi-Fi and door access 
 nexudus	Nexudus	no	-	Member billing, contracts, access control, visitor check-in and white-label member apps	
 officernd	OfficeRnD	no	-	Coworking contracts, automated billing, interactive floorplans, door access and member portal	
 optix	Optix	no	-	Branded member app, recurring membership billing, door access and coworking CRM	
+tasklet	Tasklet	part	langflow	Managed agent hosting, OAuth connectors and turnkey scheduling	Custom multi-step agent workflows

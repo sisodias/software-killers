@@ -1,14 +1,16 @@
 id	product	answer	replacement	you lose	you keep
 aha	Aha!	no	-	Product strategy OKRs, Gantt release roadmaps, capacity planning, and scorecards	
+alfred-alfred-sh	Alfred	no	-	Customer feedback ingestion, cross-call product theme synthesis and automated PRD drafting	
 beamer	Beamer	part	shipshipship	Segmented in-app notification bell widget, push alerts, and NPS surveys	Public changelog posts, release notes, and product roadmap
 canny	Canny	part	fider	CRM revenue-weighted prioritization, changelog, and Jira or Intercom sync	Public feedback portal, upvoting, and status notifications
 cycle	Cycle	no	-	Multi-channel feedback capture, AI call quote extraction, and Linear loop closure	
 dakboard	DAKboard	part	tesserae	Pre-built wall display hardware, turnkey photo sync, and hosted templates	Browser-composed LCD and e-ink wall screen dashboards
+dovetail	Dovetail	no	-	User-interview video transcription, highlight tagging, insight reels and research repository	
 enterpret	Enterpret	no	-	Hosted custom ML taxonomies, turnkey CRM connectors, and revenue-weighted dashboards	
 featurebase	Featurebase	part	fider	Public roadmap, changelog widget, help center, and revenue-weighted voting	Customer feedback board, feature voting, and status updates
 featureos	FeatureOS	part	fider	Public roadmap boards, changelog widget, knowledge base, and Jira sync	Customer feedback portal, upvoting, and status updates
 frill	Frill	part	fider	Embeddable announcement widget, public roadmap board, and managed hosting	Customer idea board, voting, and status tracking
-jules	Jules	no	-	Bundled Google Gemini models and managed cloud VM sandboxes	
+gleap	Gleap	part	chatwoot	Visual bug capture, session replay, and feature voting boards	In-app live chat and help center
 mopinion	Mopinion	part	formbricks	Enterprise text sentiment analytics, visual screenshot capture and managed compliance	In-app and web NPS, CSAT surveys and targeting
 nolt	Nolt	yes	fider	Managed hosting, built-in roadmap columns, and native Jira or Trello sync	Feature request board, user voting, comments, and SSO
 prodpad	ProdPad	no	-	Now-Next-Later product roadmaps, idea backlogs and Jira/DevOps syncing	
@@ -16,8 +18,9 @@ productboard	Productboard	no	-	Insight triage inbox, prioritization matrices, ex
 productlane	Productlane	no	-	Deep Linear issue sync, call transcript highlighting, and support inbox triage	
 sleekplan	Sleekplan	part	fider	Embeddable in-app feedback widget, built-in changelog, roadmap views and satisfaction surveys	Public feature voting boards, comments and status updates
 trmnl	TRMNL	part	tesserae	Turnkey TRMNL e-ink hardware device and hosted plugin marketplace	Self-hosted browser-composed dashboards rendered for e-ink screens
-unwrap	Unwrap	no	-	Interactive iPhone Swift lessons, quizzes, and coding challenges	
 upvoty	Upvoty	part	fider	Built-in changelog widget, visual roadmap board, and native Intercom or Jira sync	Public feature voting boards, user comments, status tracking
 userback	Userback	no	-	Annotated screenshot widget, session replay, video capture, and browser console logs	
 userjot	UserJot	part	fider	Built-in public roadmap view, changelog page, and managed hosting	Public feedback board, user voting, and status tags
+userreport	UserReport	part	formbricks	Publisher audience demographic benchmarking and public feedback voting forum	On-site website survey widgets, targeting and response reports
+usersnap	Usersnap	part	bugpin	In-app NPS/CSAT surveys, enterprise Jira/Zendesk/Salesforce routing and hosted SaaS widget	Visual in-app screenshot bug reporting and annotation capture
 uservoice	UserVoice	part	fider	Salesforce account revenue weighting, internal CS capture, and enterprise analytics	Public customer idea forum, voting, and status updates

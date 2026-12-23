@@ -1,6 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 aloha-browser	Aloha Browser	part	brave	Built-in unlimited VPN server network and PIN-locked media vault	Privacy-focused mobile browsing, ad blocking and tracker shields
-aol-explorer	AOL Explorer	yes	mozilla-firefox	Bundled AOL Mail/AIM desktop sidebar and legacy IE engine	Web browsing, bookmarks, tabs and modern security
+anchor-browser	Anchor Browser	part	steel	Managed cloud browser scaling, built-in residential proxies and commercial anti-bot stealth	Self-hosted remote browser sessions, profiles and CDP APIs
 arc	Arc	yes	zen-browser	Chromium Chrome Web Store extensions, Arc Boosts and seamless Mac/iOS sync	Vertical sidebar tabs, Spaces, split views and browsing
 arc-search	Arc Search	part	cra	Hosted Browse-for-Me AI summary pages, Android app and polished Arc sync	Minimalist mobile iOS browsing inspired by Arc workflows
 atlas-browser	Atlas Browser	part	browseros	Bundled hosted frontier AI models, account memory and polished mainstream UX	Desktop browser with AI assistant and page automation
@@ -11,7 +11,6 @@ comet-browser	Comet Browser	part	browseros	Bundled Perplexity Pro models, real-t
 dia-browser	Dia Browser	part	browseros	Bundled hosted AI models, polished tab-chat UX and personalized writing skills	Chromium browsing with AI assistant over open tabs
 dia-diabrowser	Dia	part	browseros	Bundled hosted AI models, personalized AI skills and Browser Company polish	Chromium browsing with AI agent and tab context
 dolphin-anty	Dolphin Anty	no	-	Spoofed browser fingerprint profiles, team cloud profile sync and proxy management	
-epic-epicbrowser	Epic	yes	brave	Built-in free encrypted proxy toggle without buying a separate VPN	Private Chromium browsing, ad blocking and tracker shields
 foxytunes	FoxyTunes	no	-	Browser toolbar controls linked to external desktop media players	
 google-chrome	Google Chrome	yes	brave	Seamless Google Account profile sync, Google Password Manager and Cast polish	Identical Chromium rendering, Chrome extensions and fast browsing
 greenbrowser	GreenBrowser	yes	mozilla-firefox	Legacy Windows IE/Trident engine and built-in mouse-gesture shell	Tabbed browsing, ad blocking, bookmarks and custom shortcuts
@@ -22,21 +21,19 @@ internet-explorer-mobile	Internet Explorer Mobile	yes	mozilla-firefox	Support fo
 iris-browser	Iris Browser	yes	mozilla-firefox	Support for discontinued Windows Mobile and WinCE handheld devices	Mobile web browsing, tabs and modern web rendering
 lunascape	Lunascape	yes	mozilla-firefox	In-app switching between legacy IE Trident, WebKit and Gecko engines	Modern standards-compliant web browsing, tabs and extensions
 microsoft-edge	Microsoft Edge	yes	mozilla-firefox	Built-in Microsoft 365 Copilot sidebar, vertical tabs and Chrome Web Store	Cross-platform web browsing, extensions, sync and passwords
-mosaic	Mosaic	yes	mozilla-firefox	Historic 1990s NCSA Mosaic interface and legacy retro OS support	Standards-compliant web browsing, bookmarks and media rendering
 mshtml	MSHTML	no	-	Windows COM/ActiveX Trident rendering engine embedded in legacy desktop apps	
 netscape-navigator	Netscape Navigator	yes	mozilla-firefox	Retro 1990s Netscape suite UI and bundled Composer/Newsgroup client	Web browsing, bookmarks, tabs and modern web security
 opera	Opera	yes	mozilla-firefox	Built-in free VPN proxy, sidebar messenger drawers and native Chrome extensions	Fast cross-platform browsing, tab sync and privacy extensions
 opera-coast	Opera Coast	yes	mozilla-firefox	Gesture-only buttonless iPad interface and visual tile home grid	iOS/iPadOS web browsing, tabs, bookmarks and tracker blocking
 opera-gx	Opera GX	part	zen-browser	Built-in CPU/RAM/network limiters, GX gaming mods and Twitch/Discord hub	Customizable sidebar workspaces, modern browsing and tab management
 opera-mini	Opera Mini	part	mozilla-firefox	Server-side cloud page compression saving up to 90% mobile data	Mobile web browsing, bookmarks, reader mode and blocking
-presto-dev-opera	Presto	no	-	Embeddable Opera Presto layout engine for legacy embedded devices	
-puffin-browser	Puffin Browser	part	mozilla-firefox	Cloud-server remote page rendering for slow devices and legacy Flash	Standard web browsing, tabs and cross-device bookmarks
 qq-browser	QQ browser	part	chromium	Native Tencent QQ/WeChat login sync, Chinese mini-apps and cloud storage	Fast Chromium web browsing, extensions and tab management
 safari	Safari	yes	mozilla-firefox	Apple Pay web checkout, native iCloud Handoff and Safari macOS battery life	Cross-platform web browsing, bookmarks, reader mode and extensions
+salamweb	SalamWeb	no	-	Filtered Chromium web browser, halal content blocking, Qibla compass and prayer alerts	
 sleipnir	Sleipnir	yes	floorp	Legacy IE/Trident dual-engine tab mode and Fenrir cloud sync	Power-user tab groups, custom UI, gestures and browsing
 slimbrowser	SlimBrowser	yes	mozilla-firefox	Built-in multi-threaded video downloader and bundled form-filler UI	Fast tabbed browsing, password autofill and ad blocking
-tuber	Tuber	no	-	Built-in compliant proxy access to overseas websites from mainland China	
 uc-browser	UC Browser	yes	mozilla-firefox	Server-side cloud page compression and built-in multi-threaded downloader	Mobile and desktop browsing, bookmarks and ad blocking
 vivaldi	Vivaldi	yes	mozilla-firefox	Built-in mail/calendar/RSS client, native split-tab tiling and Chrome extensions	Customizable cross-platform web browsing, sync and privacy controls
 voyager-amigazen	Voyager	no	-	Native AmigaOS / MorphOS compatibility on retro Amiga hardware	
+xmarks	Xmarks	part	karakeep	Automatic two-way native browser bookmark-bar and open-tab synchronization	Cross-device bookmark saving, tagging, search and web access
 yandex-browser	Yandex Browser	part	chromium	Yandex AI video dubbing, Alice assistant and Russian cloud sync	Fast Chromium browsing, Chrome extensions and tab tools

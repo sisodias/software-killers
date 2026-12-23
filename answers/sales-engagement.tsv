@@ -1,33 +1,39 @@
 id	product	answer	replacement	you lose	you keep
-11x	11x	no	-	Built-in B2B contact database, hosted AI models, phone dialing and warmup	
 ai-first	AI First	no	-	Generic marketing phrase rather than a real paid product	
+airmail-airmaildirect	AirMail	no	-	Automated physical postcard/letter printing, USPS mailing and investor skip-traced property lists	
 aisdr-inc	AiSDR Inc.	no	-	Bundled B2B contact database, hosted AI SDR model and mailbox warmup	
+albacross	Albacross	no	-	IP-to-company visitor lookup database and B2B intent alerts	
 apollo-io	Apollo.io	no	-	275M+ B2B contact and direct-dial phone database, LinkedIn extension, and intent	
+birdie-getbirdie	Birdie	no	-	LinkedIn profile capture, automated outreach sequences and CRM inbox sync	
 bitscale	Bitscale	part	bricks	Bundled multi-provider B2B data credits, hosted scraping and LLM tokens	Spreadsheet lead enrichment grid, waterfall rules and export
 buzz-ai	Buzz.ai	no	-	B2B prospect database, automated LinkedIn sequences and managed warm-up	
 clay	Clay	no	-	Bundled 100+ B2B data provider credits, spreadsheet waterfall UI, and Claygent	
 closely	Closely	no	-	Cloud LinkedIn outreach automation, B2B email database and unified inbox	
 commentions	Commentions	no	-	Automated social keyword monitoring and comment engagement tracking	
-common-room	Common Room	part	crowd-dev	Website visitor deanonymization, B2B contact enrichment, and LinkedIn buying signals	Unified community profiles across GitHub, Slack, Discord
-contentin	ContentIn	no	-	LinkedIn viral post templates, AI ghostwriter and LinkedIn post scheduling	
+consensus-goconsensus	CONSENSUS	no	-	Interactive branching B2B video demos, buyer-intent analytics and Salesforce presales tracking	
+crystal-crystalknows	Crystal	no	-	LinkedIn DISC personality profiles and sales email coaching	
 embers-useembers	Embers	no	-	Managed SaaS outreach workspace and hosted prospect workflows	
 engage-ai-engage-ai-co	Engage AI	no	-	LinkedIn Chrome extension for AI comment drafting and prospect monitoring	
 engagebay	EngageBay	part	mautic	Built-in sales CRM pipeline, helpdesk ticketing and cloud telephony	Email automation, contact lists, forms and lead scoring
 expandi	Expandi	no	-	Cloud LinkedIn automation with dedicated residential IPs and safety throttling	
+explee	Explee	no	-	B2B buyer database, outreach sequencing and reply tracking	
 foxreach	Foxreach	part	quickly	Managed SaaS hosting, built-in warmup and turnkey deliverability checks	Cold email sequence automation and campaign tracking
+gmass	GMass	part	getmyemail	GMass inbox warmup, email list verification, A/B testing and Chrome toolbar polish	Sending personalized Gmail mail-merge campaigns from Google Sheets
 gojiberry-ai	Gojiberry AI	no	-	Continuous LinkedIn buying-signal tracking, intent feeds and contact enrichment	
 hellofew	Hellofew	no	-	Managed outreach platform and hosted campaign delivery	
 heyreach	HeyReach	part	omentir	Managed dedicated residential proxies, multi-client agency workspaces, and cloud uptime	Multi-account LinkedIn outreach automation and sequence workflows
+hippo-video	Hippo Video	no	-	B2B personalized sales videos, CRM tracking, landing pages and interactive video CTAs	
 hunter	Hunter	part	reacher	Indexed B2B domain email finder database, Chrome extension, and outreach campaigns	SMTP email address verification without sending messages
 instantly	Instantly	part	quickly	Massive peer-to-peer inbox warmup network, lead database, and managed deliverability	Multi-inbox cold email sending, sequences, unified inbox
 lavender-lavender-ai	Lavender	no	-	Real-time Gmail/Outlook coaching extension, reply-rate scoring and hosted AI	
 leadfeeder	Leadfeeder	no	-	Proprietary IP-to-company visitor identification database and CRM lead alerts	
 lemlist	Lemlist	part	quickly	Lemwarm warmup pool, LinkedIn steps, personalized images, and lead database	Cold email sequences, inbox rotation, reply tracking
 linked-helper	Linked Helper	no	-	Automated LinkedIn browser actions, connection sequences and profile scraping	
+mailshake	Mailshake	no	-	Gmail/Outlook mailbox rotation, cold-sales dialer and peer inbox warmup	
 mypicnow	MyPicNow	no	-	Hosted AI image generation and managed photo processing	
 outreach	Outreach	no	-	SDR sales sequences, Kaia live call coaching, VoIP dialer, and forecasting	
+pocus	Pocus	no	-	Product-usage scoring, CRM account workspace and sales playbooks	
 prosp	PROSP	no	-	Cloud LinkedIn outreach automation, AI voice notes and unified LinkedIn inbox	
-qualified	Qualified	no	-	Salesforce buyer-intent routing, real-time sales alerts and hosted Piper AI	
 reddgrow	ReddGrow	no	-	Continuous Reddit keyword monitoring, lead alerts and subreddit reply tracking	
 reply	Reply	part	quickly	B2B contact database, LinkedIn automation, cloud dialer and Jason AI	Automated cold email sequences and inbox rotation
 reply-io	Reply.io	part	quickly	B2B contact database, LinkedIn and SMS steps, warmup pool, and AI SDR	Automated cold email sequences, follow-ups, and reply tracking
@@ -45,9 +51,6 @@ softsync	SoftSync	no	-	Managed outreach sync workflows and hosted third-party in
 surfe	Surfe	no	-	LinkedIn-to-CRM Chrome overlay, email enrichment waterfall and message sync	
 traxy	traxy	no	-	Managed outreach tracking and hosted sales workflow tools	
 unfair-so	unfair.so	no	-	Hosted growth outreach tools and managed prospect automation	
-vbout	VBOUT	part	mautic	Built-in social media calendar, visual ad tracking and managed hosting	Email automation, lead scoring, forms and landing pages
 vruum	Vruum	no	-	Managed outreach automation and hosted campaign infrastructure	
-warmbox	Warmbox	no	-	Network of partner inboxes interacting to warm domain deliverability	
 warmupinbox	WarmupInbox	no	-	Peer network of real inboxes automatically warming domain deliverability	
 woodpecker	Woodpecker	part	quickly	Peer email warmup network, built-in verification credits, and agency client panels	Multi-inbox cold email sequences, follow-ups, and reply tracking
-zapmail	Zapmail	no	-	Automated Google Workspace/M365 mailbox provisioning, domains and DNS setup	

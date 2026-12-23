@@ -5,7 +5,6 @@ crowdin	Crowdin	yes	tolgee	Crowdin translator marketplace, Figma plugin and turn
 deepl-api	DeepL API	part	libretranslate	DeepL's top-tier neural translation fluency, glossaries and formatted DOCX/PPTX translation	Self-hosted offline machine translation HTTP API
 immersive-translate	Immersive Translate	part	pure-translate	Bilingual PDF/EPUB/video subtitle translation and bundled DeepL/AI translation quota	Side-by-side bilingual web page translation in your browser
 langshop	LangShop	no	-	Native Shopify catalog/checkout translation, auto currency switching and localized store URLs	
-lens-macrotapapps	Lens	no	-	Live mobile camera visual object identification and augmented-reality photo text translation	
 lingoes	Lingoes	no	-	Desktop cursor-hover word lookup and downloadable licensed bilingual dictionary databases	
 locize	Locize	part	weblate	Managed global i18next CDN, zero-deploy live copy pushes and auto-machine billing	Continuous Git-synced JSON localization and translator review workflows
 lokalise	Lokalise	part	tolgee	Figma design sync, OTA mobile SDK updates and built-in human translation agencies	Developer localization management, in-context editing and CI sync

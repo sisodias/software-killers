@@ -1,9 +1,10 @@
 id	product	answer	replacement	you lose	you keep
 alzip	ALZip	yes	nanazip	Creating Korean proprietary .egg/.alz archive formats and ESTsoft suite links	Fast Windows ZIP/7z/RAR extraction, compression and context menu
 archiver	Archiver	yes	peazip	Native macOS Swift polish, Quick Look previews and drag-and-drop menu-bar UX	Extracting, compressing, encrypting and splitting archives on macOS
+b1-free-archiver	B1 Free Archiver	yes	7-zip	Proprietary .b1 archive format creation and mobile Android/iOS archive apps	Cross-platform ZIP, 7z, TAR and RAR extraction/compression
+bandizip	Bandizip	yes	nanazip	Smart archive image preview, macOS app and commercial password-recovery tools	Fast Windows ZIP/7z/RAR extraction, compression and context menu
 betterzip	BetterZip	yes	peazip	macOS Quick Look archive preview plugin, native Finder integration and Cocoa polish	Browsing, editing, encrypting and extracting ZIP-RAR-7z archives
 stuffit	StuffIt	part	peazip	Opening and creating legacy proprietary StuffIt .sit and .sitx archive formats	Compressing, encrypting and extracting ZIP, 7z and RAR
 tugzip	TUGZip	yes	nanazip	Legacy TUGZip script automation and vintage Windows XP UI	Windows archive extraction, ZIP/7z creation, encryption and shell
-unrar	UnRAR	yes	7-zip	RARLAB's standalone official unrar CLI flag syntax in existing scripts	Fast cross-platform RAR4/RAR5 archive extraction via CLI/GUI
 winace	WinAce	yes	nanazip	Creating legacy proprietary .ace archives	Windows archive compression, extraction, encryption and Explorer menu
 winrar-rarlab	WinRAR	yes	nanazip	Creating new proprietary .rar archives and RAR recovery records	RAR/ZIP/7z extraction, 7z/ZIP creation and Windows 11 menu

@@ -4,22 +4,24 @@ id	product	answer	replacement	you lose	you keep
 8x8	8x8	no	-	Global PSTN calling, E911 compliance, team video meetings and CPaaS SMS	
 aircall	Aircall	no	-	Instant global phone numbers, Salesforce and HubSpot sync and agent desktop app	
 amazon-connect	Amazon Connect	no	-	Serverless global PSTN numbers, AWS Lex AI bots and contact-center analytics	
-avanser	AVANSER	no	-	APAC dynamic tracking numbers, website keyword attribution and CRM call analytics	
-burner	Burner	no	-	Instant disposable US carrier phone numbers, SMS and zero-setup mobile app	
-callrail	CallRail	no	-	Rented dynamic tracking phone numbers, JS number swapping and Google Ads call attribution	
 calltrackingmetrics	CallTrackingMetrics	no	-	Rented dynamic tracking numbers, ad-campaign call attribution and Google/Meta conversion sync	
+chaser-chaser-ru	Chaser	no	-	Automated telephone callback routing and PSTN voice bridge service	
 cloudtalk	CloudTalk	no	-	Global virtual phone numbers, CRM power dialers, AI transcripts and agent UI	
 dialpad	Dialpad	no	-	Live AI call transcription, bundled phone numbers, SMS and native apps	
+dialzara	Dialzara	no	-	Hosted phone numbers, voice AI models, and turnkey call setup	
 five9	Five9	no	-	Cloud outbound predictive dialer, omnichannel contact center, WFM and carrier minutes	
 genesys	Genesys	no	-	Omnichannel voice-chat-email contact center, workforce planning and carrier telephony	
 genesys-cloud	Genesys Cloud	no	-	Enterprise omnichannel CCaaS, workforce scheduling, AI routing, compliance and cloud telecom	
+google-voice	Google Voice	no	-	Free US phone number, carrier PSTN calling, voicemail transcripts and mobile app	
 grasshopper	Grasshopper	no	-	Turnkey toll-free numbers, business texting and consumer-simple mobile app	
 justcall	JustCall	no	-	Bundled SMS campaigns, sales auto-dialer, CRM logging and cloud phone numbers	
+krispcall	KrispCall	no	-	International virtual phone numbers, VoIP calling, business SMS and call recording	
+my-ai-front-desk	My AI Front Desk	no	-	24/7 AI voice phone answering, telephony numbers and automated SMS booking	
 nice-cxone	NICE CXone	no	-	Enterprise omnichannel routing, workforce management, AI QA and cloud PSTN	
 openphone	OpenPhone	no	-	Shared team SMS inbox, US/Canada numbers, AI summaries and mobile apps	
 ringcentral	RingCentral	no	-	Bundled phone numbers, E911, SMS, video meetings and zero-ops mobile apps	
+rosie	Rosie	no	-	Turnkey non-technical setup, bundled phone number and managed AI call minutes	
 sideline	Sideline	no	-	Dedicated second carrier-grade business phone number, team SMS and mobile app	
 talkdesk	Talkdesk	no	-	AI contact center desktop, omnichannel routing, compliance and managed telephony	
-teamspeak	TeamSpeak	part	mumble	Mature TeamSpeak server permissions, plugin ecosystem and wide gamer adoption	Self-hosted encrypted low-latency voice chat channels
+upfirst	Upfirst	no	-	Bundled phone line, hosted voice AI, and no-code call setup	
 vonage	Vonage	no	-	Global carrier SMS, RCS, WhatsApp Business routes, and PSTN phone numbers	
-wildjar	WildJar	no	-	Australian dynamic tracking phone numbers, ad-source attribution and AI call summaries	

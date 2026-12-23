@@ -2,6 +2,7 @@ id	product	answer	replacement	you lose	you keep
 abridge	Abridge	no	-	Native Epic EHR integration, linked-evidence clinical verification, HIPAA BAA and hosted models	
 deepscribe	DeepScribe	no	-	Specialty-trained clinical models, automated HCC/ICD-10 coding, Epic/Athena sync and HIPAA BAA	
 freed	Freed	part	openscribe	HIPAA BAA cloud, hosted medical AI, iOS app and EHR Chrome push	Recording patient visits and generating copy-paste SOAP notes
+glass-health	Glass Health	no	-	Hosted clinical AI models, physician-reviewed differential plans and ambient medical scribing	
 heidi-health	Heidi Health	part	openscribe	Hosted clinical AI models, signed HIPAA/NHS BAA, mobile app and EHR connectors	Local encounter audio recording and AI-drafted SOAP notes
 nabla	Nabla	part	openscribe	Hosted low-latency clinical AI, signed HIPAA BAA, Epic/Athena sync and mobile app	Self-hosted patient encounter transcription and clinical note drafts
 nuance-dax	Nuance DAX	no	-	Native Epic Haiku/Hyperdrive embedding, Microsoft HIPAA BAA, Dragon voice and enterprise SLA	

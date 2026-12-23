@@ -1,58 +1,201 @@
 id	product	answer	replacement	you lose	you keep
-adobe-flash	Adobe Flash	part	ruffle	Newer ActionScript 3 content and the authoring tool	Old Flash games and animations in a browser
+accessible360	Accessible360	no	-	Manual audits by disabled screen-reader testers, VPAT certification and ADA remediation consulting	
+admo-tv	Admo.tv	no	-	Broadcast TV and radio spot detection with traffic attribution	
+adobe-dtm	Adobe DTM	part	matomo	Native Adobe Analytics, Target and Experience Cloud tag deployment ecosystem	Self-hosted tag management, rule triggers and script deployment
 adobe-flash-player	Adobe Flash Player	part	ruffle	Newer ActionScript 3 content and copy-protected video	Old Flash games and animations in a browser
-android-auto	Android Auto	no	-	Factory car head-unit projection, Google Assistant and certified apps	
+affilae	Affilae	part	refref	European publisher marketplace, shared-attribution rules and automated affiliate invoicing	Affiliate link tracking, conversions and commission logs
+agora-agorareal	Agora	no	-	Real estate LP investor portal, automated ACH distributions, waterfalls and K-1s	
 android-devices	Android devices	no	-	Physical Android phone and tablet hardware	
+aol-explorer	AOL Explorer	yes	mozilla-firefox	Bundled AOL Mail/AIM desktop sidebar and legacy IE engine	Web browsing, bookmarks, tabs and modern security
+apple-invites	Apple Invites	no	-	iOS party RSVP cards, shared Apple Photos albums and collaborative Music playlists	
 apple-s-atos-tool	Apple's atos tool	part	atosl-rs	Full Mach-O edge cases and native Xcode toolchain integration	Basic dSYM address symbolication on Linux
-autotest	Autotest	no	-	Managed automated test generation and hosted test execution service	
+arlo-secure	Arlo Secure	no	-	Arlo cloud video recording, AI alerts, battery camera integration and dispatch	
+arnold	Arnold	part	blender	Native Maya/Houdini/C4D render plugins, studio Arnold shaders and VFX farm compatibility	Production path-traced rendering, volumes, hair and GPU/CPU acceleration
+assertive-yield	Assertive Yield	no	-	Real-time bidstream analytics, dynamic price floors and traffic shaping	
+back-in-stock	Back in Stock	no	-	Automated restock email and SMS alerts for existing stores	
+bamboo-investbamboo	Bamboo	no	-	Regulated brokerage custody, African local-currency funding and fractional US/Nigerian stock execution	
+bambuser	Bambuser	no	-	In-video clickable product cards, e-commerce cart sync and live shopping checkout	
+battle-net	Battle.net	no	-	Blizzard store, Battle.net authentication, friends list and official patching	
+blinq	Blinq	part	linkstack	Apple/Google Wallet passes, physical NFC cards, card scanner and HubSpot/Salesforce sync	Self-hosted profile webpage with social links and domain
+bold-bundles	Bold Bundles	no	-	Native Shopify mix-and-match product bundles and automatic checkout discounts	
 c64	C64	no	-	Commodore 64 computer hardware and full system emulation	
+cinesync	cineSync	no	-	Cinema box-office ticketing, reserved seat maps, showtimes and concession POS	
 codepush	CodePush	part	rn-update	Managed global CDN delivery, staged rollouts and Microsoft hosting	Self-hosted over-the-air React Native bundle updates
+coin-currency-converter	Coin Currency Converter	no	-	Shopify storefront IP-geolocation currency switching and live exchange-rate feeds	
+color-by-number-coloring-games	Color by Number：Coloring Games	no	-	Tap-to-fill numbered puzzles, daily curated artwork packs and mobile game UX	
+commanders-act-tagcommander	Commanders Act TagCommander	part	matomo	Enterprise server-side tagging CDN, certified TCF 2.2 consent platform and CDP	Self-hosted client-side tag manager, triggers and web analytics
+coursera	Coursera	no	-	8,000+ university-backed courses, accredited degrees and verified career certificates	
 coverd-arcade	Coverd Arcade	no	-	Mobile arcade games and consumer rewards platform	
+createjs	CreateJS	no	-	HTML5 Canvas animation, sprite rendering, tweening and web audio JavaScript libraries	
+crisp-crispeditor	CRiSP	yes	vs-code	Legacy Brief/WordStar native emulation and specialized mainframe file modes	Cross-platform code editing, macros, highlighting and plugins
 cypress-dashboard	Cypress Dashboard	yes	sorry-cypress	Managed cloud hosting, smart orchestration and official Cypress v13 support	Parallel Cypress runs, test dashboard and failure artifacts
+db-ip	db-ip	no	-	Continuously maintained IP geolocation, ISP and threat-intelligence database files	
+dependency-walker	Dependency Walker	no	-	Windows PE binary DLL import/export tree inspection and missing-module diagnostics	
+derive	Derive	yes	sagemath	Derive's tiny lightweight Windows GUI and native legacy DFW worksheet files	Symbolic algebra, calculus, equation solving, matrices and 2D/3D plotting
+diptrace	DipTrace	no	-	Electronic schematic capture, multi-layer PCB autorouting, DRC checks and Gerber output	
+discogs	Discogs	no	-	Global release database, marketplace pricing data and vinyl buying/selling	
 dos	DOS-	no	-	Full DOS operating system kernel and command shell	
 dragon-age-keep	Dragon Age Keep	part	offline-keep	Official EA cloud sync to console versions of Inquisition	Custom Dragon Age world-state creation offline
+dreamlab	DreamLab	no	-	Volunteer smartphone distributed-computing grid processing university medical and climate research	
+dropbox-sign-hellosign	Dropbox Sign	yes	documenso	Native Dropbox/Salesforce integrations, SMS 2FA signing and zero-ops cloud hosting	Document e-signatures, reusable templates, signing links, audit trails and API
 eas-update	EAS Update	part	rn-update	EAS Build integration, release channels, branches and global CDN	Basic over-the-air JavaScript bundle updates
+easychair	EasyChair	yes	indico	Existing EasyChair reviewer account network and turnkey hosted proceedings publishing	Academic CFP, peer review workflows, timetables and registration
+elgato-stream-deck	Elgato Stream Deck	part	bundeck	Physical tactile LCD key hardware and Elgato's official plugin marketplace	Software macro pad triggers via phone/tablet browser
+ematic-solutions	Ematic Solutions	no	-	Managed APAC email agency services, deliverability consulting and send-time AI	
+endless	Endless	part	medusa	Native AWS Serverless Framework deployment model and Endless-specific templates	Headless e-commerce backend, catalog, cart and order APIs
 epic-games-launcher	Epic Games Launcher	yes	heroic	Epic store browsing, social overlay and Unreal Engine manager	Downloading, updating and launching owned Epic games
+exitintel	ExitIntel	no	-	Done-for-you CRO agency optimization and managed exit-intent conversion overlays	
+expivi	Expivi	no	-	Rule-based 3D product configuration, dynamic CPQ pricing, BOM output and store plugins	
+fanplayr	Fanplayr	no	-	Real-time e-commerce shopper behavioral scoring, targeted offer overlays and SMS campaigns	
+fightcade	Fightcade	no	-	Built-in retro arcade emulators, GGPO rollback netcode and active fighting-game lobbies	
+financeads	FinanceAds	no	-	Vetted financial publisher network, compliance approvals and bank affiliate campaigns	
+find-my	Find My	no	-	Crowdsourced billion-device AirTag mesh, offline Mac tracking, and remote Activation Lock	
+flippingbook	FlippingBook	no	-	PDF-to-HTML5 interactive page-flip brochures, hosted document links, lead gates and reader analytics	
+flourish-flourishtech	Flourish	no	-	Hosted AI mental-health coaching, guided CBT exercises and mood companion	
+forest-magisterapp	Forest	no	-	Curated toddler animal puzzles, themed coloring sheets and voice-guided mini-games	
+forter	Forter	no	-	Cross-merchant identity fraud graph, real-time ML scoring and chargeback guarantee	
+foursixty	Foursixty	no	-	Shoppable Instagram/TikTok photo galleries synced to ecommerce product pages	
+framework-framework	Framework	yes	libreoffice	Legacy MS-DOS integrated frame-outliner workspace and FRED macro language	Integrated word processor, spreadsheets, database tables and charts
+fraudlabs-pro	FraudLabs Pro	no	-	Real-time transaction fraud scoring, velocity checks and global blacklists	
+frosmo	Frosmo	no	-	Real-time AI product/game recommendations, behavioral overlays and managed onboarding	
+fyuse	Fyuse	no	-	360-degree vehicle capture app, dealership inventory sync and AI damage inspection	
+geo-targetly	Geo Targetly	no	-	Managed IP geolocation database, automatic geo-redirects and geo-targeted website content	
+glow-apps-apple	Glow	part	sparkyfitness	Doctor-designed meal plans, guided video workouts and hosted AI weight-loss coaching	Self-hosted nutrition logging, workout tracking and body metrics
 google-health	Google Health	no	-	Google device ecosystem integration and clinical health partnerships	
 google-notebook	Google Notebook	yes	joplin	Clipping straight into a Google account	Notes, clippings and notebooks
-gpt-4o	GPT-4o	part	internvl	Native voice mode, managed API hosting and frontier reasoning	Self-hosted open-weights text and vision inference
 grok-companion	Grok Companion	no	-	Hosted Grok AI model, built-in voice and mobile app	
 guid	Guid	part	securitydriven-fastguid	Built-in .NET Guid value type and serialization	Faster cryptographically strong GUID generation in .NET
-higgsfield	Higgsfield	no	-	Hosted GPU video models and large-scale model training	
+hancom-office	Hancom Office	part	libreoffice	Fidelity with Korean government .hwp/.hwpx Hangul documents and Korean layout conventions	Desktop writer, spreadsheets, slides and standard DOCX/XLSX/PDF files
+hedra	Hedra	no	-	Proprietary Character-model lip-sync quality, expressive acting and cloud GPU hosting	
+hive-thehive-ai	Hive	no	-	Proprietary trained cloud vision/audio moderation APIs for NSFW, deepfakes and brand logos	
 hsl	HSL	part	hsluv-dart	Native CSS and non-Dart language color model support	Perceptually uniform hue-saturation-lightness colors in Dart
-inbox-by-gmail	Inbox by Gmail	part	mozilla-thunderbird	Bundles, snoozing and trip cards	All your mail in one place
+id5	ID5	no	-	Shared cross-publisher identity graph recognized by ad buyers	
+ilife	iLife	no	-	Integrated macOS photo organizer, video editor and GarageBand music studio	
+infuse-tradecore	Infuse	no	-	Fintech brokerage compliance workflows, customer profiling and automated retention campaigns	
 inshorts	InShorts	no	-	InShorts editorial team and curated 60-word newsroom feed	
+instafeed	Instafeed	no	-	Live Instagram feed embed widget and shoppable Shopify product tagging	
+ipinfo	IPInfo	no	-	Probe-measured IP geolocation, ASN, company IP ranges and VPN detection database	
 isoplot	Isoplot	part	topsoil	Excel spreadsheet integration and legacy Isoplot statistical routines	Geochronology concordia and isotope data plotting
+jack-d	Jack'd	no	-	Active local LGBTQ+ dating pool, location grid liquidity and profile verification	
+jbl-headphones	JBL Headphones	no	-	Bluetooth JBL headphone ANC controls, custom EQ profiles and firmware updates	
+juicebox	Juicebox	no	-	800M+ indexed external talent profile database, verified emails and AI sourcing agents	
+kaya	Kaya	no	-	Managed startup performance marketing agency services and ad campaign execution	
+kbzpay-customer	KBZPay Customer	no	-	Regulated Myanmar bank wallet, QR payments and mobile money transfers	
+keptify	Keptify	no	-	On-site cart-abandonment overlays, exit-intent offers and turnkey store capture	
+kibo-personalization	Kibo Personalization	no	-	ML product recommendation models, omnichannel merchandising rules and retail connectors	
+konduto	Konduto	no	-	Real-time behavioral fraud scoring and Latin American e-commerce risk network	
+kount	Kount	no	-	Equifax identity-trust network, real-time payment fraud scoring and chargeback defense	
+led	LEd	yes	texstudio	LEd's legacy Windows-specific UI shortcuts and integrated DVI preview workflow	Desktop LaTeX editing, syntax highlighting and PDF preview
 lenovo-vantage	Lenovo Vantage	no	-	Windows support, automatic BIOS updates and non-Legion laptops	
+levar	Levar	part	model-viewer	Done-for-you 3D product modeling, turnkey Shopify app and shopper engagement analytics	Interactive web 3D product rotation and mobile AR placement
 listview	ListView	yes	super-sliver-list	Built-in Flutter SDK maintenance without third-party dependencies	Scrollable Flutter lists with large item counts
-maven	Maven	no	-	Payment processing infrastructure for conversational AI agents	
+locu	Locu	yes	super-productivity	Built-in website/app distraction blocking, Linear sync and automatic Slack focus status	Daily task planning, focus timer, time tracking and issue integrations
+mantis-mantisbiotech	Mantis	no	-	Biomechanical 3D anatomical human digital twins for medical and ergonomic simulation	
+mapchart-app	MapChart App	no	-	Point-and-click mobile map editor with preset historical and regional templates	
+maxqda	MAXQDA	part	obsidian-quadro	Audio-video coding, mixed-methods statistics, PDF markup and team collaboration	Basic qualitative text coding inside Markdown notes
 mediatr	MediatR	yes	dispatchr	Mature MediatR ecosystem extensions and third-party pipeline packages	In-process .NET request dispatching and DI handlers
 microsoft-office-2013	Microsoft Office 2013	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
-microsoft-office-2016	Microsoft Office 2016	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
 microsoft-office-2019	Microsoft Office 2019	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
-microsoft-office-2021	Microsoft Office 2021	yes	libreoffice	Complex VBA macros and exact page layout	Documents, spreadsheets and slides offline
 microsoft-trueskill	Microsoft TrueSkill	yes	openskill-js	Exact TrueSkill 2 model tuning and Xbox Live integration	Multiplayer team skill rating and match prediction
+modiface	ModiFace	no	-	Photorealistic AI makeup/hair-color rendering, skin diagnostics and beauty-brand shade calibration	
+mosaic	Mosaic	yes	mozilla-firefox	Historic 1990s NCSA Mosaic interface and legacy retro OS support	Standards-compliant web browsing, bookmarks and media rendering
+nerv	NERV	part	linkstack	Mobile card app, physical NFC tap cards and business-card OCR scanning	Self-hosted profile link page with custom domain
 nintendo-switch-app	Nintendo Switch-App	no	-	Official Nintendo Switch Online voice chat and game services	
+nintendo-today	Nintendo Today!	no	-	Official daily Nintendo news feed, game trailers and event calendar	
 nscache	NSCache	yes	lrucache	Automatic OS memory-warning eviction policies	Thread-safe in-memory key-value caching in Swift
+nx	NX	part	freecad	Class-A surfacing, 5-axis industrial CAM, multiphysics CAE and Teamcenter PLM	Basic 3D mechanical modeling, STEP and 2D drafting
+obviously-ai-zams	Obviously AI	no	-	No-code tabular AutoML training, cloud model hosting and CSV prediction APIs	
+ocad	OCAD	part	qgis	Built-in ISOM orienteering symbol sets, course-setting tools and specialist drawing workflows	Vector cartography, LiDAR processing, styling and print layouts
+ocuco-fitmix	Ocuco FitMix	no	-	Millimeter-accurate eyewear sizing, photorealistic lens reflections and digitized 3D frame catalog	
 omen-gaming-hub	OMEN Gaming Hub	part	openomen	Official HP driver updates, game launcher and cloud profiles	OMEN fan speed, performance mode and lighting control
+oracle-developer-studio	Oracle Developer Studio	no	-	Oracle C/C++/Fortran optimizing compilers, SPARC tuning and performance analyzer	
+oracle-e-business-suite	Oracle E-Business Suite	no	-	Enterprise ERP financials, supply chain, manufacturing, HR and audit compliance	
+oracle-maxymiser	Oracle Maxymiser	no	-	Visual campaign designer, behavioral recommendation models and Oracle Marketing Cloud sync	
+outseta	Outseta	no	-	Drop-in user auth, Stripe subscription billing, email marketing and help desk	
+partnerize	Partnerize	no	-	Global publisher marketplace, multi-currency tax payouts and enterprise attribution	
+partnero	Partnero	part	refref	Native Stripe/Paddle billing sync, automated payouts and newsletter referrals	Affiliate and referral link tracking plus partner portal
+pax-historia	Pax Historia	part	open-historia	Hosted AI simulation credits, managed multiplayer presets and zero-setup web play	Self-hosted AI alternate-history worldbuilding and interactive timeline gameplay
+pbs	PBS	no	-	Licensed PBS television series, Passport streaming library and live local PBS stations	
+pepperjam	Pepperjam	no	-	Two-sided affiliate publisher network, merchant discovery and consolidated payouts	
+philips-hue	Philips Hue	part	home-assistant	Hue HDMI TV sync, Spotify entertainment areas and plug-and-play consumer setup	Local Zigbee bulb control, scenes and lighting schedules
 pixelmator-classic	Pixelmator Classic	part	gimp	A native Mac look and one-click effects	Layers, retouching and selections
+plantum	Plantum	part	inaturalist	Instant plant-disease diagnosis, rock identification, watering reminders and offline mobile CV	Photo-based plant, mushroom and insect species ID community
+pokemon-home	Pokémon HOME	part	pkvault	Official Nintendo Switch cloud sync, Pokémon GO transfers and online GTS trading	Local Pokémon save-file storage box and Pokédex manager
+posh	Posh	no	-	24/7 live human phone receptionists answering calls and taking messages	
+post-affiliate-pro	Post Affiliate Pro	part	refref	Multi-tier commissions, 200+ cart connectors, fraud protection and mass payouts	Basic affiliate link tracking, conversions and partner portal
 posterous	Posterous	part	wordpress	Posting by email with nothing to run	A blog with photos, video and followers
+power-framework-risk	Power Framework RISK	part	ciso-assistant	Native Microsoft 365, Power Platform, SharePoint, and Power BI integration	Risk registers, impact scoring, mitigation tracking, compliance audits
+presto-dev-opera	Presto	no	-	Embeddable Opera Presto layout engine for legacy embedded devices	
+pricespider	PriceSpider	no	-	Live retailer stock feeds, Where-to-Buy checkout routing and MAP price tracking	
+projesoft	Projesoft	part	magento-open-source	Turkish ERP/marketplace connectors, bank POS and custom agency SLA	Online storefront, catalog and checkout
+proteus	Proteus	part	kicad	Interactive microcontroller firmware simulation, virtual oscilloscopes and VSM circuit testing	Schematic capture, multi-layer PCB layout, SPICE and Gerbers
+quickads	Quickads	no	-	Hosted AI ad image and video generation plus ad library	
 rain-apps-apple	Rain	no	-	Regulated Middle East fiat-to-crypto exchange, banking rails and digital custody	
+rambox	Rambox	part	ferdium	Preconfigured app directory, workspace cloud sync and extension support	Grouped desktop tabs for multiple web apps
 random-random-co	Random	no	-	Consumer mobile app interface and features	
+rapidsec	RapidSec	no	-	Automated Content Security Policy management and Magecart browser-skimming defense	
+reditus	Reditus	part	refref	Built-in B2B affiliate marketplace, Stripe subscription sync and automated payouts	SaaS affiliate link tracking, commissions and partner dashboard
 refcell	RefCell	part	qcell	Standard library ergonomics without passing separate owner tokens	Zero-cost interior mutability for Rust data structures
+ring-apps-apple	Ring	no	-	Ring cloud video history, live doorbell calling and 24/7 alarm monitoring	
+riskified	Riskified	no	-	Cross-retailer fraud ML network, instant order approvals and chargeback guarantee	
+rivatuner	RivaTuner	no	-	Windows GPU clock/fan tuning and real-time DirectX/Vulkan in-game FPS overlay	
+roxio-toast	Roxio Toast	no	-	Physical CD/DVD/Blu-ray disc burning, interactive DVD menu authoring and macOS disc copying	
+salesfire	SalesFire	no	-	E-commerce conversion overlays, AI product recommendations, visual search and cart recovery	
+salesforce-interaction-studio	Salesforce Interaction Studio	no	-	Real-time 1-to-1 next-best-offer personalization and Salesforce Marketing Cloud orchestration	
+salesreps-io	SalesReps.io	no	-	Shopify sales-rep order tagging, tiered commission calculations and rep portals	
+scoop-it	Scoop.it	no	-	Automated niche article discovery engine and hosted curated topic hubs	
+sennheiser-smart-control	Sennheiser Smart Control	no	-	Sennheiser headphone firmware updates, ANC tuning and hardware EQ	
+service-management-group	Service Management Group	no	-	Industry peer CX benchmarks, receipt-code programs and managed research consulting	
+sharetribe	Sharetribe	no	-	Two-sided P2P listing marketplace, booking calendars and split payouts	
+shiny-getshiny	Shiny	no	-	Live TCG/Pokemon market price feeds, camera card scanning and portfolio valuation	
 sinclair-ql	Sinclair QL	no	-	The Sinclair QL computer hardware and operating system	
+sirdata	Sirdata	no	-	Third-party behavioral audience marketplace, DMP segments and cookieless ad data	
+skoove	Skoove	no	-	Licensed pop/classical song curriculum, real-time audio listening feedback and guided video lessons	
+smith-ai	Smith.ai	no	-	Live human receptionists, phone lines, and managed call intake	
+socialladder	SocialLadder	no	-	Ambassador mobile app, social-post UGC tracking, challenges and creator payouts	
+speedsize	SpeedSize	no	-	Automated AI psycho-visual image/video compression proxy and edge media delivery	
 sql-server-profiler	SQL Server Profiler	yes	expressprofiler	Trace replay, server-side trace templates and deadlock graphs	Live SQL Server query and event tracing
 standardfirmata	StandardFirmata	part	telemetrix	Compatibility with Johnny-Five and existing Firmata client libraries	Host-controlled Arduino pin and sensor I/O
+stellantis	Stellantis	part	psa-update	Official Stellantis GUI updater, connected-car mobile services and dealer diagnostics	Downloading Peugeot, Citroen, DS and Opel firmware/map updates
+storytel	Storytel	no	-	Licensed streaming catalog of hundreds of thousands of audiobooks and ebooks	
+sublime	Sublime	no	-	Managed high-impact skin ad creative production and publisher programmatic demand network	
+super-erightsoft	SUPER	no	-	Desktop Windows GUI for batch local audio and video format transcoding	
 swiftdata	SwiftData	yes	sqlite-data	First-party Apple @Model macros and native Xcode support	Swift SQLite persistence with CloudKit sync
-things-3	Things 3	no	-	Native iOS, iPadOS, Watch apps and Things Cloud sync	
-three	Three	no	-	Social chat network and live audio-video hangout app	
-tinytask	TinyTask	yes	ontytask	Classic TinyTask single-EXE compilation export and decades-old familiarity	Lightweight Windows mouse/keyboard macro recording and loop playback
+symbian	Symbian	no	-	Nokia Symbian phone hardware support and native SIS apps	
+synder	Synder	no	-	Automated Stripe/Shopify/Amazon payout reconciliation synced into QuickBooks and Xero	
+tagboard	Tagboard	no	-	Live broadcast social aggregation, moderation queues and TV/stadium graphics output	
+tagembed	Tagembed	no	-	Embeddable website social feed widgets, review aggregation and moderation	
+teamspeak	TeamSpeak	part	mumble	Mature TeamSpeak server permissions, plugin ecosystem and wide gamer adoption	Self-hosted encrypted low-latency voice chat channels
+threatmetrix	ThreatMetrix	no	-	LexisNexis Digital Identity consortium network and cross-bank fraud intelligence	
+todaytix	TodayTix	no	-	Direct Broadway and West End theater ticket inventory, rush deals and lotteries	
+tonalenergy-tuner-and-metronome	TonalEnergy Tuner & Metronome	no	-	Chromatic pitch tuner, real-time intonation analysis, tone drones and iOS/Android metronome	
+tower-withtower	Tower	no	-	Enterprise M&A virtual data-room ingestion, hosted AI red-flag review and deal-team collaboration	
+track	Track	part	cal-com	Automated inbound lead qualification, CRM routing rules and follow-up sequences	Routing forms, round-robin booking pages and calendar sync
+trbo	Trbo	no	-	Visual onsite overlays, real-time e-commerce product recommendations and German managed support	
+trip-database	TRIP Database	no	-	Curated clinical evidence-pyramid rankings, PICO medical search filters and vetted guidelines	
+twicpics	TwicPics	part	imgproxy	Global edge CDN, automatic browser DPR script and real-time video optimization	On-the-fly responsive image resizing, cropping and WebP/AVIF
 typesafe-s-jev	TypeSafe's jev	part	open-alternative-jev	Commercial TypeSafe support and proprietary Jev runtime tooling	System One style data model layer
+udemy	Udemy	no	-	290,000+ ready-made video courses and instructor marketplace catalog	
 uialertview	UIAlertView	yes	lmalertview	Native iOS system styling and modern UIKit maintenance	Custom modal alert dialogs on legacy iOS
 uiimagepickercontroller	UIImagePickerController	yes	tzimagepickercontroller	System out-of-process privacy picker and Apple OS maintenance	In-app iOS photo and video selection
 uipagecontrol	UIPageControl	yes	smpagecontrol	Modern iOS continuous scroll interaction and Apple maintenance	Customizable page indicator dots in UIKit
 uisegmentedcontrol	UISegmentedControl	yes	bettersegmentedcontrol	Automatic iOS design updates and built-in accessibility defaults	Animated segmented control for iOS interfaces
 uiswitch	UISwitch	part	bettersegmentedcontrol	Native iOS switch ergonomics, haptics and accessibility traits	Two-state animated toggle control in iOS
 uitabbarcontroller	UITabBarController	part	rdvtabbarcontroller	Modern iOS styling, SwiftUI integration and Apple OS maintenance	Customizable tab bar navigation for UIKit apps
+upfluence	Upfluence	no	-	Searchable influencer database, audience fraud checks, affiliate tracking and payouts	
+upscrolled	UpScrolled	no	-	UpScrolled's existing community network, users and social graph	
+userzoom	UserZoom	no	-	Recruited human test-participant panel, moderated UX interviews and usability benchmarking	
+usps-mobile	USPS Mobile	no	-	Official USPS Informed Delivery mail scans, package tracking and postal shipping rates	
 valve-s-hammer-editor	Valve's Hammer Editor	part	hammertime	Source and Source 2 engine map editing support	GoldSrc level geometry and entity editing
-xme	XME	part	xm-webapp	Managed cloud hosting and commercial XME digital commerce modules	Core web frontend for XME microservices
+very-good-security	Very Good Security	no	-	Hosted PCI-DSS Level 1 certified network proxy offloading cardholder audit scope	
+vidiq-ai	vidIQ AI	no	-	YouTube keyword/view telemetry, channel audits, competitor tracking and AI title ideas	
+vue-ai	Vue.ai	no	-	Retail computer-vision catalog tagging, AI fashion model photos and visual search	
+weightwatchers-program	WeightWatchers Program	part	sparkyfitness	Proprietary Points system, live coach-led workshops, member community and clinical telehealth	Self-hosted calorie logging, weight charts and workout tracking
+whitepages	Whitepages	no	-	US consumer phone, address, background-check and property-owner identity lookup database	
+wikinggruppen	Wikinggruppen	part	prestashop	Managed Swedish agency hosting, Fortnox ERP and Klarna/Swish presets	Online storefront, catalog and order management
+windvd	WinDVD	part	vlc	Commercial licensed Blu-ray disc decryption, BD-J menus and 3D playback	Local video playback, standard DVDs and broad codecs
+xbox-app	Xbox App	no	-	Xbox Live friends, party chat, Game Pass library and remote console play	
+yahoo	Yahoo	no	-	Yahoo Mail email hosting, Yahoo Finance market data and Yahoo news portal	
+zakeke-visual-customizer	Zakeke Visual Customizer	no	-	Live e-commerce product customization, dynamic pricing rules, print-ready files and Shopify cart sync	
+zipgenius	ZipGenius	yes	7-zip	Legacy ZipGenius CZIP encryption format and built-in FTP upload wizard	Fast Windows extraction, ZIP/7z creation, encryption and shell
+zmags-creator	Zmags Creator	no	-	No-code interactive shoppable lookbooks, hotspot overlays and instant ecommerce embeds	

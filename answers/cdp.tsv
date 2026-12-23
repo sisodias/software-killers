@@ -4,24 +4,13 @@ antsomi-cdp-365	Antsomi CDP 365	part	jitsu	Visual omnichannel journey builder, Z
 bloomreach	Bloomreach	no	-	E-commerce AI site search, visual email/SMS/push journeys and real-time web personalization	
 blueconic	BlueConic	part	jitsu	No-code marketer segmentation UI, real-time identity stitching and on-site web dialogues	First-party event collection and destination data routing
 census	Census	part	castled	Visual audience builder, 200+ managed SaaS/ad connectors, live APIs and managed SLA	SQL Reverse ETL pipelines syncing warehouse data out
-churnzero	ChurnZero	no	-	Account churn scoring, CSM playbooks, in-app customer messages and renewal forecasting	
-cooladata	Cooladata	no	-	Managed behavioral warehouse, funnel/cohort query engine and product analytics dashboards	
-exponea	Exponea	no	-	Marketer campaign builder, email/SMS/push sending, web overlays and predictive AI models	
+connectif	Connectif	part	dittofeed	Real-time on-site product recommendations, dynamic popups and managed delivery	Event-based customer segmentation and automated messaging journeys
+dito	Dito	no	-	Brazilian retail POS data integration, segmentation and omnichannel campaign automation	
 hightouch	Hightouch	part	castled	No-code marketer audience studio, 200+ managed ad/CRM connectors and match-rate boosters	Open-source Reverse ETL syncing SQL warehouses to apps
-infuse-tradecore	Infuse	no	-	Fintech brokerage compliance workflows, customer profiling and automated retention campaigns	
-listrak	Listrak	no	-	Hosted retail email/SMS campaign delivery, triggers, product recommendations and templates	
-lytics	Lytics	part	jitsu	ML affinity scoring, real-time identity resolution and no-code marketer audience activation	First-party event ingestion and warehouse/tool syncing
 mparticle	mParticle	part	jitsu	Native mobile iOS/Android SDK breadth, IDSync identity resolution and 300+ managed connectors	First-party event streaming, transformations and warehouse destination routing
-ometria	Ometria	no	-	Retail email/SMS campaign execution, AI product recommendations and customer lifecycle templates	
-optimove	Optimove	no	-	Predictive churn/LTV modeling, automated multi-channel campaign orchestration and uplift testing	
 orbit-apps-apple	Orbit	no	-	Native iOS app features and unidentified product functionality	
-pricespider	PriceSpider	no	-	Live retailer stock feeds, Where-to-Buy checkout routing and MAP price tracking	
 salesforce-audience-studio	Salesforce Audience Studio	no	-	Advertising DMP audience marketplace, DSP syncs and Salesforce Marketing Cloud integration	
-salesmanago	SALESmanago	no	-	No-code email, SMS, web-push automation, RFM scoring and e-commerce campaign builder	
 segment	Segment	part	jitsu	450+ managed SaaS destinations, Unify profile identity resolution and visual Engage audiences	Segment-compatible event collection API, routing and warehouse syncing
-sirdata	Sirdata	no	-	Third-party behavioral audience marketplace, DMP segments and cookieless ad data	
-sitecore-engagement-cloud	Sitecore Engagement Cloud	no	-	Enterprise DXP personalization, web experimentation, CMS delivery and email automation	
-squeezely	Squeezely	part	jitsu	Visual e-commerce segmentation, on-site personalization widgets and turnkey ESP connectors	Website event tracking and customer data routing
 sub2tech	Sub2Tech	no	-	UK cross-site identity matching, managed basket-abandonment triggers and retail remarketing	
 tealium	Tealium	part	jitsu	Client-side Tealium iQ tag manager, visual AudienceStream segmentation and consent governance	First-party event collection, schema routing and warehouse ingestion
 treasure-data	Treasure Data	no	-	Enterprise identity resolution, marketer audience studio, journey orchestration and predictive AI	

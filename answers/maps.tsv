@@ -2,20 +2,18 @@ id	product	answer	replacement	you lose	you keep
 alltrails	AllTrails	part	organic-maps	Curated trail directory, millions of recent hiker reviews, and trail condition photos	Offline topographic trail maps, GPS routing, elevation profiles
 bing-maps	Bing Maps	part	openstreetmap	Aerial Streetside imagery, live traffic feeds, commercial POIs and managed enterprise APIs	Global open map geometry, roads and address data
 citymapper	Citymapper	no	-	Consumer iOS and Android app, live multi-city GTFS feeds and disruption alerts	
-db-ip	db-ip	no	-	Continuously maintained IP geolocation, ISP and threat-intelligence database files	
-geo-targetly	Geo Targetly	no	-	Managed IP geolocation database, automatic geo-redirects and geo-targeted website content	
 google-earth	Google Earth	no	-	Finished desktop-mobile app with Google 3D city photogrammetry and historical satellite archive	
 google-maps	Google Maps	part	organic-maps	Live traffic, Street View, millions of business reviews, photos and live transit	Private offline maps, OpenStreetMap places and turn-by-turn navigation
 google-timeline	Google Timeline	yes	dawarich	Zero-setup automatic Google Maps place matching and battery-free OS tracking	Private personal location maps, trips and place timelines
 here	HERE	part	organic-maps	Enterprise truck-fleet routing APIs, live traffic feeds and automotive HD maps	Offline GPS maps and turn-by-turn consumer navigation
 ipify	ipify	no	-	Continuously updated IP-to-location, ASN and VPN/proxy detection data feed API	
-ipinfo	IPInfo	no	-	Probe-measured IP geolocation, ASN, company IP ranges and VPN detection database	
 komoot	Komoot	part	osmand	Community trail Highlights, curated tour feeds, and one-tap Garmin or Wahoo sync	Offline outdoor maps, sport routing, turn-by-turn voice navigation
 mapbox	Mapbox	part	maplibre-gl	Managed global vector tile CDN, Directions and Search APIs and Mapbox Studio	High-performance WebGL and mobile vector map rendering engine
 mapplic	Mapplic	part	leaflet	No-code WordPress floor-plan editor, directory sidebar and multi-floor UI presets	Interactive pan/zoom SVG and image maps with pins
-maxmind	MaxMind	part	dbip-city-lite	MaxMind minFraud payment risk scoring, anonymous VPN-proxy detection and GeoIP2 commercial accuracy	Local IP-address to city and country geolocation lookups
 naver-maps	Naver Maps	part	openstreetmap	South Korean street view, business reviews, indoor maps and live traffic	South Korean road tiles, basic POIs and routing
 neshan	Neshan	part	osmand	Live Iranian crowd-sourced traffic, speed-camera alerts, traffic-zone rules and local POIs	Offline Iranian street maps, GPS navigation and bookmarks
+plugshare	PlugShare	part	evmap-ev-chargers	PlugShare's large crowdsourced check-in network, iOS/CarPlay apps and in-app charging payments	EV charger maps, filters and community station data
 tomtom	TomTom	part	organic-maps	Live HD traffic, speed-camera alerts, real-time EV chargers and CarPlay lane polish	Offline turn-by-turn GPS navigation for driving and cycling
 tomtom-maps	TomTom Maps	part	headway	Real-time floating-car traffic, live EV charger status and managed global API SLA	Self-hosted vector map tiles, geocoding and turn-by-turn routing
+trucker-guide	Trucker Guide	part	osmand	Live weigh-station status, truck-stop parking/fuel feeds and verified bridge clearances	Offline GPS navigation with basic height/weight routing
 waze	Waze	no	-	Real-time traffic rerouting and crowdsourced police, speed-trap and hazard alerts	

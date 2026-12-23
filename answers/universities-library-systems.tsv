@@ -1,5 +1,6 @@
 id	product	answer	replacement	you lose	you keep
 ex-libris-alma	Ex Libris Alma	part	koha	Curated electronic-journal Central KnowledgeBase, Primo article discovery and consortium e-resource licensing	Physical library cataloging, circulation, serials and acquisitions
+ezproxy	EZproxy	part	canciella	OCLC maintained publisher stanzas, commercial support and battle-tested library scale	Library patron authentication proxy for off-campus journal access
 follett-destiny	Follett Destiny	part	koha	K-12 Destiny Discover UI, SIS roster sync, Chromebook assets and Titlewave ordering	Library cataloging, MARC records, circulation and patron OPAC
 librarything	LibraryThing	part	bookwyrm	Deep MARC-LOC cataloging power, 2M+ member book community and TinyCat library circulation	Personal reading lists, book reviews and social discussions
 oclc-worldshare	OCLC WorldShare	part	koha	WorldCat global cooperative cataloging records, international ILL network and managed cloud	Local library cataloging, circulation, acquisitions and OPAC search

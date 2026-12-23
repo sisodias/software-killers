@@ -6,6 +6,7 @@ aws-guardduty	AWS GuardDuty	no	-	Managed AWS CloudTrail, VPC Flow and DNS runtim
 black-duck	Black Duck	part	trivy	Source-snippet matching, binary OSS detection and enterprise legal license governance	Manifest dependency CVE scanning and SBOM generation
 burp-suite	Burp Suite	part	owasp-zap	Burp Collaborator OAST, BApp Store extensions, fast Intruder and Pro scanner	Intercepting HTTP proxy, request replay, fuzzing and scanning
 checkmarx	Checkmarx	part	semgrep	Deep interprocedural dataflow graphs, legacy language support and compliance dashboards	Fast custom-rule static security checks for modern languages
+codeant-ai	CodeAnt AI	part	kodus	Built-in SAST/SCA/cloud security scanning, hosted AI models and code-health metrics	Automated AI pull-request code reviews and custom rules
 enhanced-mitigation-experience-toolkit	Enhanced Mitigation Experience Toolkit	no	-	Windows runtime memory-exploit mitigations like ASLR, SEHOP and ROP protection	
 github-advanced-security	GitHub Advanced Security	part	semgrep	Native push-blocking secret protection, CodeQL cross-file queries and GitHub Security tab	Automated static code security checks in pull requests
 intruder	Intruder	part	openvas	Managed cloud attack-surface discovery, instant emerging-threat alerts and zero-ops SaaS reporting	Automated external IP and network CVE vulnerability scanning

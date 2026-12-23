@@ -8,6 +8,7 @@ loanpro	LoanPro	part	frappe-lending	Metro 2 credit-bureau reporting, US lending 
 mambu	Mambu	part	apache-fineract	Managed cloud SaaS uptime, zero-ops scaling, and pre-built fintech marketplace	API deposit accounts, loan products, core ledger
 ncino	nCino	part	frappe-lending	Salesforce CRM integration, commercial credit spreading, e-closing, and bank compliance	Loan application workflows, approvals, disbursement tracking, and servicing
 oracle-flexcube	Oracle FLEXCUBE	part	apache-fineract	Corporate trade finance, multi-country regulatory reporting, treasury, and Oracle SLAs	Retail deposit accounts, loan management, core ledger
+sonar-sendsonar	Sonar	no	-	Mortgage loan origination, borrower POS portal and underwriting workflows	
 temenos	Temenos	part	apache-fineract	Country regulatory model banks, SWIFT clearing, wealth modules, and Tier-1 SLAs	Core deposit accounts, savings, loan ledgers, interest
 thought-machine	Thought Machine	part	apache-fineract	Programmable smart-contract product engine, Tier-1 cloud scale, and enterprise SLAs	Core retail banking accounts, loans, double-entry ledger
 turnkey-lender	TurnKey Lender	part	frappe-lending	Credit bureau integrations, AI underwriting scorecards, and automated ACH disbursements	Loan applications, amortization, interest accrual, repayment tracking

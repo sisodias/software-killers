@@ -1,18 +1,16 @@
 id	product	answer	replacement	you lose	you keep
-alfred-alfred-sh	Alfred	no	-	Customer feedback ingestion, cross-call product theme synthesis and automated PRD drafting	
 apple-silicon	Apple Silicon	no	-	Physical Apple M-series processor hardware, unified memory and macOS hardware acceleration	
 checksub	Checksub	part	videolingo	Cloud team review workspace, human proofreading ordering and zero-GPU browser rendering	Automated video transcription, subtitle translation and AI dubbing
-fireflies-ai	Fireflies.ai	no	-	Automated Zoom/Teams/Meet calendar bots, team search workspace and CRM/Slack sync	
+exemplary-ai	Exemplary AI	part	vibe	Cloud AI clip generation, show-notes writer, web editor and cloud GPUs	Offline multilingual audio/video transcription, speakers and subtitles
+gladia	Gladia	part	whisper-cpp	Managed GPU API scaling, sub-second streaming diarization, and enterprise SLAs	Self-hosted local Whisper transcription and batch speech-to-text inference
 google-s-notebooklm	Google's NotebookLM	part	opennotebooklm	Google's hosted Gemini models, lifelike two-host Audio Overviews and Drive sync	Self-hosted PDF/web/YouTube research notebooks with generated audio summaries
 happy-scribe	Happy Scribe	part	buzz	On-demand human transcription service, collaborative web editor and cloud speaker styling	Offline desktop audio/video transcription and SRT/VTT subtitle export
 live-transcribe	Live Transcribe	no	-	Turnkey Android accessibility app, ambient sound-event alerts and battery-friendly live captions	
 maestra	Maestra	part	pyvideotrans	Browser collaborative caption editor, live streaming captions and zero-GPU cloud voices	Automated video transcription, subtitle translation and voiceover dubbing
-maestra-maestrasuite	Maestra	part	pyvideotrans	Browser team editor, live captioning streams, cloud voice library and hosted sharing	Video transcription, subtitle translation and automated voiceover dubbing
 rask-ai	Rask AI	part	pyvideotrans	Cloud GPU rendering, realistic multi-speaker lip-sync polish and hosted web workflow	Local video transcription, multi-language translation and AI dubbing
 speak-ai	Speak Ai	part	vibe	Cross-interview NLP theme coding, sentiment dashboards and hosted research repository	Audio and video transcription with timestamps and speaker labels
 submagic	Submagic	part	tscaps	Auto-inserted B-roll, AI zooms, sound effects and viral creator caption templates	Browser-based animated word-level captions for short vertical videos
 turboscribe	TurboScribe	yes	buzz	Fast cloud GPU turnaround on weak laptops and browser-based file sharing	Unlimited local Whisper audio/video transcription and SRT/DOCX/TXT exports
 uniscribe	Uniscribe	part	vibe	Cloud processing, AI summaries, mind maps and shareable web links	Offline audio/video transcription, timestamps, speaker labels and subtitles
 videodubber	VideoDubber	part	pyvideotrans	Cloud GPU rendering, commercial voice-cloning lip-sync and zero-setup browser editor	Video transcription, translation, subtitles and localized voice dubbing
-waveform	Waveform	no	-	Shareable voice-survey links, respondent audio capture and AI theme-analysis dashboards	
 zeemo	Zeemo	part	videolingo	Native iOS/Android mobile app, stylish animated templates and zero-GPU cloud rendering	Automated video captioning, bilingual translation and subtitle burning

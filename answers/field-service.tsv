@@ -1,6 +1,5 @@
 id	product	answer	replacement	you lose	you keep
 bigchange	BigChange	no	-	Vehicle GPS telematics hardware, driver behavior scoring, mobile job sheets and tracking	
-bluon-hvac	Bluon HVAC	no	-	500k+ HVAC equipment manuals, OEM parts database and live master-tech support	
 commusoft	Commusoft	part	openfieldservice	UK Gas Safety and electrical certificates, van stock, reminders and Xero sync	Job scheduling, technician dispatch and work order tracking
 fieldedge	FieldEdge	part	openfieldservice	Real-time QuickBooks sync, flat-rate trade pricebooks, card payments and mobile quoting	Technician scheduling, dispatch board and work order tracking
 fieldpulse	FieldPulse	part	openfieldservice	Card and financing payments, QuickBooks sync, customer SMS and mobile polish	Job scheduling, dispatch calendar and basic customer records
@@ -10,5 +9,6 @@ service-fusion	Service Fusion	part	openfieldservice	Built-in VoIP caller ID, Fus
 servicem8	ServiceM8	part	openfieldservice	Native iPhone/iPad offline app, Tap to Pay, ETA links and Xero sync	Job scheduling, dispatch board and customer job tracking
 servicetitan	ServiceTitan	no	-	Call-center tracking, iPad Good-Better-Best pricebooks, financing, card payments and payroll	
 simpro	simPRO	part	erpnext	Offline technician mobile app, wholesaler catalogs, GPS dispatch and QuickBooks sync	Job quoting, inventory, work orders and customer invoicing
+skedit	SkEdit	no	-	Pool-route optimization, chemical service logs, recurring field jobs and customer invoicing	
 tradify	Tradify	part	openfieldservice	Wholesaler price lists, Xero/MYOB sync, Stripe payments and mobile trades app	Job scheduling, dispatch calendar and customer work tracking
 workiz	Workiz	part	openfieldservice	Built-in ad call-tracking phone system, card payments, lead feeds and mobile app	Technician scheduling, dispatch board and basic job records

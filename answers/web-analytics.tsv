@@ -1,23 +1,25 @@
 id	product	answer	replacement	you lose	you keep
 adobe-analytics	Adobe Analytics	part	matomo	Analysis Workspace ad-hoc speed and Experience Cloud cross-channel personalization	Detailed web traffic, segmentation, funnels and marketing attribution
-adobe-dtm	Adobe DTM	part	matomo	Native Adobe Analytics, Target and Experience Cloud tag deployment ecosystem	Self-hosted tag management, rule triggers and script deployment
-auryc	Auryc	no	-	E-commerce website session replay, funnel friction analytics and VoC feedback surveys	
+alexa-certified-site-metrics	Alexa Certified Site Metrics	no	-	Public third-party certified global website traffic rankings and competitive rank benchmarks	
+blue-triangle	Blue Triangle	no	-	Revenue-impact speed attribution, third-party marketing tag governance and client-side CSP alerts	
 chartbeat	Chartbeat	part	matomo	Live headline A/B testing, engaged-time editorial scores and newsroom TV displays	Real-time website visitor counts and article pageview tracking
 clicky	Clicky	yes	matomo	Free built-in heatmaps, uptime checks and zero-hosting script snippet	Real-time visitor activity logs, traffic sources and goals
 cloudflare-analytics	Cloudflare Analytics	part	matomo	Zero-JS edge CDN cache metrics, WAF threat charts and bot analytics	Website pageviews, referrers and visitor performance reporting
-commanders-act-tagcommander	Commanders Act TagCommander	part	matomo	Enterprise server-side tagging CDN, certified TCF 2.2 consent platform and CDP	Self-hosted client-side tag manager, triggers and web analytics
 datafast	DataFast	part	plausible	Out-of-the-box Stripe revenue-per-visitor attribution and customer journey timelines	Clean privacy-first traffic sources, referrers and conversion goals
 elevar	Elevar	no	-	Shopify Plus server-side GA4/Meta CAPI/TikTok conversion tracking and tag monitoring	
+etracker	Etracker	part	posthog	German ePrivacy cookie-free legal certification, hosted EU servers and ad-campaign reports	Website traffic analytics, conversion funnels and event tracking
 fathom	Fathom	yes	plausible	Managed EU-isolation hosting, zero server ops and instant uptime alerts	Simple cookieless single-page traffic, referrer and goal dashboard
 google-analytics	Google Analytics	part	matomo	Free managed scale, native Google Ads audiences, Firebase and BigQuery export	Website traffic, conversion funnels, campaigns and custom reports
 google-tag-manager	Google Tag Manager	part	matomo	Huge vendor tag gallery, server-side GTM containers, Consent Mode and Google CDN	Self-hosted tag containers, triggers, variables and preview debugging
 highseat	Highseat	part	matomo	Managed cloud analytics hosting and turnkey product integrations	Self-hosted website traffic, referrer and conversion tracking
 humblytics	Humblytics	yes	posthog	Zero-ops SaaS hosting and one-click Webflow-native visual split testing	No-code event autocapture, conversion funnels and A/B experiments
-livesession	LiveSession	yes	posthog	Zero-ops managed SaaS hosting and LiveSession's lightweight session-only workspace	Session replays, click/scroll heatmaps, rage-click filters and funnels
 matomo-analytics	Matomo Analytics	yes	matomo	Managed UK sovereign hosting, vendor SLA and paid Matomo premium plugins	Exact same Matomo analytics, Tag Manager and goals
+metrilo	Metrilo	part	mautic	Built-in ecommerce LTV/cohort analytics, store revenue dashboards and managed SMTP	Segmented customer email campaigns and basic lifecycle automations
 piwik-pro	Piwik PRO	part	matomo	Enterprise CDP, built-in GDPR consent manager and dedicated HIPAA cloud SLA	Privacy-focused web analytics, custom reports and Tag Manager
+piwik-pro-core	Piwik PRO Core	no	-	Privacy-first web analytics dashboards, tag manager and EU-hosted visitor reports	
+seline	Seline	yes	posthog	Zero-ops managed hosting, ultra-lightweight single script and minimal cookieless simplicity	Website and product event analytics, funnels and journeys
 simple-analytics	Simple Analytics	yes	plausible	Zero-ops managed SaaS hosting, tweet annotations and built-in AI query chat	Minimalist cookieless pageviews, referrers, UTM campaigns and events
 snoobi	Snoobi	part	matomo	Proprietary B2B company IP-to-organization identification database and sales lead alerts	Self-hosted GDPR web analytics, sources, goals and logs
 statcounter	Statcounter	yes	matomo	Paid-ad click-fraud alerts and zero-hosting paste-a-snippet simplicity	Live visitor logs, traffic sources and pageview statistics
+the-hotels-network	The Hotels Network	no	-	Live Booking.com/Expedia price-comparison overlays, hotel rate-parity checks and direct-booking widgets	
 w3counter	W3Counter	yes	umami	Zero-ops hosted counter embed and bundled W3Counter cloud storage	Real-time traffic counts, referrers, locations and pageview charts
-woopra	Woopra	part	matomo	Real-time person-level SaaS triggers, turnkey Salesforce/Zendesk sync and customer-journey automation	Website visitor profiles, funnels, retention and event tracking

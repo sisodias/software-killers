@@ -1,11 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-alexa-certified-site-metrics	Alexa Certified Site Metrics	no	-	Public third-party certified global website traffic rankings and competitive rank benchmarks	
-exitintel	ExitIntel	no	-	Done-for-you CRO agency optimization and managed exit-intent conversion overlays	
+auryc	Auryc	no	-	E-commerce website session replay, funnel friction analytics and VoC feedback surveys	
 inspectlet	Inspectlet	yes	posthog	Dedicated form-field hesitation metrics and zero-infrastructure hosted setup	Session replay, scroll heatmaps, funnels, A/B experiments
-justuno	Justuno	no	-	Drag-and-drop exit-intent popups, coupon overlays, email capture and Shopify/Klaviyo sync	
-kissmetrics	Kissmetrics	yes	posthog	Managed SaaS hosting, turnkey e-commerce revenue presets and dedicated support	User-level event tracking, funnels, cohorts and retention analytics
 lucky-orange	Lucky Orange	yes	posthog	Built-in live visitor chat, form field drop-off reports, and zero-ops setup	Session recordings, click heatmaps, conversion funnels, visitor surveys
-nextsale	Nextsale	no	-	Live purchase social-proof popups, urgency countdown timers and store promo bars	
-picreel	Picreel	no	-	Exit-intent popups, lead capture overlays and A/B trigger rules	
-salesfire	SalesFire	no	-	E-commerce conversion overlays, AI product recommendations, visual search and cart recovery	
-salesforce-interaction-studio	Salesforce Interaction Studio	no	-	Real-time 1-to-1 next-best-offer personalization and Salesforce Marketing Cloud orchestration	

@@ -1,15 +1,15 @@
 id	product	answer	replacement	you lose	you keep
-amazon-q-developer	Amazon Q Developer	part	continue	Deep AWS service context, automated Java transforms and hosted models	IDE code completion, chat and refactoring workflows
+alma-alma-now	Alma	no	-	Hosted cloud AI models and turnkey zero-API-key mobile/web chat experience	
+amazon-q-developer	Amazon Q Developer	part	kilo-code	Suggestions as you type, built-in AWS knowledge, automated Java upgrades and included models	An agent that writes and changes code, and chat about your project, with your own model key or a local model
 amp-ampcode	Amp	part	opencode	Bundled managed frontier model routing, cloud thread sharing and Sourcegraph tooling	Terminal and IDE coding harness using own LLM
 augment-code	Augment Code	part	cline	Proprietary massive-codebase indexing engine and bundled enterprise model quota	Agentic multi-file code editing in your IDE
 bb-alternatives-bb	bb	no	-	Product identity unclear so replacement fit cannot be confirmed	
 bugbot	Bugbot	part	pr-agent	Cursor's hosted models, no setup	Automatic reviews on each pull request
 capy-capy-ai	Capy	part	openhands	Managed team agent swarm orchestration and bundled hosted models	Self-hosted autonomous coding agents on your repos
-claude-artifacts	Claude Artifacts	no	-	Hosted Claude models with instant shareable live app previews	
 claude-code	Claude Code	part	opencode	Bundled Claude subscription quota and first-party Anthropic model tuning	Terminal coding agent with file and shell tools
 claude-design	Claude Design	part	openchamber-design-studio	Bundled Claude frontier models and hosted Anthropic cloud workspace	Local AI-assisted design canvas and prototyping
 codegpt	CodeGPT	part	cline	Bundled LLM token billing, CodeGPT custom codebase RAG graphs, and JetBrains polish	IDE AI coding chat, multi-file edits, model choice
-codeium-windsurf	Codeium	part	continue	Hosted fast cloud autocomplete models and 40-IDE turnkey plugin coverage	In-editor autocomplete and codebase chat using own LLM
+codeium-windsurf	Codeium	part	kilo-code	Suggestions as you type, its own editor and plugins for many editors	An agent that writes and changes code, and chat about your project, with your own model key or a local model
 coderabbit	CodeRabbit	part	pr-agent	Bundled frontier LLM billing, persistent team-feedback memory and turnkey GitHub App polish	Automated PR summaries and line-by-line AI code reviews
 copilot-autopilot	Copilot Autopilot	part	openhands	Native GitHub Actions runner, bundled models and enterprise Copilot billing	Autonomous coding agent turning issues into PRs
 cursor	Cursor	part	cline	Custom Tab autocomplete model, bundled model subscription and background agents	Agentic multi-file coding inside VS Code
@@ -18,28 +18,27 @@ devin-formerly-windsurf	Devin (formerly Windsurf)	part	openhands	Managed cloud s
 elevenlabs-agents	ElevenLabs Agents	no	-	Low-latency voice synthesis, telephony routing and hosted voice agent pipelines	
 factory	Factory	part	openhands	Hosted cloud Droids, bundled frontier models and team ticket integrations	Autonomous coding agent running tasks on repos
 final-round-ai	Final Round AI	no	-	Real-time interview transcription, live answer prompts and mock interviews	
-gemini-code-assist	Gemini Code Assist	part	continue	Bundled Gemini models, Google Cloud integration and enterprise indemnity	IDE code completion and chat with custom models
-gemini-code-assist-cloud-google	Gemini Code Assist	part	continue	Hosted Gemini models, low-latency IDE autocomplete and Google Cloud enterprise customization	IDE completion, chat and refactoring with own LLM
-github-copilot	GitHub Copilot	part	continue	Bundled hosted models, GitHub PR integration and enterprise IP indemnity	IDE inline autocomplete and chat with BYO models
-github-copilot-github	GitHub Copilot	part	continue	Bundled frontier LLM subscription, fast cloud tab-autocomplete and GitHub.com integration	In-editor autocomplete, codebase chat and agent edits
+gemini-code-assist	Gemini Code Assist	part	kilo-code	Suggestions as you type, included Gemini models and legal cover for companies	An agent that writes and changes code, and chat about your project, with your own model key or a local model
+gemini-code-assist-cloud-google	Gemini Code Assist	part	kilo-code	Suggestions as you type, included Gemini models, tuning on your company's code and legal cover	An agent that writes and changes code, and chat about your project, with your own model key or a local model
+github-copilot	GitHub Copilot	part	kilo-code	Suggestions as you type, models included in the price, reviews inside GitHub and legal cover for companies	An agent that writes and changes code, and chat about your project, with your own model key or a local model
+github-copilot-github	GitHub Copilot	part	kilo-code	Suggestions as you type, models included in the price, reviews inside GitHub and legal cover for companies	An agent that writes and changes code, and chat about your project, with your own model key or a local model
 github-spark	GitHub Spark	part	dyad	Bundled Copilot frontier models, one-click hosted runtime and managed GitHub KV store	Local prompt-driven AI web app generation and previews
 greptile	Greptile	part	pr-agent	Bundled LLM costs, full-repository semantic graph indexing and zero-ops SaaS hosting	Automated AI pull-request reviews using your API key
-jetbrains-ai	JetBrains AI	part	continue	Deep JetBrains PSI refactoring hooks and bundled multi-model quota	Inline code completion and chat in JetBrains
+interview-coder	Interview Coder	part	cheating-daddy	Bundled hosted AI model credits, turnkey stealth updates and zero-config setup	Real-time screen and audio AI coding-interview overlay assistant
+jetbrains-ai	JetBrains AI	part	kilo-code	Suggestions as you type, deep links with JetBrains refactoring and included models	An agent that writes and changes code, and chat about your project, with your own model key or a local model
+jules	Jules	no	-	Bundled Google Gemini models and managed cloud VM sandboxes	
+kiro	kiro	part	vs-code	Spec-driven agent workflows, hooks and bundled hosted AI models	VS Code editor, extensions and terminal workflows
 microsoft-365-copilot	Microsoft 365 Copilot	no	-	Inline AI inside Word, Excel, PowerPoint, Teams and Microsoft Graph	
 microsoft-copilot-copilot	Microsoft Copilot	no	-	Hosted GPT models integrated natively across Word, Excel, Teams and Outlook	
-obviously-ai-zams	Obviously AI	no	-	No-code tabular AutoML training, cloud model hosting and CSV prediction APIs	
 openai-s-skydive	OpenAI's Skydive	no	-	Hosted OpenAI service and bundled proprietary frontier models	
-phind	Phind	no	-	Live developer web search index, instant citations and hosted reasoning models	
 qoder	Qoder	part	openhands	Integrated IDE with inline tab autocomplete, Repo Wiki and bundled model credits	Autonomous coding agents using your own model API
 replit-ai	Replit AI	part	opencode	Zero-setup browser cloud IDE, one-click hosting, managed database and bundled models	Autonomous code generation, debugging and multi-file edits
 soloterm	SoloTerm	no	-	Dedicated multi-process terminal workspace and commercial developer tooling	
 sourcegraph-amp	Sourcegraph Amp	part	opencode	Bundled frontier model billing, team thread sharing and Sourcegraph search	Terminal and editor agentic coding workflow
-tabnine	Tabnine	part	continue	Tabnine custom-trained models, IP indemnity and 15-IDE plugin coverage	Self-hosted inline code completion and IDE chat
+tabnine	Tabnine	part	kilo-code	Suggestions as you type, models trained by Tabnine, legal cover and plugins for 15 editors	An agent that writes and changes code, and chat about your project, with your own model key or a local model
 tembo	Tembo	part	openhands	Hosted background triggers from Sentry/Linear and bundled frontier models	Autonomous agent generating pull requests for repos
-v0-by-vercel	v0 by Vercel	part	opencode	Live browser UI preview sandbox, proprietary v0 model and one-click Vercel deploy	Prompt-driven React, Tailwind and shadcn component generation
+trae	Trae	part	vs-code	Bundled hosted AI models, agent mode and tab autocomplete	VS Code editor, extensions, terminal and Git
 warp	Warp	part	wave	Native Rust GPU rendering, bundled AI credits and Warp Drive sharing	Modern graphical terminal with built-in AI assistant
-windows-copilot	Windows Copilot	no	-	Native Windows 11 OS integration, desktop controls and hosted Microsoft models	
 windsurf	Windsurf	part	cline	Bundled model credits, custom Tab autocomplete and integrated IDE previews	Agentic multi-file code editing inside VS Code
 windsurf-codeium	Windsurf (Codeium)	part	void	Bundled Cascade cloud models, Supercomplete tab predictions and managed subscription	AI-native code editor with own-LLM codebase edits
 windsurf-codeium-2	Windsurf	part	void	Bundled Cascade/Supercomplete cloud models, fast tab predictions and hosted credits	AI-native VS Code fork with own-LLM agent edits
-zeroheight	zeroheight	no	-	Hosted design-system styleguides synced live with Figma components and tokens	

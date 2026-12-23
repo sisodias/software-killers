@@ -1,5 +1,4 @@
 id	product	answer	replacement	you lose	you keep
-1of10	1of10	no	-	YouTube outlier video database, AI thumbnail generator and title ideation	
 adobe-media-player	Adobe Media Player	yes	vlc	Legacy Flash/TV-network episode syndication feeds and Adobe AIR UI	Local desktop video playback, playlists and format support
 allplayer	ALLPlayer	yes	vlc	Automatic Polish subtitle matching and built-in voiceover subtitle reader	Desktop video playback, subtitle loading and codec support
 amazon-music	Amazon Music	no	-	Licensed HD music catalog and native Alexa voice streaming	
@@ -11,30 +10,23 @@ apple-tv	Apple TV	no	-	Apple Originals catalog, live MLS/MLB sports and studio m
 apple-tv-plus	Apple TV+	no	-	Apple Original series, films and live MLS/MLB broadcasts	
 audible	Audible	no	-	Licensed audiobook store, monthly credits and exclusive Audible Originals catalog	
 audiomack	Audiomack	no	-	Artist-uploaded streaming music catalog, trending charts and offline mobile listening	
-audiorelay	AudioRelay	part	phone-input	iOS support, ultra-low-latency multi-room audio sync, and polished AudioRelay drivers	Android phone as wireless/USB PC mic, speaker
 crunchyroll	Crunchyroll	no	-	Licensed anime catalog, Japan simulcasts and official subtitles and dubs	
+dailymotion	Dailymotion	no	-	Built-in viewer discovery, publisher ad revenue and licensed video content	
 deezer	Deezer	no	-	Licensed music catalog, Flow radio mixes and HiFi streaming	
-discogs	Discogs	no	-	Global release database, marketplace pricing data and vinyl buying/selling	
 disney-plus	Disney+	no	-	Disney, Pixar, Marvel and Star Wars streaming catalog	
-douban	Douban	no	-	Chinese movie, book and music review community, ratings and discussion groups	
 emby	Emby	yes	jellyfin	Polished smart TV apps and Emby Premiere cloud sync	Self-hosted movies, TV, live DVR and transcoding
-fandango	Fandango	no	-	Live cinema showtimes, reserved theater seat booking and ticket purchases	
-filebot	FileBot	no	-	Automated batch renaming of video files using TMDB, TVDB and AniDB	
 free-radio-network	Free Radio Network	no	-	VoIP-to-two-way radio gateway linking PMR/CB transceivers over the internet	
-freemake-video-downloader	Freemake Video Downloader	yes	open-video-downloader	Freemake's Windows-specific preset profiles and automatic cloud-drive upload buttons	Simple GUI downloading of YouTube and web videos or MP3 audio
 gom-player	GOM Player	yes	vlc	Built-in automatic subtitle database lookup and 360-degree VR player UI	Local video/audio playback, damaged-file support and subtitle controls
+hoopla	Hoopla	no	-	Public library card instant borrowing of licensed ebooks, audiobooks, comics and movies	
 hulu	Hulu	no	-	Licensed next-day TV episodes, Hulu Originals and live TV add-on	
-ilife	iLife	no	-	Integrated macOS photo organizer, video editor and GarageBand music studio	
 infuse	Infuse	part	vlc	Dolby Vision/Atmos polish, iCloud metadata sync and Apple TV library UI	Direct playback of local and NAS video formats
+keyholetv	KeyHoleTV	no	-	Live Japanese broadcast television and radio channel streams	
 kindle	Kindle	no	-	Amazon ebook store, Kindle Unlimited catalog and cross-device Whispersync	
-kmplayer	KMPlayer	yes	vlc	Built-in cloud media browser and mobile gesture presets	Local playback of virtually any video codec
 kugou	KuGou	no	-	Licensed Chinese music catalog, live karaoke rooms and curated playlists	
-landr	LANDR	part	matchering	Spotify and Apple Music distribution, VST plugins, sample packs and cloud collaboration	Automated reference-based audio track mastering
-max	Max	no	-	HBO Originals, Warner Bros films and Discovery streaming catalog	
-medal	Medal	no	-	Automatic game highlight clipping, instant cloud links and gaming social feed	
 movies-anywhere	Movies Anywhere	no	-	Cross-retailer studio DRM movie locker linking Apple, Amazon and Google purchases	
 musicbee	MusicBee	part	navidrome	Native Windows desktop UI, batch ID3 tagging, CD ripping and Auto-DJ	Personal music library, smart playlists and multi-device streaming
 muziic	Muziic	part	nuclear	Legacy Muziic community playlists and maintained commercial stream reliability	Ad-free desktop music search and free web streaming
+my-drama	My Drama	no	-	Licensed original short-drama series catalog and consumer mobile streaming app	
 mytuner-radio	MyTuner Radio	no	-	Curated directory of 50,000+ live global FM/AM radio streams and apps	
 netflix	Netflix	no	-	Licensed movie catalog, Netflix Originals and instant on-demand streaming	
 netflix-it	Netflix. It	no	-	Licensed streaming catalog, originals and regional Italian dubs/subtitles	
@@ -57,15 +49,12 @@ soundcloud	SoundCloud	no	-	Built-in listener discovery network, track comments a
 spotify	Spotify	no	-	Licensed music catalog, algorithmic discovery playlists and bundled audiobooks	
 spotify-kids	Spotify Kids	no	-	Spotify's curated kid-safe licensed music and audio story streaming catalog	
 spotify-wrapped	Spotify Wrapped	part	your-spotify	Retroactive past-year history, artist video messages and shareable story cards	Spotify listening stats and top track breakdowns
-subscribr	Subscribr	no	-	AI YouTube script writer, outlier video research and channel voice modeling	
 tidal	Tidal	no	-	Licensed lossless/Atmos catalog and curated editorial music playlists	
 trakt-tv	Trakt.tv	part	ryot	Automatic scrobbling across media apps, public ratings and social lists	Personal watch history for movies and shows
+tuber	Tuber	no	-	Built-in compliant proxy access to overseas websites from mainland China	
 twitch	Twitch	no	-	Built-in viewer discovery network, creator subscriptions and live monetization	
 vdownloader	VDownloader	yes	yt-dlp	Point-and-click Windows GUI with built-in browser and scheduled downloads	Video/audio downloading from 1,000+ sites with format conversion
-vignette	Vignette	no	-	Quick mobile video capture synced automatically to background music tracks	
 vimeo	Vimeo	part	peertube	Global managed CDN bandwidth, frame-accurate client review and OTT paywall monetization	Ad-free video hosting, private embeds and HLS streaming
-windows-xp-media-center-edition	Windows XP Media Center Edition	yes	kodi	Built-in Windows XP integration and legacy CableCARD TV tuner support	10-foot TV remote UI, media library and PVR
-windvd	WinDVD	part	vlc	Commercial licensed Blu-ray disc decryption, BD-J menus and 3D playback	Local video playback, standard DVDs and broad codecs
 youtube	YouTube	no	-	YouTube's creator video catalog, iOS app, comments and synced recommendations	
 youtube-app	YouTube App	no	-	Native mobile app, reliable unblocked playback, comments, creator uploads and recommendations	
 youtube-kids	YouTube Kids	no	-	Curated kid-friendly YouTube video library, age filters and parental controls	

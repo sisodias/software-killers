@@ -2,10 +2,7 @@ id	product	answer	replacement	you lose	you keep
 ai2sql	AI2sql	part	chat2db	Bundled hosted AI credits and zero-install web-only SQL prompt form	Schema-aware natural language to SQL generation and execution
 akkio	Akkio	no	-	No-code predictive AutoML model training, lead-scoring APIs and white-label agency portals	
 askyourdatabase	AskYourDatabase	part	db-gpt	Bundled hosted AI models, turnkey desktop app and hosted chatbot embeds	Self-hosted natural-language SQL chatting, visualizations and schema queries
-bika-ai	Bika.ai	no	-	Airtable-style visual workspace, million-row spreadsheets, built-in automations and hosted AI agents	
 databuddy	Databuddy	part	db-gpt	Bundled hosted AI models, Slack bot integration and zero-ops SaaS workspace	Self-hosted natural-language SQL querying, charts and database agents
 formula-bot	Formula Bot	part	pandasai	Native Excel and Google Sheets formula-generator add-ins, regex tools and bundled AI	AI-driven CSV and spreadsheet analysis using your LLM
-hive-thehive-ai	Hive	no	-	Proprietary trained cloud vision/audio moderation APIs for NSFW, deepfakes and brand logos	
 julius-julius-ai	Julius	part	pandasai	Bundled hosted LLMs, cloud Python sandbox UI, statistical notebooks and zero setup	Conversational Python/Pandas analysis and charts over CSV files
-omnimind	OmniMind	part	db-gpt	Hosted SaaS connectors, zero-ops cloud workspace and bundled commercial LLM credits	Self-hosted data/document RAG Q&A with own LLM
 seek-ai	Seek AI	part	wren-ai	Bundled hosted LLMs, Slack/Teams enterprise bot, SOC2 cloud and managed onboarding	Self-hosted semantic-layer governed text-to-SQL and GenBI querying

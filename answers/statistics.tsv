@@ -6,6 +6,7 @@ jmp	JMP	part	jasp	Dynamically linked visual brushing, industrial Custom DOE buil
 medcalc	MedCalc	part	jasp	Turnkey clinical ROC comparison, Passing-Bablok/Deming regression and medical reference intervals	Point-and-click statistical tests, regression, survival and tables
 minitab	Minitab	part	jasp	Deep Six Sigma DOE wizards, Minitab Assistant, and industrial QA validation	Point-and-click ANOVA, regression, SPC charts, Gage R&R
 nvivo	NVivo	part	qualcoder	Cloud team coding, built-in transcription, mixed-methods imports, and matrix queries	Local qualitative coding of transcripts, PDFs, media
+origin-originlab	Origin	part	labplot	Peak analyser, Origin project files, add-on apps	Plotting, curve fitting and data analysis in a window
 originpro	OriginPro	part	labplot	Spectroscopy peak-fitting apps, LabTalk scripting, and native .opju project files	Scientific worksheets, publication plots, curve fitting, FFT
 sas	SAS	part	r	Legacy SAS script execution, vendor-validated pharma procedures, and enterprise SLA	Statistical modeling, clinical biostatistics, data wrangling, and reporting
 spss	SPSS	yes	jasp	SPSS Syntax automation scripts, IBM Amos SEM add-on, and corporate support	Point-and-click stats, .sav import, ANOVA, APA tables

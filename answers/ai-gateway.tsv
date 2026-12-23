@@ -9,6 +9,6 @@ mintive	Mintive	no	-	Unidentified product gateway capabilities and managed servi
 msty-nexus	Msty Nexus	part	litellm	Msty desktop app integration and turnkey local-plus-cloud UI	Self-hosted LLM proxy, provider routing and usage limits
 requesty	Requesty	yes	litellm	Single consolidated multi-provider billing and zero-ops cloud hosting	Multi-provider LLM routing, caching, virtual keys and analytics
 runlayer	Runlayer	no	-	Unidentified managed AI control plane and security policies	
-sider	Sider	no	-	Browser sidebar extension with bundled hosted frontier models, webpage chat and OCR	
+unbound-getunbound-ai	Unbound	no	-	AI prompt data-loss prevention, shadow-AI discovery, and enterprise LLM guardrails	
 unify	Unify	part	litellm	Automated quality-benchmark routing, single provider billing and continuous optimization	Unified multi-provider LLM API, fallbacks and spend limits
 vercel-ai-gateway	Vercel AI Gateway	yes	litellm	Consolidated single-invoice billing, zero-ops edge hosting and Vercel dashboard sync	Unified OpenAI-compatible API, failover, budgets and spend tracking
