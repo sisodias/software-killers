@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   glances:
-    image: nicolargo/glances:4.5.9
+    image: nicolargo/glances:5.0.0
     restart: unless-stopped
     environment:
       GLANCES_OPT: -w

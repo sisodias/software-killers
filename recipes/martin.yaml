@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   martin:
-    image: ghcr.io/maplibre/martin:1.16.1
+    image: ghcr.io/maplibre/martin:2.1.0
     environment:
       HOST: ${ADDRESS:-http://localhost:3000}
       DATABASE_URL: postgresql://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgresql:5432/${POSTGRES_DB:-martin-db}

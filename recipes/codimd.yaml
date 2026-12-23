@@ -1,0 +1,48 @@
+# From Coolify's public recipe codimd.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/codimd
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
+services:
+  codimd:
+    image: nabo.codimd.dev/hackmdio/hackmd:2.6.1
+    environment:
+      CMD_DOMAIN: ${HOST:-localhost:3000}
+      CMD_PROTOCOL_USESSL: ${CMD_PROTOCOL_USESSL:-true}
+      CMD_SESSION_SECRET: ${PASSWORD_SESSIONSECRET:?}
+      CMD_USECDN: ${CMD_USECDN:-false}
+      CMD_DB_URL: postgres://${USER_POSTGRES:-hubuser}:${PASSWORD_POSTGRES:?}@postgres:5432/${POSTGRES_DB:-codimd-db}
+      CMD_EMAIL: ${CMD_EMAIL:-true}
+      CMD_ALLOW_EMAIL_REGISTER: ${CMD_ALLOW_EMAIL_REGISTER:-true}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -f http://localhost:3000/ || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 5
+    volumes:
+    - uploads_data:/home/hackmd/app/public/uploads
+    ports:
+    - 127.0.0.1:3000:3000
+    restart: unless-stopped
+  postgres:
+    image: postgres:16-alpine
+    volumes:
+    - codimd_postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${USER_POSTGRES:-hubuser}
+      POSTGRES_PASSWORD: ${PASSWORD_POSTGRES:?}
+      POSTGRES_DB: ${POSTGRES_DB:-codimd-db}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  codimd_postgres_data:
+  uploads_data:

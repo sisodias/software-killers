@@ -38,8 +38,10 @@ cloudbeaver	cloudbeaver	8978	1				https://dbeaver.com/docs/cloudbeaver/
 cloudreve	cloudreve	5212	3	PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://docs.cloudreve.org/
 cockpit-cockpit-hq	cockpit	8080	1				https://getcockpit.com/documentation/
 code-server	code-server	8443	1	PASSWORD_64_PASSWORDCODESERVER=hex:32 PASSWORD_SUDOCODESERVER=hex:16			https://coder.com/docs/code-server/latest
+codimd	codimd	3000	2	PASSWORD_SESSIONSECRET=hex:16 PASSWORD_POSTGRES=hex:16			https://hackmd.io/c/codimd-documentation
 convertx	convertx	3000	1	PASSWORD_CONVERTXJWTSECRET=hex:16			https://github.com/C4illin/ConvertX
 convex	convex	3210	2	HEX_64_SECRET=hex:32	DISABLE_BEACON DO_NOT_REQUIRE_SSL REDACT_LOGS_TO_CLIENT		https://github.com/convex/convex-backend/blob/main/self-hosted/README.md
+cryptgeon	cryptgeon	8000	2				https://github.com/cupcakearmy/cryptgeon
 cyberchef	cyberchef	8080	1				https://github.com/gchq/CyberChef
 dashy	dashy	8080	1				https://dashy.to/docs
 databasus	databasus	4005	1				https://databasus.com/installation
@@ -108,13 +110,15 @@ infisical	infisical	8080	3	PASSWORD_ENCRYPTIONKEY=hex:16 REALBASE64_64_AUTHSECRE
 influxdb	influxdb	8086	1	PASSWORD_INFLUXDB=hex:16 PASSWORD_INFLUXDB_TOKEN=hex:16			https://docs.influxdata.com/influxdb/
 inngest	inngest	8288	3	HEX_32_EVENTKEY=hex:16 HEX_32_SIGNINGKEY=hex:16 PASSWORD_POSTGRES=hex:16			https://www.inngest.com/docs/self-hosting
 invoice-ninja	invoice-ninja	9000	3	REALBASE64_INVOICENINJA=base64:32 PASSWORD_REDIS=hex:16 PASSWORD_MARIADB=hex:16 PASSWORD_INVOICENINJAUSER=hex:16 PASSWORD_MARIADBROOT=hex:16			https://invoiceninja.github.io/selfhost.html
+it-tools	it-tools	8080	1				https://github.com/corentinth/it-tools
+jean	jean	3456	1	PASSWORD_64_JEAN=hex:32			https://github.com/coollabsio/jean/blob/main/docs/headless-server.md
 jellyfin	jellyfin	8096	1				https://jellyfin.org
 jenkins	jenkins	8080	1			docker	https://www.jenkins.io/doc/
 jitsi-meet	jitsi	8000	4	PASSWORD_JICOFO=hex:16 PASSWORD_JVB=hex:16			https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-docker/
 joomla	joomla-with-mariadb	8080	2	PASSWORD_JOOMLA=hex:16 PASSWORD_ROOT=hex:16			https://joomla.org
 joplin	joplin	22300	2	PASSWORD_64_POSTGRES=hex:32			https://github.com/laurent22/joplin/blob/dev/packages/server/README.md
 karakeep	karakeep	3000	3	PASSWORD_KARAKEEPNEXTAUTH=hex:16 PASSWORD_MEILI=hex:16			https://docs.karakeep.app/
-keycloak	keycloak	8080	1	PASSWORD_ADMIN=hex:16			https://www.keycloak.org
+keycloak	keycloak-with-postgres	8080	2	PASSWORD_ADMIN=hex:16 PASSWORD_64_DATABASE=hex:32			https://www.keycloak.org
 kimai	kimai	8001	2	PASSWORD_MYSQL=hex:16 PASSWORD_ROOT=hex:16 PASSWORD_APPSECRET=hex:16 PASSWORD_ADMINPASS=hex:16			https://www.kimai.org/
 kuzzle	kuzzle	7512	3				https://kuzzle.io
 label-studio	labelstudio	8080	2	PASSWORD_POSTGRES=hex:16 PASSWORD_LABELSTUDIO=hex:16			https://labelstud.io/guide/
@@ -212,6 +216,7 @@ seafile	seafile	8080	4	PASSWORD_MYSQLROOT=hex:16 PASSWORD_MYSQL=hex:16 PASSWORD_
 searxng	searxng	8080	2	PASSWORD_SEARXNGSECRET=hex:16			https://docs.searxng.org
 seaweedfs	seaweedfs	8333	2	PASSWORD_S3=hex:16 PASSWORD_ADMIN=hex:16			https://github.com/seaweedfs/seaweedfs
 sequin	sequin	7376	3	PASSWORD_POSTGRES=hex:16 REALBASE64_64_SECRETKEY=base64:64 REALBASE64_VAULTKEY=base64:32			https://sequinstream.com/docs/
+sessy	sessy	8080	1	HEX_64_SESSYSECRET=hex:32 PASSWORD_SESSY=hex:16			https://github.com/marckohlbrugge/sessy/blob/main/docs/docker-deployment.md
 sftpgo	sftpgo	8080	2	PASSWORD_64_POSTGRES=hex:32			https://docs.sftpgo.com/2.7/
 shlink	shlink	8080	2	BASE64_SHLINKAPIKEY=hex:16			https://shlink.io/
 shoutrrr-coollabsio	shoutrrr	8080	1	REALBASE64_32_APPKEY=base64:32			https://github.com/coollabsio/shoutrrr
@@ -254,6 +259,7 @@ vert	vert	8080	1				https://github.com/VERT-sh/VERT
 vikunja	vikunja	3456	2	PASSWORD_JWTSECRET=hex:16			https://vikunja.io
 wakapi	wakapi	3000	2	BASE64_64_PASSWORDSALT=hex:32 PASSWORD_DATABASE=hex:16			https://wakapi.dev/
 weaviate	weaviate	8080	1	PASSWORD_APIKEYS=hex:16			https://weaviate.io/developers/weaviate
+web-check	web-check	3000	1				https://github.com/lissy93/web-check
 weblate	weblate	8080	3	PASSWORD_WEBLATE=hex:16 PASSWORD_POSTGRES=hex:16 PASSWORD_REDIS=hex:16			https://weblate.org
 whoogle	whoogle	5000	1				https://github.com/benbusby/whoogle-search?tab=readme-ov-file
 wiki-js	wikijs	3000	2	PASSWORD_ADMIN=hex:16 PASSWORD_POSTGRES=hex:16			https://docs.js.wiki
