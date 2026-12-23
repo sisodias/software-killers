@@ -80,9 +80,7 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     const memory = sh('docker', ['stats', '--no-stream', '--format', '{{.MemUsage}}', ...ids]).trim().split('\n').reduce((n, l) => n + mb(l.split('/')[0]), 0);
     const images = [...new Set(Object.values(plan.services).map((s) => s.image).filter(Boolean))];
     const disk = images.reduce((n, i) => n + +sh('docker', ['image', 'inspect', '-f', '{{.Size}}', i]) / 1e6, 0);
-    // The version is the project's own, not that of the web server in front of it.
-    const plainly = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const front = images.find((i) => plainly(i.split('@')[0].split(':')[0]).includes(plainly(id))) || Object.values(plan.services).find((s) => s.ports?.some((p) => String(p.published) === port))?.image || images[0];
+    const front = own(id, images, Object.values(plan.services).find((s) => s.ports?.some((p) => String(p.published) === port))?.image);
     const label = sh('docker', ['image', 'inspect', '-f', '{{index .Config.Labels "org.opencontainers.image.version"}}', front]).trim();
     const tag = front.split('@')[0].split('/').pop().split(':')[1] || '';
     said({ started: 'yes', seconds, memory_mb: Math.round(memory), disk_mb: Math.round(disk), containers: ids.length, version: /\d/.test(tag) ? tag : /\d/.test(label) ? label : '', title: got.title, note: url === root ? '' : `first page ${url.slice(root.length - 1)}` });
@@ -97,6 +95,12 @@ async function one([id, , port, , keys = '', asks = ''], out) {
     try { dc(['down', '-v', '--rmi', 'all', '--timeout', '3'], 120e3); } catch { /* the machine is thrown away */ }
     try { rmSync(dir, { recursive: true, force: true }); } catch { /* so is what root left behind */ }
   }
+}
+// Whose version it is: the image on the open port, unless that is a web server in front of the project's own.
+export function own(id, images, front = images[0]) {
+  const plain = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const named = (i) => plain(i.split('@')[0].replace(/:[^/]*$/, '')).includes(plain(id));
+  return named(front) ? front : images.find(named) || front;
 }
 // A machine having a bad day must not take back a start we saw; a changed recipe must earn it again.
 export function merge(old, now) {
