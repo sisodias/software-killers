@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   opnform-api:
-    image: jhumanj/opnform-api:2.8.4
+    image: jhumanj/opnform-api:2.9.0
     volumes:
     - api-storage:/usr/share/nginx/html/storage
     environment:
@@ -73,7 +73,7 @@ services:
       start_period: 60s
     restart: unless-stopped
   api-worker:
-    image: jhumanj/opnform-api:2.8.4
+    image: jhumanj/opnform-api:2.9.0
     volumes:
     - api-storage:/usr/share/nginx/html/storage
     environment:
@@ -139,7 +139,7 @@ services:
       start_period: 30s
     restart: unless-stopped
   api-scheduler:
-    image: jhumanj/opnform-api:2.8.4
+    image: jhumanj/opnform-api:2.9.0
     volumes:
     - api-storage:/usr/share/nginx/html/storage
     environment:
@@ -205,7 +205,7 @@ services:
       start_period: 70s
     restart: unless-stopped
   opnform-ui:
-    image: jhumanj/opnform-client:2.8.4
+    image: jhumanj/opnform-client:2.9.0
     environment:
       NUXT_PUBLIC_APP_URL: /
       NUXT_PUBLIC_API_BASE: /api

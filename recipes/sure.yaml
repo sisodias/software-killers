@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   web:
-    image: ghcr.io/we-promise/sure:0.7.6-hotfix.1
+    image: ghcr.io/we-promise/sure:2026.12.9
     environment:
       APP_DOMAIN: ${HOST:-localhost:3000}
       SECRET_KEY_BASE: ${BASE64_BASE:?}
@@ -37,7 +37,7 @@ services:
     - 127.0.0.1:3000:3000
     restart: unless-stopped
   worker:
-    image: ghcr.io/we-promise/sure:0.7.6-hotfix.1
+    image: ghcr.io/we-promise/sure:2026.12.9
     command: bundle exec sidekiq
     environment:
       APP_DOMAIN: ${HOST:-localhost:3000}

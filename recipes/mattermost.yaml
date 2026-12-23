@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   mattermost:
-    image: mattermost/mattermost-team-edition:10.11.26
+    image: mattermost/mattermost-team-edition:12.2.1
     platform: linux/amd64
     volumes:
     - mattermost-data-config:/mattermost/config:rw

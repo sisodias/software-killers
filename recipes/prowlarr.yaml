@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   prowlarr:
-    image: lscr.io/linuxserver/prowlarr:2.7.0.5723-ls168
+    image: lscr.io/linuxserver/prowlarr:3.2.1
     environment:
       _APP_URL: ${ADDRESS:-http://localhost:9696}
       PUID: '1000'

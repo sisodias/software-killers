@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   meilisearch:
-    image: getmeili/meilisearch:v1.57.0
+    image: getmeili/meilisearch:v1.60.2
     environment:
       MEILI_NO_ANALYTICS: ${MEILI_NO_ANALYTICS:-true}
       MEILI_ENV: ${MEILI_ENV:-production}

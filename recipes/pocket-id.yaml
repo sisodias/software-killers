@@ -3,7 +3,7 @@
 # Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
 services:
   pocket-id:
-    image: ghcr.io/pocket-id/pocket-id:v2.19
+    image: ghcr.io/pocket-id/pocket-id:v3.3.0
     environment:
       APP_URL: ${ADDRESS:-http://localhost:1411}
       TRUST_PROXY: ${TRUST_PROXY:-true}

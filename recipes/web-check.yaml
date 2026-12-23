@@ -1,0 +1,18 @@
+# From Coolify's public recipe web-check.yaml (Apache-2.0), changed by the Software Hub to run on its own.
+# How to start it: https://software.sisolabs.space/s/web-check
+# Only this machine can open it. To let others in, put a proxy with https in front; taking out 127.0.0.1: opens it to your whole network.
+services:
+  web-check:
+    image: lissy93/web-check:2.4.2
+    environment: {}
+    healthcheck:
+      test:
+      - CMD
+      - node
+      - healthcheck.js
+      interval: 5s
+      timeout: 20s
+      retries: 10
+    ports:
+    - 127.0.0.1:3000:3000
+    restart: unless-stopped
