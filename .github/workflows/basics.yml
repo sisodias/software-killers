@@ -1,0 +1,12 @@
+# What a change adds: secrets, tests nothing runs, unsafe workflow lines, conflict markers, oversized files, and mistakes we have
+# already paid for in another project. The check lives in siso-os/siso-ecosystem (packages/ci/README.md there); nothing is copied here.
+name: basics
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  basics:
+    uses: siso-os/siso-ecosystem/.github/workflows/basics.yml@d2c85d2f07bc7dcc97c6bedc198a1393dedf859b # v3.32.1
