@@ -9,10 +9,15 @@ on:
     paths: ['recipes/**']
 permissions:
   contents: read
-concurrency: boot-${{ github.ref }}
+concurrency:
+  group: boot-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  NODE_COMPILE_CACHE: /tmp/node-compile-cache
 jobs:
   deal:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs: { shards: '${{ steps.deal.outputs.shards }}' }
     steps:
       - uses: actions/checkout@v5
@@ -23,12 +28,12 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           [ -n "$BASE" ] && IDS="$(git diff --name-only --diff-filter=AM "$BASE" HEAD -- recipes | sed -n 's#^recipes/\(.*\)\.yaml$#\1#p' | tr '\n' ' ')"
-          echo "shards=$(node boot.mjs plan 16 "$IDS")" >> "$GITHUB_OUTPUT"
+          echo "shards=$(node boot.mjs plan 64 "$IDS")" >> "$GITHUB_OUTPUT"
   start:
     needs: deal
     if: needs.deal.outputs.shards != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 29 # five recipes at most; the slowest five of the last full run took about 15
     strategy:
       fail-fast: false
       matrix: { ids: '${{ fromJSON(needs.deal.outputs.shards) }}' }
@@ -44,6 +49,7 @@ jobs:
     needs: start
     if: ${{ !cancelled() && github.event_name != 'pull_request' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions: { contents: write }
     steps:
       - uses: actions/checkout@v5

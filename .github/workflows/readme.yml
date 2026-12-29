@@ -5,6 +5,9 @@ on:
     paths: ['answers/**', 'list.mjs']
 permissions:
   contents: write
+concurrency: readme # one at a time: two would race to push
+env:
+  NODE_COMPILE_CACHE: /tmp/node-compile-cache
 jobs:
   readme:
     runs-on: ubuntu-latest

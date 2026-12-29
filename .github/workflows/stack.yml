@@ -10,7 +10,7 @@ permissions:
 jobs:
   start:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 28 # four products that never answer take 24
     steps:
       - env:
           STACK: ${{ inputs.stack || 'slack,1password,uptimerobot,mailchimp' }}
@@ -20,7 +20,7 @@ jobs:
           cat stack.sh
           sh stack.sh
           bad=0
-          for u in $(grep -o "http://localhost:[0-9]*[^ ']*" stack.sh); do
+          while read -r u; do
             n=0; code=000
             while [ $n -lt 36 ]; do
               code="$(curl -sL -o /dev/null -m 5 -w '%{http_code}' "$u" || true)"
@@ -28,5 +28,5 @@ jobs:
               n=$((n + 1)); sleep 5
             done
             case "$code" in 2??|401|403) echo "$u answered $code after $((n * 5)) s";; *) echo "$u did not answer: $code"; bad=1;; esac
-          done
+          done < <(grep -o "http://localhost:[0-9]*[^ ']*" stack.sh)
           exit $bad

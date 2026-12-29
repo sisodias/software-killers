@@ -3,13 +3,20 @@ on:
   pull_request:
 permissions:
   contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  NODE_COMPILE_CACHE: /tmp/node-compile-cache
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-        with: { fetch-depth: 0, persist-credentials: false }
-      - run: node list.mjs check "$BASE"
+        with: { persist-credentials: false }
+      - run: |
+          git fetch --quiet --no-tags --depth=1 origin "$BASE" # all that `git diff` needs, instead of the whole history
+          node list.mjs check "$BASE"
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
