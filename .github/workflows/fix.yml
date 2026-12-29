@@ -7,6 +7,8 @@ permissions:
   pull-requests: write
   issues: write
 concurrency: fix-${{ github.event.issue.number }}
+env:
+  NODE_COMPILE_CACHE: /tmp/node-compile-cache
 jobs:
   fix:
     if: (contains(github.event.issue.labels.*.name, 'fix') || contains(github.event.issue.labels.*.name, 'add')) && github.event.issue.state == 'open'
